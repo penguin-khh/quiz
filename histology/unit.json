@@ -1,0 +1,30 @@
+[
+    {
+        "id": "../histology-final/D.json",
+        "name": "肝膽腸胰"
+    },
+    {
+        "id": "../histology-final/I.json",
+        "name": "皮膚"
+    },
+    {
+        "id": "../histology-final/L.json",
+        "name": "淋巴及血球生成"
+    },
+    {
+        "id": "../histology-final/O.json",
+        "name": "口腔"
+    },
+    {
+        "id": "../histology-final/R.json",
+        "name": "呼吸系統"
+    },
+    {
+        "id": "../histology-final/S.json",
+        "name": "唾腺、食道、胃"
+    },
+    {
+        "id": "../histology-final/U.json",
+        "name": "泌尿系統"
+    }
+]
