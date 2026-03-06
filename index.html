@@ -121,8 +121,8 @@
         }
 
         @font-face {
-            font-family: 'Germgoth';
-            src: url('fonts/Germgoth.woff') format('woff');
+            font-family: 'ChongxiSeal';
+            src: url('fonts/chongxi_seal.woff') format('woff');
             font-weight: normal;
             font-style: normal;
             font-display: swap;
@@ -192,20 +192,22 @@
 
         .flashcard-title,
         .start-title {
-            font-family: "Germgoth", serif;
+            font-family: "ChongxiSeal", serif;
             color: var(--heading-color);
             font-weight: normal;
-            letter-spacing: 0.5px;
+            letter-spacing: 4px;
             text-align: center;
             padding-bottom: 5px;
             transition: color 0.4s ease;
         }
 
         .start-title {
-            font-size: 2.8rem;
-            margin-bottom: 10px;
+            font-size: 3.2rem;
+            margin-bottom: 5px;
             position: relative;
             overflow: hidden;
+            color: #1a252c;
+            display: inline-block;
         }
 
         .start-title::before {
@@ -215,14 +217,14 @@
             left: -30%;
             width: 60%;
             height: 100%;
-            background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.4), transparent);
+            background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.2), transparent);
             transform: skewX(-20deg);
-            animation: shine 2.5s infinite;
+            animation: shine 3.5s infinite;
             filter: blur(4px);
         }
 
-        body.dark-mode .start-title::before {
-            background: linear-gradient(to right, transparent, rgba(30, 30, 30, 0.4), transparent);
+        body.dark-mode .start-title {
+            color: #e2e8f0;
         }
 
         .start-subtitle {
@@ -1989,13 +1991,16 @@
         </button>
         <button id="openStarredTop" class="star-top" title="已加星號" aria-label="已加星號" style="display:none;">★</button>
 
+        <div id="greeting" style="display:none;"></div>
         <button id="signInBtn" class="fixed top-5 right-5 z-50">
             登入
         </button>
 
-        <div class="text-center mt-12 mb-8 fade-in">
-            <h1 class="start-title section-title">NTUMEDSA Quiz</h1>
-            <p class="start-subtitle max-w-2xl mx-auto">國立臺灣大學醫學系必修課測驗網</p>
+        <div class="text-center mt-12 mb-12 fade-in flex flex-col items-center">
+            <h1 class="start-title">國立臺灣大學醫學系必修課測驗網</h1>
+            <div class="h-[2px] w-20 bg-[var(--accent-blue)] mt-4 mb-4 rounded-full opacity-80"></div>
+            <p class="text-[var(--text-secondary)] font-medium tracking-[0.2em] text-sm uppercase font-sans">NTU MED
+                Student Association Quiz Platform</p>
         </div>
         <div class="flex flex-col lg:flex-row gap-8 container mx-auto px-4 max-w-[1400px]">
             <!-- Left side: Subjects -->
