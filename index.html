@@ -3243,6 +3243,7 @@
                     }
 
                     try {
+                        let jsonData;
                         if (jsonPath.startsWith('all:')) {
                             const baseUrl = jsonPath.split(':')[1];
                             window.currentBaseUrl = '.' + baseUrl;
@@ -3307,7 +3308,7 @@
                 { year: "二年級", title: "醫學心理學", icon: "brain", url: "#" },
                 { year: "二年級", title: "醫療與社會", icon: "library", url: "#" },
 
-                { year: "三年級", title: "組織學", subtitle: "三上期中", icon: "microscope", url: "/histology/midterm" },
+                { year: "三年級", title: "組織學", subtitle: "三上期中", icon: "microscope", url: "/histology" },
                 { year: "三年級", title: "組織學", subtitle: "三上期末", icon: "microscope", url: "/histology-final" },
                 { year: "三年級", title: "胚胎學", icon: "baby", url: "#" },
                 { year: "三年級", title: "生理學", icon: "heart-pulse", url: "#" },
@@ -3546,7 +3547,6 @@
                 let picref = item.path || '';
                 const itemBaseUrl = item.baseUrl || window.currentBaseUrl || '.';
                 if (picref && !picref.startsWith('http')) {
-                    picref = picref.replace('midterm-image/', '').replace('final-image/', '');
                     if (!picref.startsWith(itemBaseUrl)) {
                         let cleanBase = itemBaseUrl.endsWith('/') ? itemBaseUrl.slice(0, -1) : itemBaseUrl;
                         picref = `${cleanBase}/images/${picref}`;
@@ -4446,7 +4446,6 @@
             if (picref) {
                 const itemBaseUrl = data[x]?.baseUrl || window.currentBaseUrl || '.';
                 if (!picref.startsWith('http')) {
-                    picref = picref.replace('midterm-image/', '').replace('final-image/', '');
                     if (!picref.startsWith(itemBaseUrl)) {
                         let cleanBase = itemBaseUrl.endsWith('/') ? itemBaseUrl.slice(0, -1) : itemBaseUrl;
                         picref = `${cleanBase}/images/${picref}`;
