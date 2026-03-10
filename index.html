@@ -3411,6 +3411,7 @@
 
                 { year: "三年級", title: "組織學", subtitle: "三上期中", icon: "microscope", url: "/histology" },
                 { year: "三年級", title: "組織學", subtitle: "三上期末", icon: "microscope", url: "/histology-final" },
+                { year: "三年級", title: "組織學", subtitle: "三下期末", icon: "microscope", url: "/組織學三下" },
                 { year: "三年級", title: "胚胎學", icon: "baby", url: "#" },
                 { year: "三年級", title: "生理學", icon: "heart-pulse", url: "#" },
                 { year: "三年級", title: "神經解剖學", icon: "brain-circuit", url: "#" },
@@ -3725,8 +3726,16 @@
                         entry.className = 'doc-entry';
                         if (item.path) {
                             const img = document.createElement('img');
-                            img.src = item.path;
-                            img.alt = item.answer[0] || '';
+                            let picref = item.path;
+                            if (picref && !picref.startsWith('http')) {
+                                let itemBaseUrl = item.baseUrl || window.currentBaseUrl || '.';
+                                if (!picref.startsWith(itemBaseUrl)) {
+                                    let cleanBase = itemBaseUrl.endsWith('/') ? itemBaseUrl.slice(0, -1) : itemBaseUrl;
+                                    picref = `${cleanBase}/images/${picref}`;
+                                }
+                            }
+                            img.src = picref;
+                            img.alt = item.answer && item.answer[0] ? item.answer[0] : '';
                             img.loading = 'lazy';
                             img.decoding = 'async';
                             if ('fetchPriority' in img) {
