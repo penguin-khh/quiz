@@ -11,7 +11,12 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <title>NTUMEDSA - Quiz Center</title>
     <link rel="icon" type="image/svg+xml" href="icon.svg">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+    </noscript>
     <style>
         .doc-container {
             position: fixed;
@@ -121,13 +126,7 @@
             border-radius: 0;
         }
 
-        @font-face {
-            font-family: 'ChongxiSeal';
-            src: url('fonts/chongxi_seal.woff') format('woff');
-            font-weight: normal;
-            font-style: normal;
-            font-display: swap;
-        }
+
 
         * {
             margin: 0;
@@ -2023,6 +2022,28 @@
             }
         }
     </style>
+    <script>
+        // 延遲加載大型字體檔案，確保主網頁優先渲染
+        function loadDeferredFonts() {
+            const fontStyle = document.createElement('style');
+            fontStyle.textContent = `
+                @font-face {
+                    font-family: 'ChongxiSeal';
+                    src: url('fonts/chongxi_seal.woff') format('woff');
+                    font-weight: normal;
+                    font-style: normal;
+                    font-display: swap;
+                }
+            `;
+            document.head.appendChild(fontStyle);
+        }
+        // 在網頁初始渲染完成後再開始加載大型字體
+        if (window.requestIdleCallback) {
+            window.requestIdleCallback(loadDeferredFonts);
+        } else {
+            window.addEventListener('load', loadDeferredFonts);
+        }
+    </script>
 </head>
 
 <body onload="init();">
