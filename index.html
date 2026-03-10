@@ -128,6 +128,14 @@
 
 
 
+        @font-face {
+            font-family: 'ChongxiSealSubset';
+            src: url('chongxi_seal_1773128553250/chongxi_seal.woff') format('woff');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+
         * {
             margin: 0;
             padding: 0;
@@ -192,7 +200,7 @@
 
         .flashcard-title,
         .start-title {
-            font-family: "ChongxiSeal", serif;
+            font-family: "ChongxiSealSubset", "ChongxiSeal", serif;
             color: var(--heading-color);
             font-weight: normal;
             letter-spacing: 4px;
@@ -3668,15 +3676,7 @@
             if (!item) return;
             const modalImage = document.getElementById('modalImage');
             if (modalImage) {
-                let picref = item.path || '';
-                const itemBaseUrl = item.baseUrl || window.currentBaseUrl || '.';
-                if (picref && !picref.startsWith('http')) {
-                    if (!picref.startsWith(itemBaseUrl)) {
-                        let cleanBase = itemBaseUrl.endsWith('/') ? itemBaseUrl.slice(0, -1) : itemBaseUrl;
-                        picref = `${cleanBase}/images/${picref}`;
-                    }
-                }
-                modalImage.src = picref;
+                modalImage.src = resolveImagePath(item);
                 modalImage.alt = item.answer?.[0] || 'Image preview';
                 if ('fetchPriority' in modalImage) {
                     modalImage.fetchPriority = 'high';
@@ -4575,16 +4575,9 @@
             }
             console.log(`[updateImage] Updating image for index x: ${x}. Item:`, JSON.parse(JSON.stringify(data[x])));
 
-            let picref = data[x]?.path;
+            let picref = resolveImagePath(data[x]);
 
             if (picref) {
-                const itemBaseUrl = data[x]?.baseUrl || window.currentBaseUrl || '.';
-                if (!picref.startsWith('http')) {
-                    if (!picref.startsWith(itemBaseUrl)) {
-                        let cleanBase = itemBaseUrl.endsWith('/') ? itemBaseUrl.slice(0, -1) : itemBaseUrl;
-                        picref = `${cleanBase}/images/${picref}`;
-                    }
-                }
                 imageElement.setAttribute('src', picref);
                 const altText = data[x]?.answer?.[0] || `Parasite image ${x + 1}`;
                 imageElement.setAttribute('alt', `Image for: ${altText}`);
@@ -4617,6 +4610,18 @@
             };
             return stringValue.replace(/[&<>"']/g, match => escapeMap[match] || match);
         }
+        function resolveImagePath(item) {
+            if (!item || !item.path) return '';
+            let picref = item.path;
+            const itemBaseUrl = item.baseUrl || window.currentBaseUrl || '.';
+            if (!picref.startsWith('http')) {
+                if (!picref.startsWith(itemBaseUrl)) {
+                    let cleanBase = itemBaseUrl.endsWith('/') ? itemBaseUrl.slice(0, -1) : itemBaseUrl;
+                    picref = `${cleanBase}/images/${picref}`;
+                }
+            }
+            return picref;
+        }
         function displayListInModal(list, title) {
             let modal = document.getElementById('modal');
             let modalBody = document.getElementById('modalBody');
@@ -4632,8 +4637,9 @@
                     const answers = Array.isArray(item.answer) ? item.answer : [];
                     const answerText = answers.length ? answers.join(' / ') : 'N/A';
                     const primaryAnswer = answers.length ? answers[0] : 'item';
-                    if (item.path) {
-                        const sanitizedPath = escapeHtml(item.path);
+                    const resolvedPath = resolveImagePath(item);
+                    if (resolvedPath) {
+                        const sanitizedPath = escapeHtml(resolvedPath);
                         const sanitizedAlt = escapeHtml(primaryAnswer || 'item');
                         content += `<img src="${sanitizedPath}" loading="lazy" decoding="async" alt="Image for ${sanitizedAlt}" style="max-width: 200px; margin-bottom: 8px; border-radius: 4px;">`;
                     } else { content += '<p><i>（沒跑出圖片）</i></p>'; }
@@ -4933,8 +4939,9 @@
                         const answers = Array.isArray(item.answer) ? item.answer : [];
                         const answerText = answers.length ? answers.join(' / ') : 'N/A';
                         const primaryAnswer = answers.length ? answers[0] : 'item';
-                        if (item.path) {
-                            const sanitizedPath = escapeHtml(item.path);
+                        const resolvedPath = resolveImagePath(item);
+                        if (resolvedPath) {
+                            const sanitizedPath = escapeHtml(resolvedPath);
                             const sanitizedAlt = escapeHtml(primaryAnswer || 'item');
                             content += `<img src="${sanitizedPath}" loading="lazy" decoding="async" alt="Image for ${sanitizedAlt}" style="max-width: 150px; height:auto; margin-bottom: 8px; border-radius: 4px;">`;
                         } else { content += '<p><i>（沒跑出圖片）</i></p>'; }
