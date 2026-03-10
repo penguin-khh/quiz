@@ -1,0 +1,237 @@
+[
+  {
+    "num": "b09lab-01",
+    "path": "B09期末考/b09lab-01.png",
+    "answer": [
+      "acidophil"
+    ],
+    "explanation": "此為腦垂腺前葉切片，視野下呈粉紅色之細胞為 acidophil。",
+    "description": "請問圖中指針所指細胞為何?"
+  },
+  {
+    "num": "b09lab-02",
+    "path": "B09期末考/b09lab-02.png",
+    "answer": [
+      "granulosa lutein"
+    ],
+    "explanation": "此視野下為黃體，細胞大而淡染，需與侵入的 theca lutein cell cell(圖中下方)區分。除此之外，跟 placenta 構造的區別在",
+    "description": "請問圖中圈起來的細胞為何?"
+  },
+  {
+    "num": "b09lab-03",
+    "path": "B09期末考/b09lab-03.png",
+    "answer": [
+      "Zona fasciculata"
+    ],
+    "explanation": "最外層可見 capsule，深色處可見清楚三層結構，箭頭左側 為 zona glomerulosa，因此箭頭處為 zona fasciculata。",
+    "description": "請寫出黃色箭頭所涵蓋的構造?"
+  },
+  {
+    "num": "b09lab-05",
+    "path": "B09期末考/b09lab-05.png",
+    "answer": [
+      "Tunica albuginea"
+    ],
+    "explanation": "右側為 corpus cavernosa，包裹在其外的組織即為 tunica albuginea，充滿 collagen fiber 因此特殊染色呈現藍 綠色。",
+    "description": "請問紅色箭頭所指構造?"
+  },
+  {
+    "num": "b09lab-06",
+    "path": "B09期末考/b09lab-06.png",
+    "answer": [
+      "Decidual cell"
+    ],
+    "explanation": "此組織為 placenta，右上可見 fetal villi。A 處箭頭可見大",
+    "description": "A 所指構造?"
+  },
+  {
+    "num": "b09lab-07",
+    "path": "B09期末考/b09lab-07.png",
+    "answer": [
+      "Prostate gland"
+    ],
+    "explanation": "由豐富的 smooth muscle 還有 prostatic concretion(Corpora amylacea)可以判斷。",
+    "description": "問下圖為何構造?"
+  },
+  {
+    "num": "b09lab-08",
+    "path": "B09期末考/b09lab-08.png",
+    "answer": [
+      "Spermatid",
+      "Spermatid"
+    ],
+    "explanation": "靠近lumen，特徵為小細胞，深染，已經看不見",
+    "description": "請寫出視野下指針所指細胞名稱(黑色箭頭)"
+  },
+  {
+    "num": "b09lab-09",
+    "path": "B09期末考/b09lab-09.png",
+    "answer": [
+      "(A)glassy Basal lamina"
+    ],
+    "explanation": "增厚形成的透明層，為atretic follicle 的特 membrane 徵。",
+    "description": "(A)視野下為何種構造？(B)為何種構造轉變而成？"
+  },
+  {
+    "num": "b09lab-10",
+    "path": "B09期末考/b09lab-10.png",
+    "answer": [
+      "Outer plexiform Outer plexiform layer(OPL)：有"
+    ],
+    "explanation": "rod 和 cone 細胞的 layer process，在outer nuclear layer 和 inner nuclear layer 之間。",
+    "description": "請問這是哪一層？(數字5)"
+  },
+  {
+    "num": "b09lab-11",
+    "path": "B09期末考/b09lab-11.png",
+    "answer": [
+      "Leydig cell"
+    ],
+    "explanation": "先判斷出旁邊管道為seminiferous tubule，間質中有 lipid droplets、發達的 sER、 mitochondria 的即為 Leydig cell。",
+    "description": "請寫出視野下細胞名稱？"
+  },
+  {
+    "num": "b09lab-12",
+    "path": "B09期末考/b09lab-12.png",
+    "answer": [
+      "secretory phase； gland 大量增多，切面呈扭曲狀，但還沒有極度扭曲破 uterus 碎，因此為early secretory phase。\n註：此題無法使用basal vacuolation"
+    ],
+    "explanation": "判斷，因解析度差。",
+    "description": "請問視野下的構造是在什麼生理狀態？請寫出器官名稱？"
+  },
+  {
+    "num": "b09lab-13",
+    "path": "B09期末考/b09lab-13.png",
+    "answer": [
+      "Syncytiotrophobla"
+    ],
+    "explanation": "判斷方式為明顯的villi 層狀結構，外層的深染多核 st 為 Syncytiotrophoblast。",
+    "description": "請問指針(紅色箭頭)所指為什麼細胞？"
+  },
+  {
+    "num": "b09lab-14",
+    "path": "B09期末考/b09lab-14.png",
+    "answer": [
+      "lacrimal gland"
+    ],
+    "explanation": "大部分是相對深染的serous gland，和 parotid gland 類似， 但是 fat infiltration 和 duct 較少。",
+    "description": "寫出視野下為何種腺體？"
+  },
+  {
+    "num": "b09lab-15",
+    "path": "B09期末考/b09lab-15.png",
+    "answer": [
+      "Oviduct: Peg cell Oviduct"
+    ],
+    "explanation": "最內層具指狀突起，由simple columnar epithelium 構成。Peg cell 不具cilia 和basal body，細胞凸向管腔。",
+    "description": "(A) 圖片為何種構造 (B) 紅框所指為何種細胞"
+  },
+  {
+    "num": "b09lab-17",
+    "path": "B09期末考/b09lab-17.png",
+    "answer": [
+      "Sertoli cell"
+    ],
+    "explanation": "細胞邊界不明顯，核為橢圓或三角形，核仁明顯。",
+    "description": "箭頭所指為何種細胞?"
+  },
+  {
+    "num": "b09lab-19",
+    "path": "B09期末考/b09lab-19.png",
+    "answer": [
+      "Vagina; Glycogen 上方為Non-cornified simple squamous epithelium，受 estrogen 影響而分泌glycogen，褪染後呈空泡狀。下方\nlamina propria"
+    ],
+    "explanation": "具有血管，不具有腺體。",
+    "description": "圖片為何種器官？ 細胞因含有( )，在染色後會呈現空染狀態。"
+  },
+  {
+    "num": "b09lab-20",
+    "path": "B09期末考/b09lab-20.png",
+    "answer": [
+      "Herring body"
+    ],
+    "explanation": "粉紅色的實心構造，為neurosecretory vesicles 堆積於axon terminal。",
+    "description": "藍色圓圈內為何種構造?"
+  },
+  {
+    "num": "b09lab-21",
+    "path": "B09期末考/b09lab-21.png",
+    "answer": [
+      "Syncytiotrophobl-"
+    ],
+    "explanation": "位於villi 最外層，多核、細胞融合因此細胞界線不明顯。",
+    "description": "箭頭所指為何種細胞?"
+  },
+  {
+    "num": "b09lab-24",
+    "path": "B09期末考/b09lab-24.png",
+    "answer": [
+      "Seminal vesicle"
+    ],
+    "explanation": "視野中有整個管子，內皮呈蜂巢高度分支狀，和 prostate state 相比，smooth muscle cell 較少 【出處】10 共筆 Vol.2-2 P.12",
+    "description": "視野內構造為何？"
+  },
+  {
+    "num": "b09lab-27",
+    "path": "B09期末考/b09lab-27.png",
+    "answer": [
+      "Spiral ganglion"
+    ],
+    "explanation": "圖片右方為 organ of Corti，spiral ganglion 是 cochlear nerve 的 ganglion。",
+    "description": "請問此圖甚麼構造?"
+  },
+  {
+    "num": "b09lab-28",
+    "path": "B09期末考/b09lab-28.png",
+    "answer": [
+      "Oxyphil"
+    ],
+    "explanation": "視野下為副甲狀腺，可以看到密集的 principal cell 和偏紅",
+    "description": "請問箭頭所指的細胞為何?"
+  },
+  {
+    "num": "b09lab-29",
+    "path": "B09期末考/b09lab-29.png",
+    "answer": [
+      "Granulosa lutein"
+    ],
+    "explanation": "此視野下為黃體，細胞淡染，核間距大，為 Granulosa cell lutein cell ，須與侵入的 theca lutein cell(圖中下方)區分。",
+    "description": "指針圈起的細胞為何？"
+  },
+  {
+    "num": "b09lab-30",
+    "path": "B09期末考/b09lab-30.png",
+    "answer": [
+      "Scala vestibuli"
+    ],
+    "explanation": "被Reissner’s membrane 與 Scala media 相隔。可由organ of",
+    "description": "標示的區域為何？"
+  },
+  {
+    "num": "b09lab-31",
+    "path": "B09期末考/b09lab-31.png",
+    "answer": [
+      "Adrenal medulla"
+    ],
+    "explanation": "可以看出下方 adrenal cortex 的三層分層，由箭頭所指附 近 的空洞狀構造也可判斷為 medulla。",
+    "description": "箭頭所指構造為何？"
+  },
+  {
+    "num": "b09lab-32",
+    "path": "B09期末考/b09lab-32.png",
+    "answer": [
+      "A Iris"
+    ],
+    "explanation": "所在之處為前方。",
+    "description": "哪一側是lens 的anterior side？"
+  },
+  {
+    "num": "b09lab-35",
+    "path": "B09期末考/b09lab-35.png",
+    "answer": [
+      "Active mammary"
+    ],
+    "explanation": "多 glandular system。結締組織和脂肪。",
+    "description": "寫出視野下的構造名稱 (be specific)"
+  }
+]

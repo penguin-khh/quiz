@@ -10,6 +10,7 @@
     <script src="https://unpkg.com/lucide@latest"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <title>NTUMEDSA - Quiz Center</title>
+    <link rel="icon" type="image/svg+xml" href="icon.svg">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
         .doc-container {
@@ -215,12 +216,18 @@
             position: absolute;
             top: 0;
             left: -30%;
-            width: 60%;
+            width: 15%;
             height: 100%;
-            background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.2), transparent);
+            background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.25), transparent);
             transform: skewX(-20deg);
-            animation: shine 3.5s infinite;
+            animation: shine 8s infinite;
             filter: blur(4px);
+        }
+
+        body.dark-mode .start-title::before {
+            background: linear-gradient(to right, transparent, rgba(30, 30, 30, 0.4), transparent);
+            width: 15%;
+            filter: blur(8px);
         }
 
         body.dark-mode .start-title {
@@ -409,9 +416,8 @@
             border: none;
             border-radius: 8px;
             cursor: pointer;
-            transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
             box-shadow: 0 2px 5px var(--shadow-color);
-            animation: pulse 2s ease-in-out infinite;
         }
 
         .start-button:hover {
@@ -425,9 +431,37 @@
             box-shadow: 0 1px 3px var(--shadow-color);
         }
 
-        #modalOpenDocBtn:hover {
-            background-color: var(--accent-blue) !important;
-            color: white !important;
+        #modalStartQuizBtn:not(:disabled) {
+            background-color: var(--accent-blue);
+            box-shadow: 0 2px 8px rgba(121, 168, 143, 0.25);
+        }
+
+        #modalStartQuizBtn:not(:disabled):hover {
+            background-color: var(--accent-blue-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(121, 168, 143, 0.4);
+        }
+
+        #modalStartQuizBtn:not(:disabled):active {
+            transform: translateY(1px);
+            box-shadow: 0 2px 4px rgba(121, 168, 143, 0.2);
+        }
+
+        #modalOpenDocBtn:not(:disabled) {
+            border-width: 1.5px !important;
+        }
+
+        #modalOpenDocBtn:not(:disabled):hover {
+            background-color: rgba(109, 138, 150, 0.12) !important;
+            color: var(--accent-blue) !important;
+            box-shadow: 0 4px 12px rgba(109, 138, 150, 0.15);
+            border-color: var(--accent-blue) !important;
+            transform: translateY(-2px);
+        }
+
+        #modalOpenDocBtn:not(:disabled):active {
+            transform: translateY(1px);
+            box-shadow: 0 2px 4px rgba(109, 138, 150, 0.1);
         }
 
         /* Resume button: border-only style */
@@ -479,9 +513,6 @@
         }
 
         #signInBtn {
-            position: absolute;
-            top: 20px;
-            right: 20px;
             background-color: #ffffff !important;
             color: #000000 !important;
             border: 1px solid #d3d3d3 !important;
@@ -514,9 +545,6 @@
         }
 
         #greeting {
-            position: absolute;
-            top: 28px;
-            right: 90px;
             background-color: transparent;
             color: #333333;
             font-size: 14px;
@@ -1780,15 +1808,18 @@
 
         .leaderboard::after {
             content: "";
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
+            position: sticky;
+            bottom: -20px;
+            margin-top: -40px;
+            margin-left: -20px;
+            margin-right: -20px;
+            display: block;
             height: 40px;
             pointer-events: none;
-            background: linear-gradient(transparent, var(--bg-secondary));
+            background: linear-gradient(transparent, var(--bg-secondary) 80%);
             opacity: 1;
             transition: opacity 0.3s ease;
+            z-index: 5;
         }
 
         .leaderboard h3 {
@@ -1954,6 +1985,18 @@
         }
 
         @media screen and (max-width: 768px) {
+            .leaderboard {
+                max-height: none;
+            }
+
+            .leaderboard::after {
+                display: none;
+            }
+
+            .start-title {
+                font-size: 2.2rem;
+            }
+
             .progress {
                 gap: 0;
             }
@@ -1991,16 +2034,26 @@
         </button>
         <button id="openStarredTop" class="star-top" title="已加星號" aria-label="已加星號" style="display:none;">★</button>
 
-        <div id="greeting" style="display:none;"></div>
-        <button id="signInBtn" class="fixed top-5 right-5 z-50">
-            登入
-        </button>
+        <div
+            class="fixed top-4 right-4 lg:top-5 lg:right-5 z-50 flex items-center justify-end gap-2 pointer-events-none">
+            <button id="openMobileLeaderboardBtn"
+                class="lg:hidden flex items-center justify-center w-[36px] h-[36px] bg-[var(--bg-secondary)] border border-[var(--border-primary)] rounded-full text-[var(--accent-blue)] shadow-[0_2px_8px_var(--shadow-color)] transition-transform hover:scale-105 pointer-events-auto shrink-0"
+                title="開啟排行榜" aria-label="開啟排行榜">
+                <i data-lucide="trophy" class="w-[18px] h-[18px]"></i>
+            </button>
+            <div id="greeting" style="display:none;"
+                class="pointer-events-auto items-center text-sm truncate max-w-[120px] sm:max-w-none ml-1"></div>
+            <button id="signInBtn"
+                class="pointer-events-auto shrink-0 transition-transform hover:scale-105 bg-white text-black border border-gray-300 dark:bg-[var(--bg-secondary)] dark:border-[var(--border-primary)] dark:text-[var(--text-primary)] rounded-full px-4 py-[6px] text-sm shadow-none flex items-center gap-1 font-medium m-0">
+                登入
+            </button>
+        </div>
 
         <div class="text-center mt-12 mb-12 fade-in flex flex-col items-center">
             <h1 class="start-title">國立臺灣大學醫學系必修課測驗網</h1>
             <div class="h-[2px] w-20 bg-[var(--accent-blue)] mt-4 mb-4 rounded-full opacity-80"></div>
             <p class="text-[var(--text-secondary)] font-medium tracking-[0.2em] text-sm uppercase font-sans">NTU MED
-                Student Association Quiz Platform</p>
+                Student Association Quiz Center</p>
         </div>
         <div class="flex flex-col lg:flex-row gap-8 container mx-auto px-4 max-w-[1400px]">
             <!-- Left side: Subjects -->
@@ -2010,7 +2063,7 @@
             </div>
             <!-- Right side: Leaderboard -->
             <div class="w-full lg:w-80 shrink-0 order-1 lg:order-2">
-                <div class="leaderboard w-full">
+                <div class="leaderboard w-full hidden lg:block">
                     <h3 class="text-lg font-semibold mb-4">排行榜</h3>
                     <ol id="boardList" style="list-style:decimal inside; padding:0;"></ol>
                 </div>
@@ -2037,6 +2090,24 @@
         </div>
 
 
+    </div>
+
+    <!-- Mobile Leaderboard Modal -->
+    <div id="mobileLeaderboardModal" class="modal" style="display:none; z-index: 100;">
+        <div
+            class="modal-content !p-0 !max-w-[90%] sm:!max-w-md overflow-hidden flex flex-col h-[75vh] m-auto bg-[var(--bg-secondary)] rounded-2xl shadow-xl border border-[var(--border-primary)]">
+            <div
+                class="flex items-center justify-between p-4 border-b border-[var(--border-primary)] bg-[var(--bg-secondary)] relative shrink-0">
+                <h3 class="text-lg font-bold m-0 text-center flex-grow text-[var(--heading-color)]">排行榜</h3>
+                <span id="closeMobileLeaderboard"
+                    class="cursor-pointer text-gray-500 hover:text-[var(--text-primary)] text-2xl font-bold px-3 py-1 absolute right-2 top-1/2 -translate-y-1/2 rounded-full transition-colors">&times;</span>
+            </div>
+            <div class="overflow-y-auto w-full flex-grow relative bg-[var(--bg-primary)] p-0">
+                <div class="leaderboard m-0 border-none shadow-none bg-transparent w-full !max-w-none">
+                    <ol id="mobileBoardList" style="list-style:decimal inside; padding:0; margin:0;"></ol>
+                </div>
+            </div>
+        </div>
     </div>
 
     <div class="flashcard-container">
@@ -2863,7 +2934,9 @@
 
         async function fetchLeaderboard() {
             const listEl = document.getElementById("boardList");
-            listEl.innerHTML = '<li>載入中…</li>';
+            const mobileListEl = document.getElementById("mobileBoardList");
+            if (listEl) listEl.innerHTML = '<li>載入中…</li>';
+            if (mobileListEl) mobileListEl.innerHTML = '<li>載入中…</li>';
 
             try {
                 const snap = await get(ref(db, 'ntumedsa-quiz-histology-final'));
@@ -2871,7 +2944,8 @@
                 const entries = Object.entries(dataObj).map(([uid, item]) => ({ uid, ...item }));
                 const sorted = entries.sort((a, b) => b.score - a.score);
 
-                listEl.innerHTML = '';
+                if (listEl) listEl.innerHTML = '';
+                if (mobileListEl) mobileListEl.innerHTML = '';
                 let inTop = false;
                 let prevScore = null;
                 let prevRank = 0;
@@ -2897,7 +2971,8 @@
                         scoreSpan.className = 'leaderboard-score';
                         scoreSpan.textContent = item.score;
                         li.append(rankSpan, nameSpan, scoreSpan);
-                        listEl.appendChild(li);
+                        if (listEl) listEl.appendChild(li);
+                        if (mobileListEl) mobileListEl.appendChild(li.cloneNode(true));
                         if (item.uid === window.currentUserUid) inTop = true;
                     }
                 });
@@ -2930,7 +3005,8 @@
                         scoreSpan.className = 'leaderboard-score';
                         scoreSpan.textContent = item.score;
                         li.append(rankSpan, nameSpan, scoreSpan);
-                        listEl.appendChild(li);
+                        if (listEl) listEl.appendChild(li);
+                        if (mobileListEl) mobileListEl.appendChild(li.cloneNode(true));
                     }
                 }
                 const playerData = window.currentUserUid ? sorted.find(item => item.uid === window.currentUserUid) : null;
@@ -2962,7 +3038,8 @@
                 }
             } catch (err) {
                 console.error("讀排行榜失敗：", err);
-                listEl.innerHTML = '<li>載入失敗</li>';
+                if (listEl) listEl.innerHTML = '<li>載入失敗</li>';
+                if (mobileListEl) mobileListEl.innerHTML = '<li>載入失敗</li>';
                 const rankDisplay = document.getElementById("rank-display");
                 if (rankDisplay) rankDisplay.textContent = "N/A";
             }
@@ -3116,6 +3193,25 @@
 
             fetchLeaderboard();
             const leaderboardEl = document.querySelector('.leaderboard');
+
+            const mobileLeaderboardBtn = document.getElementById('openMobileLeaderboardBtn');
+            const mobileLeaderboardModal = document.getElementById('mobileLeaderboardModal');
+            const closeMobileLeaderboardBtn = document.getElementById('closeMobileLeaderboard');
+            if (mobileLeaderboardBtn && mobileLeaderboardModal) {
+                mobileLeaderboardBtn.addEventListener('click', () => {
+                    mobileLeaderboardModal.style.display = 'flex';
+                });
+            }
+            if (closeMobileLeaderboardBtn && mobileLeaderboardModal) {
+                closeMobileLeaderboardBtn.addEventListener('click', () => {
+                    mobileLeaderboardModal.style.display = 'none';
+                });
+            }
+            window.addEventListener('click', function (event) {
+                if (mobileLeaderboardModal && event.target === mobileLeaderboardModal) {
+                    mobileLeaderboardModal.style.display = 'none';
+                }
+            });
 
 
 
@@ -3390,23 +3486,24 @@
 
                     groupedByYear[year].forEach((quiz) => {
                         const card = document.createElement('div');
-                        card.className = "card p-5 flex flex-col items-start h-full";
+                        card.className = "card group p-5 flex flex-col items-start h-full";
                         if (quiz.url === "#") {
                             card.classList.add("disabled");
                         } else {
                             card.onclick = () => openUnitModal(quiz);
                         }
                         card.innerHTML = `
-                            <div class="p-3 rounded-lg mb-4 icon-container">
+                            <div class="p-3 rounded-lg mb-4 icon-container transition-transform duration-300 group-hover:scale-110">
                                 <i data-lucide="${quiz.icon}" class="w-7 h-7"></i>
                             </div>
-                            <h3 class="text-lg font-bold flex-grow">
+                            <h3 class="text-lg font-bold flex-grow text-[var(--heading-color)] group-hover:text-[var(--accent-blue)] transition-colors duration-300">
                                 ${quiz.title}
-                                ${quiz.subtitle ? `<span class="block text-xs font-normal text-gray-500 mt-1">${quiz.subtitle}</span>` : ''}
+                                ${quiz.subtitle ? `<span class="block text-xs font-normal text-[var(--text-secondary)] group-hover:text-[var(--accent-blue)] opacity-80 mt-1 transition-colors duration-300">${quiz.subtitle}</span>` : ''}
                             </h3>
                             <div class="mt-auto w-full pt-4">
-                                 <div class="w-full bg-[var(--accent-blue)] text-white font-semibold py-2.5 px-4 rounded-lg hover:bg-[var(--accent-blue-hover)] transition duration-300 text-center text-sm shadow-sm">
-                                    選擇單元
+                                 <div class="w-full bg-[var(--bg-primary)] border border-[var(--border-secondary)] text-[var(--text-secondary)] font-medium py-2.5 px-4 rounded-lg group-hover:bg-[var(--accent-blue)] group-hover:border-[var(--accent-blue)] group-hover:text-white transition-all duration-300 text-center text-sm shadow-sm flex justify-center items-center gap-2">
+                                    <span>選擇單元</span>
+                                    <i data-lucide="arrow-right" class="w-4 h-4 opacity-0 -translate-x-3 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300"></i>
                                 </div>
                             </div>
                         `;
@@ -3761,7 +3858,8 @@
                     document.querySelector('.start-screen').style.display = 'none';
                     console.log("[resumeButton] Set start-screen display to 'none'.");
                     document.querySelector('.progress-actions').style.display = 'block';
-                    document.querySelector('.start-buttons').style.display = 'none';
+                    const startBtns = document.querySelector('.start-buttons');
+                    if (startBtns) startBtns.style.display = 'none';
 
                     // Load progress from Firebase (Firebase only)
                     let prog = null;
@@ -3814,7 +3912,8 @@
                         window.gameplayActive = false;
                         document.getElementById('resumeButton').style.display = 'none';
                         document.querySelector('.progress-actions').style.display = 'none';
-                        document.querySelector('.start-buttons').style.display = 'flex';
+                        const startBtns = document.querySelector('.start-buttons');
+                        if (startBtns) startBtns.style.display = 'flex';
                         document.querySelector('.flashcard-container').style.display = 'none';
                         document.querySelector('.start-screen').style.display = '';
                         showAlertModal('進度讀取錯誤（無題目資料），已清除舊進度，請重新開始。');

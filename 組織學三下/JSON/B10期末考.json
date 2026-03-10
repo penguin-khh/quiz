@@ -1,0 +1,310 @@
+[
+  {
+    "num": "b10lab-01",
+    "path": "B10期末考/b10lab-01.png",
+    "answer": [
+      "Thyroid gland"
+    ],
+    "explanation": "一眼看過去，大大圓圓的暗紅色部分（colloid 部分），還\nparafollicular cell\n蠻甲狀腺的，那就看深染還是淡染，深則follicular 淡則\nparafollicular。\n周圍可見 thyroid follicle 以及 colloid，在 follicle 之間呈現\n淡染大顆的細胞就是parafollicular cell。",
+    "description": "Ａ：這是什麼器官？Ｂ：上方黃色箭頭所指構造？"
+  },
+  {
+    "num": "b10lab-02",
+    "path": "B10期末考/b10lab-02.png",
+    "answer": [
+      "organ of Corti"
+    ],
+    "explanation": "這邊為 cochlea 內的 organ of Corti，中間三角形為 tunnel of",
+    "description": "框內構造為何？"
+  },
+  {
+    "num": "b10lab-03",
+    "path": "B10期末考/b10lab-03.png",
+    "answer": [
+      "Straight artery"
+    ],
+    "explanation": "這邊問到血管構造，不外乎就是煩到底是spiral 還是",
+    "description": "下列黃色圓圈構造為何？"
+  },
+  {
+    "num": "b10lab-04",
+    "path": "B10期末考/b10lab-04.png",
+    "answer": [
+      "Ductus"
+    ],
+    "explanation": "直接看平整與否判斷吧。",
+    "description": "左下方構造與其上皮為何（框框處）？"
+  },
+  {
+    "num": "b10lab-05",
+    "path": "B10期末考/b10lab-05.png",
+    "answer": [
+      "Ora serrata"
+    ],
+    "explanation": "圖抓考古圖，不知道是大圖還是小圖，但不論大圖還是小 圖，覺得重點在於“分界線”感，如果遠遠看覺得是眼睛問 某個構造整個叫什麼（如此題）那就ora serrata，如果近 看的話，那就是兩邊細胞形態不同的地方。",
+    "description": "Ora serrata 的圖 跟考古一樣"
+  },
+  {
+    "num": "b10lab-06",
+    "path": "B10期末考/b10lab-06.png",
+    "answer": [
+      "Peg cell"
+    ],
+    "explanation": "電顯十分穩定考古，也就上課圖。",
+    "description": "這是 oviduct，請問中心這個紅色框框細胞為何？"
+  },
+  {
+    "num": "b10lab-07",
+    "path": "B10期末考/b10lab-07.png",
+    "answer": [
+      "Granulosa lutein"
+    ],
+    "explanation": "以上課講的而言，應該要TLC、GLC 一併出現一起考，淑 cell; Granulosa 慧應該會遵守諾言吧，上圖表比較如下，那就還是說一 cell 下，這個應該是GLC 大淡染。",
+    "description": "下列構造為何？由何種構造所發育而來？"
+  },
+  {
+    "num": "b10lab-08",
+    "path": "B10期末考/b10lab-08.png",
+    "answer": [
+      "Posterior lobe of Pars nervosa"
+    ],
+    "explanation": "整體染色較淺，同樣具有豐富的微血管(如上 pituitary gland 圖箭頭處)，其中 可見紅血球及 simple squamous epithelium (Pars nervosa); 形成的血管內皮。",
+    "description": "請問視野下的器官為何?紅色箭號所指之細胞為何?"
+  },
+  {
+    "num": "b10lab-09",
+    "path": "B10期末考/b10lab-09.png",
+    "answer": [
+      "Stria vascularis"
+    ],
+    "explanation": "於 cochlear duct 表面的特化上皮，其中有 capillary。",
+    "description": "指針指的是什麼構造?"
+  },
+  {
+    "num": "b10lab-10",
+    "path": "B10期末考/b10lab-10.png",
+    "answer": [
+      "Glassy Basal lamina"
+    ],
+    "explanation": "增厚形成的透明層為atretic follicle 的特徵。",
+    "description": "請問下圖構造為何？是由什麼發育而來？"
+  },
+  {
+    "num": "b10lab-11",
+    "path": "B10期末考/b10lab-11.png",
+    "answer": [
+      "Lacrimal gland"
+    ],
+    "explanation": "大部分是相對深染的 serous gland，和 parotid gland 類似， 但是 fat infiltration 和 duct 較少。",
+    "description": "視野下是何種腺體？"
+  },
+  {
+    "num": "b10lab-12",
+    "path": "B10期末考/b10lab-12.png",
+    "answer": [
+      "Active mammary Gland"
+    ],
+    "explanation": "非常發達，細胞較矮，CNT 減少，可見大型 gland excretory duct。",
+    "description": "視野中的器官名是什麼？在處於什麼狀態？"
+  },
+  {
+    "num": "b10lab-13",
+    "path": "B10期末考/b10lab-13.png",
+    "answer": [
+      "Crista ampullaris"
+    ],
+    "explanation": "由 hair cell 和下方的 supporting cell 組成。有一層若有似無",
+    "description": "請問視野下為何構造?"
+  },
+  {
+    "num": "b10lab-14",
+    "path": "B10期末考/b10lab-14.png",
+    "answer": [
+      "Prostate gland"
+    ],
+    "explanation": "由豐富的 smooth muscle 還有 prostatic concretion(Corpora smooth muscle amylacea)可以判斷。",
+    "description": "視野內是什麼器官，指針所指為什麼？"
+  },
+  {
+    "num": "b10lab-15",
+    "path": "B10期末考/b10lab-15.png",
+    "answer": [
+      "Parathyroid"
+    ],
+    "explanation": "視野下能發現兩種細胞，細胞較小且密度高、細胞界線不 gland; 明顯者為principle cell；細胞較大，胞核間距寬，含大量 粒線體呈 eosinophilic 的細胞是 oxyphil cell。",
+    "description": "請寫出器官部位及「紅色」箭頭所指的细胞名稱"
+  },
+  {
+    "num": "b10lab-16",
+    "path": "B10期末考/b10lab-16.png",
+    "answer": [
+      "Spiral ganglion"
+    ],
+    "explanation": "由左圖的螺旋切面能發現此為cochlea 周圍的組織切片 圖。在modiolus 部分切到的ganglion 是spiral ganglion，為",
+    "description": "請問指針所指構造為何？"
+  },
+  {
+    "num": "b10lab-17",
+    "path": "B10期末考/b10lab-17.png",
+    "answer": [
+      "Placenta"
+    ],
+    "explanation": "判斷方式為明顯的villi 層狀結構，外層的深染多核 syncytiotrophoblast，在內層較淡染而大的 cytotrophoblast，villi 內的mesenchymal cell，深染的 macrophage，以及tertiary villi 中的capillary 浸潤。由以上",
+    "description": "視野下為什麼構造?"
+  },
+  {
+    "num": "b10lab-18",
+    "path": "B10期末考/b10lab-18.png",
+    "answer": [
+      "Scala tympani Cochlear canal"
+    ],
+    "explanation": "會被兩個membrane 分成三個部分： Vestibular membrane 分隔scala vestibuli 和scala media Basilar membrane 與其上的organ of corti 分隔scala media 和scala tympani 故可知上中下三個腔室分別為scala vestibuli、scala media 以及scala tympani。",
+    "description": "粗箭頭所指空間名稱?（不要理紅色框框）"
+  },
+  {
+    "num": "b10lab-19",
+    "path": "B10期末考/b10lab-19.png",
+    "answer": [
+      "Anterior lobe of Pars distalis"
+    ],
+    "explanation": "中的內分泌細胞會聚集成cell cord，cell cord pituitary gland 之間紅色區域為sinusoid。",
+    "description": "這是什麼器官？黑色三角形所指的細胞為何?"
+  },
+  {
+    "num": "b10lab-21",
+    "path": "B10期末考/b10lab-21.png",
+    "answer": [
+      "B Iris"
+    ],
+    "explanation": "所在之處為前方。",
+    "description": "Lens 哪個部分是anterior side?"
+  },
+  {
+    "num": "b10lab-22",
+    "path": "B10期末考/b10lab-22.png",
+    "answer": [
+      "chromaffin cell"
+    ],
+    "explanation": "可觀察到該器官分為兩層：外層較淡染者為adrenal cortex，內層藍圈框起處則為adrenal medulla。Medulla 中",
+    "description": "寫出箭頭所指的細胞"
+  },
+  {
+    "num": "b10lab-23",
+    "path": "B10期末考/b10lab-23.png",
+    "answer": [
+      "Tarsal gland"
+    ],
+    "explanation": "位於角膜下方且可見 palpebral conjunctiva，故為 tarsal gland。Tarsal glands（為皮脂腺）有管道連通到 tarsal",
+    "description": "這是什麼組織"
+  },
+  {
+    "num": "b10lab-24",
+    "path": "B10期末考/b10lab-24.png",
+    "answer": [
+      "Penile urethra; 可看出為stratified columnar epithelium。此種上皮在人全"
+    ],
+    "explanation": "Stratified 身上下只有此處和conjunctiva，而後者的上皮有goblet\ncolumnar\ncell。\nepithelium",
+    "description": "請寫出管腔構造名稱，以及為何種上皮"
+  },
+  {
+    "num": "b10lab-25",
+    "path": "B10期末考/b10lab-25.png",
+    "answer": [
+      "Leydig cell"
+    ],
+    "explanation": "旁邊管道為 seminiferous tubule，間質中細胞大、細胞質較 紅且有 lipid droplets 的即為 Leydig cell。",
+    "description": "視野中是何種細胞"
+  },
+  {
+    "num": "b10lab-26",
+    "path": "B10期末考/b10lab-26.png",
+    "answer": [
+      "Sertoli cell"
+    ],
+    "explanation": "細胞邊界不明顯，核為橢圓或三角形，核仁明顯。",
+    "description": "紅色箭頭所指細胞"
+  },
+  {
+    "num": "b10lab-27",
+    "path": "B10期末考/b10lab-27.png",
+    "answer": [
+      "Adrenal cortex; 可見 adrenal gland 最外層有 capsule 包覆，再往內顏色較 zona fasciculata 深者為cortex。Cortex"
+    ],
+    "explanation": "由外到內分別為zona glomerulosa,\nzona fasciculata, zona reticularis。更內層為medulla。",
+    "description": "視野下是什麼器官？藍色箭頭(中間那層)的部分是什麼結構？"
+  },
+  {
+    "num": "b10lab-28",
+    "path": "B10期末考/b10lab-28.png",
+    "answer": [
+      "Inner nuclear"
+    ],
+    "explanation": "由外至內有細胞核的層依序為: Pigment cells, Outer nuclear layer layer, Inner nuclear layer, Ganglion cell layer。",
+    "description": "寫出下列層次名稱"
+  },
+  {
+    "num": "b10lab-29",
+    "path": "B10期末考/b10lab-29.png",
+    "answer": [
+      "Penis, Tunica Tunica albuginea"
+    ],
+    "explanation": "充滿collagen fiber 因此特殊染色呈現藍綠 albuginea 色；右側corpora cavernosa 因含有 smooth muscle 而染成黃 色。",
+    "description": "下圖為什麼器官？左半邊為什麼構造?"
+  },
+  {
+    "num": "b10lab-30",
+    "path": "B10期末考/b10lab-30.png",
+    "answer": [
+      "Uterus, secretory Uterine gland"
+    ],
+    "explanation": "增生且 coiled、分支多，lumen 內面鋸齒狀、 phase 空腔大、有分泌物，因此為secretory phase。",
+    "description": "下圖為什麼器官？處於哪個時期？"
+  },
+  {
+    "num": "b10lab-31",
+    "path": "B10期末考/b10lab-31.png",
+    "answer": [
+      "Corpus albicans",
+      "Corpus albicans"
+    ],
+    "explanation": "成白雲狀，由結締組織組成，內含纖維、 纖維母細胞，細胞間充滿透明物質（hyaline material）及 脂肪組織。",
+    "description": "視野下為何種構造？"
+  },
+  {
+    "num": "b10lab-32",
+    "path": "B10期末考/b10lab-32.png",
+    "answer": [
+      "Vas deferens"
+    ],
+    "explanation": "非常厚的平滑肌層，仔細觀察可見分三層，內縱中環外 縱。管內的上皮也被擠出像是梅花的形狀。",
+    "description": "視野下為何種構造？"
+  },
+  {
+    "num": "b10lab-33",
+    "path": "B10期末考/b10lab-33.png",
+    "answer": [
+      "Pineal gland"
+    ],
+    "explanation": "視野下可見紫黑色深染的brain sand，此為pineal gland 的 pinealocyte 辨識特徵。",
+    "description": "請問以下器官為何？指針所指為何種細胞？"
+  },
+  {
+    "num": "b10lab-34",
+    "path": "B10期末考/b10lab-34.png",
+    "answer": [
+      "Ectocervix (portio"
+    ],
+    "explanation": "一團實心的東西堵住cervical gland 的開口，應為 vaginalis) Nabothian cyst，通常位置會靠近ectocervix 的表面，因此 推斷為ectocervix。",
+    "description": "請寫出器官名稱（特定部位）。"
+  },
+  {
+    "num": "b10lab-35",
+    "path": "B10期末考/b10lab-35.png",
+    "answer": [
+      "Seminal vesicle",
+      "Seminal vesicle"
+    ],
+    "explanation": "的特徵為蜂窩狀的管腔、上皮屬於",
+    "description": "視野下為何種器官？"
+  }
+]

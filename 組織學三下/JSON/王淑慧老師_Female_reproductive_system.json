@@ -1,0 +1,147 @@
+[
+  {
+    "num": "b11lab-01",
+    "path": "王淑慧老師_Female_reproductive_system/b11lab-01.png",
+    "answer": [
+      "Pseudostratified columnar epithelium with stereocilia Stereocilia"
+    ],
+    "explanation": "的特徵為長短不一，頂段會看起來有一圈粉紅色",
+    "description": "箭頭所指細胞名稱。"
+  },
+  {
+    "num": "b11lab-02",
+    "path": "王淑慧老師_Female_reproductive_system/b11lab-02.png",
+    "answer": [
+      "Sertoli cell"
+    ],
+    "explanation": "核呈橢圓狀，細胞會和basement membrane 接觸長度較周圍 細胞長。",
+    "description": "視野下構造名稱？構造A 名稱？"
+  },
+  {
+    "num": "b11lab-03",
+    "path": "王淑慧老師_Female_reproductive_system/b11lab-03.png",
+    "answer": [
+      "Primary spermatocyte"
+    ],
+    "explanation": "在此區域核最大，核仁明顯有絲狀。",
+    "description": "視野下組織構造名稱？"
+  },
+  {
+    "num": "b11lab-04",
+    "path": "王淑慧老師_Female_reproductive_system/b11lab-04.png",
+    "answer": [
+      "Vas deferens"
+    ],
+    "explanation": "超級厚的平滑層，若仔細看，可以看到分三層內縱中環外",
+    "description": "箭頭所指範圍內的結構名稱（Be specific）。"
+  },
+  {
+    "num": "b11lab-05",
+    "path": "王淑慧老師_Female_reproductive_system/b11lab-05.png",
+    "answer": [
+      "Prostate gland; smooth muscle"
+    ],
+    "explanation": "上皮的皺褶形成prostatic alveoli、粉紅色的Corpora amylacea 和大量的平滑肌。",
+    "description": "寫出視野下組織結構名稱（Be specific）。"
+  },
+  {
+    "num": "b11lab-06",
+    "path": "王淑慧老師_Female_reproductive_system/b11lab-06.png",
+    "answer": [
+      "Seminal vesicle"
+    ],
+    "explanation": "蜂窩狀的管腔、外有內環外縱的平滑肌包覆。",
+    "description": "箭頭所指構造名稱。"
+  },
+  {
+    "num": "b11lab-07",
+    "path": "王淑慧老師_Female_reproductive_system/b11lab-07.png",
+    "answer": [
+      "Scrotum Stratum basale"
+    ],
+    "explanation": "含有pigment granules、大量的smooth muscle （黃）、含有elastic fiber（紅棕）。",
+    "description": "整個構造名稱。"
+  },
+  {
+    "num": "b11lab-08",
+    "path": "王淑慧老師_Female_reproductive_system/b11lab-08.png",
+    "answer": [
+      "A: Acrosome",
+      "B: Mitochondria sheath"
+    ],
+    "explanation": "精子核前方構造為acrosome，而B 的顆粒為mitochondria。",
+    "description": "寫出器官名稱？此器官正處於何種階段？"
+  },
+  {
+    "num": "b11lab-09",
+    "path": "王淑慧老師_Female_reproductive_system/b11lab-09.png",
+    "answer": [
+      "Spermatid Early spermatid"
+    ],
+    "explanation": "之特徵為小細胞，深染，已經看不見染色質",
+    "description": "請問圖中圈起來的細胞為何？"
+  },
+  {
+    "num": "b11lab-10",
+    "path": "王淑慧老師_Female_reproductive_system/b11lab-10.png",
+    "answer": [
+      "Vas deferens"
+    ],
+    "explanation": "超級厚的平滑肌層，若仔細看，可以看到分三層，內縱中環",
+    "description": "指針所指構造為何？"
+  },
+  {
+    "num": "b11lab-11",
+    "path": "王淑慧老師_Female_reproductive_system/b11lab-11.png",
+    "answer": [
+      "Prostate gland"
+    ],
+    "explanation": "由豐富的smooth muscle 還有prostatic concretion（Corpora amylacea）可以判斷。",
+    "description": "請問箭頭所在空間為何？"
+  },
+  {
+    "num": "b11lab-12",
+    "path": "王淑慧老師_Female_reproductive_system/b11lab-12.png",
+    "answer": [
+      "Epididymis; pseudostratified columnar epithelium with stereocilia"
+    ],
+    "explanation": "此圖可方便觀察ductus efferentes（左）與epididymis（右）\n的差異。\n左側的ductus efferentes 之上皮高低不齊，破碎呈星狀；右側\n的epididymis 則有平整高上皮。",
+    "description": "請問圖中構造為何？"
+  },
+  {
+    "num": "b11lab-13",
+    "path": "王淑慧老師_Female_reproductive_system/b11lab-13.png",
+    "answer": [
+      "Corpus albicans"
+    ],
+    "explanation": "由右邊的early primary follicle 可判斷此為ovary。Corpus",
+    "description": "請問箭頭所指構造為何？"
+  },
+  {
+    "num": "b11lab-14",
+    "path": "王淑慧老師_Female_reproductive_system/b11lab-14.png",
+    "answer": [
+      "Uterus; early secretory phase gland 大量增多，切面呈扭曲狀，但還沒有極度扭曲破碎，\n因此為early secretory phase。\n註：此題無法使用basal vacuolation"
+    ],
+    "explanation": "判斷，因解析度差。",
+    "description": "圖中構造為何？處於何種時期？"
+  },
+  {
+    "num": "b11lab-15",
+    "path": "王淑慧老師_Female_reproductive_system/b11lab-15.png",
+    "answer": [
+      "cytotrophoblast"
+    ],
+    "explanation": "這片是tertiary villi，可見到外層深染、多核的 syncytiotrophoblast 和內側較淡染，有時可見到明顯核仁的",
+    "description": "箭頭所指細胞為何？"
+  },
+  {
+    "num": "b11lab-16",
+    "path": "王淑慧老師_Female_reproductive_system/b11lab-16.png",
+    "answer": [
+      "Mammary gland; inactive  大量的脂肪組織與環繞在TDLU 外的myoepithelial cell 為\n特徵，中間萎縮的TDLU"
+    ],
+    "explanation": "可以判斷為inactive。",
+    "description": "請問圖中構造為何？處於何種狀態？"
+  }
+]

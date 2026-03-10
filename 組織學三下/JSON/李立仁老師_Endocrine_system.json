@@ -1,0 +1,74 @@
+[
+  {
+    "num": "b11lab-01",
+    "path": "李立仁老師_Endocrine_system/b11lab-01.png",
+    "answer": [
+      "Syncytiotrophoblast"
+    ],
+    "explanation": "多核、細胞界線不明，且位於villi 的最外圍。往內分別為",
+    "description": "寫出器官名稱。"
+  },
+  {
+    "num": "b11lab-02",
+    "path": "李立仁老師_Endocrine_system/b11lab-02.png",
+    "answer": [
+      "Cervix; cervical gland"
+    ],
+    "explanation": "可見上皮細胞由單層柱狀上皮轉變為複層扁平上皮，此處 稱為transformation zone。Cervical gland 屬於有許多分支的 tubular gland。",
+    "description": "箭頭所指的細胞名稱。"
+  },
+  {
+    "num": "b11lab-03",
+    "path": "李立仁老師_Endocrine_system/b11lab-03.png",
+    "answer": [
+      "Vagina"
+    ],
+    "explanation": "可見有核的非角質化複層扁平上皮，內部多glycogen 因此  呈現空染狀。下方為dense CNT 的lamina propria，在右下",
+    "description": "寫出箭頭所指範圍內的細胞名稱（Be specific）。"
+  },
+  {
+    "num": "b11lab-04",
+    "path": "李立仁老師_Endocrine_system/b11lab-04.png",
+    "answer": [
+      "Zona fasciculata"
+    ],
+    "explanation": "約占80%，可見縱走的cell cords 以及交雜在其中的 sinusoids，細胞富含lipid droplets 呈現空泡狀。",
+    "description": "框起的區域名稱。"
+  },
+  {
+    "num": "b11lab-05",
+    "path": "李立仁老師_Endocrine_system/b11lab-05.png",
+    "answer": [
+      "Oxyphil cell"
+    ],
+    "explanation": "視野下為副甲狀腺，可以看到密集的principal cell 和偏紅色",
+    "description": "箭頭所指的細胞為何？"
+  },
+  {
+    "num": "b11lab-06",
+    "path": "李立仁老師_Endocrine_system/b11lab-06.png",
+    "answer": [
+      "Pars distalis of"
+    ],
+    "explanation": "嗜酸紅色多於嗜鹼藍色，cell cord 間有sinusoid，還可以觀察 pituitary gland; 到只有核染色的細胞（chromophobe），此為Pars distalis 之特 acidophil cell 色。",
+    "description": "請問圖中構造為何？箭頭所指細胞為何？"
+  },
+  {
+    "num": "b11lab-07",
+    "path": "李立仁老師_Endocrine_system/b11lab-07.png",
+    "answer": [
+      "Pineal gland"
+    ],
+    "explanation": "視野下可見紫黑色深染的腦沙（Corpora arenacea），此為 pineal gland 的辨識特徵。",
+    "description": "圖中構造為何？"
+  },
+  {
+    "num": "b11lab-08",
+    "path": "李立仁老師_Endocrine_system/b11lab-08.png",
+    "answer": [
+      "Adrenal medulla"
+    ],
+    "explanation": "可以看出下方adrenal cortex 的三層分層，由箭頭所指附近的 chromaffin cell 空洞狀構造也可判斷為medulla。",
+    "description": "箭頭所指構造為何？大部分含有何種細胞？"
+  }
+]
