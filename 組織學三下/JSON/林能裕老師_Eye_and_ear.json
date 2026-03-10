@@ -5,7 +5,7 @@
     "answer": [
       "Inactive mammary gland"
     ],
-    "explanation": "大量的脂肪組織與環繞在TDLU 外的myoepithelial cell 為特",
+    "explanation": "大量的脂肪組織與環繞在TDLU 外的myoepithelial cell 為特\n徵，中間萎縮的TDLU 可以判斷為inactive。",
     "description": "箭頭所指的構造名稱。"
   },
   {
@@ -21,36 +21,36 @@
     "num": "b11lab-03",
     "path": "林能裕老師_Eye_and_ear/b11lab-03.png",
     "answer": [
-      "Chromaffin cell"
+      "Chromaffin cell 箭頭指的是medulla，medulla 中核小深染的為chromaffin"
     ],
-    "explanation": "箭頭指的是medulla，medulla 中核小深染的為chromaffin cell，較大的為ganglion cell。",
+    "explanation": "cell，較大的為ganglion cell。",
     "description": "箭頭所指為何種構造？"
   },
   {
     "num": "b11lab-04",
     "path": "林能裕老師_Eye_and_ear/b11lab-04.png",
     "answer": [
-      "Vagina"
+      "Vagina 可見有核的非角質化複層扁平上皮，內部多glycogen 因此呈"
     ],
-    "explanation": "可見有核的非角質化複層扁平上皮，內部多glycogen 因此呈 現空染狀。下方為dense CNT 的lamina propria，在右下角有",
+    "explanation": "現空染狀。下方為dense CNT 的lamina propria，在右下角有\nvenous sinus。",
     "description": "細胞名稱？"
   },
   {
     "num": "b11lab-05",
     "path": "林能裕老師_Eye_and_ear/b11lab-05.png",
     "answer": [
-      "Venous sinus"
+      "Venous sinus 此為富含平滑肌的Corpora cavernosa，左側為充滿collagen"
     ],
-    "explanation": "此為富含平滑肌的Corpora cavernosa，左側為充滿collagen fiber 的tunica albuginea。",
+    "explanation": "fiber 的tunica albuginea。",
     "description": "箭頭所指該層細胞名稱？"
   },
   {
     "num": "b11lab-06",
     "path": "林能裕老師_Eye_and_ear/b11lab-06.png",
     "answer": [
-      "Intervillous space"
+      "Intervillous space 有明顯的villi，外層有深染多核syncytiotrophoblast，在內層"
     ],
-    "explanation": "有明顯的villi，外層有深染多核syncytiotrophoblast，在內層 有淡染而大的cytotrophoblast，villi 內的mesenchymal cell，",
+    "explanation": "有淡染而大的cytotrophoblast，villi 內的mesenchymal cell，\n深染的macrophage，以及tertiary villi 中的capillary 浸潤，\n所以這裡是placenta，villi 間的空間就稱為intervillous\nspace，裡面也可以觀察到血球。",
     "description": "視野下位於何種器官？"
   },
   {
@@ -59,61 +59,61 @@
     "answer": [
       "Vas deferens"
     ],
-    "explanation": "超級厚的平滑肌層，若仔細看，可以看到分三層，內縱中環",
+    "explanation": "超級厚的平滑肌層，若仔細看，可以看到分三層，內縱中環\n外縱。管內上皮也被擠出像是梅花的形狀。",
     "description": "圖中構造為何？"
   },
   {
     "num": "b11lab-08",
     "path": "林能裕老師_Eye_and_ear/b11lab-08.png",
     "answer": [
-      "Cornea"
+      "Cornea 非常漂亮且標準的角膜切片，corneal epithelium 與中間很厚"
     ],
-    "explanation": "非常漂亮且標準的角膜切片，corneal epithelium 與中間很厚 的corneal stroma 為特徵。注意空腔不是血管，是artifact，",
+    "explanation": "的corneal stroma 為特徵。注意空腔不是血管，是artifact，\ncornea 的stroma 沒有血管。\nCornea 從上到下分成五層：corneal epithelium → Bowman’s\nmembrane → corneal stroma →Descemet’s membrane →\nendothelium。",
     "description": "圖中構造為何？"
   },
   {
     "num": "b11lab-09",
     "path": "林能裕老師_Eye_and_ear/b11lab-09.png",
     "answer": [
-      "Stria vascularis"
+      "Stria vascularis 位於cochlear duct 表面的特化上皮就是stria vascularis，其中"
     ],
-    "explanation": "位於cochlear duct 表面的特化上皮就是stria vascularis，其中 有豐富的capillary，功能是製造分泌endolymph，圖右可見",
+    "explanation": "有豐富的capillary，功能是製造分泌endolymph，圖右可見\norgan of Corti。",
     "description": "箭頭所指構造為何？"
   },
   {
     "num": "b11lab-10",
     "path": "林能裕老師_Eye_and_ear/b11lab-10.png",
     "answer": [
-      "Oviduct（uterine tube） 高度扭曲分支的上皮，內環外縱的平滑肌可看出是輸卵管。"
+      "Oviduct（uterine tube）"
     ],
-    "explanation": "",
+    "explanation": "高度扭曲分支的上皮，內環外縱的平滑肌可看出是輸卵管。",
     "description": "箭頭所指細胞為何？"
   },
   {
     "num": "b11lab-11",
     "path": "林能裕老師_Eye_and_ear/b11lab-11.png",
     "answer": [
-      "Tunica albuginea"
+      "Tunica albuginea 右側為corpus cavernosa，包裹在其外的組織即為tunica"
     ],
-    "explanation": "右側為corpus cavernosa，包裹在其外的組織即為tunica albuginea，充滿collagen fiber 因此特殊染色呈現藍綠色。",
+    "explanation": "albuginea，充滿collagen fiber 因此特殊染色呈現藍綠色。",
     "description": "箭頭所指構造為何？"
   },
   {
     "num": "b11lab-12",
     "path": "林能裕老師_Eye_and_ear/b11lab-12.png",
     "answer": [
-      "Scrotum"
+      "Scrotum 此為Orcein-Picroindigocarmine-Carmine stain，視野中可見含"
     ],
-    "explanation": "此為Orcein-Picroindigocarmine-Carmine stain，視野中可見含 有pigment cells 的epidermis、富含collagen fiber 的dermis 以",
+    "explanation": "有pigment cells 的epidermis、富含collagen fiber 的dermis 以\n及不含fat cell 的subcutaneous layer。",
     "description": "圖中上方構造為何？"
   },
   {
     "num": "b11lab-13",
     "path": "林能裕老師_Eye_and_ear/b11lab-13.png",
     "answer": [
-      "Prostate gland"
+      "Prostate gland 由豐富的smooth muscle 還有prostatic concretion（Corpora"
     ],
-    "explanation": "由豐富的smooth muscle 還有prostatic concretion（Corpora amylacea）可以判斷。",
+    "explanation": "amylacea）可以判斷。",
     "description": "圖中構造為何？"
   },
   {
@@ -121,18 +121,18 @@
     "path": "林能裕老師_Eye_and_ear/b11lab-14.png",
     "answer": [
       "A： Spermatid",
-      "B： Spermatozoa A"
+      "B： Spermatozoa"
     ],
-    "explanation": "呈現球狀，無明顯尾部，應為spermatid；B 則呈現細長 型，應為spermatozoa。",
+    "explanation": "A 呈現球狀，無明顯尾部，應為spermatid；B 則呈現細長\n型，應為spermatozoa。",
     "description": "箭頭所指構造為何？"
   },
   {
     "num": "b11lab-15",
     "path": "林能裕老師_Eye_and_ear/b11lab-15.png",
     "answer": [
-      "Acidophil"
+      "Acidophil 此為腦垂腺前葉切片，視野下呈粉紅色之細胞即為"
     ],
-    "explanation": "此為腦垂腺前葉切片，視野下呈粉紅色之細胞即為  11",
+    "explanation": "acidophil。",
     "description": "A 的構造名稱？"
   }
 ]
