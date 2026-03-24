@@ -1,7 +1,7 @@
 [
   {
     "num": "210125",
-    "path": "I/210125.png",
+    "path": "I/210125.webp",
     "answer": [
       "dermal papilla"
     ],
@@ -10,7 +10,7 @@
   },
   {
     "num": "210126",
-    "path": "I/210126.png",
+    "path": "I/210126.webp",
     "answer": [
       "Thick skin",
       "stratum lucidum"
@@ -20,7 +20,7 @@
   },
   {
     "num": "210130",
-    "path": "I/210130.png",
+    "path": "I/210130.webp",
     "answer": [
       "A: stratum spinosum B: dermal papilla",
       "stratum spinosum dermal papilla"
@@ -30,7 +30,7 @@
   },
   {
     "num": "210132",
-    "path": "I/210132.png",
+    "path": "I/210132.webp",
     "answer": [
       "Meissner’s corpuscle"
     ],
@@ -39,7 +39,7 @@
   },
   {
     "num": "11101",
-    "path": "I/11101.png",
+    "path": "I/11101.webp",
     "answer": [
       "A: Meissner’s corpuscle B: Dermal papilla C: Loose connective tissue",
       "Meissner’s corpuscle Dermal papilla Loose connective tissue"
@@ -49,7 +49,7 @@
   },
   {
     "num": "11114",
-    "path": "I/11114.png",
+    "path": "I/11114.webp",
     "answer": [
       "Hair matrix",
       "cortex of hair follicle"
@@ -59,7 +59,7 @@
   },
   {
     "num": "11119",
-    "path": "I/11119.png",
+    "path": "I/11119.webp",
     "answer": [
       "A: Inner  Root Sheath B: Henle and Huxley’s layer",
       "A: Internal B: Henle and Huxley’s layer",
@@ -71,7 +71,7 @@
   },
   {
     "num": "11121",
-    "path": "I/11121.png",
+    "path": "I/11121.webp",
     "answer": [
       "A: Eccrine sweat gland B: Merocrine",
       "A: Secretory portion of B: Merocrine",
@@ -83,7 +83,7 @@
   },
   {
     "num": "2092012",
-    "path": "I/2092012.png",
+    "path": "I/2092012.webp",
     "answer": [
       "Parotid gland"
     ],
@@ -92,7 +92,7 @@
   },
   {
     "num": "2092014",
-    "path": "I/2092014.png",
+    "path": "I/2092014.webp",
     "answer": [
       "Bone marrow"
     ],
@@ -101,7 +101,7 @@
   },
   {
     "num": "2092016",
-    "path": "I/2092016.png",
+    "path": "I/2092016.webp",
     "answer": [
       "Interglobular space"
     ],
@@ -110,7 +110,7 @@
   },
   {
     "num": "210203",
-    "path": "I/210203.png",
+    "path": "I/210203.webp",
     "answer": [
       "A: Hair follicle B: Arrector pili muscle",
       "Hair follicle Arrector pili muscle"
@@ -120,7 +120,7 @@
   },
   {
     "num": "210209",
-    "path": "I/210209.png",
+    "path": "I/210209.webp",
     "answer": [
       "Meissner's corpuscle",
       "dermal papilla"
@@ -130,7 +130,7 @@
   },
   {
     "num": "210218",
-    "path": "I/210218.png",
+    "path": "I/210218.webp",
     "answer": [
       "A: Sweat gland B: Secretory portion",
       "A: merocrine/ eccrine B: Secretory portion",
@@ -142,7 +142,7 @@
   },
   {
     "num": "210221",
-    "path": "I/210221.png",
+    "path": "I/210221.webp",
     "answer": [
       "Cuticle"
     ],
@@ -151,7 +151,7 @@
   },
   {
     "num": "205203",
-    "path": "I/205203.png",
+    "path": "I/205203.webp",
     "answer": [
       "Basement membrane"
     ],
@@ -160,7 +160,7 @@
   },
   {
     "num": "205209",
-    "path": "I/205209.png",
+    "path": "I/205209.webp",
     "answer": [
       "Parietal layer of Bowman's capsule"
     ],
@@ -169,7 +169,7 @@
   },
   {
     "num": "211208",
-    "path": "I/211208.png",
+    "path": "I/211208.webp",
     "answer": [
       "A: hair follicle B: sebaceous gland",
       "hair follicle",
@@ -180,7 +180,7 @@
   },
   {
     "num": "211224",
-    "path": "I/211224.png",
+    "path": "I/211224.webp",
     "answer": [
       "Cuticle"
     ],
@@ -189,7 +189,7 @@
   },
   {
     "num": "211232",
-    "path": "I/211232.png",
+    "path": "I/211232.webp",
     "answer": [
       "A: Meissner’s corpuscle B: Dermal papilla",
       "Meissner’s corpuscle",
@@ -200,7 +200,7 @@
   },
   {
     "num": "211235",
-    "path": "I/211235.png",
+    "path": "I/211235.webp",
     "answer": [
       "A: Merocrine/Eccrine B: Duct portion",
       "A: Sweat gland B: Duct portion",
