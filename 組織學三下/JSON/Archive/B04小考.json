@@ -1,0 +1,299 @@
+[
+  {
+    "num": "b04quiz-01",
+    "path": "B04小考/b04quiz-01.webp",
+    "answer": [
+      "eosinophilic"
+    ],
+    "explanation": "Acidophil 細胞較basophils （eosinophilic）。 \n【出處】共筆Vol.1 小，細胞核偏中間，細胞質呈紅色 P.44",
+    "description": "指標所指為何種細胞？"
+  },
+  {
+    "num": "b04quiz-02",
+    "path": "B04小考/b04quiz-02.webp",
+    "answer": [
+      "modiolus bipolar efferent"
+    ],
+    "explanation": "Spiral ganglion 由左圖的螺旋切面能發現此為cochlea 在modiolus bipolar efferent \n【出處】07 周圍的組織切片圖。 部分切到的ganglion 是spiral ganglion，為 neuron，可以在其旁邊看到afferent fibers（A）和 fibers（E）。 共筆Vol.6 p.57",
+    "description": "圖中G 為何種結構？"
+  },
+  {
+    "num": "b04quiz-03",
+    "path": "B04小考/b04quiz-03.webp",
+    "answer": [
+      "Antrum Secondary cell"
+    ],
+    "explanation": "Antrum Secondary cell 分泌的液體。 \n【出處】共筆Vol.2 follicle 裡面的空泡狀結構，內含許多granulosa P.10",
+    "description": "寫出箭號所指圈狀結構之名稱。"
+  },
+  {
+    "num": "b04quiz-04",
+    "path": "B04小考/b04quiz-04.webp",
+    "answer": [
+      "neurosecretory axon"
+    ],
+    "explanation": "Herring body 染成粉紅色的實心構造，為neurosecretory axon 造。Herring 隱約看見，紅血球則無，而且紅血球通常只會出現在微血 管裡。 \n【出處】共筆Vol.1 vesicles 堆積於 terminal（或接近terminals 的部分）所形成的膨大構 body 外圍有一層membrane 包覆，調整光圈可 P.46",
+    "description": "寫出箭頭所指之構造名稱。"
+  },
+  {
+    "num": "b04quiz-05",
+    "path": "B04小考/b04quiz-05.webp",
+    "answer": [
+      "Stria vascularis"
+    ],
+    "explanation": "Stria vascularis 在spiral endolymph、運送鉀離子。 管。富含粒線體，在H&E \n【出處】07 ligament（為cochlea epi. 的增生）表面，製造 是人體少數epithelium 內的血 下呈紅色。 共筆Vol.6 p.56",
+    "description": "寫出箭號所指之構造名稱？"
+  },
+  {
+    "num": "b04quiz-06",
+    "path": "B04小考/b04quiz-06.webp",
+    "answer": [
+      "Parafollicular"
+    ],
+    "explanation": "Parafollicular 較大、較淡染（分泌calcitonin，有許多分泌顆粒），成群 cell 位於follicle \n【出處】共筆Vol.1 之間的隙縫中。 P.50",
+    "description": "寫出箭頭所指細胞名稱（Be specific）。"
+  },
+  {
+    "num": "b04quiz-07",
+    "path": "B04小考/b04quiz-07.webp",
+    "answer": [
+      "Cochlea"
+    ],
+    "explanation": "Cochlea 一個玻片上可以看到cochlea \n【出處】07 duct 的好幾個橫斷面。 共筆Vol.6 p.56",
+    "description": "寫出藍色圈圈範圍內的構造名稱。"
+  },
+  {
+    "num": "b04quiz-08",
+    "path": "B04小考/b04quiz-08.webp",
+    "answer": [
+      "Cytotrophoblast Syncytiotrophoblast"
+    ],
+    "explanation": "Cytotrophoblast Syncytiotrophoblast 清澈淡染。 \n【出處】共筆Vol.3 內的一層或多層細胞。單核、細胞質較 P.29 7",
+    "description": "黃色箭號所指是什麼細胞（Be specific）？"
+  },
+  {
+    "num": "b04quiz-09",
+    "path": "B04小考/b04quiz-09.webp",
+    "answer": [
+      "Zenker-formalin dichromate"
+    ],
+    "explanation": "Adrenal medulla Adrenal 會與Zenker-formalin dichromate）（K2Cr2O7）反應，產生棕色沈澱。且居有許 多vein \n【出處】共筆Vol.1 medulla 中的chromaffin cells 含有catecholamine， 固定液中的重鉻酸鉀（potassium 的切面，所以判斷為adrenal medulla。 P.56",
+    "description": "圖片下半之構造名稱？"
+  },
+  {
+    "num": "b04quiz-10",
+    "path": "B04小考/b04quiz-10.webp",
+    "answer": [
+      "otolithic ampullaris"
+    ],
+    "explanation": "Macula Utricle 上有淡染的otolithic ampullaris \n【出處】07 和saccule 內，側邊增厚形成深染的macula，macula membrane。而macula 較平整，crista 則是隆起的排列。 共筆Vol.6 p.58",
+    "description": "圈起處的構造名稱？"
+  },
+  {
+    "num": "b04quiz-11",
+    "path": "B04小考/b04quiz-11.webp",
+    "answer": [
+      "capsule glomerulosa"
+    ],
+    "explanation": "Zona 淡紅色capsule glomerulosa 會聚集成球狀。 \n【出處】共筆Vol.1 下層，細胞為simple columnar epithelium， P.53",
+    "description": "紅色框框的區域名稱？"
+  },
+  {
+    "num": "b04quiz-12",
+    "path": "B04小考/b04quiz-12.webp",
+    "answer": [
+      "Zona pellucida Late cells"
+    ],
+    "explanation": "Zona pellucida Late cells，並且有粉紅色的zona \n【出處】共筆Vol.2 primary follicle，外圈有多層cuboid 形狀的follicular pellucida 圍繞在oocyte 外。 P.43",
+    "description": "寫出箭號所指之構造名稱（Be specific）。"
+  },
+  {
+    "num": "b04quiz-13",
+    "path": "B04小考/b04quiz-13.webp",
+    "answer": [
+      "Retinal pigment"
+    ],
+    "explanation": "Retinal pigment 最靠近choroid，和Bruch’s epithelium 中的第一層。 \n【出處】07 membrane 相連，是retina 十層 共筆Vol.6 p.26",
+    "description": "寫出箭號所指之細胞名稱？"
+  },
+  {
+    "num": "b04quiz-14",
+    "path": "B04小考/b04quiz-14.webp",
+    "answer": [
+      "basal body"
+    ],
+    "explanation": "Peg cell 細胞呈圓拱狀突向lumen，沒有一絲一絲紅色線條的basal body，為具分泌功能的peg \n【出處】共筆Vol.2 cell。 P.30",
+    "description": "寫出箭號所指是什麼細胞（Be specific）。"
+  },
+  {
+    "num": "b04quiz-15",
+    "path": "B04小考/b04quiz-15.webp",
+    "answer": [
+      "Brain sand Brain"
+    ],
+    "explanation": "Brain sand Brain 造，亦可能受擠壓而破裂散開。見brain 為pineal 出）。 \n【出處】共筆Vol.1 sand 之染色呈藍紫色，有時可見其具同心圓排列的構 sand，需知該切片 body（由septa 的出現以及brain sand 即能判斷 P.21",
+    "description": "寫出紅色箭號所指的構造名稱。"
+  },
+  {
+    "num": "b04quiz-16",
+    "path": "B04小考/b04quiz-16.webp",
+    "answer": [
+      "Tarsal gland Tarsal"
+    ],
+    "explanation": "Tarsal gland Tarsal 淚液的部分成分。 \n【出處】07 glands（為皮脂腺）有管道連通到tarsal plate，分泌 共筆Vol.6 p.52 8",
+    "description": "寫出箭號所指之gland 名稱（Be specific）。"
+  },
+  {
+    "num": "b04quiz-17",
+    "path": "B04小考/b04quiz-17.webp",
+    "answer": [
+      "ductus columnar pseudostratified epithelium"
+    ],
+    "explanation": "Pseudostratified 一個個內面平整的空腔看出是ductus columnar pseudostratified epithelium \n【出處】共筆Vol.4 with stereocilia epididymis，為 columnar epithelium with stereocilia。 P.32",
+    "description": "寫出此構造中上皮的種類名稱（Be specific）。"
+  },
+  {
+    "num": "b04quiz-18",
+    "path": "B04小考/b04quiz-18.webp",
+    "answer": [
+      "Atretic follicle Atretic"
+    ],
+    "explanation": "Atretic follicle Atretic (1) oocyte 亡，像往空腔裡掉落，且染色體會濃縮、(3) 會往內褶皺，不圓、(4) glassy \n【出處】共筆Vol.2 follicle 的特徵有： 變小萎縮甚至消失、(2) granulosa cells 開始凋 zona pellucida basal lamina 增厚成透明均質的 membrane、(5) antrum 周圍細胞lining 不平整。 P.50",
+    "description": "寫出黑色線狀所圈範圍內結構名稱（Be specific）。"
+  },
+  {
+    "num": "b04quiz-19",
+    "path": "B04小考/b04quiz-19.webp",
+    "answer": [
+      "Ciliary process"
+    ],
+    "explanation": "Ciliary process 可見兩排cuboid 和較為內側一點的pigment 的cecal \n【出處】07 epithelium，包含較外側的ciliary epithelium epithelium（有色素），由retina part 延伸過來。 共筆Vol.6 p.16",
+    "description": "寫出整個藍色範圍的構造名稱。"
+  },
+  {
+    "num": "b04quiz-20",
+    "path": "B04小考/b04quiz-20.webp",
+    "answer": [
+      "Active Early mammary CNT gland"
+    ],
+    "explanation": "Active Early mammary CNT gland 可明顯分出duct \n【出處】共筆Vol.2 active 的gland 相較於inactive 時稍微有發展，但是 和adipose tissue 仍多。Lobule 還沒完全發展、膨脹， alveoli，通常管道旁邊會有CNT 和 包覆。 P.58",
+    "description": "寫出視野下組織名稱（Be specific）。"
+  },
+  {
+    "num": "b04quiz-21",
+    "path": "B04小考/b04quiz-21.webp",
+    "answer": [
+      "Straight tubule Straight"
+    ],
+    "explanation": "Straight tubule Straight 胞高度較rete 明顯核仁，已無法觀察到spermatogenic \n【出處】共筆Vol.4 tubule 非常短，以simple cuboid epithelium 為主，細 testis 高。由特化的Sertoli cell 組成，可看到 cells。 P.48",
+    "description": "寫出箭號所指之部位名稱？"
+  },
+  {
+    "num": "b04quiz-22",
+    "path": "B04小考/b04quiz-22.webp",
+    "answer": [
+      "tubule spermatocyte"
+    ],
+    "explanation": "Primary 細胞本身和核都很大，是tubule spermatocyte 一叢的深染色質絲，沒有附著在basement \n【出處】共筆Vol.4 裡最大的細胞，核有一叢 membrane 上。 P.43, 44",
+    "description": "寫出箭號所指細胞名稱？"
+  },
+  {
+    "num": "b04quiz-23",
+    "path": "B04小考/b04quiz-23.webp",
+    "answer": [
+      "Ora serrata Ora serrata"
+    ],
+    "explanation": "Ora serrata Ora serrata 有兩層cuboidal，往後為optic \n【出處】07 往前為cecal part，無法感光且層數不明顯，約只 part，可感光，細胞較多層。 共筆Vol.6 p.48",
+    "description": "寫出整個藍色範圍的junction 名稱。"
+  },
+  {
+    "num": "b04quiz-24",
+    "path": "B04小考/b04quiz-24.webp",
+    "answer": [
+      "transformation zone"
+    ],
+    "explanation": "Nabothian cyst 藍色帶子兩邊上皮型態不同，知道是在transformation zone，又有因出口塞住無法排出而形成囊泡狀構造，故為 cervix。\n【出處】共筆Vol.3 P.42 9",
+    "description": "寫出箭號所指之組織構造名稱（Be specific）。"
+  },
+  {
+    "num": "b04quiz-25",
+    "path": "B04小考/b04quiz-25.webp",
+    "answer": [
+      "Epididymis Ductus stereocilia"
+    ],
+    "explanation": "Epididymis Ductus stereocilia，上皮高度較高表面平整圓滑，ductus 管腔表面細胞以simple 平、不規則，高度較矮。 \n【出處】共筆Vol.4 epididymis 管腔為pseudostratified columnar epi. with efferentes cuboid epi. 為主，有高有低凹凸不 P.31, 32",
+    "description": "寫出虛線以上之器官部位名稱。"
+  },
+  {
+    "num": "b04quiz-26",
+    "path": "B04小考/b04quiz-26.webp",
+    "answer": [
+      "proliferative secretory phase"
+    ],
+    "explanation": "Uterus; 內面呈鋸齒狀，和proliferative secretory phase 別。 \n【出處】共筆Vol.3 phase 平滑狀有很大的區 P.9",
+    "description": "寫出視野下組織構造名稱。並寫出其位於何種時期？"
+  },
+  {
+    "num": "b04quiz-27",
+    "path": "B04小考/b04quiz-27.webp",
+    "answer": [
+      "Seminal vesicle"
+    ],
+    "explanation": "Seminal vesicle 特徵為交錯複雜的長條形蜂窩狀結構，而prostate smooth \n【出處】07 gland 的 muscle 比較多。 共筆Vol.5 p.48",
+    "description": "寫出器官名稱？"
+  },
+  {
+    "num": "b04quiz-28",
+    "path": "B04小考/b04quiz-28.webp",
+    "answer": [
+      "smooth concretion"
+    ],
+    "explanation": "Prostate gland 年老的prostate 厚厚的smooth concretion。 \n【出處】07 gland 在每個prostatic alveoli 外都可以看到 muscle 包圍，可觀察到prostatic 共筆Vol.5 p.49",
+    "description": "寫出器官名稱？"
+  },
+  {
+    "num": "b04quiz-29",
+    "path": "B04小考/b04quiz-29.webp",
+    "answer": [
+      "follicle Oocyte follicular"
+    ],
+    "explanation": "Primordial 分佈在cortex follicle 比例大，核仁明顯（但不一定每個follicle Oocyte follicular \n【出處】共筆Vol.2 淺層處，每個follicle 內含有一個oocyte，核 都會切到核）。 外圍由simple squamous 的follicular cells 包圍， cells 外邊或周圍有stroma cells。 P.43",
+    "description": "寫出白色線狀所圈範圍內結構名稱（Be specific）。"
+  },
+  {
+    "num": "b04quiz-30",
+    "path": "B04小考/b04quiz-30.webp",
+    "answer": [
+      "Granulosa lutein"
+    ],
+    "explanation": "Granulosa lutein 靠黃體中心、細胞大、淡染且鬆散為granulosa cell \n【出處】共筆Vol.2 lutein cells。 P.47",
+    "description": "寫出畫面左下角構造之細胞名稱（Be specific）。"
+  },
+  {
+    "num": "b04quiz-31",
+    "path": "B04小考/b04quiz-31.webp",
+    "answer": [
+      "Ductus deferens Ductus"
+    ],
+    "explanation": "Ductus deferens Ductus 中環外縱），內壁不規則狀或星狀（artifact），上皮 pseudostratified \n【出處】共筆Vol.4 deferens 管腔外有三層很厚的smooth muscle（內縱 columnar epithelium with stereocilia。 P.51",
+    "description": "寫出器官名稱。"
+  },
+  {
+    "num": "b04quiz-32",
+    "path": "B04小考/b04quiz-32.webp",
+    "answer": [
+      "outer layer nuclear"
+    ],
+    "explanation": "Outer plexiform 夾在兩層顏色較深較厚、明顯有顆粒的outer layer nuclear \n【出處】07 和inner layer 之間就是outer plexiform layer。 共筆Vol.6 p.49, 50",
+    "description": "寫出紅色箭號所指的白色layer 名稱。"
+  },
+  {
+    "num": "b04quiz-33",
+    "path": "B04小考/b04quiz-33.webp",
+    "answer": [
+      "Organ of Corti"
+    ],
+    "explanation": "Organ of Corti 面向scala inner \n【出處】07 media 的organ of Corti 上有tectorial membrane 和 hair cell 等構造。 共筆Vol.6 p.57 10",
+    "description": "寫出整個紅色範圍的構造名稱。"
+  }
+]

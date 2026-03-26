@@ -1,218 +1,281 @@
 [
-  {
-    "num": "b07quiz-01",
-    "path": "B07小考/b07quiz-01.webp",
-    "answer": [
-      "ovary Primordial follicular follicle pellucida White"
-    ],
-    "explanation": "Green: 分布於ovary Primordial follicular follicle pellucida White: (Early) 為early primary follicle \n【出處】共筆Vol.2 的cortex 淺層處且oocyte 外面有扁平狀 cell 包圍住的為primordial follicle；有zona 圍繞在oocyte 且follicular cell cuboid 呈單層 狀的 primary follicle。 p.46",
-    "description": "寫出綠色及白色圓圈所指範圍之構造名稱。"
-  },
-  {
-    "num": "b07quiz-02",
-    "path": "B07小考/b07quiz-02.webp",
-    "answer": [
-      "adrenal capsule epithelium"
-    ],
-    "explanation": "Zona glomerulosa 圖示為adrenal capsule epithelium，聚集成團狀，是cortex \n【出處】共筆Vol.1 gland 的capsule 和部分cortex。淡粉色的 下方是zona glomerulosa，為simple columnar 中最薄的。 P.54",
-    "description": "紅色框框的區域名稱？"
-  },
-  {
-    "num": "b07quiz-03",
-    "path": "B07小考/b07quiz-03.webp",
-    "answer": [
-      "A Early CNT"
-    ],
-    "explanation": "A Early CNT 可明顯分出duct \n【出處】共筆Vol.2 active 的gland 相較於inactive 時稍微有發展，但是 和adipose tissue 仍多。Lobule 還沒完全發展、膨脹， alveoli，通常管道旁邊會有CNT 和 包覆。 P.61",
-    "description": "試問A 或B 哪一個是active mammary gland？"
-  },
-  {
-    "num": "b07quiz-04",
-    "path": "B07小考/b07quiz-04.webp",
-    "answer": [
-      "cortex dense epithelium"
-    ],
-    "explanation": "Tunica 此圖下方有許多follicle，故可判斷為ovary。藍色箭頭區域 albuginea, 中沒有濾泡，故可知是cortex dense epithelium，為tunica connective \n【出處】共筆Vol.2 tissue 之上的部分，且非 albuginea，含大量collagen fober。 p.8, 43",
-    "description": "試問箭頭區域的結構為何？是哪一種組織（Be specific）？"
-  },
-  {
-    "num": "b07quiz-05",
-    "path": "B07小考/b07quiz-05.webp",
-    "answer": [
-      "epididymis stereocilia"
-    ],
-    "explanation": "Epididymis, 此圖可方便觀察ductus pseudostratifi 的差異。 ed columnar 左側的ductus epi. with 側的epididymis stereocilia \n【出處】共筆Vol.4 efferentes（左）與epididymis（右） efferentes 之上皮高低不齊，破碎呈星狀；右 則有平整高上皮。 p.53",
-    "description": "寫出器官名稱及上皮種類（Be specific）。"
-  },
-  {
-    "num": "b07quiz-06",
-    "path": "B07小考/b07quiz-06.webp",
-    "answer": [
-      "villi space syncytiotrophoblast"
-    ],
-    "explanation": "Intervillous 判斷方式為明顯的villi space syncytiotrophoblast，在內層較淡染而大的cytotrophoblast， villi tertiary 所以這裡是placenta，villi space，裡面也可以觀察到血球。 \n【出處】共筆Vol.3 Vagina 層狀結構，外層的深染多核 內的mesenchymal cell，深染的macrophage，以及 villi 中的capillary 浸潤。 間的空間就稱為intervillous P.46",
-    "description": "寫出星號所指的區域名稱。"
-  },
-  {
-    "num": "b07quiz-07",
-    "path": "B07小考/b07quiz-07.webp",
-    "answer": [
-      "glycogen"
-    ],
-    "explanation": "可見有核的非角質化複層扁平上皮，內部多glycogen 呈現空染狀。下方為dense 因此 CNT 的lamina propria，在右下 20",
-    "description": "試問下圖為何種器官？"
-  },
-  {
-    "num": "b07quiz-08",
-    "path": "B07小考/b07quiz-08.webp",
-    "answer": [
-      "Orcein-Picroindigocarmine-Carmine urethra"
-    ],
-    "explanation": "此為Orcein-Picroindigocarmine-Carmine urethra，管腔上皮周圍可觀察到一圈深棕色的elastic fiber，中間空腔為urethra。 \n【出處】共筆Vol.5 Stratified 染色下的penile",
-    "description": "寫出圈圈內構造名稱。"
-  },
-  {
-    "num": "b07quiz-09",
-    "path": "B07小考/b07quiz-09.webp",
-    "answer": [
-      "Penile columnar epithelium epithelium"
-    ],
-    "explanation": "Penile columnar epithelium epithelium （conjunctiva）有這種特殊上皮。 \n【出處】共筆Vol.5 Tunica albuginea urethra 管腔表面為stratified columnar epithelium，此 在人體裡非常少見，全身只有此處和眼睛結膜",
-    "description": "承上題，寫出此構造中上皮的種類。"
-  },
-  {
-    "num": "b07quiz-10",
-    "path": "B07小考/b07quiz-10.webp",
-    "answer": [
-      "lacuna"
-    ],
-    "explanation": "中央淡染區域可以看到有許多lacuna，故判斷應為penis 勃起組織，而外側緻密結締組織即為tunica \n【出處】共筆Vol.5 Antrum 的 albuginea。 P.23",
-    "description": "寫出箭頭所指構造名稱。"
-  },
-  {
-    "num": "b07quiz-11",
-    "path": "B07小考/b07quiz-11.webp",
-    "answer": [
-      "secondary"
-    ],
-    "explanation": "stratum 沒被擠到周圍，也沒有出現cumulus 台），故可知為secondary \n【出處】共筆Vol.2 Parafollicular cells granulosum 中的空腔稱為antrum。Granulosa cell 還 oophorus（火箭發射 follicle。 P.47",
-    "description": "寫出箭號所指圈狀結構。"
-  },
-  {
-    "num": "b07quiz-12",
-    "path": "B07小考/b07quiz-12.webp",
-    "answer": [
-      "Parafollicular (of thyroid gland)"
-    ],
-    "explanation": "Parafollicular (of thyroid gland) 細胞比較大、較淡染、成群位於follicle 淡染的主要原因是細胞內的顆粒無法固定。 \n【出處】共筆Vol.1 Spermatogonia cells 也稱之為clear cell、C-Cell 明顯的特徵是 間隙縫中。此細胞 P.51",
-    "description": "試問箭頭所指的細胞為何？"
-  },
-  {
-    "num": "b07quiz-13",
-    "path": "B07小考/b07quiz-13.webp",
-    "answer": [
-      "spermatogonia"
-    ],
-    "explanation": "此圖很明顯為semiferous 且核仁不是特別清楚，故可判斷為spermatogonia。 \n【出處】共筆Vol.4 Oviduct; uterine tubule，且緊鄰basla lamina，核圓 P.9",
-    "description": "試問箭頭所指的細胞為何？"
-  },
-  {
-    "num": "b07quiz-14",
-    "path": "B07小考/b07quiz-14.webp",
-    "answer": [
-      "Fallopian tube"
-    ],
-    "explanation": "此為simple tube; Fallopian tube、Fallopian tube \n【出處】共筆Vol.2, Herring body (in columnar epithelium。如：Oviduct、uterine tube 3",
-    "description": "試問下列上皮會出現在何種女性生殖器官裡？"
-  },
-  {
-    "num": "b07quiz-15",
-    "path": "B07小考/b07quiz-15.webp",
-    "answer": [
-      "axon the posterior nervosa"
-    ],
-    "explanation": "由此處佈滿axon the posterior nervosa。Pituitary pituitary gland) 看到粉紅色的實心構造Herring vesicles body 且出現Herring body 所以能看出這是pars gland 的pars nervosa（淡染部分），可以 body，是neurosecretory 堆積於axon terminal 所形成的膨大構造。Herring 有大有小，容易和成群的red blood cells 搞混，可尋找 21",
-    "description": "寫出箭頭所指的構造。"
-  },
-  {
-    "num": "b07quiz-16",
-    "path": "B07小考/b07quiz-16.webp",
-    "answer": [
-      "stratum (scrotum"
-    ],
-    "explanation": "跟一般的皮膚很像，特色為stratum (scrotum 也可) granules、dartos \n【出處】共筆Vol.5 Chromaffin cells basale 下有pigmented muscle、elastic fibers。 P.58",
-    "description": "寫出視野下的構造名稱。"
-  },
-  {
-    "num": "b07quiz-17",
-    "path": "B07小考/b07quiz-17.webp",
-    "answer": [
-      "Zenker-formalin (of the adrenal"
-    ],
-    "explanation": "腎上腺髓質的細胞因為有嗜鉻的特性，在Zenker-formalin (of the adrenal 的染色下呈現深棕色。（且在視野下能看到所圍區域中有 medulla) 血管的分佈，應為adrenal \n【出處】共筆Vol.1 Uterus, gland 中medulla 的central vein） P.57",
-    "description": "試問箭頭所指的細胞名稱？"
-  },
-  {
-    "num": "b07quiz-18",
-    "path": "B07小考/b07quiz-18.webp",
-    "answer": [
-      "Uterine proliferative phase"
-    ],
-    "explanation": "Uterine proliferative phase \n【出處】共筆Vol.3 (of uterus) Oxyphil cell (of gland 呈長直狀（橫切面成橢圓形）。 P.13, 14, 36",
-    "description": "寫出視野下組織構造名稱。並寫出其位於何種時期？"
-  },
-  {
-    "num": "b07quiz-19",
-    "path": "B07小考/b07quiz-19.webp",
-    "answer": [
-      "principal the parathyroid"
-    ],
-    "explanation": "視野下為副甲狀腺，可以看到密集的principal the parathyroid 的oxyphil gland) \n【出處】共筆Vol.1 Straight tubule cell 和偏紅色 cell。而oxyphil cell 較大，胞核間距寬。 P.29",
-    "description": "試問箭頭所指的細胞為何？"
-  },
-  {
-    "num": "b07quiz-20",
-    "path": "B07小考/b07quiz-20.webp",
-    "answer": [
-      "spermatogenic"
-    ],
-    "explanation": "Straight 主，細胞高度較rete 故特徵基本上與Sertoli 無法觀察到spermatogenic \n【出處】共筆Vol.4 (only Inactive) tubule 的epithelium 以simple cuboid epithelium 為 testis 高。由特化的Sertoli cell 組成， cell 相同，可看到明顯核仁，此時已 cells。 P.52",
-    "description": "寫出箭號所指的部位名稱。"
-  },
-  {
-    "num": "b07quiz-21",
-    "path": "B07小考/b07quiz-21.webp",
-    "answer": [
-      "TDLU mammary gland"
-    ],
-    "explanation": "大量的脂肪組織與環繞在TDLU mammary gland 徵，中間萎縮的TDLU \n【出處】共筆Vol.2 Basophils 外的myoepithelial cell 為特 可以判斷為inactive。 P.59",
-    "description": "寫出視野下組織構造名稱（Be specific）。"
-  },
-  {
-    "num": "b07quiz-22",
-    "path": "B07小考/b07quiz-22.webp",
-    "answer": [
-      "chromophobes"
-    ],
-    "explanation": "豔紅為acidophils，細胞質偏紫為basophils，淡染為 chromophobes（只有Pars \n【出處】共筆Vol.1 Vas (ductus) distalis 同時具有三者）。 P.43",
-    "description": "寫出箭頭所指的細胞。"
-  },
-  {
-    "num": "b07quiz-23",
-    "path": "B07小考/b07quiz-23.webp",
-    "answer": [
-      "deferens"
-    ],
-    "explanation": "超級厚的平滑肌層，若仔細看，可以看到分三層，內縱中環 deferens 外縱。管內上皮也被擠出像是梅花的形狀。 \n【出處】共筆Vol.4 Prostate gland P.51",
-    "description": "寫出視野下構造名稱。"
-  },
-  {
-    "num": "b07quiz-24",
-    "path": "B07小考/b07quiz-24.webp",
-    "answer": [
-      "Prostate vesicle"
-    ],
-    "explanation": "Prostate vesicle gland 含有大量smooth muscle，此為與seminal 分別的重要特徵。Lamina propria 以及epithelium 會 22",
-    "description": "寫出視野下構造名稱。"
-  }
+    {
+        "num": "b07quiz-01",
+        "path": "b07quiz-01.png",
+        "answer": [
+            "Green: Primordial follicle  White: (Early) primary follicle"
+        ],
+        "explanation": "分布於ovary的cortex淺層處且oocyte外面有扁平狀follicular cell 包圍住的為 primordial follicle；有 zona pellucida 圍繞在 oocyte 且 follicular cell 呈單層 cuboid 狀的為early primary follicle。",
+        "description": "寫出綠色及白色圓圈所指範圍之構造名稱。 "
+    },
+    {
+        "num": "b07quiz-02",
+        "path": "b07quiz-02.png",
+        "answer": [
+            "Zona glomerulosa"
+        ],
+        "explanation": "圖示為adrenal gland的 capsule和部分 cortex。淡粉色的 capsule 下方是 zona glomerulosa，為 simple columnar  epithelium，聚集成團狀，是cortex中最薄的。",
+        "description": "紅色框框的區域名稱？ "
+    },
+    {
+        "num": "b07quiz-03",
+        "path": "b07quiz-03.png",
+        "answer": [
+            "A"
+        ],
+        "explanation": "Early active 的 gland 相較於 inactive時稍微有發展，但是 CNT和adipose tissue 仍多。Lobule還沒完全發展、膨脹， 可明顯分出duct和 alveoli，通常管道旁邊會有CNT包覆。 ",
+        "description": " 試問A或B哪一個是active mammary gland？"
+    },
+    {
+        "num": "b07quiz-04",
+        "path": "b07quiz-04.png",
+        "answer": [
+            "Tunica albuginea, dense connective tissue"
+        ],
+        "explanation": "此圖下方有許多follicle，故可判斷為ovary。藍色箭頭區域中沒有濾泡，故可知是cortex之上的部分，且非 epithelium，為 tunica albuginea，含大量 collagen fober。",
+        "description": " 試問箭頭區域的結構為何？是哪一種組織（Be specific）？"
+    },
+    {
+        "num": "b07quiz-05",
+        "path": "b07quiz-05.png",
+        "answer": [
+            "Epididymis, pseudostratified columnar epi. with stereocilia"
+        ],
+        "explanation": "此圖可方便觀察ductus efferentes（左）與 epididymis（右）的差異。 左側的ductus efferentes 之上皮高低不齊，破碎呈星狀；右 側的epididymis則有平整高上皮。 ",
+        "description": "寫出器官名稱及上皮種類（Be specific）。"
+    },
+    {
+        "num": "b07quiz-06",
+        "path": "b07quiz-06.png",
+        "answer": [
+            "Intervillous space"
+        ],
+        "explanation": "判斷方式為明顯的villi層狀結構，外層的深染多核 syncytiotrophoblast，在內層較淡染而大的 cytotrophoblast， villi 內的 mesenchymal cell，深染的 macrophage，以及 tertiary villi 中的 capillary 浸潤。 所以這裡是placenta，villi間的空間就稱為intervillous space，裡面也可以觀察到血球。 ",
+        "description": "寫出星號所指的區域名稱。 "
+    },
+    {
+        "num": "b07quiz-07",
+        "path": "b07quiz-07.png",
+        "answer": [
+            "Vagina"
+        ],
+        "explanation": "可見有核的非角質化複層扁平上皮，內部多glycogen因此呈現空染狀。下方為dense CNT的lamina propria，在右下角有venous sinus。",
+        "description": "試問下圖為何種器官？"
+    },
+    {
+        "num": "b07quiz-08",
+        "path": "b07quiz-08.png",
+        "answer": [
+            "Penile urethra"
+        ],
+        "explanation": "此為Orcein-Picroindigocarmine-Carmine 染色下的 penile urethra，管腔上皮周圍可觀察到一圈深棕色的elastic  fiber，中間空腔為urethra。 ",
+        "description": " 寫出圈圈內構造名稱。"
+    },
+    {
+        "num": "b07quiz-09",
+        "path": "b07quiz-09.png",
+        "answer": [
+            "Stratified columnar epithelium"
+        ],
+        "explanation": "Penile urethra 管腔表面為 stratified columnar epithelium，此 epithelium 在人體裡非常少見，全身只有此處和眼睛結膜 （conjunctiva）有這種特殊上皮。 ",
+        "description": "承上題，寫出此構造中上皮的種類。"
+    },
+    {
+        "num": "b07quiz-10",
+        "path": "b07quiz-10.png",
+        "answer": [
+            "Tunica albuginea"
+        ],
+        "explanation": "中央淡染區域可以看到有許多lacuna，故判斷應為penis的勃起組織，而外側緻密結締組織即為tunica albuginea。 ",
+        "description": "寫出箭頭所指構造名稱。 "
+    },
+    {
+        "num": "b07quiz-11",
+        "path": "b07quiz-11.png",
+        "answer": [
+            "Antrum"
+        ],
+        "explanation": "stratum granulosum 中的空腔稱為 antrum。Granulosa cell還沒被擠到周圍，也沒有出現cumulus oophorus（火箭發射台），故可知為secondary follicle。 ",
+        "description": "寫出箭號所指圈狀結構。 "
+    },
+    {
+        "num": "b07quiz-12",
+        "path": "b07quiz-12.png",
+        "answer": [
+            "Parafollicular cells (of thyroid gland)"
+        ],
+        "explanation": "Parafollicular cells 也稱之為 clear cell、C-Cell 明顯的特徵是細胞比較大、較淡染、成群位於follicle間隙縫中。此細胞淡染的主要原因是細胞內的顆粒無法固定。",
+        "description": "試問箭頭所指的細胞為何？"
+    },
+    {
+        "num": "b07quiz-13",
+        "path": "b07quiz-13.png",
+        "answer": [
+            "Spermatogonia"
+        ],
+        "explanation": "此圖很明顯為semiferous tubule，且緊鄰basla lamina，核圓且核仁不是特別清楚，故可判斷為spermatogonia。",
+        "description": "試問箭頭所指的細胞為何？"
+    },
+    {
+        "num": "b07quiz-14",
+        "path": "b07quiz-14.png",
+        "answer": [
+            "Oviduct; uterine tube; Fallopian tube "
+        ],
+        "explanation": "此為simple columnar epithelium。如：Oviduct、uterine tube、Fallopian tube ",
+        "description": "試問下列上皮會出現在何種女性生殖器官裡？"
+    },
+    {
+        "num": "b07quiz-15",
+        "path": "b07quiz-15.png",
+        "answer": [
+            "Herring body (in the posterior pituitary gland)"
+        ],
+        "explanation": "由此處佈滿axon且出現Herring body所以能看出這是pars nervosa。Pituitary gland 的 pars nervosa（淡染部分），可以看到粉紅色的實心構造Herring body，是neurosecretory  vesicles 堆積於 axon terminal 所形成的膨大構造。Herring  body有大有小，容易和成群的red blood cells搞混，可尋找比red blood cells 大的 Herring body 觀察，或是利用旁邊有 無endothelial cell 判斷（Herring body 無，red blood cells 有）。  ",
+        "description": "寫出箭頭所指的構造。"
+    },
+    {
+        "num": "b07quiz-16",
+        "path": "b07quiz-16.png",
+        "answer": [
+            "Scrotum skin(scrotum 也可)"
+        ],
+        "explanation": "跟一般的皮膚很像，特色為stratum basale下有pigmented granules、dartos muscle、elastic fibers。",
+        "description": "寫出視野下的構造名稱。"
+    },
+    {
+        "num": "b07quiz-17",
+        "path": "b07quiz-17.png",
+        "answer": [
+            "Chromaffin cells (of the adrenal medulla)"
+        ],
+        "explanation": "腎上腺髓質的細胞因為有嗜鉻的特性，在Zenker-formalin的染色下呈現深棕色。（且在視野下能看到所圍區域中有血管的分佈，應為adrenal gland中medulla的central vein）",
+        "description": "試問箭頭所指的細胞名稱？"
+    },
+    {
+        "num": "b07quiz-18",
+        "path": "b07quiz-18.png",
+        "answer": [
+            "Uterus, proliferative phase(of uterus)"
+        ],
+        "explanation": "Uterine gland 呈長直狀（橫切面成橢圓形）。 ",
+        "description": "寫出視野下組織構造名稱。並寫出其位於何種時期？"
+    },
+    {
+        "num": "b07quiz-19",
+        "path": "b07quiz-19.png",
+        "answer": [
+            "Oxyphil cell (of the parathyroid gland)"
+        ],
+        "explanation": "視野下為副甲狀腺，可以看到密集的principal cell和偏紅色 的oxyphil cell。而 oxyphil cell 較大，胞核間距寬。",
+        "description": "試問箭頭所指的細胞為何？ "
+    },
+    {
+        "num": "b07quiz-20",
+        "path": "b07quiz-20.png",
+        "answer": [
+            "Straight tubule"
+        ],
+        "explanation": "Straight tubule 的 epithelium 以 simple cuboid epithelium 為主，細胞高度較rete testis高。由特化的Sertoli cell組成，故特徵基本上與Sertoli cell相同，可看到明顯核仁，此時已無法觀察到spermatogenic cells。",
+        "description": "寫出箭號所指的部位名稱。"
+    },
+    {
+        "num": "b07quiz-21",
+        "path": "b07quiz-21.png",
+        "answer": [
+            "(only Inactive)mammary gland"
+        ],
+        "explanation": "大量的脂肪組織與環繞在TDLU外的myoepithelial cell為特徵，中間萎縮的TDLU可以判斷為inactive。",
+        "description": "寫出視野下組織構造名稱（Be specific）。 "
+    },
+    {
+        "num": "b07quiz-22",
+        "path": "b07quiz-22.png",
+        "answer": [
+            "Basophils"
+        ],
+        "explanation": "豔紅為acidophils，細胞質偏紫為basophils，淡染為chromophobes（只有 Pars distalis 同時具有三者）。",
+        "description": "寫出箭頭所指的細胞。 "
+    },
+    {
+        "num": "b07quiz-23",
+        "path": "b07quiz-23.png",
+        "answer": [
+            "Vas (ductus) deferens"
+        ],
+        "explanation": "超級厚的平滑肌層，若仔細看，可以看到分三層，內縱中環外縱。管內上皮也被擠出像是梅花的形狀。",
+        "description": "寫出視野下構造名稱。"
+    },
+    {
+        "num": "b07quiz-24",
+        "path": "b07quiz-24.png",
+        "answer": [
+            "Prostate gland"
+        ],
+        "explanation": "Prostate gland 含有大量 smooth muscle，此為與 seminal vesicle 分別的重要特徵。Lamina propria以及 epithelium會產生許多縱走的褶皺，褶皺中又會分出更小的褶皺，在切片中呈現許多大小不一的空腔（alveoli）。 ",
+        "description": "寫出視野下構造名稱。 "
+    },
+    {
+        "num": "b07quiz-25",
+        "path": "b07quiz-25.png",
+        "answer": [
+            "Stratum granulosum or membrana granulosa"
+        ],
+        "explanation": "左側反光粉紅色構造為zona pellucida，藍色箭頭範圍內即為stratum grulosum。",
+        "description": "寫出箭頭內的組織結構名稱。"
+    },
+    {
+        "num": "b07quiz-26",
+        "path": "b07quiz-26.png",
+        "answer": [
+            "Corpus albican"
+        ],
+        "explanation": "白體是黃體退化後形成的東西，特徵是均質如同一片白雲的組織型態（師言：corpus albicans的特徵就是沒有特徵），且周邊都看不到正在發育中的follicle。",
+        "description": "寫出圓圈內的結構名稱。 "
+    },
+    {
+        "num": "b07quiz-27",
+        "path": "b07quiz-27.png",
+        "answer": [
+            "Glassy membrane "
+        ],
+        "explanation": "由basal lamina 增厚而來的結構，呈現透明狀，是辨認atretic follicle 的重要特徵，且中間的 oocyte已經退化zona pellucida 也已經凹陷不完整。 ",
+        "description": "寫出箭頭內的結構名稱。"
+    },
+    {
+        "num": "b07quiz-27",
+        "path": "b07quiz-27.png",
+        "answer": [
+            "Glassy membrane "
+        ],
+        "explanation": "由basal lamina 增厚而來的結構，呈現透明狀，是辨認atretic follicle 的重要特徵，且中間的 oocyte已經退化zona pellucida 也已經凹陷不完整。 ",
+        "description": "寫出箭頭內的結構名稱。"
+    },
+    {
+        "num": "b07quiz-28",
+        "path": "b07quiz-28.png",
+        "answer": [
+            "Middle piece of spermatozoa(mitochondrial sheath)"
+        ],
+        "explanation": "可見mitochondria聚集成mitochondrial sheath 的構造，且中間有9+2的microtubule，故可知是spermatozoa的middle piece。 ",
+        "description": "寫出下面圖片藍框內的構造名稱。 "
+    },
+    {
+        "num": "b07quiz-29",
+        "path": "b07quiz-29.png",
+        "answer": [
+            "Sertoli cell"
+        ],
+        "explanation": "位在seminiferous tubule，具清楚核仁且和 basement membrane相連者為Sertoli cell。",
+        "description": "試問箭頭所指的細胞為何？ "
+    },
+    {
+        "num": "b07quiz-30",
+        "path": "b07quiz-30.png",
+        "answer": [
+            "Spiral artery"
+        ],
+        "explanation": "圖片可見上皮組織增高，表面突起且腺體扭曲，內面為不規則狀，判斷此應為uterus的secretory phase，且管道內部有血球，為血管，但不知較接近lumen還是myometrium，不確定是straight a.還是 spiral a. ",
+        "description": "寫出圓圈內的構造為何？"
+    }
 ]
