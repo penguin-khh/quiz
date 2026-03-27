@@ -21,19 +21,20 @@
     "num": "b07lab-03",
     "path": "B07期末考/b07lab-03.webp",
     "answer": [
-      "Posterior pituitary gland/pars nervosa"
+      "Posterior pituitary gland",
+      "pars nervosa"
     ],
-    "explanation": "視野下可見pituicyte 跟herring body、unmyelinated fiber",
+    "explanation": "視野下可見 pituicyte 跟 herring body、unmyelinated fiber。藍色框框由上至下分別是：endothelial cell, Herring body, pituicyte。",
     "description": "請問視野下的構造為何？"
   },
   {
     "num": "b07lab-04",
     "path": "B07期末考/b07lab-04.webp",
     "answer": [
-      "Peg cell, progesterone"
+      "Peg cell progesterone"
     ],
-    "explanation": "細胞呈圓拱狀突向 lumen，沒有一絲一絲紅色線條的 basal\nbody，為具分泌功能的 peg cell。受 progesterone 刺激（經週 期後半段後達到高峰）。",
-    "description": "請問紅色方格所示的是什麼構造？由什麼激素促進其secretory activitiy？"
+    "explanation": "細胞呈圓拱狀突向 lumen，沒有一絲一絲紅色線條的 basal body，為具分泌功能的 peg cell。受 progesterone 刺激（經週期後半段後達到高峰）。",
+    "description": "請問紅色方格所示的是什麼構造？由什麼激素促進其 secretory activitiy？"
   },
   {
     "num": "b07lab-05",
@@ -41,8 +42,8 @@
     "answer": [
       "Corneoscleral limbus"
     ],
-    "explanation": "此處為 cornea 與 sclera 的交界處，上側為 cornea 下側為",
-    "description": "請問視野下的junction 名稱?"
+    "explanation": "此處為 cornea 與 sclera 的交界處，上側為 cornea 下側為 sclera，故推測為 corneoscleral limbus。",
+    "description": "請問視野下的 junction 名稱?"
   },
   {
     "num": "b07lab-06",
@@ -59,7 +60,7 @@
     "answer": [
       "Venous sinus of corpora cavernosa"
     ],
-    "explanation": "此為富含平滑肌的 Corpora cavernosa，左側為充滿 collagen",
+    "explanation": "此為富含平滑肌的 Corpora cavernosa，左側為充滿 collagen fiber 的 tunica albuginea。",
     "description": "請問紅色箭頭所指的結構為何？"
   },
   {
@@ -68,16 +69,16 @@
     "answer": [
       "Tarsal gland"
     ],
-    "explanation": "位於角膜下方且可見 palpebral conjunctiva，故為 tarsal gland。Tarsal glands（為皮脂腺）有管道連通到 tarsal plate，",
-    "description": "請問圈起的是什麼gland？"
+    "explanation": "位於角膜下方且可見 palpebral conjunctiva，故為 tarsal gland。Tarsal glands（為皮脂腺）有管道連通到 tarsal plate，分泌淚液的部分成分。",
+    "description": "請問圈起的是什麼 gland？"
   },
   {
     "num": "b07lab-09",
     "path": "B07期末考/b07lab-09.webp",
     "answer": [
-      "Active mammary"
+      "Active mammary gland"
     ],
-    "explanation": "和 inactive 比較:幾乎看不到結締組織和 duct。和 lacrimal",
+    "explanation": "和 inactive 比較:幾乎看不到結締組織和 duct。和 lacrimal gland 比較：管腔較大、細胞和較大。",
     "description": "請問視野下為何時期的何種器官？"
   },
   {
@@ -86,16 +87,17 @@
     "answer": [
       "Lacrimal gland"
     ],
-    "explanation": "視野下大部分由 serous acini 構成。外圍可見 myoepithelium",
+    "explanation": "視野下大部分由 serous acini 構成。外圍可見 myoepithelium cell。",
     "description": "請問視野下為何種組織？"
   },
   {
     "num": "b07lab-11",
     "path": "B07期末考/b07lab-11.webp",
     "answer": [
-      "Cochlear duct (Scala media) Cochlear canal"
+      "Cochlear duct",
+      "Scala media"
     ],
-    "explanation": "會被分成三個空間，其中最小且被兩個",
+    "explanation": "Cochlear canal 會被分成三個空間，其中最小且被兩個 membrane 夾在中間的為 scala media。",
     "description": "請問白色方格所示是何種管子？"
   },
   {
@@ -113,7 +115,7 @@
     "answer": [
       "Pineal gland"
     ],
-    "explanation": "倍率低，看到brain sand。",
+    "explanation": "倍率低，看到 brain sand。",
     "description": "視野下為何種器官?"
   },
   {
@@ -122,16 +124,16 @@
     "answer": [
       "Interstitial gland"
     ],
-    "explanation": "看不到oocyte(因倍率高)，可見antrum 中有dead granulosa cell 陷落，判斷為atretic follicle，可由中間細胞較圓、周圍",
+    "explanation": "看不到 oocyte(因倍率高)，可見 antrum 中有 dead granulosa cell 陷落，判斷為 atretic follicle，可由中間細胞較圓、周圍細胞較扁判斷為 interstitial gland。",
     "description": "何種構造？"
   },
   {
     "num": "b07lab-15",
     "path": "B07期末考/b07lab-15.webp",
     "answer": [
-      "Proliferative phase, uterus"
+      "Proliferative phase uterus"
     ],
-    "explanation": "本切片無法直接辨認出 early 或 late，但因為 glands 相對比 較直，因此比較接近 early。",
+    "explanation": "本切片無法直接辨認出 early 或 late，但因為 glands 相對比較直，因此比較接近 early。",
     "description": "以下為什麼時期，什麼器官？"
   },
   {
@@ -140,16 +142,16 @@
     "answer": [
       "Placenta"
     ],
-    "explanation": "右側切到villi，可知為胎盤，左側為媽媽的decidual plate。",
+    "explanation": "右側切到 villi，可知為胎盤，左側為媽媽的 decidual plate。",
     "description": "視野下的器官名稱為何？"
   },
   {
     "num": "b07lab-17",
     "path": "B07期末考/b07lab-17.webp",
     "answer": [
-      "Oxyphil"
+      "Oxyphil cell"
     ],
-    "explanation": "視野下能發現兩種細胞，周圍為 basophilic，體型較小，排  列緊密的 principle cell。 而中間細胞較大，胞核間距寬，含",
+    "explanation": "視野下能發現兩種細胞，周圍為 basophilic，體型較小，排列緊密的 principle cell。 而中間細胞較大，胞核間距寬，含大量粒線體呈 eosinophilic 的細胞是 oxyphil cell。",
     "description": "箭頭所指細胞為何？"
   },
   {
@@ -158,7 +160,7 @@
     "answer": [
       "Granulosa lutein cell"
     ],
-    "explanation": "細胞較大、淡染的為granulosa lutein cell，外側深染、較小",
+    "explanation": "細胞較大、淡染的為 granulosa lutein cell，外側深染、較小為 theca lutein cell。",
     "description": "左下角細胞為何？"
   },
   {
@@ -167,7 +169,7 @@
     "answer": [
       "Decidual cell"
     ],
-    "explanation": "同16 題。decidual cell 的特徵為細胞大、圓型、淡染(和",
+    "explanation": "decidual cell 的特徵為細胞大、圓型、淡染(和 granulosa lutein cell 比較：decidual cell 附近有 villi 和免疫細胞，granulosa lutein cell 附近有 theca lutein cell)。",
     "description": "A 所指細胞為何？"
   },
   {
@@ -176,7 +178,7 @@
     "answer": [
       "Seminal vesicle"
     ],
-    "explanation": "視野中有整個管子，內皮呈蜂巢高度分支狀，和prostate gland 相比，smooth muscle cell 較少。",
+    "explanation": "視野中有整個管子，內皮呈蜂巢高度分支狀，和 prostate gland 相比，smooth muscle cell 較少。",
     "description": "這是哪一種器官?"
   },
   {
@@ -185,26 +187,25 @@
     "answer": [
       "Sertoli cell"
     ],
-    "explanation": "圖為semiferous tubule，紅色箭頭所指細胞附著於basal lamina 上，核不規則，有明顯核仁。 旁邊核最大者為",
+    "explanation": "圖為 semiferous tubule，紅色箭頭所指細胞附著於 basal lamina 上，核不規則，有明顯核仁。",
     "description": "箭頭所指細胞為何？"
   },
   {
     "num": "b07lab-22",
     "path": "B07期末考/b07lab-22.webp",
     "answer": [
-      "Vagina",
       "Vagina"
     ],
-    "explanation": "的 epithelium 是 non-cornified stratified squamous epithelium，加上上皮因為分泌 glycogen 所以呈現空泡狀。",
+    "explanation": "Vagina 的 epithelium 是 non-cornified stratified squamous epithelium，加上上皮因為分泌 glycogen 所以呈現空泡狀。且其 lamina propria 沒有 gland。",
     "description": "視野下的器官名稱為何？"
   },
   {
     "num": "b07lab-23",
     "path": "B07期末考/b07lab-23.webp",
     "answer": [
-      "(Early) Late Proliferative phase of uterus gland"
+      "Late proliferative phase uterus"
     ],
-    "explanation": "增多，切面呈扭曲狀，但此時腺體本身還是較平滑、",
+    "explanation": "gland 增多，切面呈扭曲狀，但此時腺體本身還是較平滑、直條。因此為 late proliferative phase。",
     "description": "這是什麼生理狀態下的器官(be specific)？"
   },
   {
@@ -213,16 +214,16 @@
     "answer": [
       "Pituitary gland"
     ],
-    "explanation": "可見視野下細胞聚集成cell cord，cell cord 之間紅色為微血 管，有chromophils 和chromophobes(細胞質淡染，只看得到",
+    "explanation": "可見視野下細胞聚集成 cell cord，cell cord 之間紅色為微血管，有 chromophils 和 chromophobes(細胞質淡染，只看得到核)。",
     "description": "請問這是什麼器官？"
   },
   {
     "num": "b07lab-25",
     "path": "B07期末考/b07lab-25.webp",
     "answer": [
-      "Tectorial"
+      "Tectorial membrane"
     ],
-    "explanation": "從hair cell 可以判斷出這是organ of corti，由左側spiral  membrane limbus 延伸到outer hair cell 的膜狀構造為tectorial 25",
+    "explanation": "從 hair cell 可以判斷出這是 organ of corti，由左側 spiral limbus 延伸到 outer hair cell 的膜狀構造為 tectorial membrane。",
     "description": "所指構造為何？"
   },
   {
@@ -231,7 +232,7 @@
     "answer": [
       "Penile urethra"
     ],
-    "explanation": "管腔周圍可以看到被orcein 染成深棕色的elastic fiber，與被",
+    "explanation": "管腔周圍可以看到被 orcein 染成深棕色的 elastic fiber，與被 picric acid 染成黃褐色的 epithelium。",
     "description": "視野下為何種構造？"
   },
   {
@@ -240,8 +241,8 @@
     "answer": [
       "Ductus efferentes"
     ],
-    "explanation": "左半部明顯為epididymis 管腔，可判斷是male reproductive system 的一段管腔，根據管腔表面凹凸不平，判斷為ductus",
-    "description": "寫出虛線右邊之器官部位名稱"
+    "explanation": "左半部明顯為 epididymis 管腔，可判斷是 male reproductive system 的一段管腔，根據管腔表面凹凸不平，判斷為 ductus efferentes。",
+    "description": "寫出虛線開邊之器官部位名稱"
   },
   {
     "num": "b07lab-28",
@@ -249,7 +250,7 @@
     "answer": [
       "Crista ampullaris"
     ],
-    "explanation": "由 hair cell 和下方的 supporting cell 組成。有一層若有似無的",
+    "explanation": "由 hair cell 和下方的 supporting cell 組成。有一層若有似無的 capsule 包覆在上方,下方有神經纖維延伸出去。",
     "description": "寫出箭頭所指構造？"
   },
   {
@@ -258,7 +259,7 @@
     "answer": [
       "Spermatozoa"
     ],
-    "explanation": "管腔由大小不同的多層細胞判斷是seminiferous tubule，最靠 管腔側、發育出尾部的細胞即為spermatozoa。",
+    "explanation": "管腔由大小不同的多層細胞判斷是 seminiferous tubule，最靠管腔側、發育出尾部的細胞即為 spermatozoa。備註：之前有學長姐問老師，此題寫 spermatozoa 和 late spermatid 應該都會給對，但老師強調前者已經游離到 lumen 中，後者還嵌在 Sertoli cell 中。",
     "description": "B 所指為何種細胞？"
   },
   {
@@ -267,16 +268,16 @@
     "answer": [
       "Leydig cell"
     ],
-    "explanation": "管腔大小不同的多層細胞判斷是seminiferous tubule，在其管 腔之間、細胞質呈現紅色的細胞為Leydig cell。",
+    "explanation": "管腔大小不同的多層細胞判斷是 seminiferous tubule，在其管腔之間、細胞質呈現紅色的細胞為 Leydig cell。",
     "description": "是什麼細胞？"
   },
   {
     "num": "b07lab-31",
     "path": "B07期末考/b07lab-31.webp",
     "answer": [
-      "Chromaffin cell Chromaffin cell"
+      "Chromaffin cell"
     ],
-    "explanation": "腎上腺髓質的細胞因為有嗜鉻的特性，在 Zenker-formalin 的 染色下呈現深棕色。(且在視野下能看到所圍區域中有血管 的分佈,應為 adrenal gland 中 medulla 的 central vein)",
+    "explanation": "腎上腺髓質的細胞因為有嗜鉻的特性，在 Zenker-formalin 的染色下呈現深棕色。(且在視野下能看到所圍區域中有血管的分佈,應為 adrenal gland 中 medulla 的 central vein)",
     "description": "寫出箭頭所指的細胞"
   },
   {
@@ -285,7 +286,7 @@
     "answer": [
       "Pseudostratified columnar epithelium with stereocilia"
     ],
-    "explanation": "管腔上皮為pseudostratified columnar with stereocilia，管腔周",
+    "explanation": "管腔上皮為 pseudostratified columnar with stereocilia，管腔周圍有平滑肌，管腔內部平滑，可以判斷是 epididymis。",
     "description": "請問視野中為何種上皮？"
   },
   {
@@ -294,16 +295,16 @@
     "answer": [
       "Prostate gland"
     ],
-    "explanation": "管腔大小不一、不規則，管腔中間有同心圓形物質，應為 corpora amylacea(Prostate concretions)，可以判斷這是老化檢",
+    "explanation": "管腔大小不一、不規則，管腔中間有同心圓形物質，應為 corpora amylacea(Prostate concretions)，可以判斷這是老化檢體的 prostate gland。",
     "description": "寫出視野下的器官"
   },
   {
     "num": "b07lab-34",
     "path": "B07期末考/b07lab-34.webp",
     "answer": [
-      "Outer nuclear layer Retina"
+      "Outer nuclear layer"
     ],
-    "explanation": "分成 10 層，此為第四層的 outer nuclear layer,內含rod",
+    "explanation": "Retina 分成 10 層，此為第四層的 outer nuclear layer,內含 rod cell 與 cone cell 的細胞核。",
     "description": "紅色虛線內該層的構造名稱？"
   },
   {
@@ -312,7 +313,7 @@
     "answer": [
       "Acidophil"
     ],
-    "explanation": "在 pituitary gland 的 pars distalis(深染部分),可看到 3 種細胞:  Acidophil:細胞較 basophils 小,細胞質呈紅色。",
+    "explanation": "在 pituitary gland 的 pars distalis(深染部分),可看到 3 種細胞: Acidophil:細胞較 basophils 小,細胞質呈紅色。Basophil:細胞較 acidophils 大,細胞質呈藍紫色。Chromophobes:細胞質極淡染,僅可見其細胞核。",
     "description": "箭頭所指細胞名稱為何？"
   }
 ]

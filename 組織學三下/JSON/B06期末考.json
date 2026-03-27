@@ -3,9 +3,9 @@
     "num": "b06lab-01",
     "path": "B06期末考/b06lab-01.webp",
     "answer": [
-      "Uterus, Proliferative phase Uterine gland"
+      "Uterus Proliferative phase"
     ],
-    "explanation": "呈長直狀（橫切面成橢圓形）。",
+    "explanation": "Uterine gland 呈長直狀（橫切面成橢圓形）。",
     "description": "寫出視野下此器官與所代表的時期。"
   },
   {
@@ -32,7 +32,7 @@
     "answer": [
       "Active mammary gland"
     ],
-    "explanation": "和inactive 比較:幾乎看不到結締組織和 duct。",
+    "explanation": "和 inactive 比較：幾乎看不到結締組織和 duct。和 Lacrimal gland 比較：管腔較大、細胞和較大。",
     "description": "寫出視野下組織結構名稱。"
   },
   {
@@ -48,9 +48,9 @@
     "num": "b06lab-06",
     "path": "B06期末考/b06lab-06.webp",
     "answer": [
-      "Intervillous space 【出處】共筆Vol.3 P.26, 29"
+      "Intervillous space"
     ],
-    "explanation": "",
+    "explanation": "有明顯的 villi，外層有深染多核 syncytiotrophoblast，在內層有淡染而大的 cytotrophoblast，villi 內的 mesenchymal cell，深染的 macrophage，以及 tertiary villi 中的 capillary 浸潤，所以這裡是 placenta，villi 間的空間就稱為 intervillous space，裡面也可以觀察到血球。",
     "description": "箭頭的所指的位置為何？"
   },
   {
@@ -59,7 +59,7 @@
     "answer": [
       "Lacrimal gland"
     ],
-    "explanation": "視野下大部分由serous acini 構成。外圍可見myoepithelium",
+    "explanation": "視野下大部分由 serous acini 構成。外圍可見 myoepithelium cell。",
     "description": "寫出視野下的構造名稱？"
   },
   {
@@ -68,7 +68,7 @@
     "answer": [
       "Adrenal medulla"
     ],
-    "explanation": "在HE stain 下相對較淡染。",
+    "explanation": "在 HE stain 下相對較淡染。",
     "description": "寫出虛線左下方之構造名稱。"
   },
   {
@@ -77,16 +77,16 @@
     "answer": [
       "Cervix"
     ],
-    "explanation": "可觀察到Nabothian cysts、Simple columnar epithelium 與 Non-cornified stratified squamous epithelium。",
+    "explanation": "可觀察到 Nabothian cysts、Simple columnar epithelium 與 Non-cornified stratified squamous epithelium。",
     "description": "視野下的構造名稱為何？"
   },
   {
     "num": "b06lab-10",
     "path": "B06期末考/b06lab-10.webp",
     "answer": [
-      "Vagina Non-cornified stratified squamous epithelium"
+      "Vagina"
     ],
-    "explanation": "因glycogen 被洗  掉，故成空泡狀。",
+    "explanation": "Non-cornified stratified squamous epithelium 因 glycogen 被洗掉，故成空泡狀。",
     "description": "視野下的構造名稱為何？"
   },
   {
@@ -104,7 +104,7 @@
     "answer": [
       "Canal of Schlemm"
     ],
-    "explanation": "在靠近sclera 和cornea 交界的地方會出現空洞狀endothelium",
+    "explanation": "在靠近 sclera 和 cornea 交界的地方會出現空洞狀 endothelium lining 的管腔，可以回收水狀液。",
     "description": "圓框圈起的構造為何？"
   },
   {
@@ -113,7 +113,7 @@
     "answer": [
       "Stria vascularis"
     ],
-    "explanation": "於cochlear duct 表面的特化上皮，其中有capillary。",
+    "explanation": "於 cochlear duct 表面的特化上皮，其中有 capillary。",
     "description": "寫出方框內的構造為何？"
   },
   {
@@ -122,7 +122,7 @@
     "answer": [
       "Outer nuclear layer"
     ],
-    "explanation": "有細胞核的層依序為: Pigment cells, Outer nuclear layer, Inner",
+    "explanation": "有細胞核的層依序為：Pigment cells, Outer nuclear layer, Inner nuclear layer, Ganglion cell layer。",
     "description": "寫出箭頭所指的構造為何？"
   },
   {
@@ -138,10 +138,9 @@
     "num": "b06lab-16",
     "path": "B06期末考/b06lab-16.webp",
     "answer": [
-      "Corpus albicans",
       "Corpus albicans"
     ],
-    "explanation": "成白雲狀，由結締組織組成，內含纖維、纖 維母細胞，細胞間充滿透明物質（hyaline material）及脂肪",
+    "explanation": "Corpus albicans 成白雲狀，由結締組織組成，內含纖維、纖維母細胞，細胞間充滿透明物質（hyaline material）及脂肪組織。",
     "description": "指針所指的構造為何？"
   },
   {
@@ -159,7 +158,7 @@
     "answer": [
       "Pineal gland"
     ],
-    "explanation": "有brain sand。",
+    "explanation": "視野下可見紫黑色深染的腦沙（Brain sand; Corpora arenacea），此為 pineal gland 的辨識特徵。",
     "description": "視野下方為何種組織？"
   },
   {
@@ -168,7 +167,7 @@
     "answer": [
       "Leydig cell"
     ],
-    "explanation": "先判斷出旁邊管道為seminiferous tubule，間質中有lipid droplets、發達的 sER、mitochondria 的即為Leydig cell。",
+    "explanation": "先判斷出旁邊管道為 seminiferous tubule，間質中有 lipid droplets、發達的 sER、mitochondria 的即為 Leydig cell。",
     "description": "箭頭所指的細胞為何？"
   },
   {
@@ -177,43 +176,43 @@
     "answer": [
       "Organ of Corti"
     ],
-    "explanation": "包含Supporting elements 與Hair cells。",
+    "explanation": "包含 Supporting elements 與 Hair cells。",
     "description": "寫出方框內的構造名稱？"
   },
   {
     "num": "b06lab-21",
     "path": "B06期末考/b06lab-21.webp",
     "answer": [
-      "Scala media Cochlear canal"
+      "Scala media"
     ],
-    "explanation": "中間的管腔。",
+    "explanation": "Cochlear canal 中間的管腔。",
     "description": "寫出星號區域的名稱？"
   },
   {
     "num": "b06lab-22",
     "path": "B06期末考/b06lab-22.webp",
     "answer": [
-      "Prostate gland Smooth muscle"
+      "Prostate gland"
     ],
-    "explanation": "很多的腺體。",
+    "explanation": "Smooth muscle 很多的腺體。",
     "description": "寫出視野下組織名稱？"
   },
   {
     "num": "b06lab-23",
     "path": "B06期末考/b06lab-23.webp",
     "answer": [
-      "Straight tubule Simple cuboid epithelium ，高度較Rete testis"
+      "Straight tubule"
     ],
-    "explanation": "高，由特化的 Sertoli cell 組成，可見明顯核仁。",
+    "explanation": "Simple cuboid epithelium，高度較 Rete testis 高，由特化的 Sertoli cell 組成，可見明顯核仁。",
     "description": "試問框起的構造為何？"
   },
   {
     "num": "b06lab-24",
     "path": "B06期末考/b06lab-24.webp",
     "answer": [
-      "Skin of scrotum (epidermis+ dermis) Stratum basale"
+      "Skin of scrotum epidermis dermis"
     ],
-    "explanation": "中有 pigmented granules\nDermis 含大量 dartos muscle (smooth muscle)\nDermis 中有 elastic fiber 夾雜在collagen fiber 之間",
+    "explanation": "Stratum basale 中有 pigmented granules。Dermis 含大量 dartos muscle (smooth muscle)。Dermis 中有 elastic fiber 夾雜在 collagen fiber 之間。",
     "description": "寫出紅框內的組織結構名稱？Be specific!"
   },
   {
@@ -222,7 +221,7 @@
     "answer": [
       "Tarsal plate"
     ],
-    "explanation": "內含 tarsal gland（of Meibomian），上方可見 orbicularis oculi muscle。",
+    "explanation": "內含 tarsal gland (of Meibomian)，上方可見 orbicularis oculi muscle。",
     "description": "紅色框框內的構造名稱？"
   },
   {
@@ -231,7 +230,7 @@
     "answer": [
       "Zona glomerulosa"
     ],
-    "explanation": "屬於排列成球狀的柱狀細胞。可由右上角capsule、左下染色 特性不同的medulla 判斷方位。",
+    "explanation": "屬於排列成球狀的柱狀細胞。可由右上角 capsule、左下染色特性不同的 medulla 判斷方位。",
     "description": "紅色框框內的區域名稱？"
   },
   {
@@ -240,7 +239,7 @@
     "answer": [
       "Decidual cell"
     ],
-    "explanation": "細胞很大顆、圓形狀，細胞質含有很多的 glycogen、lipid 和 relaxin，所以呈現淡染、空洞狀。旁邊有villi。",
+    "explanation": "細胞很大顆、圓形狀，細胞質含有很多的 glycogen、lipid 和 relaxin，所以呈現淡染、空洞狀。旁邊有 villi。",
     "description": "紅色箭頭所指的細胞為何？"
   },
   {
@@ -249,7 +248,7 @@
     "answer": [
       "Granulosa lutein cell"
     ],
-    "explanation": "細胞很大顆、圓形狀，為steroid hormone secreting cell。位",
+    "explanation": "細胞很大顆、圓形狀，為 steroid hormone secreting cell。位於靠近黃體的中心。",
     "description": "藍色框線內細胞名稱？"
   },
   {
@@ -258,7 +257,7 @@
     "answer": [
       "Parafollicular cell"
     ],
-    "explanation": "在follicle 之間呈現淡染大顆的細胞。",
+    "explanation": "在 follicle 之間呈現淡染大顆的細胞。",
     "description": "藍色箭頭所指細胞為何？"
   },
   {
@@ -267,7 +266,7 @@
     "answer": [
       "Follicular cell of thyroid gland"
     ],
-    "explanation": "在follicle 旁較小、核較深染的細胞。",
+    "explanation": "在 follicle 旁較小、核較深染的細胞。",
     "description": "藍色箭頭所指細胞為何？"
   },
   {
@@ -276,7 +275,7 @@
     "answer": [
       "A"
     ],
-    "explanation": "低倍下可由iris 判斷方位。",
+    "explanation": "低倍下可由 iris 判斷方位。",
     "description": "Anterior lens 在哪邊？"
   },
   {
@@ -285,16 +284,16 @@
     "answer": [
       "Crista ampullaris"
     ],
-    "explanation": "位於Semicircular canals 的轉動、動態平衡感覺受器。",
+    "explanation": "位於 Semicircular canals 的轉動、動態平衡感覺受器。",
     "description": "指針所指的構造為何？"
   },
   {
     "num": "b06lab-33",
     "path": "B06期末考/b06lab-33.webp",
     "answer": [
-      "Trabecular meshwork Iridocorneal angle"
+      "Trabecular meshwork"
     ],
-    "explanation": "處 Descemet’s membrane 凹陷而成，為",
+    "explanation": "Iridocorneal angle 處 Descemet’s membrane 凹陷而成，為 endothelium-lining space 呈空洞狀，回收 aqueous humor。",
     "description": "方框內的構造為何？"
   },
   {
@@ -303,16 +302,16 @@
     "answer": [
       "Acidophil"
     ],
-    "explanation": "由cell cord 間有sinusoid、染色特性可判斷此為腦垂腺前 葉，粉紅色之細胞即為acidophil。",
+    "explanation": "由 cell cord 間有 sinusoid、染色特性可判斷此為腦垂腺前葉，粉紅色之細胞即為 acidophil。",
     "description": "藍色箭頭所指細胞為何？"
   },
   {
     "num": "b06lab-35",
     "path": "B06期末考/b06lab-35.webp",
     "answer": [
-      "Epididymis, pseudostratified columnar epithelium with stereocilia"
+      "Epididymis pseudostratified columnar epithelium with stereocilia"
     ],
-    "explanation": "管腔內面非常平整，上皮為pseudostratified columnar\nepithelium with stereocilia。",
+    "explanation": "管腔內面非常平整，上皮為 pseudostratified columnar epithelium with stereocilia。",
     "description": "試問此圖的構造為何？其上皮種類為何？"
   }
 ]
