@@ -2711,14 +2711,7 @@
         const preloadedImagePaths = new Set();
         const pendingPreloadMap = new Map();
         const PRELOAD_AHEAD_COUNT = 3;
-        const lowerCaseSwearWords = [
-            "幹", "靠", "操", "媽的", "他媽的", "幹你娘", "機掰", "雞掰", "哭邀", "靠北", "靠腰",
-            "操你媽", "王八蛋", "他媽", "賤人", "婊子", "俗辣", "垃圾", "智障", "白痴", "腦殘",
-            "低能", "肏", "淦", "靠杯", "三小", "啥小", "死", "屁", "幹您娘", "操機掰", "娘砲", "破麻",
-            "操你妈", "干", "他妈", "傻逼", "脑残", "屌",
-            "fuck", "fucking", "shit", "bitch", "damn", "asshole", "cunt", "fucker", "motherfucker",
-            "dick", "pussy", "wank", "slut", "whore"
-        ].map(word => word.toLowerCase());
+        const lowerCaseSwearWords = [].map(word => word.toLowerCase());
 
         const dayNightToggle = document.getElementById('dayNightToggle');
         const dayNightIcon = document.getElementById('dayNightIcon');
@@ -3430,7 +3423,7 @@
                 { year: "二年級", title: "普通物理學", icon: "atom", url: "#" },
                 { year: "二年級", title: "普通物理學實驗", icon: "test-tube", url: "#" },
                 { year: "二年級", title: "普通心理學", icon: "brain-cog", url: "#" },
-                { year: "二年級", title: "寄生蟲學", icon: "bug", url: "#" },
+                { year: "二年級", title: "寄生蟲學", icon: "bug", url: "/大二下｜寄生蟲學" },
                 { year: "二年級", title: "微生物學", icon: "syringe", url: "#" },
                 { year: "二年級", title: "生物化學", icon: "flask-conical", url: "#" },
                 { year: "二年級", title: "小組討論", icon: "users", url: "#" },
