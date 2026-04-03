@@ -1,7 +1,7 @@
 [
     {
         "num": "2",
-        "path": "images/線蟲/IMG_5720.webp",
+        "path": "線蟲/IMG_5720.webp",
         "answer": [
             "Angiostrongylus cantonensis"
         ],
@@ -10,7 +10,7 @@
     },
     {
         "num": "13",
-        "path": "images/線蟲/IMG_5731.webp",
+        "path": "線蟲/IMG_5731.webp",
         "answer": [
             "Ancylostoma duodenale"
         ],
@@ -19,7 +19,7 @@
     },
     {
         "num": "22",
-        "path": "images/線蟲/IMG_5740.webp",
+        "path": "線蟲/IMG_5740.webp",
         "answer": [
             "Ancylostoma caninum"
         ],
@@ -28,7 +28,7 @@
     },
     {
         "num": "23",
-        "path": "images/線蟲/IMG_5741.webp",
+        "path": "線蟲/IMG_5741.webp",
         "answer": [
             "Enterobius vermicularis"
         ],
@@ -37,7 +37,7 @@
     },
     {
         "num": "26",
-        "path": "images/線蟲/IMG_5744.webp",
+        "path": "線蟲/IMG_5744.webp",
         "answer": [
             "Trichinella spiralis"
         ],
@@ -46,7 +46,7 @@
     },
     {
         "num": "33",
-        "path": "images/線蟲/IMG_5751.webp",
+        "path": "線蟲/IMG_5751.webp",
         "answer": [
             "Dirofilaria immitis"
         ],
@@ -55,7 +55,7 @@
     },
     {
         "num": "38",
-        "path": "images/線蟲/IMG_5756.webp",
+        "path": "線蟲/IMG_5756.webp",
         "answer": [
             "Ancylostoma ceylanicum"
         ],
@@ -64,7 +64,7 @@
     },
     {
         "num": "42",
-        "path": "images/線蟲/IMG_5760.webp",
+        "path": "線蟲/IMG_5760.webp",
         "answer": [
             "Brugia malayi",
             "Brugia malayi microfilaria"
@@ -74,7 +74,7 @@
     },
     {
         "num": "43",
-        "path": "images/線蟲/IMG_5761.webp",
+        "path": "線蟲/IMG_5761.webp",
         "answer": [
             "Dracunculus medinensis"
         ],
@@ -83,7 +83,7 @@
     },
     {
         "num": "50",
-        "path": "images/線蟲/IMG_5768.webp",
+        "path": "線蟲/IMG_5768.webp",
         "answer": [
             "Necator americanus"
         ],
@@ -92,7 +92,7 @@
     },
     {
         "num": "59",
-        "path": "images/線蟲/IMG_5777.webp",
+        "path": "線蟲/IMG_5777.webp",
         "answer": [
             "Trichuris trichiura"
         ],
@@ -101,7 +101,7 @@
     },
     {
         "num": "61",
-        "path": "images/線蟲/IMG_5779.webp",
+        "path": "線蟲/IMG_5779.webp",
         "answer": [
             "Ancylostoma duodenale"
         ],
@@ -110,7 +110,7 @@
     },
     {
         "num": "63",
-        "path": "images/線蟲/IMG_5781.webp",
+        "path": "線蟲/IMG_5781.webp",
         "answer": [
             "Strongyloides stercoralis"
         ],
@@ -119,7 +119,7 @@
     },
     {
         "num": "64",
-        "path": "images/線蟲/IMG_5782.webp",
+        "path": "線蟲/IMG_5782.webp",
         "answer": [
             "Angiostrongylus cantonensis"
         ],
@@ -128,7 +128,7 @@
     },
     {
         "num": "77",
-        "path": "images/線蟲/IMG_5795.webp",
+        "path": "線蟲/IMG_5795.webp",
         "answer": [
             "Gnathostoma spinigerum"
         ],
@@ -137,7 +137,7 @@
     },
     {
         "num": "87",
-        "path": "images/線蟲/trichruis_adult.webp",
+        "path": "線蟲/trichruis_adult.webp",
         "answer": [
             "Trichuris trichiura",
             "Trichuris trichiura adult"
@@ -147,7 +147,7 @@
     },
     {
         "num": "91",
-        "path": "images/線蟲/ancylostoma_caninum.webp",
+        "path": "線蟲/ancylostoma_caninum.webp",
         "answer": [
             "Ancylostoma caninum"
         ],
@@ -156,7 +156,7 @@
     },
     {
         "num": "92",
-        "path": "images/線蟲/ss_f-form.webp",
+        "path": "線蟲/ss_f-form.webp",
         "answer": [
             "Strongyloides stercoralis"
         ],
@@ -165,7 +165,7 @@
     },
     {
         "num": "93",
-        "path": "images/線蟲/brugia-malayi.webp",
+        "path": "線蟲/brugia-malayi.webp",
         "answer": [
             "Brugia malayi"
         ],
@@ -174,7 +174,7 @@
     },
     {
         "num": "94",
-        "path": "./images/線蟲/IM-0000.webp",
+        "path": "./線蟲/IM-0000.webp",
         "answer": [
             "Gnathostoma spinigerum"
         ],
@@ -183,7 +183,7 @@
     },
     {
         "num": "96",
-        "path": "./images/線蟲/IM-0002.webp",
+        "path": "./線蟲/IM-0002.webp",
         "answer": [
             "Ascaris lumbricoides"
         ],
@@ -192,7 +192,7 @@
     },
     {
         "num": "102",
-        "path": "./images/線蟲/IM-0008.webp",
+        "path": "./線蟲/IM-0008.webp",
         "answer": [
             "Necator americanus"
         ],
@@ -201,7 +201,7 @@
     },
     {
         "num": "106",
-        "path": "./images/線蟲/IM-0012.webp",
+        "path": "./線蟲/IM-0012.webp",
         "answer": [
             "Ancylostoma ceylanicum"
         ],
@@ -210,7 +210,7 @@
     },
     {
         "num": "107",
-        "path": "./images/線蟲/IM-0013.webp",
+        "path": "./線蟲/IM-0013.webp",
         "answer": [
             "Ancylostoma duodenale"
         ],
@@ -219,7 +219,7 @@
     },
     {
         "num": "110",
-        "path": "./images/線蟲/IM-0016.webp",
+        "path": "./線蟲/IM-0016.webp",
         "answer": [
             "Angiostrongylus cantonensis"
         ],
@@ -228,7 +228,7 @@
     },
     {
         "num": "116",
-        "path": "./images/線蟲/IM-0022.webp",
+        "path": "./線蟲/IM-0022.webp",
         "answer": [
             "Angiostrongylus cantonensis"
         ],
@@ -249,7 +249,7 @@
     },
     {
         "num": "154",
-        "path": "images/線蟲/hookworm-f-form.webp",
+        "path": "線蟲/hookworm-f-form.webp",
         "answer": [
             "Necator americanus",
             "Ancylostoma duodenale",
@@ -261,7 +261,7 @@
     },
     {
         "num": "155",
-        "path": "images/線蟲/trichuris-female.webp",
+        "path": "線蟲/trichuris-female.webp",
         "answer": [
             "Trichuris trichiura",
             "Trichuris trichiura female adult"
@@ -271,7 +271,7 @@
     },
     {
         "num": "156",
-        "path": "images/線蟲/trichuris-male.webp",
+        "path": "線蟲/trichuris-male.webp",
         "answer": [
             "Trichuris trichiura",
             "Trichuris trichiura male adult"
@@ -281,7 +281,7 @@
     },
     {
         "num": "159",
-        "path": "images/線蟲/hookworm-r-form.webp",
+        "path": "線蟲/hookworm-r-form.webp",
         "answer": [
             "Necator americanus",
             "Ancylostoma duodenale",
@@ -293,7 +293,7 @@
     },
     {
         "num": "160",
-        "path": "images/線蟲/ss-f-form.webp",
+        "path": "線蟲/ss-f-form.webp",
         "answer": [
             "Strongyloides stercoralis",
             "Strongyloides stercoralis F-form larva"
@@ -303,7 +303,7 @@
     },
     {
         "num": "162",
-        "path": "images/線蟲/ac-snail.webp",
+        "path": "線蟲/ac-snail.webp",
         "answer": [
             "Angiostrongylus cantonensis"
         ],
@@ -312,7 +312,7 @@
     },
     {
         "num": "163",
-        "path": "images/線蟲/ac-snail2.webp",
+        "path": "線蟲/ac-snail2.webp",
         "answer": [
             "Angiostrongylus cantonensis"
         ],
@@ -321,7 +321,7 @@
     },
     {
         "num": "166",
-        "path": "images/線蟲/ancly-can.webp",
+        "path": "線蟲/ancly-can.webp",
         "answer": [
             "Ancylostoma caninum"
         ],
@@ -330,7 +330,7 @@
     },
     {
         "num": "167",
-        "path": "images/線蟲/ss-r-form.webp",
+        "path": "線蟲/ss-r-form.webp",
         "answer": [
             "Strongyloides stercoralis",
             "Strongyloides stercoralis R-form larva"
@@ -340,7 +340,7 @@
     },
     {
         "num": "168",
-        "path": "images/線蟲/wb.webp",
+        "path": "線蟲/wb.webp",
         "answer": [
             "Wuchereria bancrofti"
         ],
@@ -349,7 +349,7 @@
     },
     {
         "num": "171",
-        "path": "images/線蟲/ac-snail3.webp",
+        "path": "線蟲/ac-snail3.webp",
         "answer": [
             "Angiostrongylus cantonensis"
         ],
@@ -358,7 +358,7 @@
     },
     {
         "num": "173",
-        "path": "images/線蟲/al-adult.webp",
+        "path": "線蟲/al-adult.webp",
         "answer": [
             "Ascaris lumbricoides"
         ],
@@ -367,7 +367,7 @@
     },
     {
         "num": "174",
-        "path": "./images/線蟲/IM-0056.webp",
+        "path": "./線蟲/IM-0056.webp",
         "answer": [
             "Angiostrongylus cantonensis"
         ],
@@ -376,7 +376,7 @@
     },
     {
         "num": "175",
-        "path": "images/線蟲/cp-female.webp",
+        "path": "線蟲/cp-female.webp",
         "answer": [
             "Capillaria philippinensis",
             "Capillaria philippinensis female adult"
@@ -386,7 +386,7 @@
     },
     {
         "num": "187",
-        "path": "images/form/trichinella-cyst.webp",
+        "path": "form/trichinella-cyst.webp",
         "answer": [
             "Trichinella spiralis",
             "Trichinella spiralis encysted larva"
@@ -396,7 +396,7 @@
     },
     {
         "num": "189",
-        "path": "images/線蟲/anal-swab.webp",
+        "path": "線蟲/anal-swab.webp",
         "answer": [
             "Enterobius vermicularis"
         ],
@@ -405,7 +405,7 @@
     },
     {
         "num": "195",
-        "path": "images/線蟲/na.webp",
+        "path": "線蟲/na.webp",
         "answer": [
             "Necator americanus"
         ],
@@ -414,7 +414,7 @@
     },
     {
         "num": "196",
-        "path": "images/線蟲/ac-ih.webp",
+        "path": "線蟲/ac-ih.webp",
         "answer": [
             "Angiostrongylus cantonensis"
         ],
@@ -423,7 +423,7 @@
     },
     {
         "num": "200",
-        "path": "images/線蟲/cp-male.webp",
+        "path": "線蟲/cp-male.webp",
         "answer": [
             "Capillaria philippinensis",
             "Capillaria philippinensis male adult"
@@ -433,7 +433,7 @@
     },
     {
         "num": "206",
-        "path": "images/線蟲/t-spiral-female.webp",
+        "path": "線蟲/t-spiral-female.webp",
         "answer": [
             "Trichinella spiralis",
             "Trichinella spiralis female adult"
@@ -443,7 +443,7 @@
     },
     {
         "num": "208",
-        "path": "images/線蟲/a-duo-male.webp",
+        "path": "線蟲/a-duo-male.webp",
         "answer": [
             "Ancylostoma duodenale",
             "Ancylostoma duodenale male adult"
@@ -453,7 +453,7 @@
     },
     {
         "num": "209",
-        "path": "images/線蟲/a-cey.webp",
+        "path": "線蟲/a-cey.webp",
         "answer": [
             "Ancylostoma ceylanicum"
         ],

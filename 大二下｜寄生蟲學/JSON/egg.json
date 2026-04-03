@@ -1,7 +1,7 @@
 [
     {
         "num": "1",
-        "path": "images/egg/IMG_5719.webp",
+        "path": "egg/IMG_5719.webp",
         "answer": [
             "Echinostoma malayanum",
             "Echinostoma revolutum"
@@ -11,7 +11,7 @@
     },
     {
         "num": "3",
-        "path": "images/egg/IMG_5721.webp",
+        "path": "egg/IMG_5721.webp",
         "answer": [
             "Schistosoma mansoni"
         ],
@@ -20,7 +20,7 @@
     },
     {
         "num": "6",
-        "path": "images/egg/IMG_5724.webp",
+        "path": "egg/IMG_5724.webp",
         "answer": [
             "Spirometra mansoni"
         ],
@@ -29,7 +29,7 @@
     },
     {
         "num": "9",
-        "path": "images/egg/IMG_5727.webp",
+        "path": "egg/IMG_5727.webp",
         "answer": [
             "Schistosoma japonicum"
         ],
@@ -38,7 +38,7 @@
     },
     {
         "num": "10",
-        "path": "images/egg/IMG_5728.webp",
+        "path": "egg/IMG_5728.webp",
         "answer": [
             "Toxocara canis",
             "Toxocara cati"
@@ -48,7 +48,7 @@
     },
     {
         "num": "12",
-        "path": "images/egg/IMG_5730.webp",
+        "path": "egg/IMG_5730.webp",
         "answer": [
             "Necator americanus",
             "Ancylostoma duodenale"
@@ -58,7 +58,7 @@
     },
     {
         "num": "15",
-        "path": "images/egg/IMG_5733.webp",
+        "path": "egg/IMG_5733.webp",
         "answer": [
             "Enterobius vermicularis"
         ],
@@ -67,7 +67,7 @@
     },
     {
         "num": "17",
-        "path": "images/egg/IMG_5735.webp",
+        "path": "egg/IMG_5735.webp",
         "answer": [
             "Capillaria philippinensis"
         ],
@@ -76,7 +76,7 @@
     },
     {
         "num": "27",
-        "path": "images/egg/IMG_5745.webp",
+        "path": "egg/IMG_5745.webp",
         "answer": [
             "Schistosoma haematobium"
         ],
@@ -85,7 +85,7 @@
     },
     {
         "num": "32",
-        "path": "images/egg/IMG_5750.webp",
+        "path": "egg/IMG_5750.webp",
         "answer": [
             "Diphyllobothrium latum"
         ],
@@ -94,7 +94,7 @@
     },
     {
         "num": "35",
-        "path": "images/egg/IMG_5753.webp",
+        "path": "egg/IMG_5753.webp",
         "answer": [
             "Ascaris lumbricoides"
         ],
@@ -103,7 +103,7 @@
     },
     {
         "num": "44",
-        "path": "images/egg/IMG_5762.webp",
+        "path": "egg/IMG_5762.webp",
         "answer": [
             "Hymenolepis diminuta"
         ],
@@ -112,7 +112,7 @@
     },
     {
         "num": "45",
-        "path": "images/egg/IMG_5763.webp",
+        "path": "egg/IMG_5763.webp",
         "answer": [
             "Dipylidium caninum"
         ],
@@ -121,7 +121,7 @@
     },
     {
         "num": "47",
-        "path": "images/egg/IMG_5765.webp",
+        "path": "egg/IMG_5765.webp",
         "answer": [
             "Trichuris trichiura"
         ],
@@ -130,7 +130,7 @@
     },
     {
         "num": "49",
-        "path": "images/egg/IMG_5767.webp",
+        "path": "egg/IMG_5767.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -139,7 +139,7 @@
     },
     {
         "num": "56",
-        "path": "images/egg/IMG_5774.webp",
+        "path": "egg/IMG_5774.webp",
         "answer": [
             "Taenia solium",
             "Taenia saginata"
@@ -149,7 +149,7 @@
     },
     {
         "num": "65",
-        "path": "images/egg/IMG_5783.webp",
+        "path": "egg/IMG_5783.webp",
         "answer": [
             "Hymenolepis nana"
         ],
@@ -158,7 +158,7 @@
     },
     {
         "num": "67",
-        "path": "images/egg/IMG_5785.webp",
+        "path": "egg/IMG_5785.webp",
         "answer": [
             "Clonorchis sinensis"
         ],
@@ -167,7 +167,7 @@
     },
     {
         "num": "71",
-        "path": "images/egg/IMG_5789.webp",
+        "path": "egg/IMG_5789.webp",
         "answer": [
             "Isospora belli",
             "Cystoisospora belli"
@@ -177,7 +177,7 @@
     },
     {
         "num": "72",
-        "path": "images/egg/IMG_5790.webp",
+        "path": "egg/IMG_5790.webp",
         "answer": [
             "Heterophyes heterophyes",
             "Metagonimus yokogawai"
@@ -187,7 +187,7 @@
     },
     {
         "num": "74",
-        "path": "images/egg/IMG_5792.webp",
+        "path": "egg/IMG_5792.webp",
         "answer": [
             "Capillaria hepatica"
         ],
@@ -196,7 +196,7 @@
     },
     {
         "num": "75",
-        "path": "images/egg/IMG_5793.webp",
+        "path": "egg/IMG_5793.webp",
         "answer": [
             "Trichostrongylus orientalis"
         ],
@@ -205,7 +205,7 @@
     },
     {
         "num": "81",
-        "path": "images/egg/Diphyllobothrium latum-2.webp",
+        "path": "egg/Diphyllobothrium latum-2.webp",
         "answer": [
             "Diphyllobothrium latum"
         ],
@@ -214,7 +214,7 @@
     },
     {
         "num": "82",
-        "path": "images/egg/Paragonimus westermani-2.webp",
+        "path": "egg/Paragonimus westermani-2.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -223,7 +223,7 @@
     },
     {
         "num": "83",
-        "path": "images/egg/Hookworm-2.webp",
+        "path": "egg/Hookworm-2.webp",
         "answer": [
             "Necator americanus",
             "Ancylostoma duodenale"
@@ -233,7 +233,7 @@
     },
     {
         "num": "84",
-        "path": "images/egg/Echinostoma malayanum-1.webp",
+        "path": "egg/Echinostoma malayanum-1.webp",
         "answer": [
             "Echinostoma malayanum",
             "Echinostoma revolutum"
@@ -243,7 +243,7 @@
     },
     {
         "num": "85",
-        "path": "images/egg/Fasciolopsis buski-1.webp",
+        "path": "egg/Fasciolopsis buski-1.webp",
         "answer": [
             "Fasciola hepatica",
             "Fasciolopsis buski"
@@ -253,7 +253,7 @@
     },
     {
         "num": "126",
-        "path": "images/egg/form/IM-0029.webp",
+        "path": "egg/form/IM-0029.webp",
         "answer": [
             "Cystoisospora belli mature oocyst",
             "Cystoisospora belli oocyst",
@@ -267,7 +267,7 @@
     },
     {
         "num": "131",
-        "path": "images/egg/form/C_belli_spore_wtmt1.webp",
+        "path": "egg/form/C_belli_spore_wtmt1.webp",
         "answer": [
             "Cystoisospora belli immature oocyst",
             "Cystoisospora belli oocyst",
@@ -281,7 +281,7 @@
     },
     {
         "num": "157",
-        "path": "images/egg/ascaris-egg.webp",
+        "path": "egg/ascaris-egg.webp",
         "answer": [
             "Ascaris lumbricoides"
         ],
@@ -290,7 +290,7 @@
     },
     {
         "num": "158",
-        "path": "images/egg/fasciola-egg.webp",
+        "path": "egg/fasciola-egg.webp",
         "answer": [
             "Fasciola hepatica",
             "Fasciolopsis buski"
@@ -300,7 +300,7 @@
     },
     {
         "num": "164",
-        "path": "images/egg/heter-egg.webp",
+        "path": "egg/heter-egg.webp",
         "answer": [
             "Metagonimus yokogawai",
             "Heterophyes heterophyes"
@@ -310,7 +310,7 @@
     },
     {
         "num": "165",
-        "path": "images/egg/heter-egg2.webp",
+        "path": "egg/heter-egg2.webp",
         "answer": [
             "Metagonimus yokogawai",
             "Heterophyes heterophyes"
@@ -320,7 +320,7 @@
     },
     {
         "num": "169",
-        "path": "images/egg/taenia-egg.webp",
+        "path": "egg/taenia-egg.webp",
         "answer": [
             "Taenia solium",
             "Taenia saginata"
@@ -330,7 +330,7 @@
     },
     {
         "num": "170",
-        "path": "images/egg/taenia-egg2.webp",
+        "path": "egg/taenia-egg2.webp",
         "answer": [
             "Taenia solium",
             "Taenia saginata"
@@ -340,7 +340,7 @@
     },
     {
         "num": "172",
-        "path": "images/egg/pw-egg.webp",
+        "path": "egg/pw-egg.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -349,7 +349,7 @@
     },
     {
         "num": "178",
-        "path": "images/egg/ev-egg.webp",
+        "path": "egg/ev-egg.webp",
         "answer": [
             "Enterobius vermicularis"
         ],
@@ -358,7 +358,7 @@
     },
     {
         "num": "180",
-        "path": "images/egg/ch-egg.webp",
+        "path": "egg/ch-egg.webp",
         "answer": [
             "Capillaria hepatica"
         ],
@@ -367,7 +367,7 @@
     },
     {
         "num": "181",
-        "path": "images/egg/spirometra-egg.webp",
+        "path": "egg/spirometra-egg.webp",
         "answer": [
             "Spirometra mansoni"
         ],
@@ -376,7 +376,7 @@
     },
     {
         "num": "182",
-        "path": "images/egg/t-ori-egg.webp",
+        "path": "egg/t-ori-egg.webp",
         "answer": [
             "Trichostrongylus orientalis"
         ],
@@ -385,7 +385,7 @@
     },
     {
         "num": "183",
-        "path": "images/egg/al-egg-fer.webp",
+        "path": "egg/al-egg-fer.webp",
         "answer": [
             "Ascaris lumbricoides"
         ],
@@ -394,7 +394,7 @@
     },
     {
         "num": "184",
-        "path": "images/egg/al-egg-fer-2.webp",
+        "path": "egg/al-egg-fer-2.webp",
         "answer": [
             "Ascaris lumbricoides"
         ],
@@ -403,7 +403,7 @@
     },
     {
         "num": "186",
-        "path": "images/egg/sj-egg.webp",
+        "path": "egg/sj-egg.webp",
         "answer": [
             "Schistosoma japonicum"
         ],
@@ -412,7 +412,7 @@
     },
     {
         "num": "188",
-        "path": "images/egg/cp-egg.webp",
+        "path": "egg/cp-egg.webp",
         "answer": [
             "Capillaria philippinensis"
         ],
@@ -421,7 +421,7 @@
     },
     {
         "num": "190",
-        "path": "images/egg/ev-egg-2.webp",
+        "path": "egg/ev-egg-2.webp",
         "answer": [
             "Enterobius vermicularis"
         ],
@@ -430,7 +430,7 @@
     },
     {
         "num": "191",
-        "path": "images/egg/trichruis-egg.webp",
+        "path": "egg/trichruis-egg.webp",
         "answer": [
             "Trichuris trichiura"
         ],
@@ -439,7 +439,7 @@
     },
     {
         "num": "192",
-        "path": "images/egg/hookworm-egg.webp",
+        "path": "egg/hookworm-egg.webp",
         "answer": [
             "Necator americanus",
             "Ancylostoma duodenale"
@@ -449,7 +449,7 @@
     },
     {
         "num": "193",
-        "path": "images/egg/hookworm-egg-2.webp",
+        "path": "egg/hookworm-egg-2.webp",
         "answer": [
             "Necator americanus",
             "Ancylostoma duodenale"
@@ -459,7 +459,7 @@
     },
     {
         "num": "194",
-        "path": "images/egg/hookworm-egg-3.webp",
+        "path": "egg/hookworm-egg-3.webp",
         "answer": [
             "Necator americanus",
             "Ancylostoma duodenale"
@@ -469,7 +469,7 @@
     },
     {
         "num": "198",
-        "path": "images/egg/echio-egg.webp",
+        "path": "egg/echio-egg.webp",
         "answer": [
             "Echinostoma malayanum",
             "Echinostoma revolutum"
@@ -479,7 +479,7 @@
     },
     {
         "num": "199",
-        "path": "images/egg/sm-egg.webp",
+        "path": "egg/sm-egg.webp",
         "answer": [
             "Schistosoma mansoni"
         ],
@@ -488,7 +488,7 @@
     },
     {
         "num": "201",
-        "path": "images/egg/d-latum-egg.webp",
+        "path": "egg/d-latum-egg.webp",
         "answer": [
             "Diphyllobothrium latum"
         ],
@@ -497,7 +497,7 @@
     },
     {
         "num": "202",
-        "path": "images/egg/d-latum-egg-2.webp",
+        "path": "egg/d-latum-egg-2.webp",
         "answer": [
             "Diphyllobothrium latum"
         ],
@@ -506,7 +506,7 @@
     },
     {
         "num": "203",
-        "path": "images/egg/h-nana-egg.webp",
+        "path": "egg/h-nana-egg.webp",
         "answer": [
             "Hymenolepis nana"
         ],
@@ -515,7 +515,7 @@
     },
     {
         "num": "204",
-        "path": "images/egg/al-egg-fer-3.webp",
+        "path": "egg/al-egg-fer-3.webp",
         "answer": [
             "Ascaris lumbricoides"
         ],
@@ -524,7 +524,7 @@
     },
     {
         "num": "205",
-        "path": "images/egg/al-egg-fer-4.webp",
+        "path": "egg/al-egg-fer-4.webp",
         "answer": [
             "Ascaris lumbricoides"
         ],
@@ -533,7 +533,7 @@
     },
     {
         "num": "207",
-        "path": "images/egg/h-diminuta-egg.webp",
+        "path": "egg/h-diminuta-egg.webp",
         "answer": [
             "Hymenolepis diminuta"
         ],

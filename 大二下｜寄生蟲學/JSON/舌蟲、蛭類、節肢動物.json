@@ -1,7 +1,7 @@
 [
     {
         "num": "21",
-        "path": "images/舌蟲、蛭類、節肢動物/IMG_5739.webp",
+        "path": "舌蟲、蛭類、節肢動物/IMG_5739.webp",
         "answer": [
             "bed bug",
             "臭蟲"
@@ -11,7 +11,7 @@
     },
     {
         "num": "29",
-        "path": "images/舌蟲、蛭類、節肢動物/IMG_5747.webp",
+        "path": "舌蟲、蛭類、節肢動物/IMG_5747.webp",
         "answer": [
             "tick",
             "蜱"
@@ -21,7 +21,7 @@
     },
     {
         "num": "39",
-        "path": "images/舌蟲、蛭類、節肢動物/IMG_5757.webp",
+        "path": "舌蟲、蛭類、節肢動物/IMG_5757.webp",
         "answer": [
             "蟎",
             "mite"
@@ -31,7 +31,7 @@
     },
     {
         "num": "48",
-        "path": "images/舌蟲、蛭類、節肢動物/IMG_5766.webp",
+        "path": "舌蟲、蛭類、節肢動物/IMG_5766.webp",
         "answer": [
             "陰蝨"
         ],
@@ -40,7 +40,7 @@
     },
     {
         "num": "51",
-        "path": "images/舌蟲、蛭類、節肢動物/IMG_5769.webp",
+        "path": "舌蟲、蛭類、節肢動物/IMG_5769.webp",
         "answer": [
             "跳蚤",
             "flea"
@@ -50,7 +50,7 @@
     },
     {
         "num": "76",
-        "path": "images/舌蟲、蛭類、節肢動物/IMG_5794.webp",
+        "path": "舌蟲、蛭類、節肢動物/IMG_5794.webp",
         "answer": [
             "Armillifer agkistrodontis"
         ],
@@ -84,7 +84,7 @@
     },
     {
         "num": "145",
-        "path": "./images/舌蟲、蛭類、節肢動物/IM-0046.webp",
+        "path": "./舌蟲、蛭類、節肢動物/IM-0046.webp",
         "answer": [
             "蟎",
             "疥蟎",
@@ -98,7 +98,7 @@
     },
     {
         "num": "146",
-        "path": "./images/舌蟲、蛭類、節肢動物/IM-0047.webp",
+        "path": "./舌蟲、蛭類、節肢動物/IM-0047.webp",
         "answer": [
             "頭蝨",
             "體蝨",
@@ -109,7 +109,7 @@
     },
     {
         "num": "147",
-        "path": "./images/舌蟲、蛭類、節肢動物/IM-0048.webp",
+        "path": "./舌蟲、蛭類、節肢動物/IM-0048.webp",
         "answer": [
             "Armillifer agkistrodontis",
             "Armillifer agkistrodontis adult",
@@ -122,7 +122,7 @@
     },
     {
         "num": "148",
-        "path": "./images/舌蟲、蛭類、節肢動物/IM-0049.webp",
+        "path": "./舌蟲、蛭類、節肢動物/IM-0049.webp",
         "answer": [
             "tick",
             "蜱",
@@ -133,7 +133,7 @@
     },
     {
         "num": "149",
-        "path": "./images/舌蟲、蛭類、節肢動物/IM-0050.webp",
+        "path": "./舌蟲、蛭類、節肢動物/IM-0050.webp",
         "answer": [
             "Armillifer agkistrodontis",
             "Armillifer agkistrodontis larva",
@@ -144,7 +144,7 @@
     },
     {
         "num": "150",
-        "path": "./images/舌蟲、蛭類、節肢動物/IM-0051.webp",
+        "path": "./舌蟲、蛭類、節肢動物/IM-0051.webp",
         "answer": [
             "Leech",
             "水蛭",
@@ -157,7 +157,7 @@
     },
     {
         "num": "151",
-        "path": "./images/舌蟲、蛭類、節肢動物/IM-0052.webp",
+        "path": "./舌蟲、蛭類、節肢動物/IM-0052.webp",
         "answer": [
             "陰蝨",
             "crab louse"
@@ -167,7 +167,7 @@
     },
     {
         "num": "152",
-        "path": "./images/舌蟲、蛭類、節肢動物/IM-0053.webp",
+        "path": "./舌蟲、蛭類、節肢動物/IM-0053.webp",
         "answer": [
             "臭蟲",
             "bed bug",
@@ -178,7 +178,7 @@
     },
     {
         "num": "153",
-        "path": "./images/舌蟲、蛭類、節肢動物/IM-0054.webp",
+        "path": "./舌蟲、蛭類、節肢動物/IM-0054.webp",
         "answer": [
             "Ctenocephalides spp.",
             "跳蚤",
@@ -194,7 +194,7 @@
     },
     {
         "num": "161",
-        "path": "./images/舌蟲、蛭類、節肢動物/IM-0055.webp",
+        "path": "./舌蟲、蛭類、節肢動物/IM-0055.webp",
         "answer": [
             "雜質"
         ],
@@ -203,7 +203,7 @@
     },
     {
         "num": "197",
-        "path": "./images/舌蟲、蛭類、節肢動物/IM-0057.webp",
+        "path": "./舌蟲、蛭類、節肢動物/IM-0057.webp",
         "answer": [
             "雜質"
         ],
@@ -212,7 +212,7 @@
     },
     {
         "num": "267",
-        "path": "images/舌蟲、蛭類、節肢動物/leech.webp",
+        "path": "舌蟲、蛭類、節肢動物/leech.webp",
         "answer": [
             "Leech",
             "水蛭",

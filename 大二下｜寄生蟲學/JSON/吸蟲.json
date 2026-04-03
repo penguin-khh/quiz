@@ -1,7 +1,7 @@
 [
     {
         "num": "11",
-        "path": "images/吸蟲/IMG_5729.webp",
+        "path": "吸蟲/IMG_5729.webp",
         "answer": [
             "Fasciola hepatica"
         ],
@@ -10,7 +10,7 @@
     },
     {
         "num": "24",
-        "path": "images/吸蟲/IMG_5742.webp",
+        "path": "吸蟲/IMG_5742.webp",
         "answer": [
             "Clonorchis sinensis"
         ],
@@ -19,7 +19,7 @@
     },
     {
         "num": "28",
-        "path": "images/吸蟲/IMG_5746.webp",
+        "path": "吸蟲/IMG_5746.webp",
         "answer": [
             "Heterophyes heterophyes"
         ],
@@ -28,7 +28,7 @@
     },
     {
         "num": "31",
-        "path": "images/吸蟲/IMG_5749.webp",
+        "path": "吸蟲/IMG_5749.webp",
         "answer": [
             "Echinostoma malayanum",
             "Echinostoma revolutum"
@@ -38,7 +38,7 @@
     },
     {
         "num": "36",
-        "path": "images/吸蟲/IMG_5754.webp",
+        "path": "吸蟲/IMG_5754.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -47,7 +47,7 @@
     },
     {
         "num": "41",
-        "path": "images/吸蟲/IMG_5759.webp",
+        "path": "吸蟲/IMG_5759.webp",
         "answer": [
             "Fasciolopsis buski"
         ],
@@ -56,7 +56,7 @@
     },
     {
         "num": "52",
-        "path": "images/吸蟲/IMG_5770.webp",
+        "path": "吸蟲/IMG_5770.webp",
         "answer": [
             "Fasciolopsis buski"
         ],
@@ -65,7 +65,7 @@
     },
     {
         "num": "54",
-        "path": "images/吸蟲/IMG_5772.webp",
+        "path": "吸蟲/IMG_5772.webp",
         "answer": [
             "Schistosoma japonicum"
         ],
@@ -74,7 +74,7 @@
     },
     {
         "num": "60",
-        "path": "images/吸蟲/IMG_5778.webp",
+        "path": "吸蟲/IMG_5778.webp",
         "answer": [
             "Schistosoma haematobium"
         ],
@@ -83,7 +83,7 @@
     },
     {
         "num": "62",
-        "path": "images/吸蟲/IMG_5780.webp",
+        "path": "吸蟲/IMG_5780.webp",
         "answer": [
             "Dicrocoelium dendriticum"
         ],
@@ -92,7 +92,7 @@
     },
     {
         "num": "86",
-        "path": "images/吸蟲/heterophyes.webp",
+        "path": "吸蟲/heterophyes.webp",
         "answer": [
             "Heterophyes heterophyes"
         ],
@@ -101,7 +101,7 @@
     },
     {
         "num": "89",
-        "path": "images/吸蟲/c_sinensis.webp",
+        "path": "吸蟲/c_sinensis.webp",
         "answer": [
             "Clonorchis sinensis"
         ],
@@ -110,7 +110,7 @@
     },
     {
         "num": "90",
-        "path": "images/吸蟲/s_haematobium.webp",
+        "path": "吸蟲/s_haematobium.webp",
         "answer": [
             "Schistosoma haematobium"
         ],
@@ -119,7 +119,7 @@
     },
     {
         "num": "98",
-        "path": "./images/吸蟲/IM-0004.webp",
+        "path": "./吸蟲/IM-0004.webp",
         "answer": [
             "Metagonimus yokogawai"
         ],
@@ -128,7 +128,7 @@
     },
     {
         "num": "99",
-        "path": "./images/吸蟲/IM-0005.webp",
+        "path": "./吸蟲/IM-0005.webp",
         "answer": [
             "Schistosoma japonicum"
         ],
@@ -137,7 +137,7 @@
     },
     {
         "num": "101",
-        "path": "./images/吸蟲/IM-0007.webp",
+        "path": "./吸蟲/IM-0007.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -146,7 +146,7 @@
     },
     {
         "num": "104",
-        "path": "./images/吸蟲/IM-0010.webp",
+        "path": "./吸蟲/IM-0010.webp",
         "answer": [
             "Fasciola hepatica"
         ],
@@ -155,7 +155,7 @@
     },
     {
         "num": "108",
-        "path": "./images/吸蟲/IM-0014.webp",
+        "path": "./吸蟲/IM-0014.webp",
         "answer": [
             "Fasciolopsis buski"
         ],
@@ -164,7 +164,7 @@
     },
     {
         "num": "109",
-        "path": "./images/吸蟲/IM-0015.webp",
+        "path": "./吸蟲/IM-0015.webp",
         "answer": [
             "Clonorchis sinensis"
         ],
@@ -173,7 +173,7 @@
     },
     {
         "num": "111",
-        "path": "./images/吸蟲/IM-0017.webp",
+        "path": "./吸蟲/IM-0017.webp",
         "answer": [
             "Schistosoma japonicum"
         ],
@@ -182,7 +182,7 @@
     },
     {
         "num": "112",
-        "path": "./images/吸蟲/IM-0018.webp",
+        "path": "./吸蟲/IM-0018.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -191,7 +191,7 @@
     },
     {
         "num": "113",
-        "path": "./images/吸蟲/IM-0019.webp",
+        "path": "./吸蟲/IM-0019.webp",
         "answer": [
             "Fasciola hepatica",
             "Echinostoma revolutum",
@@ -202,7 +202,7 @@
     },
     {
         "num": "114",
-        "path": "./images/吸蟲/IM-0020.webp",
+        "path": "./吸蟲/IM-0020.webp",
         "answer": [
             "Schistosoma haematobium"
         ],
@@ -211,7 +211,7 @@
     },
     {
         "num": "115",
-        "path": "./images/吸蟲/IM-0021.webp",
+        "path": "./吸蟲/IM-0021.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -220,7 +220,7 @@
     },
     {
         "num": "117",
-        "path": "./images/吸蟲/IM-0023.webp",
+        "path": "./吸蟲/IM-0023.webp",
         "answer": [
             "Echinostoma malayanum",
             "Echinostoma revolutum"
@@ -230,7 +230,7 @@
     },
     {
         "num": "121",
-        "path": "./images/吸蟲/IM-0025.webp",
+        "path": "./吸蟲/IM-0025.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -239,7 +239,7 @@
     },
     {
         "num": "123",
-        "path": "./images/吸蟲/IM-0026.webp",
+        "path": "./吸蟲/IM-0026.webp",
         "answer": [
             "Fasciolopsis buski"
         ],
@@ -248,7 +248,7 @@
     },
     {
         "num": "176",
-        "path": "images/吸蟲/pw.webp",
+        "path": "吸蟲/pw.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -257,7 +257,7 @@
     },
     {
         "num": "177",
-        "path": "images/吸蟲/fh.webp",
+        "path": "吸蟲/fh.webp",
         "answer": [
             "Fasciola hepatica"
         ],
@@ -266,7 +266,7 @@
     },
     {
         "num": "179",
-        "path": "images/吸蟲/cs.webp",
+        "path": "吸蟲/cs.webp",
         "answer": [
             "Clonorchis sinensis"
         ],
@@ -275,7 +275,7 @@
     },
     {
         "num": "185",
-        "path": "images/吸蟲/fasciolopsis.webp",
+        "path": "吸蟲/fasciolopsis.webp",
         "answer": [
             "Fasciolopsis buski"
         ],
@@ -284,7 +284,7 @@
     },
     {
         "num": "210",
-        "path": "images/吸蟲/e-rev.webp",
+        "path": "吸蟲/e-rev.webp",
         "answer": [
             "Echinostoma revolutum"
         ],
@@ -293,7 +293,7 @@
     },
     {
         "num": "211",
-        "path": "images/吸蟲/e-malay.webp",
+        "path": "吸蟲/e-malay.webp",
         "answer": [
             "Echinostoma malayanum"
         ],
@@ -302,7 +302,7 @@
     },
     {
         "num": "212",
-        "path": "images/吸蟲/echinostoma-head.webp",
+        "path": "吸蟲/echinostoma-head.webp",
         "answer": [
             "Echinostoma malayanum",
             "Echinostoma revolutum"
@@ -312,7 +312,7 @@
     },
     {
         "num": "213",
-        "path": "images/吸蟲/m-yoko.webp",
+        "path": "吸蟲/m-yoko.webp",
         "answer": [
             "Metagonimus yokogawai"
         ],
@@ -321,7 +321,7 @@
     },
     {
         "num": "214",
-        "path": "images/吸蟲/sj.webp",
+        "path": "吸蟲/sj.webp",
         "answer": [
             "Schistosoma japonicum"
         ],
@@ -330,7 +330,7 @@
     },
     {
         "num": "215",
-        "path": "images/吸蟲/s-mansoni.webp",
+        "path": "吸蟲/s-mansoni.webp",
         "answer": [
             "Schistosoma mansoni"
         ],
@@ -339,7 +339,7 @@
     },
     {
         "num": "216",
-        "path": "images/吸蟲/s-haema.webp",
+        "path": "吸蟲/s-haema.webp",
         "answer": [
             "Schistosoma haematobium"
         ],
@@ -348,7 +348,7 @@
     },
     {
         "num": "217",
-        "path": "images/吸蟲/pw-1.webp",
+        "path": "吸蟲/pw-1.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -357,7 +357,7 @@
     },
     {
         "num": "218",
-        "path": "images/吸蟲/pw-2.webp",
+        "path": "吸蟲/pw-2.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -366,7 +366,7 @@
     },
     {
         "num": "219",
-        "path": "images/吸蟲/fasciolopsis-2.webp",
+        "path": "吸蟲/fasciolopsis-2.webp",
         "answer": [
             "Fasciolopsis buski"
         ],
@@ -375,7 +375,7 @@
     },
     {
         "num": "220",
-        "path": "images/吸蟲/fasciolopsis-3.webp",
+        "path": "吸蟲/fasciolopsis-3.webp",
         "answer": [
             "Fasciolopsis buski"
         ],
@@ -384,7 +384,7 @@
     },
     {
         "num": "221",
-        "path": "images/吸蟲/fasciola.webp",
+        "path": "吸蟲/fasciola.webp",
         "answer": [
             "Fasciola hepatica"
         ],
@@ -393,7 +393,7 @@
     },
     {
         "num": "222",
-        "path": "images/吸蟲/c-sinensis.webp",
+        "path": "吸蟲/c-sinensis.webp",
         "answer": [
             "Clonorchis sinensis"
         ],
@@ -402,7 +402,7 @@
     },
     {
         "num": "223",
-        "path": "images/吸蟲/pw-ih.webp",
+        "path": "吸蟲/pw-ih.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -411,7 +411,7 @@
     },
     {
         "num": "224",
-        "path": "./images/吸蟲/IM-0058.webp",
+        "path": "./吸蟲/IM-0058.webp",
         "answer": [
             "Fasciolopsis buski"
         ],
@@ -420,7 +420,7 @@
     },
     {
         "num": "225",
-        "path": "./images/吸蟲/IM-0059.webp",
+        "path": "./吸蟲/IM-0059.webp",
         "answer": [
             "Paragonimus westermani",
             "Metagonimus yokogawai"
@@ -430,7 +430,7 @@
     },
     {
         "num": "226",
-        "path": "./images/吸蟲/IM-0060.webp",
+        "path": "./吸蟲/IM-0060.webp",
         "answer": [
             "Paragonimus westermani",
             "Metagonimus yokogawai"
@@ -440,7 +440,7 @@
     },
     {
         "num": "227",
-        "path": "./images/吸蟲/IM-0061.webp",
+        "path": "./吸蟲/IM-0061.webp",
         "answer": [
             "Fasciola hepatica",
             "Echinostoma revolutum",
@@ -451,7 +451,7 @@
     },
     {
         "num": "228",
-        "path": "./images/吸蟲/IM-0062.webp",
+        "path": "./吸蟲/IM-0062.webp",
         "answer": [
             "Fasciolopsis buski"
         ],
@@ -460,7 +460,7 @@
     },
     {
         "num": "229",
-        "path": "./images/吸蟲/IM-0063.webp",
+        "path": "./吸蟲/IM-0063.webp",
         "answer": [
             "Heterophyes heterophyes"
         ],
@@ -469,7 +469,7 @@
     },
     {
         "num": "230",
-        "path": "./images/吸蟲/IM-0064.webp",
+        "path": "./吸蟲/IM-0064.webp",
         "answer": [
             "Schistosoma japonicum"
         ],
@@ -478,7 +478,7 @@
     },
     {
         "num": "231",
-        "path": "./images/吸蟲/IM-0065.webp",
+        "path": "./吸蟲/IM-0065.webp",
         "answer": [
             "Schistosoma mansoni"
         ],
@@ -487,7 +487,7 @@
     },
     {
         "num": "232",
-        "path": "./images/吸蟲/IM-0066.webp",
+        "path": "./吸蟲/IM-0066.webp",
         "answer": [
             "Schistosoma haematobium"
         ],

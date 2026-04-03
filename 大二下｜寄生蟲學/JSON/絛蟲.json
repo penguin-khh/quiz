@@ -1,7 +1,7 @@
 [
     {
         "num": "5",
-        "path": "images/絛蟲/IMG_5723.webp",
+        "path": "絛蟲/IMG_5723.webp",
         "answer": [
             "Diphyllobothrium latum"
         ],
@@ -10,7 +10,7 @@
     },
     {
         "num": "8",
-        "path": "images/絛蟲/IMG_5726.webp",
+        "path": "絛蟲/IMG_5726.webp",
         "answer": [
             "Taenia saginata"
         ],
@@ -19,7 +19,7 @@
     },
     {
         "num": "14",
-        "path": "images/絛蟲/IMG_5732.webp",
+        "path": "絛蟲/IMG_5732.webp",
         "answer": [
             "假葉目",
             "擬葉目",
@@ -30,7 +30,7 @@
     },
     {
         "num": "19",
-        "path": "images/絛蟲/IMG_5737.webp",
+        "path": "絛蟲/IMG_5737.webp",
         "answer": [
             "Hymenolepis nana",
             "Hymenolepis diminuta"
@@ -40,7 +40,7 @@
     },
     {
         "num": "25",
-        "path": "images/絛蟲/IMG_5743.webp",
+        "path": "絛蟲/IMG_5743.webp",
         "answer": [
             "Dipylidium caninum"
         ],
@@ -49,7 +49,7 @@
     },
     {
         "num": "46",
-        "path": "images/絛蟲/IMG_5764.webp",
+        "path": "絛蟲/IMG_5764.webp",
         "answer": [
             "Taenia saginata"
         ],
@@ -58,7 +58,7 @@
     },
     {
         "num": "55",
-        "path": "images/絛蟲/IMG_5773.webp",
+        "path": "絛蟲/IMG_5773.webp",
         "answer": [
             "Taenia solium",
             "Taenia saginata"
@@ -68,7 +68,7 @@
     },
     {
         "num": "58",
-        "path": "images/絛蟲/IMG_5776.webp",
+        "path": "絛蟲/IMG_5776.webp",
         "answer": [
             "Raillietina celebensis"
         ],
@@ -77,7 +77,7 @@
     },
     {
         "num": "70",
-        "path": "images/絛蟲/IMG_5788.webp",
+        "path": "絛蟲/IMG_5788.webp",
         "answer": [
             "Taenia solium"
         ],
@@ -86,7 +86,7 @@
     },
     {
         "num": "88",
-        "path": "images/form/cysticercus.webp",
+        "path": "form/cysticercus.webp",
         "answer": [
             "Taenia solium",
             "Taenia saginata",
@@ -98,7 +98,7 @@
     },
     {
         "num": "95",
-        "path": "./images/絛蟲/IM-0001.webp",
+        "path": "./絛蟲/IM-0001.webp",
         "answer": [
             "Echinococcus granulosus"
         ],
@@ -107,7 +107,7 @@
     },
     {
         "num": "97",
-        "path": "./images/絛蟲/IM-0003.webp",
+        "path": "./絛蟲/IM-0003.webp",
         "answer": [
             "Diphyllobothrium latum"
         ],
@@ -116,7 +116,7 @@
     },
     {
         "num": "100",
-        "path": "./images/絛蟲/IM-0006.webp",
+        "path": "./絛蟲/IM-0006.webp",
         "answer": [
             "Taenia saginata"
         ],
@@ -125,7 +125,7 @@
     },
     {
         "num": "103",
-        "path": "./images/絛蟲/IM-0009.webp",
+        "path": "./絛蟲/IM-0009.webp",
         "answer": [
             "圓葉目絛蟲",
             "圓葉目"
@@ -135,7 +135,7 @@
     },
     {
         "num": "105",
-        "path": "./images/絛蟲/IM-0011.webp",
+        "path": "./絛蟲/IM-0011.webp",
         "answer": [
             "Hymenolepis nana",
             "Hymenolepis diminuta"
@@ -145,7 +145,7 @@
     },
     {
         "num": "118",
-        "path": "./images/絛蟲/IM-0024.webp",
+        "path": "./絛蟲/IM-0024.webp",
         "answer": [
             "Gnathostoma spinigerum",
             "Dracunculus medinensis",
@@ -157,7 +157,7 @@
     },
     {
         "num": "233",
-        "path": "./images/絛蟲/IM-0067.webp",
+        "path": "./絛蟲/IM-0067.webp",
         "answer": [
             "假葉目",
             "假葉目絛蟲",
@@ -169,7 +169,7 @@
     },
     {
         "num": "234",
-        "path": "./images/絛蟲/IM-0068.webp",
+        "path": "./絛蟲/IM-0068.webp",
         "answer": [
             "圓葉目",
             "圓葉目絛蟲"
@@ -179,7 +179,7 @@
     },
     {
         "num": "235",
-        "path": "images/form/cysticercus-1.webp",
+        "path": "form/cysticercus-1.webp",
         "answer": [
             "Taenia solium",
             "Taenia saginata",
@@ -191,7 +191,7 @@
     },
     {
         "num": "236",
-        "path": "images/form/cysticercus-2.webp",
+        "path": "form/cysticercus-2.webp",
         "answer": [
             "Taenia solium",
             "Taenia saginata",
@@ -203,7 +203,7 @@
     },
     {
         "num": "237",
-        "path": "images/form/cysticercus-3.webp",
+        "path": "form/cysticercus-3.webp",
         "answer": [
             "Taenia solium",
             "Taenia saginata",
@@ -215,7 +215,7 @@
     },
     {
         "num": "238",
-        "path": "images/form/cysticercus-4.webp",
+        "path": "form/cysticercus-4.webp",
         "answer": [
             "Taenia solium",
             "Taenia saginata",
@@ -227,7 +227,7 @@
     },
     {
         "num": "239",
-        "path": "images/form/e-g-protoscolex.webp",
+        "path": "form/e-g-protoscolex.webp",
         "answer": [
             "Echinococcus granulosus",
             "Echinococcus granulosus protoscolex"
@@ -237,7 +237,7 @@
     },
     {
         "num": "240",
-        "path": "images/form/e-g-protoscolex-2.webp",
+        "path": "form/e-g-protoscolex-2.webp",
         "answer": [
             "Echinococcus granulosus",
             "Echinococcus granulosus protoscolex"
@@ -247,7 +247,7 @@
     },
     {
         "num": "241",
-        "path": "images/絛蟲/pseudophyllidea.webp",
+        "path": "絛蟲/pseudophyllidea.webp",
         "answer": [
             "Diphyllobothrium latum",
             "Spirometra mansoni"
@@ -257,7 +257,7 @@
     },
     {
         "num": "242",
-        "path": "images/絛蟲/taeni-solium.webp",
+        "path": "絛蟲/taeni-solium.webp",
         "answer": [
             "Taenia solium"
         ],
@@ -266,7 +266,7 @@
     },
     {
         "num": "243",
-        "path": "images/絛蟲/taeni-sagi.webp",
+        "path": "絛蟲/taeni-sagi.webp",
         "answer": [
             "Taenia saginata"
         ],
@@ -275,7 +275,7 @@
     },
     {
         "num": "244",
-        "path": "images/絛蟲/h-nana.webp",
+        "path": "絛蟲/h-nana.webp",
         "answer": [
             "Hymenolepis nana"
         ],
@@ -284,7 +284,7 @@
     },
     {
         "num": "245",
-        "path": "images/絛蟲/h-diminuta.webp",
+        "path": "絛蟲/h-diminuta.webp",
         "answer": [
             "Hymenolepis diminuta"
         ],
@@ -293,7 +293,7 @@
     },
     {
         "num": "246",
-        "path": "images/絛蟲/dipy.webp",
+        "path": "絛蟲/dipy.webp",
         "answer": [
             "Dipylidium caninum"
         ],
@@ -302,7 +302,7 @@
     },
     {
         "num": "247",
-        "path": "images/絛蟲/r-cele.webp",
+        "path": "絛蟲/r-cele.webp",
         "answer": [
             "Raillietina celebensis"
         ],
@@ -311,7 +311,7 @@
     },
     {
         "num": "248",
-        "path": "images/絛蟲/d-latum.webp",
+        "path": "絛蟲/d-latum.webp",
         "answer": [
             "Diphyllobothrium latum"
         ],
@@ -320,7 +320,7 @@
     },
     {
         "num": "249",
-        "path": "images/絛蟲/spirometra.webp",
+        "path": "絛蟲/spirometra.webp",
         "answer": [
             "Spirometra mansoni"
         ],
@@ -329,7 +329,7 @@
     },
     {
         "num": "250",
-        "path": "images/絛蟲/taenia-solium.webp",
+        "path": "絛蟲/taenia-solium.webp",
         "answer": [
             "Taenia solium"
         ],
@@ -338,7 +338,7 @@
     },
     {
         "num": "251",
-        "path": "images/絛蟲/dipy-segment.webp",
+        "path": "絛蟲/dipy-segment.webp",
         "answer": [
             "Dipylidium caninum"
         ],
