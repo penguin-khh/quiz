@@ -3791,7 +3791,7 @@
                         const errataValue = item.num !== undefined && item.num !== null && String(item.num).trim() !== ''
                             ? String(item.num)
                             : 'N/A';
-                        errata.textContent = `勘誤編號：${errataValue}`;
+                        errata.textContent = `${errataValue}`;
                         textWrapper.appendChild(errata);
                         entry.appendChild(textWrapper);
                         content.appendChild(entry);
@@ -4356,7 +4356,7 @@
             if (errorNum && cardAnswerDiv) {
                 const errorDiv = document.createElement('div');
                 errorDiv.className = 'error-number';
-                errorDiv.textContent = `勘誤編號：${errorNum}`;
+                errorDiv.textContent = `${errorNum}`;
                 cardAnswerDiv.appendChild(errorDiv);
             }
 
@@ -4654,7 +4654,7 @@
                     const errataValue = item.num !== undefined && item.num !== null && String(item.num).trim() !== ''
                         ? String(item.num)
                         : 'N/A';
-                    content += `<p class="modal-errata-number">勘誤編號：${escapeHtml(errataValue)}</p>`;
+                    content += `<p class="modal-errata-number">${escapeHtml(errataValue)}</p>`;
                     content += '</li>';
                 });
                 content += '</ol>';
@@ -4956,7 +4956,7 @@
                         const errataValue = item.num !== undefined && item.num !== null && String(item.num).trim() !== ''
                             ? String(item.num)
                             : 'N/A';
-                        content += `<p class="modal-errata-number">勘誤編號：${escapeHtml(errataValue)}</p>`;
+                        content += `<p class="modal-errata-number">${escapeHtml(errataValue)}</p>`;
                         content += '</li>';
                     });
                     content += '</ol>';
