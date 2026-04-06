@@ -4207,8 +4207,10 @@
         }
         function checkAns(input, ansArr) {
             if (!Array.isArray(ansArr)) return false;
-            const normalizedInput = input.replace(/[\p{P}\s]/gu, "").toLowerCase();
-            return ansArr.some(ans => ans.replace(/[\p{P}\s]/gu, "").toLowerCase() === normalizedInput);
+            const normalizedInput = input.replace(/[\p{P}\s]/gu, "").toLowerCase().replace(/s/g, "");
+            return ansArr.some(ans => 
+                ans.replace(/[\p{P}\s]/gu, "").toLowerCase().replace(/s/g, "") === normalizedInput
+            );
         }
         function submitUserAnswer() {
             console.log("[submitUserAnswer] Called. viewing:", viewing, "isComposing:", isComposing);
