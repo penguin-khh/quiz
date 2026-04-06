@@ -2806,25 +2806,29 @@
 
         function preloadImageAtIndex(index) {
             if (!data || !data[index]) return;
-            const path = data[index]?.path;
-            if (!path || preloadedImagePaths.has(path) || pendingPreloadMap.has(path)) return;
-
+            const item = data[index];
+            
+            const fullPath = resolveImagePath(item); 
+            
+            if (!fullPath || preloadedImagePaths.has(fullPath) || pendingPreloadMap.has(fullPath)) return;
+        
             const img = new Image();
             img.decoding = 'async';
             if ('loading' in HTMLImageElement.prototype) {
                 img.loading = 'eager';
             }
-
-            pendingPreloadMap.set(path, img);
+        
+            pendingPreloadMap.set(fullPath, img);
             img.onload = () => {
-                preloadedImagePaths.add(path);
-                pendingPreloadMap.delete(path);
+                preloadedImagePaths.add(fullPath);
+                pendingPreloadMap.delete(fullPath);
+                console.log(`[preload] Success: ${fullPath}`);
             };
             img.onerror = (error) => {
-                pendingPreloadMap.delete(path);
-                console.warn(`[preloadImageAtIndex] Failed to preload image ${path}`, error);
+                pendingPreloadMap.delete(fullPath);
+                console.warn(`[preload] Failed: ${fullPath}`, error);
             };
-            img.src = path;
+            img.src = fullPath;
         }
 
         function preloadUpcomingImages() {
