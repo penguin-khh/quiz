@@ -30,7 +30,8 @@
     "num": "b10lab-04",
     "path": "B10期末考/b10lab-04.webp",
     "answer": [
-      "Ductus Epididymidis (Epididymis) Pseudostratified columnar epithelium with stereocilia"
+      "Ductus Epididymidis Pseudostratified columnar epithelium with stereocilia",
+      "Epididymis Pseudostratified columnar epithelium with stereocilia"
     ],
     "explanation": "直接看平整與否判斷吧。此圖可方便觀察 ductus efferentes（右）與 epididymis（左）的差異。右側的 ductus efferentes 之上皮高低不齊，破碎呈星狀；左側的 epididymis 則有平整高上皮。",
     "description": "左下方構造與其上皮為何（框框處）？"
@@ -42,7 +43,7 @@
       "Ora serrata"
     ],
     "explanation": "圖抓考古圖，不知道是大圖還是小圖，但不論大圖還是小圖，覺得重點在於“分界線”感，如果遠遠看覺得是眼睛問某個構造整個叫什麼（如此題）那就 ora serrata，如果近看的話，那就是兩邊細胞形態不同的地方。Retina 分為 cecal part（nonvisual part）跟 optic part（visual part）。兩者交界處為 ora serrata，沒有明確的分界。",
-    "description": "Ora serrata 的圖 跟考古一樣"
+    "description": "寫出整個藍色範圍的 junction 名稱"
   },
   {
     "num": "b10lab-06",
@@ -66,7 +67,8 @@
     "num": "b10lab-08",
     "path": "B10期末考/b10lab-08.webp",
     "answer": [
-      "Posterior lobe of pituitary gland (Pars nervosa) Pituicyte"
+      "Posterior lobe of pituitary gland Pituicyte",
+      "Pars nervosa Pituicyte"
     ],
     "explanation": "Pars nervosa 整體染色較淺，同樣具有豐富的微血管(如上圖箭頭處)，其中可見紅血球及 simple squamous epithelium 形成的血管內皮。Pituicytes:細胞核為圓形或橢圓形且淡染，為 pars nervosa 主要細胞組成。",
     "description": "請問視野下的器官為何?紅色箭號所指之細胞為何?"
@@ -84,7 +86,8 @@
     "num": "b10lab-10",
     "path": "B10期末考/b10lab-10.webp",
     "answer": [
-      "Glassy membrane basal lamina (basement membrane)"
+      "Glassy membrane basal lamina",
+      "Glassy membrane basement membrane"
     ],
     "explanation": "Basal lamina 增厚形成的透明層為 atretic follicle 的特徵。",
     "description": "請問下圖構造為何？是由什麼發育而來？"
@@ -129,7 +132,8 @@
     "num": "b10lab-15",
     "path": "B10期末考/b10lab-15.webp",
     "answer": [
-      "Parathyroid gland principle cell (chief cell)"
+      "Parathyroid gland principal cell",
+      "Parathyroid gland chief cell"
     ],
     "explanation": "視野下能發現兩種細胞，細胞較小且密度高、細胞界線不明顯者為 principle cell；細胞較大，胞核間距寬，含大量粒線體呈 eosinophilic 的細胞是 oxyphil cell。（註）官方解答給 principle cel，但正確拼法應為”principal” cell。",
     "description": "請寫出器官部位及「紅色」箭頭所指的细胞名稱"
@@ -140,7 +144,7 @@
     "answer": [
       "Spiral ganglion"
     ],
-    "explanation": "由 left 圖的螺旋切面能發現此為 cochlea 周圍的組織切片圖。在 modiolus 部分切到的 ganglion 是 spiral ganglion，為 bipolar neuron，可以在其旁邊看到 afferent fibers（A）和 efferent fibers（E）。",
+    "explanation": "由左圖的螺旋切面能發現此為 cochlea 周圍的組織切片圖。在 modiolus 部分切到的 ganglion 是 spiral ganglion，為 bipolar neuron，可以在其旁邊看到 afferent fibers（A）和 efferent fibers（E）。",
     "description": "請問指針所指構造為何？"
   },
   {
@@ -165,7 +169,8 @@
     "num": "b10lab-19",
     "path": "B10期末考/b10lab-19.webp",
     "answer": [
-      "Anterior lobe of pituitary gland (Pars Distalis) Basophils"
+      "Anterior lobe of pituitary gland Basophils",
+      "Pars Distalis Basophils"
     ],
     "explanation": "Pars distalis 中的內分泌細胞會聚集成 cell cord，cell cord 之間紅色區域為 sinusoid。此處的細胞依據細胞質染色性質可以分為三種：Acidophils, Basophils, Chromophobes，黑色箭頭指的細胞較大、細胞質 basophilic，呈藍紫色，故為 basophil。",
     "description": "這是什麼器官？黑色三角形所指的細胞為何?"
@@ -194,7 +199,7 @@
     "answer": [
       "chromaffin cell"
     ],
-    "explanation": "可觀察到該器官分為兩層：外層較淡染者為 adrenal cortex，內層藍圈框起處則為 adrenal medulla。Medulla 中的 chromaffin cells 含有腎上腺素，會與特殊染色 Zenker-formalin 反應，產生棕色沈澱。",
+    "explanation": "可觀察到該器官分為兩層：外層較淡染者為 adrenal cortex，內層藍圈框起處則為 adrenal medulla。Medulla 中的 chromaffin cells 含有腎上腺素，會與特殊染色 Zenker formalin 反應，產生棕色沈澱。",
     "description": "寫出箭頭所指的細胞"
   },
   {
@@ -221,7 +226,7 @@
     "answer": [
       "Leydig cell"
     ],
-    "explanation": "旁邊管道為 seminiferous tubule，間質中細胞大、細胞質較紅且有 lipid droplets 的即為 Leydig cell。(寫手註：圖是背題者所附，視野非常小。實際跑台的話沒意外會看到明顯的細精管。)",
+    "explanation": "旁邊管道為 seminiferous tubule，間質中細胞大、細胞質較紅且有 lipid droplets 的即為 Leydig cell。",
     "description": "視野中是何種細胞"
   },
   {
@@ -300,10 +305,10 @@
     "num": "b10lab-34",
     "path": "B10期末考/b10lab-34.webp",
     "answer": [
-      "Ectocervix (portio vaginalis)"
+      "Ectocervix portio vaginalis"
     ],
     "explanation": "一團實心的東西堵住 cervical gland 的開口，應為 Nabothian cyst，通常位置會靠近 ectocervix 的表面，因此推斷為 ectocervix。",
-    "description": "請寫出器官名稱（特定部位）。"
+    "description": "請寫出器官名稱（特定部位）"
   },
   {
     "num": "b10lab-35",
