@@ -4819,16 +4819,11 @@
 
             if (hasExplanation) {
                 const sanitizedExplanation = explanationText.replace(/<script.*?>.*?<\/script>/gi, '');
-                expDiv.innerHTML = `<strong>詳解：</strong>${sanitizedExplanation}`;
+                expDiv.innerHTML = `<strong>詳解</strong>${sanitizedExplanation}`;
             } else {
                 expDiv.innerHTML = `
                     <div id="no-explanation-message" style="position: relative; display: inline-block;">
-                        <i>這題還沒有詳解⋯不過你可以</i>
-                        <span class="contribute-link" onclick="showContributionInput()">貢獻一下！</span>
-                        <div class="tooltip">
-                            提交詳解可獲得 10分，但亂填會被清除所有分數
-                            <div class="tooltip-arrow"></div>
-                        </div>
+                        <i>這題還沒有詳解⋯</i>
                     </div>
                     <div class="contribution-area" id="contribution-area" style="display: none;">
                         <input id="explanation-input" placeholder="請輸入你的詳解⋯"></input>
