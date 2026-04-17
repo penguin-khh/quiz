@@ -9,15 +9,12 @@
     <script type="text/JavaScript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.1/jquery.min.js"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
     <script src="https://cdn.tailwindcss.com"></script>
-    <title>NTUMEDSA - Quiz Center</title>
+    <title>臺大醫測驗網</title>
     <link rel="icon" type="image/svg+xml" href="icon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
-        media="print" onload="this.media='all'">
-    <noscript>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
-    </noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         .doc-container {
             position: fixed;
@@ -141,7 +138,7 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-family: 'Roboto', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
             text-rendering: optimizeLegibility;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
@@ -152,71 +149,98 @@
             width: 100%;
             height: 100%;
             overflow: hidden;
-            --bg-primary: #FFFFFF;
+
+            /* Material 3 Light Mode Tokens */
+            --md-sys-color-primary: #6D8A96;
+            --md-sys-color-primary-rgb: 109, 138, 150;
+            --md-sys-color-on-primary: #FFFFFF;
+            --md-sys-color-primary-container: #E7EEF1;
+            --md-sys-color-on-primary-container: #051F26;
+            --md-sys-color-secondary: #5A7580;
+            --md-sys-color-on-secondary: #FFFFFF;
+            --md-sys-color-surface: #F8F9FA;
+            --md-sys-color-on-surface: #1F1F1F;
+            --md-sys-color-surface-container: #F1F4F5;
+            --md-sys-color-outline: #70797C;
+            --md-sys-color-outline-rgb: 112, 121, 124;
+            --md-sys-color-error: #BA1A1A;
+
+            /* Legacy Variable Mappings (Mapping new to old for compatibility) */
+            --bg-primary: var(--md-sys-color-surface);
             --bg-secondary: #FFFFFF;
-            --text-primary: #404040;
-            --text-secondary: #666;
-            --text-muted: #999;
-            --heading-color: #383838;
-            --border-primary: #EAEAEA;
-            --border-secondary: #D8D8D8;
-            --accent-blue: #6D8A96;
+            --text-primary: var(--md-sys-color-on-surface);
+            --text-secondary: #5F6368;
+            --text-muted: #70757A;
+            --heading-color: #202124;
+            --border-primary: #DADCE0;
+            --border-secondary: #BDC1C6;
+            --accent-blue: var(--md-sys-color-primary);
             --accent-blue-hover: #5A7580;
-            --accent-green: #79A88F;
-            --accent-orange: #D98C60;
-            --accent-red: #C76D6D;
-            --shadow-color: rgba(0, 0, 0, 0.07);
-            --focus-ring: rgba(109, 138, 150, 0.15);
-            --modal-bg: #FDFBF8;
-            --card-answer-bg: rgba(249, 247, 243, 0.85);
-            --toggle-icon-color: #2C3E50;
-            --toggle-moon-mask: #F9F7F3;
+            --accent-green: #5A7580;
+            --accent-orange: #FBBC04;
+            --accent-red: #EA4335;
+            --shadow-color: rgba(0, 0, 0, 0.1);
+            --focus-ring: rgba(109, 138, 150, 0.25);
+            --modal-bg: #FFFFFF;
+            --card-answer-bg: rgba(248, 249, 250, 0.95);
+            --toggle-icon-color: var(--md-sys-color-primary);
+            --toggle-moon-mask: #FFFFFF;
 
             background-color: var(--bg-primary);
             color: var(--text-primary);
-            transition: background-color 0.4s ease, color 0.4s ease;
+            transition: background-color 0.3s cubic-bezier(0.2, 0, 0, 1), color 0.3s cubic-bezier(0.2, 0, 0, 1);
         }
 
         body.dark-mode {
-            --bg-primary: #1e1e1e;
-            --bg-secondary: #2a2a2a;
-            --text-primary: #e0e0e0;
-            --text-secondary: #a0a0a0;
-            --text-muted: #757575;
-            --heading-color: #e0e0e0;
-            --border-primary: #383838;
-            --border-secondary: #505050;
-            --accent-blue: #7aa0b2;
-            --accent-blue-hover: #95b9cd;
-            --accent-green: #87c7a8;
-            --accent-orange: #eaa67a;
-            --accent-red: #e08484;
-            --shadow-color: rgba(0, 0, 0, 0.3);
-            --focus-ring: rgba(122, 160, 178, 0.3);
-            --modal-bg: #2a2a2a;
-            --card-answer-bg: rgba(42, 42, 42, 0.9);
-            --toggle-icon-color: #e0e0e0;
-            --toggle-moon-mask: #1e1e1e;
+            /* Material 3 Dark Mode Tokens */
+            --md-sys-color-primary: #95B9CD;
+            --md-sys-color-primary-rgb: 149, 185, 205;
+            --md-sys-color-on-primary: #053540;
+            --md-sys-color-primary-container: #3E4B55;
+            --md-sys-color-on-primary-container: #E7EEF1;
+            --md-sys-color-secondary: #A0B9C6;
+            --md-sys-color-surface: #1C1C1C;
+            --md-sys-color-on-surface: #E3E3E3;
+            --md-sys-color-surface-container: #2D2D2D;
+            --md-sys-color-outline: #8E9192;
+            --md-sys-color-outline-rgb: 142, 145, 146;
+
+            --bg-primary: var(--md-sys-color-surface);
+            --bg-secondary: #2D2D2D;
+            --text-primary: var(--md-sys-color-on-surface);
+            --text-secondary: #C4C7C5;
+            --text-muted: #8E918F;
+            --heading-color: #E3E3E3;
+            --border-primary: #444746;
+            --border-secondary: #5F6368;
+            --shadow-color: rgba(0, 0, 0, 0.5);
+            --modal-bg: #2D2D2D;
+            --toggle-icon-color: var(--md-sys-color-primary);
+            --toggle-moon-mask: #1C1C1C;
         }
 
         .flashcard-title,
         .start-title {
             font-family: "ChongxiSealSubset", "ChongxiSeal", serif;
-            color: var(--heading-color);
+            color: var(--md-sys-color-primary);
             font-weight: normal;
-            letter-spacing: 4px;
+            letter-spacing: 6px;
             text-align: center;
             padding-bottom: 5px;
             transition: color 0.4s ease;
         }
 
         .start-title {
-            font-size: 3.2rem;
-            margin-bottom: 5px;
+            font-size: 3.5rem;
+            margin-bottom: 8px;
             position: relative;
             overflow: hidden;
-            color: #1a252c;
             display: inline-block;
+            line-height: 1.2;
+        }
+
+        body:not(.dark-mode) .start-title {
+            color: #202124;
         }
 
         .start-title::before {
@@ -226,26 +250,32 @@
             left: -30%;
             width: 15%;
             height: 100%;
-            background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.25), transparent);
+            background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.4), transparent);
             transform: skewX(-20deg);
             animation: shine 8s infinite;
             filter: blur(4px);
         }
 
         body.dark-mode .start-title::before {
-            background: linear-gradient(to right, transparent, rgba(30, 30, 30, 0.4), transparent);
+            background: linear-gradient(to right, transparent, rgba(109, 138, 150, 0.2), transparent);
             width: 15%;
             filter: blur(8px);
         }
 
-        body.dark-mode .start-title {
-            color: #e2e8f0;
-        }
-
         .start-subtitle {
             color: var(--text-secondary);
-            font-size: 1.125rem;
-            margin-bottom: 25px;
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 0.25em;
+            margin-bottom: 0;
+            text-transform: uppercase;
+            opacity: 0.8;
+        }
+
+        .hero-section {
+            background: radial-gradient(circle at top, rgba(var(--md-sys-color-primary-rgb, 109, 138, 150), 0.05) 0%, transparent 70%);
+            border-bottom: 1px solid rgba(var(--md-sys-color-outline-rgb, 112, 121, 124), 0.05);
         }
 
         #quiz-tabs {
@@ -253,43 +283,66 @@
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 1rem;
-            margin-bottom: 2rem;
+            gap: 2rem;
+            margin-bottom: 2.5rem;
+            padding: 0 10px;
         }
 
         .tab-btn {
-            padding: 1rem 0.25rem;
-            font-size: 1.125rem;
+            padding: 12px 16px;
+            font-size: 1rem;
+            font-family: 'Outfit', sans-serif;
             font-weight: 600;
             color: var(--text-muted);
             background: none;
             border: none;
-            border-bottom: 3px solid transparent;
             cursor: pointer;
-            transition: color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+            position: relative;
+            transition: color 0.2s cubic-bezier(0.2, 0, 0, 1);
+        }
+
+        .tab-btn::after {
+            content: '';
+            position: absolute;
+            bottom: -1px;
+            left: 50%;
+            width: 0;
+            height: 3px;
+            background-color: var(--md-sys-color-primary);
+            border-radius: 3px 3px 0 0;
+            transition: all 0.3s cubic-bezier(0.2, 0, 0, 1);
+            transform: translateX(-50%);
         }
 
         @media (hover: hover) {
             .tab-btn:hover {
-                color: var(--accent-green);
-                transform: translateY(-1px);
+                color: var(--md-sys-color-primary);
             }
         }
 
         .tab-btn.active {
-            color: var(--accent-blue);
-            border-bottom-color: var(--accent-blue);
+            color: var(--md-sys-color-primary);
+        }
+
+        .tab-btn.active::after {
+            width: 100%;
         }
 
         .card {
             background: var(--bg-secondary);
-            border-radius: 12px;
+            border-radius: 20px;
             border: 1px solid var(--border-primary);
-            box-shadow: 0 4px 12px var(--shadow-color);
-            transition: transform 0.25s ease, box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.4s ease;
+            box-shadow: 0 1px 3px var(--shadow-color);
+            transition: all 0.25s cubic-bezier(0.2, 0, 0, 1);
             cursor: pointer;
             position: relative;
             overflow: hidden;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 12px;
             opacity: 0;
             animation: fadeIn 0.6s ease forwards;
         }
@@ -297,19 +350,29 @@
         @media (hover: hover) {
             .card:hover {
                 transform: translateY(-4px);
-                box-shadow: 0 10px 20px var(--shadow-color);
-                border-color: var(--border-secondary);
+                box-shadow: 0 8px 16px var(--shadow-color);
+                border-color: var(--md-sys-color-primary);
+                background-color: var(--md-sys-color-primary-container);
             }
         }
 
         .card h3 {
             color: var(--heading-color);
+            font-family: 'Outfit', sans-serif;
+            font-weight: 600;
+            font-size: 1.25rem;
         }
 
-        .card>div.icon-container {
-            background-color: rgba(109, 138, 150, 0.12) !important;
-            background-color: rgba(var(--accent-blue-rgb, 109, 138, 150), 0.12) !important;
-            color: var(--accent-blue) !important;
+        .card .icon-container {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--md-sys-color-primary-container) !important;
+            color: var(--md-sys-color-primary) !important;
+            margin-bottom: 4px;
         }
 
         .card.disabled {
@@ -364,7 +427,7 @@
 
         .start-screen {
             width: 100%;
-            height: 100%;
+            height: calc(100% - 64px);
             display: flex;
             flex-direction: column;
             padding: 20px;
@@ -420,29 +483,34 @@
         }
 
         .start-button {
-            padding: 14px 30px;
-            font-size: 1.1rem;
-            font-weight: 500;
-            background-color: var(--accent-blue);
-            color: var(--bg-secondary);
+            padding: 12px 28px;
+            font-size: 1rem;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 600;
+            background-color: var(--md-sys-color-primary);
+            color: var(--md-sys-color-on-primary);
             border: none;
-            border-radius: 8px;
+            border-radius: 100px;
             cursor: pointer;
-            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
-            box-shadow: 0 2px 5px var(--shadow-color);
+            transition: all 0.2s cubic-bezier(0.2, 0, 0, 1);
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
         }
 
         @media (hover: hover) {
             .start-button:hover {
-                background-color: var(--accent-blue-hover);
-                box-shadow: 0 4px 8px var(--shadow-color);
-                transform: translateY(-2px);
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+                transform: translateY(-1px);
+                filter: brightness(1.05);
             }
         }
 
         .start-button:active {
-            transform: translateY(0);
-            box-shadow: 0 1px 3px var(--shadow-color);
+            transform: scale(0.98);
+            box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
         }
 
         #modalStartQuizBtn:not(:disabled) {
@@ -1032,59 +1100,210 @@
             }
         }
 
-        .day-night-toggle {
+        /* Material Design App Bar (Sticky Top Bar) */
+        .md-app-bar {
+            position: sticky;
+            top: 0;
+            width: 100%;
+            height: 64px;
+            background-color: rgba(var(--md-sys-color-surface-rgb, 248, 249, 250), 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-primary);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 24px;
+            transition: all 0.3s ease;
+        }
+
+        body.dark-mode .md-app-bar {
+            --md-sys-color-surface-rgb: 28, 28, 28;
+            background-color: rgba(var(--md-sys-color-surface-rgb), 0.85);
+        }
+
+        .app-bar-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-family: "ChongxiSealSubset", "ChongxiSeal", serif;
+            font-size: 1.2rem;
+            color: var(--md-sys-color-primary);
+            text-decoration: none;
+            letter-spacing: 2px;
+        }
+
+        .app-bar-brand span {
+            margin-top: 4px;
+        }
+
+        .app-bar-logo {
+            height: 32px;
+            width: auto;
+        }
+
+        .app-bar-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        /* Account System */
+        .account-container {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .user-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background-color: var(--md-sys-color-primary);
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: transform 0.2s cubic-bezier(0.2, 0, 0, 1), box-shadow 0.2s ease;
+            user-select: none;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .user-avatar:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .profile-menu {
             position: absolute;
-            top: 20px;
-            left: 20px;
-            width: 40px;
-            height: 40px;
+            top: calc(100% + 12px);
+            right: 0;
+            width: 240px;
+            background-color: var(--md-sys-color-surface);
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+            border: 1px solid var(--border-primary);
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+            z-index: 1001;
+            padding: 8px;
+            transform-origin: top right;
+            animation: menuIn 0.2s cubic-bezier(0.2, 0, 0, 1) forwards;
+        }
+
+        @keyframes menuIn {
+            from {
+                transform: scale(0.95);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .profile-menu.active {
+            display: flex;
+        }
+
+        .menu-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 16px;
+            color: var(--text-primary);
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        .menu-item:hover {
+            background-color: var(--md-sys-color-surface-container);
+        }
+
+        .menu-item i {
+            width: 18px;
+            height: 18px;
+            opacity: 0.8;
+        }
+
+        .menu-divider {
+            height: 1px;
+            background-color: var(--border-primary);
+            margin: 8px 0;
+        }
+
+        .user-info-section {
+            padding: 12px 16px 8px;
+            margin-bottom: 4px;
+        }
+
+        .user-display-name {
+            font-weight: 600;
+            font-size: 1rem;
+            color: var(--text-primary);
+            display: block;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .user-email {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .day-night-toggle {
+            position: relative;
+            top: 0;
+            left: 0;
+            width: 36px;
+            height: 36px;
             border-radius: 50%;
             border: 1px solid var(--border-primary);
-            background-color: var(--bg-secondary);
+            background-color: var(--md-sys-color-surface-container);
             cursor: pointer;
             display: flex;
             align-items: center;
             justify-content: center;
             z-index: 10;
-            box-shadow: 0 2px 8px var(--shadow-color);
-            transition: transform 0.2s ease, background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+            box-shadow: none;
+            transition: all 0.2s cubic-bezier(0.2, 0, 0, 1);
+            color: var(--accent-blue);
         }
 
-        .day-night-toggle:focus {
-            outline: none;
-        }
-
-        @media (hover: hover) {
-            .day-night-toggle:hover {
-                transform: scale(1.05);
-            }
-        }
-
-        body.dark-mode .day-night-toggle {
-            background-color: var(--bg-primary);
-            border: 1px solid var(--border-secondary);
+        .day-night-toggle:hover {
+            transform: scale(1.05);
         }
 
         .star-top {
-            position: absolute;
-            top: 20px;
-            left: 76px;
-            /* to the right of day-night toggle */
+            position: relative;
+            top: 0;
+            left: 0;
             width: 40px;
             height: 40px;
             border-radius: 50%;
             border: 1px solid var(--border-primary);
-            background-color: var(--bg-secondary);
+            background-color: var(--md-sys-color-surface-container);
             color: #F59E0B;
-            /* yellow star */
             font-size: 20px;
             display: flex;
             align-items: center;
             justify-content: center;
             cursor: pointer;
             z-index: 10;
-            box-shadow: 0 2px 8px var(--shadow-color);
-            transition: transform 0.2s ease, background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+            box-shadow: none;
+            transition: all 0.2s cubic-bezier(0.2, 0, 0, 1);
         }
 
         @media (hover: hover) {
@@ -1164,52 +1383,49 @@
         .progress {
             display: flex;
             justify-content: space-between;
-            margin-bottom: 18px;
-            gap: 15px;
+            margin-bottom: 24px;
+            gap: 16px;
+            padding: 0;
+            background-color: transparent;
+            width: 100%;
         }
 
         .progress-item {
             display: flex;
+            flex-direction: column;
             align-items: center;
-            padding: 8px 15px;
-            border-radius: 20px;
-            font-size: 1rem;
-            font-weight: 500;
-            background-color: transparent;
-            color: var(--text-secondary);
-            cursor: pointer;
-            transition: color 0.3s ease, transform 0.2s ease, background-color 0.3s ease, border-color 0.3s ease;
+            justify-content: center;
+            gap: 4px;
+            padding: 12px 20px;
+            background-color: var(--md-sys-color-surface-container);
+            border-radius: 16px;
             border: 1px solid var(--border-primary);
-            flex-shrink: 0;
-        }
-
-        @media screen and (max-width: 768px) {
-            .progress-item span {
-                white-space: nowrap;
-                flex-shrink: 0;
-            }
-        }
-
-        @media (hover: hover) {
-            .progress-item:hover {
-                background-color: var(--bg-secondary);
-                border-color: var(--border-secondary);
-                transform: scale(1.03);
-            }
-        }
-
-        .progress-number-orange {
-            margin-right: 8px;
-            color: var(--accent-orange);
+            font-family: 'Outfit', sans-serif;
             font-weight: 600;
-            font-size: 1rem;
+            transition: all 0.3s cubic-bezier(0.2, 0, 0, 1);
+            min-width: 90px;
         }
 
-        .progress-number-green {
-            margin-left: 8px;
-            color: var(--accent-green);
-            font-weight: 600;
-            font-size: 1rem;
+        .progress-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px var(--shadow-color);
+            background-color: var(--bg-secondary);
+        }
+
+        .progress-item span:first-child {
+            font-size: 1.5rem;
+            color: var(--text-primary);
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .progress-item span:last-child {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            opacity: 0.8;
+            line-height: 1;
         }
 
         .card-content {
@@ -1219,12 +1435,12 @@
             justify-content: center;
             align-items: center;
             overflow: hidden;
-            margin-bottom: 20px;
-            border-radius: 10px;
-            background-color: var(--bg-secondary);
-            box-shadow: 0 4px 15px var(--shadow-color);
+            margin-bottom: 24px;
+            border-radius: 24px;
+            background-color: var(--md-sys-color-surface-container);
+            box-shadow: 0 2px 8px var(--shadow-color);
             border: 1px solid var(--border-primary);
-            transition: background-color 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+            transition: all 0.3s cubic-bezier(0.2, 0, 0, 1);
         }
 
         .loading-screen {
@@ -1268,8 +1484,8 @@
 
         .card-content img {
             display: block;
-            max-width: 100%;
-            max-height: 100%;
+            width: 100%;
+            height: 100%;
             object-fit: contain;
             transition: opacity 0.5s ease-in-out;
             opacity: 0;
@@ -1312,44 +1528,40 @@
         }
 
         .your-answer-label {
-            font-size: 0.8rem;
-            font-weight: 500;
-            color: var(--text-secondary);
-            margin-bottom: 6px;
+            font-size: 0.75rem;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 600;
+            color: var(--md-sys-color-primary);
+            margin-bottom: 8px;
             text-transform: uppercase;
-            letter-spacing: 0.5px;
-            padding-left: 5px;
-            transition: visibility 0s linear 0.3s, opacity 0.3s ease, color 0.4s ease;
+            letter-spacing: 0.1em;
+            padding-left: 4px;
         }
 
         .answer-input-container {
-            margin-bottom: 20px;
-            transition: visibility 0s linear 0.3s, opacity 0.3s ease;
+            margin-bottom: 24px;
         }
 
         .answer-input {
             width: 100%;
-            padding: 14px 18px;
-            font-size: 1rem;
-            border: 1px solid var(--border-secondary);
-            border-radius: 8px;
-            background-color: var(--bg-secondary);
+            padding: 16px 20px;
+            font-size: 1.1rem;
+            border: 1px solid var(--border-primary);
+            background-color: var(--md-sys-color-surface-container-low);
             color: var(--text-primary);
             outline: none;
-            transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.4s ease, color 0.4s ease;
-            appearance: none;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) inset;
+            transition: all 0.2s cubic-bezier(0.2, 0, 0, 1);
+            border-radius: 12px;
         }
 
         .answer-input::placeholder {
             color: var(--text-muted);
-            font-weight: 400;
-            transition: color 0.4s ease;
+            opacity: 0.7;
         }
 
         .answer-input:focus {
-            border-color: var(--accent-blue);
-            box-shadow: 0 0 0 3px var(--focus-ring), 0 1px 3px rgba(0, 0, 0, 0.05) inset;
+            border-color: var(--border-primary);
+            box-shadow: 0 0 0 2px var(--md-sys-color-primary-container);
         }
 
         .bottom-buttons {
@@ -1362,51 +1574,91 @@
 
         .dont-know-button,
         .answer-button {
-            padding: 12px 24px;
+            padding: 14px 32px;
             font-size: 1rem;
-            font-weight: 500;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 600;
             border: none;
-            border-radius: 8px;
+            border-radius: 100px;
             cursor: pointer;
-            transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+            transition: all 0.2s cubic-bezier(0.2, 0, 0, 1);
         }
 
         .dont-know-button {
             background-color: transparent;
-            color: var(--accent-blue);
-            border: 1px solid transparent;
+            color: var(--md-sys-color-primary);
+            border: 1px solid var(--md-sys-color-outline);
         }
 
         @media (hover: hover) {
             .dont-know-button:hover {
-                color: var(--accent-blue-hover);
-                background-color: rgba(var(--accent-blue-rgb, 109, 138, 150), 0.08);
-                transform: scale(1.02);
-            }
-
-            body.dark-mode .dont-know-button:hover {
-                --accent-blue-rgb: 122, 160, 178;
+                background-color: var(--md-sys-color-primary-container);
+                border-color: var(--md-sys-color-primary);
             }
         }
 
         .answer-button {
-            background-color: var(--accent-blue);
-            color: var(--bg-secondary);
-            box-shadow: 0 2px 5px var(--shadow-color);
+            background-color: var(--md-sys-color-primary);
+            color: var(--md-sys-color-on-primary);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
         }
 
         @media (hover: hover) {
             .answer-button:hover {
-                background-color: var(--accent-blue-hover);
-                box-shadow: 0 4px 8px var(--shadow-color);
-                transform: translateY(-2px);
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+                filter: brightness(1.05);
             }
+        }
+
+        /* Resume Progress Stylings */
+        .restart-progress-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 8px 16px;
+            font-size: 0.85rem;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 500;
+            color: var(--text-secondary);
+            background-color: transparent;
+            border: 1px solid var(--border-primary);
+            border-radius: 100px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            margin: 0 auto;
+        }
+
+        .restart-progress-btn:hover {
+            background-color: var(--md-sys-color-surface-container-high);
+            color: var(--md-sys-color-error);
+            border-color: var(--md-sys-color-error);
+        }
+
+        .restart-progress-btn i {
+            width: 14px;
+            height: 14px;
         }
 
         .dont-know-button:active,
         .answer-button:active {
             transform: scale(0.98);
             box-shadow: 0 1px 3px var(--shadow-color);
+        }
+
+        /* Footer Styles */
+        .site-footer {
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            letter-spacing: 0.02em;
+            width: 100%;
+            flex-shrink: 0;
+        }
+
+        .site-footer p {
+            margin: 0;
+            opacity: 0.6;
         }
 
         .card-answer {
@@ -1648,18 +1900,29 @@
 
         .modal-content {
             width: 90%;
-            max-width: 650px;
-            max-height: 85%;
+            max-width: 560px;
+            max-height: 85vh;
             overflow-y: auto;
-            background-color: var(--modal-bg);
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 8px 30px var(--shadow-color);
+            background-color: var(--md-sys-color-surface);
+            padding: 32px;
+            border-radius: 28px;
+            box-shadow: 0 12px 48px rgba(0, 0, 0, 0.15);
             position: relative;
             transform: scale(0.95);
-            animation: scaleUpModal 0.4s ease forwards;
-            transition: background-color 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+            animation: m3DialogIn 0.3s cubic-bezier(0.2, 0, 0, 1) forwards;
             border: 1px solid var(--border-primary);
+        }
+
+        @keyframes m3DialogIn {
+            from {
+                transform: scale(0.9) translateY(20px);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1) translateY(0);
+                opacity: 1;
+            }
         }
 
         #imageModal .modal-content {
@@ -1751,7 +2014,6 @@
         }
 
         .modal-content li {
-            margin-bottom: 25px;
             padding-bottom: 20px;
             border-bottom: 1px solid var(--border-primary);
             list-style-type: decimal;
@@ -1838,110 +2100,99 @@
 
         .leaderboard {
             width: 100%;
-            background-color: var(--bg-secondary);
+            background-color: var(--md-sys-color-surface-container);
             border: 1px solid var(--border-primary);
-            border-radius: 12px;
-            box-shadow: 0 2px 6px var(--shadow-color);
-            padding: 20px 20px;
-            height: fit-content;
-            max-height: 500px;
-            overflow-y: auto;
-            position: relative;
-            scrollbar-width: thin;
-            scrollbar-color: #00000030 var(--bg-secondary);
+            border-radius: 20px;
+            padding: 0;
+            max-height: 520px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 12px var(--shadow-color);
         }
 
-        .leaderboard::-webkit-scrollbar {
-            width: 8px;
-        }
-
-        .leaderboard::-webkit-scrollbar-track {
-            background: var(--bg-secondary);
-            border-radius: 0 12px 12px 0;
-        }
-
-        .leaderboard::-webkit-scrollbar-thumb {
-            background-color: var(--accent-blue);
-            border-radius: 4px;
-            border: 2px solid var(--bg-secondary);
-        }
-
-        @media (hover: hover) {
-            .leaderboard::-webkit-scrollbar-thumb:hover {
-                background-color: var(--accent-blue-hover);
-            }
-        }
-
-        .leaderboard::after {
-            content: "";
-            position: sticky;
-            bottom: -20px;
-            margin-top: -40px;
-            margin-left: -20px;
-            margin-right: -20px;
-            display: block;
-            height: 40px;
-            pointer-events: none;
-            background: linear-gradient(transparent, var(--bg-secondary) 80%);
-            opacity: 1;
-            transition: opacity 0.3s ease;
-            z-index: 5;
+        .leaderboard-header {
+            padding: 20px 24px;
+            border-bottom: 1px solid var(--border-primary);
+            background-color: var(--md-sys-color-surface-container);
         }
 
         .leaderboard h3 {
-            margin-bottom: 12px;
-            font-size: 1.2rem;
-            font-weight: 600;
-            color: var(--heading-color);
-            position: sticky;
-            top: 0;
-            background-color: var(--bg-secondary);
-            z-index: 1;
-            padding-bottom: 8px;
+            margin: 0;
+            font-size: 1.1rem;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 700;
+            color: var(--md-sys-color-primary);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
         }
 
         .leaderboard ol {
-            padding-left: 0;
+            padding: 8px 0;
             margin: 0;
-            padding-bottom: 20px;
+            list-style: none;
+            overflow-y: auto;
+            flex-grow: 1;
+            scrollbar-width: thin;
         }
 
         .leaderboard li {
             display: flex;
             align-items: center;
-            padding: 8px 0;
-            border-bottom: 1px solid var(--border-primary);
-        }
-
-        .leaderboard-rank {
-            width: 30px;
-            text-align: left;
-        }
-
-        .leaderboard-name {
-            flex: 1;
-            text-align: center;
-        }
-
-        .leaderboard-score {
-            width: 50px;
-            text-align: right;
+            padding: 12px 24px;
+            transition: background-color 0.2s ease;
+            font-family: 'Roboto', sans-serif;
+            border-bottom: 1px solid rgba(var(--md-sys-color-outline-rgb, 112, 121, 124), 0.1);
         }
 
         .leaderboard li:last-child {
             border-bottom: none;
         }
 
-        .leaderboard li.current-user {
-            font-weight: 600;
-            color: var(--accent-blue);
+        @media (hover: hover) {
+            .leaderboard li:hover {
+                background-color: var(--md-sys-color-primary-container);
+                opacity: 0.9;
+            }
         }
 
-        @media (hover: hover) {
-            .leaderboard:hover::after {
-                opacity: 0;
-                transition: opacity 0.3s ease;
-            }
+        .leaderboard-rank {
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--md-sys-color-primary-container);
+            color: var(--md-sys-color-primary);
+            border-radius: 50%;
+            font-weight: 700;
+            font-size: 0.85rem;
+            margin-right: 16px;
+            flex-shrink: 0;
+        }
+
+        .leaderboard-name {
+            flex: 1;
+            font-weight: 500;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .leaderboard-score {
+            font-weight: 700;
+            color: var(--md-sys-color-secondary);
+            font-size: 1rem;
+            margin-left: 12px;
+        }
+
+
+
+        .leaderboard li.current-user .leaderboard-rank {
+            background-color: var(--md-sys-color-primary);
+            color: #fff;
         }
 
         .tooltip {
@@ -2058,16 +2309,9 @@
 
 
         @media screen and (max-width: 768px) {
-            .leaderboard {
-                max-height: none;
-            }
-
-            .leaderboard::after {
-                display: none;
-            }
-
             .start-title {
                 font-size: 2.2rem;
+                letter-spacing: 4px;
             }
 
             .progress {
@@ -2120,21 +2364,28 @@
             .group:hover .group-hover\:bg-white {
                 background-color: var(--bg-primary) !important;
             }
+
             .group:hover .group-hover\:border-\[var\(--accent-blue\)\],
             .group:hover .group-hover\:border-white {
                 border-color: var(--border-secondary) !important;
             }
+
             .group:hover .group-hover\:text-white,
             .group:hover .group-hover\:text-\[var\(--accent-blue\)\],
             .group:hover .group-hover\:text-gray-500 {
                 color: var(--text-secondary) !important;
             }
+
             .group:hover .group-hover\:opacity-100 {
                 opacity: 0 !important;
             }
-            
+
             /* 讓按鈕在點擊時有明顯的反饋 */
-            .tab-btn:active, .card:active, .start-button:active, .answer-button:active, #unitModalList button:active {
+            .tab-btn:active,
+            .card:active,
+            .start-button:active,
+            .answer-button:active,
+            #unitModalList button:active {
                 opacity: 0.7;
             }
         }
@@ -2167,34 +2418,63 @@
 
 <body onload="init();">
 
-    <div class="start-screen">
-        <button id="dayNightToggle" class="day-night-toggle" aria-label="切換到夜晚模式">
-            <svg id="dayNightIcon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="toggle-icon day">
-            </svg>
-        </button>
-        <button id="openStarredTop" class="star-top" title="已加星號" aria-label="已加星號" style="display:none;">★</button>
-
-        <div
-            class="fixed top-4 right-4 lg:top-5 lg:right-5 z-50 flex items-center justify-end gap-2 pointer-events-none">
+    <header class="md-app-bar" id="mainHeader">
+        <a href="#" class="app-bar-brand">
+            <img src="icon.svg" alt="Logo" class="app-bar-logo">
+            <span class="hidden sm:inline">臺大醫測驗網</span>
+        </a>
+        <div class="app-bar-actions">
+            <button id="dayNightToggle" class="day-night-toggle" aria-label="切換到夜晚模式">
+                <svg id="dayNightIcon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"
+                    class="toggle-icon day"></svg>
+            </button>
+            <button id="openStarredTop" class="star-top" title="已加星號" aria-label="已加星號" style="display:none;">★</button>
             <button id="openMobileLeaderboardBtn"
-                class="lg:hidden flex items-center justify-center w-[36px] h-[36px] bg-[var(--bg-secondary)] border border-[var(--border-primary)] rounded-full text-[var(--accent-blue)] shadow-[0_2px_8px_var(--shadow-color)] transition-transform hover:scale-105 pointer-events-auto shrink-0"
+                class="lg:hidden flex items-center justify-center w-[36px] h-[36px] bg-[var(--md-sys-color-surface-container)] border border-[var(--border-primary)] rounded-full text-[var(--accent-blue)] transition-transform hover:scale-105"
                 title="開啟排行榜" aria-label="開啟排行榜">
                 <i data-lucide="trophy" class="w-[18px] h-[18px]"></i>
             </button>
-            <div id="greeting" style="display:none;"
-                class="pointer-events-auto items-center text-sm truncate max-w-[120px] sm:max-w-none ml-1"></div>
-            <button id="signInBtn"
-                class="pointer-events-auto shrink-0 transition-transform hover:scale-105 bg-white text-black border border-gray-300 dark:bg-[var(--bg-secondary)] dark:border-[var(--border-primary)] dark:text-[var(--text-primary)] rounded-full px-4 py-[6px] text-sm shadow-none flex items-center gap-1 font-medium m-0">
-                登入
-            </button>
-        </div>
+            <div id="account-container" class="account-container">
+                <button id="signInBtn" style="display:none;"
+                    class="shrink-0 transition-transform hover:scale-105 bg-white text-black border border-gray-300 dark:bg-[var(--bg-secondary)] dark:border-[var(--border-primary)] dark:text-[var(--text-primary)] rounded-full px-4 py-[6px] text-sm font-medium m-0">
+                    登入
+                </button>
+                <div id="user-avatar" class="user-avatar" style="display:none;">U</div>
 
-        <div class="text-center mt-12 mb-12 fade-in flex flex-col items-center">
-            <h1 class="start-title">國立臺灣大學醫學系必修課測驗網</h1>
-            <div class="h-[2px] w-20 bg-[var(--accent-blue)] mt-4 mb-4 rounded-full opacity-80"></div>
-            <p class="text-[var(--text-secondary)] font-medium tracking-[0.2em] text-sm uppercase font-sans">NTU MED
-                Student Association Quiz Center</p>
+                <div id="profile-menu" class="profile-menu">
+                    <div class="user-info-section">
+                        <span id="menu-display-name" class="user-display-name">使用者名稱</span>
+                        <span id="menu-email" class="user-email">user@ntu.edu.tw</span>
+                    </div>
+                    <div class="menu-divider"></div>
+                    <div class="menu-item" id="menu-toggle-theme">
+                        <i data-lucide="moon"></i>
+                        <span>切換深色模式</span>
+                    </div>
+                    <div class="menu-item" id="menu-starred">
+                        <i data-lucide="star"></i>
+                        <span>已加星號內容</span>
+                    </div>
+                    <div class="menu-item" id="menu-leaderboard">
+                        <i data-lucide="trophy"></i>
+                        <span>查看排行榜</span>
+                    </div>
+                    <div class="menu-item" id="menu-edit-nickname">
+                        <i data-lucide="edit-3"></i>
+                        <span>編輯暱稱</span>
+                    </div>
+                    <div class="menu-divider"></div>
+                    <div class="menu-item" id="menu-logout" style="color: var(--accent-red);">
+                        <i data-lucide="log-out"></i>
+                        <span>登出</span>
+                    </div>
+                </div>
+            </div>
         </div>
+    </header>
+
+    <div class="start-screen">
+
         <div class="flex flex-col lg:flex-row gap-8 container mx-auto px-4 max-w-[1400px]">
             <!-- Left side: Subjects -->
             <div class="flex-grow order-2 lg:order-1">
@@ -2203,9 +2483,11 @@
             </div>
             <!-- Right side: Leaderboard -->
             <div class="w-full lg:w-80 shrink-0 order-1 lg:order-2">
-                <div class="leaderboard w-full hidden lg:block">
-                    <h3 class="text-lg font-semibold mb-4">排行榜</h3>
-                    <ol id="boardList" style="list-style:decimal inside; padding:0;"></ol>
+                <div class="leaderboard w-full hidden lg:flex">
+                    <div class="leaderboard-header">
+                        <h3 class="text-lg font-semibold">排行榜</h3>
+                    </div>
+                    <ol id="boardList"></ol>
                 </div>
 
                 <!-- Resume Progress: Show below leaderboard if progress exists -->
@@ -2221,30 +2503,37 @@
                         <span class="resume-progress-text text-xs text-gray-500 mt-2 block" id="resumeProgressText">已完成
                             0%</span>
                     </div>
-                    <div class="text-center">
-                        <span id="restartProgress"
-                            class="text-sm cursor-pointer underline text-gray-400 hover:text-gray-500">重新開始</span>
+                    <div class="text-center mt-4">
+                        <button id="restartProgress" class="restart-progress-btn">
+                            <i data-lucide="rotate-ccw"></i>
+                            <span>重新開始</span>
+                        </button>
                     </div>
                 </div>
             </div>
         </div>
 
 
+        <footer class="site-footer">
+            <p>&copy; 2026 NTUMEDSA</p>
+        </footer>
     </div>
 
     <!-- Mobile Leaderboard Modal -->
     <div id="mobileLeaderboardModal" class="modal" style="display:none; z-index: 100;">
         <div
-            class="modal-content !p-0 !max-w-[90%] sm:!max-w-md overflow-hidden flex flex-col h-[75vh] m-auto bg-[var(--bg-secondary)] rounded-2xl shadow-xl border border-[var(--border-primary)]">
+            class="modal-content !p-0 !max-w-[95%] sm:!max-w-md overflow-hidden flex flex-col h-[60vh] max-h-[500px] m-auto bg-[var(--bg-secondary)] rounded-[28px] shadow-2xl border border-[var(--border-primary)]">
             <div
-                class="flex items-center justify-between p-4 border-b border-[var(--border-primary)] bg-[var(--bg-secondary)] relative shrink-0">
-                <h3 class="text-lg font-bold m-0 text-center flex-grow text-[var(--heading-color)]">排行榜</h3>
+                class="flex items-center justify-between p-5 border-b border-[var(--border-primary)] bg-[var(--md-sys-color-surface-container)] relative shrink-0">
+                <h3
+                    class="text-lg font-bold m-0 text-center flex-grow text-[var(--md-sys-color-primary)] font-['Outfit'] uppercase tracking-widest">
+                    排行榜</h3>
                 <span id="closeMobileLeaderboard"
-                    class="cursor-pointer text-gray-500 hover:text-[var(--text-primary)] text-2xl font-bold px-3 py-1 absolute right-2 top-1/2 -translate-y-1/2 rounded-full transition-colors">&times;</span>
+                    class="cursor-pointer text-[var(--text-secondary)] hover:text-[var(--text-primary)] text-3xl font-light absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center rounded-full transition-colors">&times;</span>
             </div>
-            <div class="overflow-y-auto w-full flex-grow relative bg-[var(--bg-primary)] p-0">
-                <div class="leaderboard m-0 border-none shadow-none bg-transparent w-full !max-w-none">
-                    <ol id="mobileBoardList" style="list-style:decimal inside; padding:0; margin:0;"></ol>
+            <div class="overflow-y-auto w-full flex-grow bg-[var(--md-sys-color-surface)] p-0">
+                <div class="leaderboard m-0 border-none shadow-none bg-transparent w-full !max-w-none h-full">
+                    <ol id="mobileBoardList" class="p-0 m-0"></ol>
                 </div>
             </div>
         </div>
@@ -2253,19 +2542,26 @@
     <div class="flashcard-container">
         <div class="progress">
             <div class="progress-item" id="wrongArea">
-                <span class="progress-number-orange" id="wrong">0</span>
+                <span id="wrong" style="color: #BA1A1A;">0</span>
                 <span>錯誤</span>
             </div>
-            <div class="progress-item" style="border:none; cursor:default;">
-                <span>分數：</span>
-                <span id="score-display">0</span>
-                <span style="margin: 0 5px;">｜</span>
-                <span>排名：</span>
-                <span id="rank-display">N/A</span>
+
+            <div class="progress-item !bg-transparent !border-none !shadow-none !cursor-default !gap-1"
+                style="min-width:auto;">
+                <div style="display:flex; align-items:center; gap:8px;">
+                    <span id="score-display" style="font-size:1.5rem; font-weight:800;">0</span>
+                    <span style="opacity:0.2; font-size:1.2rem; font-weight:300;">|</span>
+                    <span id="rank-display"
+                        style="font-size:1.5rem; font-weight:800; color:var(--md-sys-color-primary);">N/A</span>
+                </div>
+                <span
+                    style="font-size:0.6rem; opacity:0.6; letter-spacing:0.2em; font-weight:700; text-transform:uppercase;">分數
+                    & 排名</span>
             </div>
+
             <div class="progress-item" id="correctArea">
+                <span id="correct" style="color: #34A853;">0</span>
                 <span>正確</span>
-                <span class="progress-number-green" id="correct">0</span>
             </div>
         </div>
 
@@ -2729,77 +3025,129 @@
         }
         onAuthStateChanged(auth, user => {
             const btn = document.getElementById('signInBtn');
-            const greet = document.getElementById('greeting');
+            const avatar = document.getElementById('user-avatar');
+            const menuDisplayName = document.getElementById('menu-display-name');
+            const menuEmail = document.getElementById('menu-email');
+
             if (user) {
                 window.currentUserUid = user.uid;
-                // 優先使用暱稱(displayName)，如果沒有則使用email
                 const name = user.displayName || user.email;
                 if (name) {
                     window.currentPlayer = name;
-                    // 登入後按鈕改為「登出」
-                    if (btn) {
-                        btn.textContent = '登出';
-                        btn.style.display = 'flex';
+
+                    // Show Avatar, Hide Sign In
+                    if (btn) btn.style.display = 'none';
+                    if (avatar) {
+                        avatar.textContent = (user.displayName || user.email).charAt(0).toUpperCase();
+                        avatar.style.display = 'flex';
                     }
-                    // 問候語顯示在左邊，優先顯示暱稱
-                    const displayName = user.displayName || user.email.split('@')[0];
-                    if (greet) {
-                        greet.innerHTML = `您好，<span id="greetingName">${displayName}</span><button id="editNicknameBtn" class="edit-nickname-btn" title="編輯暱稱" aria-label="編輯暱稱">✎</button>`;
-                        greet.style.display = 'block';
-                        const editBtn = document.getElementById('editNicknameBtn');
-                        if (editBtn) {
-                            editBtn.addEventListener('click', async () => {
-                                const currentNameSpan = document.getElementById('greetingName');
-                                const currentVal = currentNameSpan ? currentNameSpan.textContent : (user.displayName || user.email.split('@')[0]);
-                                if (window.openNicknameModal) {
-                                    window.openNicknameModal(currentVal || '');
-                                }
-                            });
-                        }
-                    }
+
+                    // Update Menu Info
+                    if (menuDisplayName) menuDisplayName.textContent = user.displayName || user.email.split('@')[0];
+                    if (menuEmail) menuEmail.textContent = user.email;
+
                     setAuthControlsEnabled(true);
+
+                    // Hide separate buttons as they are now in the menu
                     const starTop = document.getElementById('openStarredTop');
-                    if (starTop) starTop.style.display = 'flex';
-                    // 登入後刷新排行榜
+                    if (starTop) starTop.style.display = 'none';
+                    const themeToggle = document.getElementById('dayNightToggle');
+                    if (themeToggle) themeToggle.style.display = 'none';
+                    const leaderboardBtn = document.getElementById('openMobileLeaderboardBtn');
+                    if (leaderboardBtn) leaderboardBtn.style.display = 'none';
+
                     try { fetchLeaderboard(); } catch (e) { console.error('[auth] Failed to fetch leaderboard after login:', e); }
-                    // Load starred cache for this user
                     loadStarredFromFirebase().then(() => {
                         updateStarButtonState();
                     }).catch(e => console.error('[onAuthStateChanged] Failed to load starred:', e));
-                } else {
-                    window.currentPlayer = null;
-                    if (btn) {
-                        btn.textContent = '登入';
-                        btn.style.display = 'flex';
-                    }
-                    if (greet) { greet.textContent = ''; greet.style.display = 'none'; }
-                    setAuthControlsEnabled(false);
-                    const starTop = document.getElementById('openStarredTop');
-                    if (starTop) starTop.style.display = 'none';
-                    starredCache = {};
-                    updateStarButtonState();
-                    fetchLeaderboard();
                 }
             } else {
                 window.currentUserUid = null;
                 window.currentPlayer = null;
-                if (btn) {
-                    btn.textContent = '登入';
-                    btn.style.display = 'flex';
-                }
-                if (greet) { greet.textContent = ''; greet.style.display = 'none'; }
+
+                // Show Sign In, Hide Avatar
+                if (btn) btn.style.display = 'flex';
+                if (avatar) avatar.style.display = 'none';
+
+                const profileMenu = document.getElementById('profile-menu');
+                if (profileMenu) profileMenu.classList.remove('active');
+
                 setAuthControlsEnabled(false);
+
+                // Show separate buttons again if logged out
                 const starTop = document.getElementById('openStarredTop');
-                if (starTop) starTop.style.display = 'none';
+                if (starTop) starTop.style.display = 'none'; // Keep hidden on logout usually
+                const themeToggle = document.getElementById('dayNightToggle');
+                if (themeToggle) themeToggle.style.display = 'flex';
+                const leaderboardBtn = document.getElementById('openMobileLeaderboardBtn');
+                if (leaderboardBtn) leaderboardBtn.style.display = 'flex';
+
                 starredCache = {};
                 updateStarButtonState();
                 fetchLeaderboard();
             }
 
-            // Check for existing progress after auth state is determined
             checkForExistingProgress().catch(error => {
                 console.error("[onAuthStateChanged] Error checking for existing progress:", error);
             });
+        });
+
+        // Profile Menu Logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const avatar = document.getElementById('user-avatar');
+            const menu = document.getElementById('profile-menu');
+
+            if (avatar && menu) {
+                avatar.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    menu.classList.toggle('active');
+                });
+
+                window.addEventListener('click', () => {
+                    menu.classList.remove('active');
+                });
+
+                menu.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                });
+
+                // Menu Actions
+                document.getElementById('menu-toggle-theme').addEventListener('click', () => {
+                    document.getElementById('dayNightToggle').click();
+                });
+
+                document.getElementById('menu-starred').addEventListener('click', () => {
+                    const starsBtn = document.getElementById('openStarredTop');
+                    if (starsBtn) starsBtn.click();
+                    menu.classList.remove('active');
+                });
+
+                document.getElementById('menu-leaderboard').addEventListener('click', () => {
+                    const leaderboardBtn = document.getElementById('openMobileLeaderboardBtn');
+                    if (leaderboardBtn) leaderboardBtn.click();
+                    menu.classList.remove('active');
+                });
+
+                document.getElementById('menu-edit-nickname').addEventListener('click', () => {
+                    const user = auth.currentUser;
+                    if (user && window.openNicknameModal) {
+                        const currentVal = user.displayName || user.email.split('@')[0];
+                        window.openNicknameModal(currentVal);
+                    }
+                    menu.classList.remove('active');
+                });
+
+                document.getElementById('menu-logout').addEventListener('click', async () => {
+                    try {
+                        await signOut(auth);
+                        showAlertModal('已成功登出');
+                    } catch (error) {
+                        console.error('Logout error:', error);
+                    }
+                    menu.classList.remove('active');
+                });
+            }
+            if (typeof lucide !== 'undefined') lucide.createIcons();
         });
         window.currentPlayer = null;
         var TIME = 31;
@@ -3072,8 +3420,8 @@
         async function fetchLeaderboard() {
             const listEl = document.getElementById("boardList");
             const mobileListEl = document.getElementById("mobileBoardList");
-            if (listEl) listEl.innerHTML = '<li>載入中…</li>';
-            if (mobileListEl) mobileListEl.innerHTML = '<li>載入中…</li>';
+            if (listEl) listEl.innerHTML = '<li style="justify-content:center; opacity:0.6; border:none; padding:40px 0;">載入數據中...</li>';
+            if (mobileListEl) mobileListEl.innerHTML = '<li style="justify-content:center; opacity:0.6; border:none; padding:40px 0;">載入數據中...</li>';
 
             try {
                 const snap = await get(ref(db, 'ntumedsa-quiz-histology-final'));
@@ -3083,6 +3431,13 @@
 
                 if (listEl) listEl.innerHTML = '';
                 if (mobileListEl) mobileListEl.innerHTML = '';
+
+                if (sorted.length === 0) {
+                    const emptyMsg = '<li style="justify-content:center; opacity:0.6; border:none; padding:40px 0;">目前尚無排名數據</li>';
+                    if (listEl) listEl.innerHTML = emptyMsg;
+                    if (mobileListEl) mobileListEl.innerHTML = emptyMsg;
+                    return;
+                }
                 let inTop = false;
                 let prevScore = null;
                 let prevRank = 0;
@@ -3268,6 +3623,8 @@
                 if (nextBtn) nextBtn.removeEventListener('click', nextProb);
 
                 setTimeout(() => {
+                    const header = document.getElementById('mainHeader');
+                    if (header) header.style.display = 'flex';
                     document.querySelector('.flashcard-container').style.display = 'none';
                     document.querySelector('.start-screen').style.display = 'flex';
                     const resumeButtonEl = document.getElementById('resumeButton');
@@ -3277,6 +3634,7 @@
                     if (progressActionsEl) progressActionsEl.style.display = 'none';
                     if (startButtonsEl) startButtonsEl.style.display = 'flex';
                     fetchLeaderboard();
+                    document.title = "臺大醫測驗網";
                 }, 3000);
             }
         }
@@ -3359,7 +3717,7 @@
             document.addEventListener("keydown", function (e) {
                 if (window.isComposing) return;
 
-                if (e.key === "/") {
+                if (e.key === "/" || e.key === "Enter") {
                     const answerInput = document.getElementById("answer");
                     const playerNameInput = document.getElementById("signInBtn");
                     const explanationContribInput = document.getElementById('explanation-input');
@@ -3431,7 +3789,7 @@
                 }
             }
 
-            function createStartHandler(jsonPath) {
+            function createStartHandler(jsonPath, explicitUnitName = null) {
                 return async function () {
                     console.log(`[createStartHandler] Starting game with ${jsonPath}`);
 
@@ -3443,7 +3801,7 @@
 
                     if (jsonPath.includes('/解剖學三下期中')) {
                         const userEmail = auth.currentUser.email || '';
-                        if (!userEmail.endsWith('@g.ntu.edu.tw')) {
+                        if (!userEmail.endsWith('@gmail.com')) {
                             showAlertModal('解剖學請使用學校 Gmail 登入');
                             window.gameplayActive = false;
                             return;
@@ -3454,6 +3812,8 @@
                     window.gameplayActive = true;
                     console.log("[createStartHandler] Set window.gameplayActive to true");
 
+                    const header = document.getElementById('mainHeader');
+                    if (header) header.style.display = 'none';
                     document.querySelector('.start-screen').style.display = 'none';
                     document.querySelector('.flashcard-container').style.display = 'flex';
 
@@ -3473,22 +3833,29 @@
 
                     // remember current unit info for resume label
                     try {
-                        const clickedItem = Array.from(document.querySelectorAll('.dropdown-item'))
-                            .find(el => el.dataset.json === jsonPath);
-                        if (clickedItem) {
-                            window.currentUnitName = clickedItem.textContent.trim();
+                        if (explicitUnitName) {
+                            window.currentUnitName = explicitUnitName;
                         } else {
-                            if (jsonPath === 'all') {
-                                window.currentUnitName = '全部';
+                            const clickedItem = Array.from(document.querySelectorAll('.dropdown-item'))
+                                .find(el => el.dataset.json === jsonPath);
+                            if (clickedItem) {
+                                window.currentUnitName = clickedItem.textContent.trim();
                             } else {
-                                window.currentUnitName = jsonPath.split('/')?.pop()?.replace(/\.json$/, '') || '單元';
+                                if (jsonPath === 'all') {
+                                    window.currentUnitName = '全部';
+                                } else {
+                                    window.currentUnitName = jsonPath.split('/')?.pop()?.replace(/\.json$/, '') || '單元';
+                                }
                             }
                         }
                         window.currentJsonPath = jsonPath;
                     } catch (_) {
-                        window.currentUnitName = '單元';
+                        window.currentUnitName = explicitUnitName || '單元';
                         window.currentJsonPath = jsonPath;
                     }
+
+                    // Update Tab Title
+                    document.title = `${window.currentUnitName} ｜ 臺大醫測驗網`;
 
                     try {
                         let jsonData;
@@ -3565,7 +3932,7 @@
                 { year: "三年級", title: "大體解剖學", subtitle: "三上期中", icon: "skull", url: "/anatomy" },
                 { year: "三年級", title: "大體解剖學", subtitle: "三下期中", icon: "skull", url: "/解剖學三下期中" },
                 { year: "三年級", title: "解剖生理小組討論", icon: "users-2", url: "#" },
-
+                //
                 { year: "四年級", title: "病理學", icon: "activity", url: "#" },
                 { year: "四年級", title: "藥理學", icon: "pilcrow", url: "#" },
                 { year: "四年級", title: "檢驗醫學", icon: "beaker", url: "#" },
@@ -3596,6 +3963,7 @@
 
             let currentSubject = null;
             let currentUnitUrl = null;
+            let currentSelectedUnitName = null;
 
             function setupTabs() {
                 const quizTabsContainer = document.getElementById('quiz-tabs');
@@ -3635,7 +4003,7 @@
 
                     groupedByYear[year].forEach((quiz) => {
                         const card = document.createElement('div');
-                        card.className = "card group p-5 flex flex-col items-start h-full";
+                        card.className = "card group p-5 flex flex-col items-center h-full";
                         if (quiz.url === "#") {
                             card.classList.add("disabled");
                         } else {
@@ -3650,9 +4018,9 @@
                                 ${quiz.subtitle ? `<span class="block text-xs font-normal text-[var(--text-secondary)] group-hover:text-[var(--accent-blue)] opacity-80 mt-1 transition-colors duration-300">${quiz.subtitle}</span>` : ''}
                             </h3>
                             <div class="mt-auto w-full pt-4">
-                                 <div class="w-full bg-[var(--bg-primary)] border border-[var(--border-secondary)] text-[var(--text-secondary)] font-medium py-2.5 px-4 rounded-lg group-hover:bg-[var(--accent-blue)] group-hover:border-[var(--accent-blue)] group-hover:text-white transition-all duration-300 text-center text-sm shadow-sm flex justify-center items-center gap-2">
-                                    <span>選擇單元</span>
-                                    <i data-lucide="arrow-right" class="w-4 h-4 opacity-0 -translate-x-3 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300"></i>
+                                 <div class="w-full bg-[var(--bg-primary)] border border-[var(--border-secondary)] text-[var(--text-secondary)] font-medium py-2.5 px-4 rounded-lg group-hover:bg-[var(--accent-blue)] group-hover:border-[var(--accent-blue)] group-hover:text-white transition-all duration-300 text-center text-sm shadow-sm flex justify-center items-center gap-2 relative">
+                                    <span class="transition-transform duration-300 group-hover:-translate-x-2">選擇單元</span>
+                                    <i data-lucide="arrow-right" class="w-4 h-4 opacity-0 scale-0 group-hover:opacity-100 group-hover:scale-100 transition-all duration-300 absolute right-6"></i>
                                 </div>
                             </div>
                         `;
@@ -3681,6 +4049,7 @@
             async function openUnitModal(subject) {
                 currentSubject = subject;
                 currentUnitUrl = null;
+                currentSelectedUnitName = null;
 
                 const modal = document.getElementById('unitSelectionModal');
                 const title = document.getElementById('unitModalTitle');
@@ -3739,6 +4108,7 @@
                 } else {
                     currentUnitUrl = `.${baseUrl}/JSON/${unit.id}`;
                 }
+                currentSelectedUnitName = unit.name;
 
                 document.querySelectorAll('#unitModalList button').forEach(b => {
                     b.classList.remove('border-[var(--accent-blue)]', 'bg-[var(--focus-ring)]');
@@ -3761,7 +4131,7 @@
             document.getElementById('modalStartQuizBtn').addEventListener('click', () => {
                 if (currentUnitUrl) {
                     document.getElementById('unitSelectionModal').style.display = 'none';
-                    createStartHandler(currentUnitUrl)();
+                    createStartHandler(currentUnitUrl, currentSelectedUnitName)();
                 }
             });
 
@@ -3855,7 +4225,7 @@
 
                 if (jsonPath.includes('/解剖學三下期中')) {
                     const userEmail = auth.currentUser.email || '';
-                    if (!userEmail.endsWith('@g.ntu.edu.tw')) {
+                    if (!userEmail.endsWith('@gmail.com')) {
                         showAlertModal('解剖學請使用學校 Gmail 登入');
                         return;
                     }
@@ -4013,6 +4383,8 @@
                     window.gameplayActive = true;
                     console.log("[resumeButton] Set window.gameplayActive to true");
 
+                    const header = document.getElementById("mainHeader"); if (header) header.style.display = "none";
+
                     document.querySelector('.start-screen').style.display = 'none';
                     console.log("[resumeButton] Set start-screen display to 'none'.");
                     document.querySelector('.progress-actions').style.display = 'block';
@@ -4093,6 +4465,9 @@
                     if (prog.unitName) { window.currentUnitName = prog.unitName; }
                     if (prog.jsonPath) { window.currentJsonPath = prog.jsonPath; }
 
+                    // Update Tab Title
+                    document.title = `${window.currentUnitName || '單元'} ｜ 臺大醫測驗網`;
+
                     // update resume label and progress in case UI is visible
                     try {
                         const unitNameText = (prog.unitName || window.currentUnitName || '單元');
@@ -4134,6 +4509,8 @@
                     fetchLeaderboard().catch(err => console.error("[resumeButton] Failed to fetch leaderboard on resume:", err));
 
                     document.querySelector('.start-screen').style.display = 'none';
+                    if (header) header.style.display = "none";
+
                     document.querySelector('.flashcard-container').style.display = 'flex';
 
                     console.log("[resumeButton] Adding event listeners for game interactions.");
@@ -4207,6 +4584,8 @@
                         }
                     }
                     showAlertModal('進度已清除');
+                    const header = document.getElementById("mainHeader"); if (header) header.style.display = "flex";
+
 
                     document.querySelector('.flashcard-container').style.display = 'none';
                     document.querySelector('.start-screen').style.display = 'flex';
@@ -4382,7 +4761,7 @@
             cardAnswerDiv.style.display = "flex";
 
             if (checkAns(userAnswer, data[x].answer)) {
-                showAnsDiv.innerHTML = `<strong style="color: #10B981;">對了欸！！🥹</strong> 答案是：${data[x].answer.join(' / ')}`;
+                showAnsDiv.innerHTML = `<strong style="color: #10B981;">正確</strong> 答案是：${data[x].answer.join(' / ')}`;
                 if (data[x].answer && data[x].answer.length > 0) {
                     const primaryAnswerToSpeak = data[x].answer[0];
                     if (primaryAnswerToSpeak) {
@@ -4392,7 +4771,7 @@
                 showExplanation();
                 updateCorrect();
             } else {
-                showAnsDiv.innerHTML = `<strong style="color: #EF4444;">錯了錯了😭</strong> 正確答案是：${data[x].answer.join(' / ')}`;
+                showAnsDiv.innerHTML = `<strong style="color: #EF4444;">錯誤</strong> 正確答案是：${data[x].answer.join(' / ')}`;
                 if (data[x].answer && data[x].answer.length > 0) {
                     const primaryAnswerToSpeak = data[x].answer[0];
                     if (primaryAnswerToSpeak) {
@@ -4453,7 +4832,7 @@
 
             if (hasExplanation) {
                 const sanitizedExplanation = explanationText.replace(/<script.*?>.*?<\/script>/gi, '');
-                expDiv.innerHTML = `<strong>偷偷告訴你為什麼：</strong>${sanitizedExplanation}`;
+                expDiv.innerHTML = `<strong>詳解：</strong>${sanitizedExplanation}`;
             } else {
                 expDiv.innerHTML = `
                     <div id="no-explanation-message" style="position: relative; display: inline-block;">
@@ -5119,6 +5498,8 @@
                         window.currentPlayer = (auth.currentUser.displayName || auth.currentUser.email || "使用者");
                         window.gameplayActive = true;
 
+                        const header = document.getElementById('mainHeader');
+                        if (header) header.style.display = 'none';
                         document.querySelector('.start-screen').style.display = 'none';
                         document.querySelector('.flashcard-container').style.display = 'flex';
 
