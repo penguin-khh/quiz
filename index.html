@@ -13,7 +13,8 @@
     <link rel="icon" type="image/svg+xml" href="icon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+        media="print" onload="this.media='all'">
     <noscript>
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
     </noscript>
@@ -268,9 +269,11 @@
             transition: color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
         }
 
-        .tab-btn:hover {
-            color: var(--accent-green);
-            transform: translateY(-1px);
+        @media (hover: hover) {
+            .tab-btn:hover {
+                color: var(--accent-green);
+                transform: translateY(-1px);
+            }
         }
 
         .tab-btn.active {
@@ -291,10 +294,12 @@
             animation: fadeIn 0.6s ease forwards;
         }
 
-        .card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 10px 20px var(--shadow-color);
-            border-color: var(--border-secondary);
+        @media (hover: hover) {
+            .card:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 10px 20px var(--shadow-color);
+                border-color: var(--border-secondary);
+            }
         }
 
         .card h3 {
@@ -427,10 +432,12 @@
             box-shadow: 0 2px 5px var(--shadow-color);
         }
 
-        .start-button:hover {
-            background-color: var(--accent-blue-hover);
-            box-shadow: 0 4px 8px var(--shadow-color);
-            transform: translateY(-2px);
+        @media (hover: hover) {
+            .start-button:hover {
+                background-color: var(--accent-blue-hover);
+                box-shadow: 0 4px 8px var(--shadow-color);
+                transform: translateY(-2px);
+            }
         }
 
         .start-button:active {
@@ -443,10 +450,12 @@
             box-shadow: 0 2px 8px rgba(121, 168, 143, 0.25);
         }
 
-        #modalStartQuizBtn:not(:disabled):hover {
-            background-color: var(--accent-blue-hover);
-            transform: translateY(-2px);
-            box-shadow: 0 6px 16px rgba(121, 168, 143, 0.4);
+        @media (hover: hover) {
+            #modalStartQuizBtn:not(:disabled):hover {
+                background-color: var(--accent-blue-hover);
+                transform: translateY(-2px);
+                box-shadow: 0 6px 16px rgba(121, 168, 143, 0.4);
+            }
         }
 
         #modalStartQuizBtn:not(:disabled):active {
@@ -458,12 +467,14 @@
             border-width: 1.5px !important;
         }
 
-        #modalOpenDocBtn:not(:disabled):hover {
-            background-color: rgba(109, 138, 150, 0.12) !important;
-            color: var(--accent-blue) !important;
-            box-shadow: 0 4px 12px rgba(109, 138, 150, 0.15);
-            border-color: var(--accent-blue) !important;
-            transform: translateY(-2px);
+        @media (hover: hover) {
+            #modalOpenDocBtn:not(:disabled):hover {
+                background-color: rgba(109, 138, 150, 0.12) !important;
+                color: var(--accent-blue) !important;
+                box-shadow: 0 4px 12px rgba(109, 138, 150, 0.15);
+                border-color: var(--accent-blue) !important;
+                transform: translateY(-2px);
+            }
         }
 
         #modalOpenDocBtn:not(:disabled):active {
@@ -480,8 +491,10 @@
             animation: none;
         }
 
-        #resumeButton:hover {
-            background: var(--bg-secondary);
+        @media (hover: hover) {
+            #resumeButton:hover {
+                background: var(--bg-secondary);
+            }
         }
 
         body.dark-mode #resumeButton {
@@ -535,8 +548,10 @@
             transition: transform 0.2s ease;
         }
 
-        #signInBtn:hover {
-            transform: scale(1.05);
+        @media (hover: hover) {
+            #signInBtn:hover {
+                transform: scale(1.05);
+            }
         }
 
         /* Dark mode styles for sign in button */
@@ -546,9 +561,11 @@
             border: 1px solid var(--border-primary) !important;
         }
 
-        body.dark-mode #signInBtn:hover {
-            background-color: var(--bg-primary) !important;
-            border-color: var(--border-secondary) !important;
+        @media (hover: hover) {
+            body.dark-mode #signInBtn:hover {
+                background-color: var(--bg-primary) !important;
+                border-color: var(--border-secondary) !important;
+            }
         }
 
         #greeting {
@@ -581,8 +598,10 @@
             line-height: 1;
         }
 
-        .edit-nickname-btn:hover {
-            background: var(--bg-primary);
+        @media (hover: hover) {
+            .edit-nickname-btn:hover {
+                background: var(--bg-primary);
+            }
         }
 
         /* 暱稱編輯樣式 */
@@ -621,10 +640,12 @@
             min-width: 80px;
         }
 
-        #saveNicknameBtn:hover {
-            background-color: #6B9B7F;
-            transform: translateY(-1px);
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        @media (hover: hover) {
+            #saveNicknameBtn:hover {
+                background-color: #6B9B7F;
+                transform: translateY(-1px);
+                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            }
         }
 
         #saveNicknameBtn:active {
@@ -728,8 +749,10 @@
             transition: background-color 0.3s;
         }
 
-        .login-form button:hover {
-            background-color: #6B9B7F;
+        @media (hover: hover) {
+            .login-form button:hover {
+                background-color: #6B9B7F;
+            }
         }
 
         .login-form button:disabled {
@@ -766,8 +789,10 @@
             cursor: pointer;
         }
 
-        .login-toggle a:hover {
-            text-decoration: underline;
+        @media (hover: hover) {
+            .login-toggle a:hover {
+                text-decoration: underline;
+            }
         }
 
         .forgot-password-link {
@@ -775,9 +800,11 @@
             margin-left: 15px;
         }
 
-        .forgot-password-link:hover {
-            color: #c0392b !important;
-            text-decoration: underline;
+        @media (hover: hover) {
+            .forgot-password-link:hover {
+                color: #c0392b !important;
+                text-decoration: underline;
+            }
         }
 
         .close-modal {
@@ -790,8 +817,10 @@
             cursor: pointer;
         }
 
-        .close-modal:hover {
-            color: #333333;
+        @media (hover: hover) {
+            .close-modal:hover {
+                color: #333333;
+            }
         }
 
         /* Dark mode styles for login modal */
@@ -832,8 +861,10 @@
             color: var(--text-secondary);
         }
 
-        body.dark-mode .close-modal:hover {
-            color: var(--text-primary);
+        @media (hover: hover) {
+            body.dark-mode .close-modal:hover {
+                color: var(--text-primary);
+            }
         }
 
         .dropdown-menu {
@@ -899,8 +930,10 @@
             border: 2px solid var(--bg-secondary);
         }
 
-        .dropdown-content::-webkit-scrollbar-thumb:hover {
-            background-color: var(--accent-blue-hover);
+        @media (hover: hover) {
+            .dropdown-content::-webkit-scrollbar-thumb:hover {
+                background-color: var(--accent-blue-hover);
+            }
         }
 
 
@@ -950,10 +983,12 @@
             margin-bottom: 4px;
         }
 
-        .dropdown-item:hover {
-            background-color: var(--accent-blue-hover);
-            color: var(--bg-secondary);
-            transform: none;
+        @media (hover: hover) {
+            .dropdown-item:hover {
+                background-color: var(--accent-blue-hover);
+                color: var(--bg-secondary);
+                transform: none;
+            }
         }
 
         .modal-errata-number {
@@ -990,9 +1025,11 @@
             transition: color 0.3s ease;
         }
 
-        .footer a:hover {
-            color: var(--accent-blue-hover);
-            text-decoration: none;
+        @media (hover: hover) {
+            .footer a:hover {
+                color: var(--accent-blue-hover);
+                text-decoration: none;
+            }
         }
 
         .day-night-toggle {
@@ -1017,8 +1054,10 @@
             outline: none;
         }
 
-        .day-night-toggle:hover {
-            transform: scale(1.05);
+        @media (hover: hover) {
+            .day-night-toggle:hover {
+                transform: scale(1.05);
+            }
         }
 
         body.dark-mode .day-night-toggle {
@@ -1048,8 +1087,10 @@
             transition: transform 0.2s ease, background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
         }
 
-        .star-top:hover {
-            transform: scale(1.05);
+        @media (hover: hover) {
+            .star-top:hover {
+                transform: scale(1.05);
+            }
         }
 
         body.dark-mode .star-top {
@@ -1149,10 +1190,12 @@
             }
         }
 
-        .progress-item:hover {
-            background-color: var(--bg-secondary);
-            border-color: var(--border-secondary);
-            transform: scale(1.03);
+        @media (hover: hover) {
+            .progress-item:hover {
+                background-color: var(--bg-secondary);
+                border-color: var(--border-secondary);
+                transform: scale(1.03);
+            }
         }
 
         .progress-number-orange {
@@ -1257,8 +1300,10 @@
             transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
         }
 
-        .star-toggle:hover {
-            transform: scale(1.05);
+        @media (hover: hover) {
+            .star-toggle:hover {
+                transform: scale(1.05);
+            }
         }
 
         .star-toggle.active {
@@ -1332,14 +1377,16 @@
             border: 1px solid transparent;
         }
 
-        .dont-know-button:hover {
-            color: var(--accent-blue-hover);
-            background-color: rgba(var(--accent-blue-rgb, 109, 138, 150), 0.08);
-            transform: scale(1.02);
-        }
+        @media (hover: hover) {
+            .dont-know-button:hover {
+                color: var(--accent-blue-hover);
+                background-color: rgba(var(--accent-blue-rgb, 109, 138, 150), 0.08);
+                transform: scale(1.02);
+            }
 
-        body.dark-mode .dont-know-button:hover {
-            --accent-blue-rgb: 122, 160, 178;
+            body.dark-mode .dont-know-button:hover {
+                --accent-blue-rgb: 122, 160, 178;
+            }
         }
 
         .answer-button {
@@ -1348,10 +1395,12 @@
             box-shadow: 0 2px 5px var(--shadow-color);
         }
 
-        .answer-button:hover {
-            background-color: var(--accent-blue-hover);
-            box-shadow: 0 4px 8px var(--shadow-color);
-            transform: translateY(-2px);
+        @media (hover: hover) {
+            .answer-button:hover {
+                background-color: var(--accent-blue-hover);
+                box-shadow: 0 4px 8px var(--shadow-color);
+                transform: translateY(-2px);
+            }
         }
 
         .dont-know-button:active,
@@ -1451,8 +1500,10 @@
             transition: color 0.3s ease;
         }
 
-        #showExplanation .contribute-link:hover {
-            color: var(--accent-blue-hover);
+        @media (hover: hover) {
+            #showExplanation .contribute-link:hover {
+                color: var(--accent-blue-hover);
+            }
         }
 
         .contribution-area {
@@ -1496,8 +1547,10 @@
             float: right;
         }
 
-        .contribution-area button:hover {
-            background-color: var(--accent-blue-hover);
+        @media (hover: hover) {
+            .contribution-area button:hover {
+                background-color: var(--accent-blue-hover);
+            }
         }
 
         .contribution-area button:active {
@@ -1547,16 +1600,18 @@
             margin-top: 15px;
         }
 
-        .next-button:hover {
-            background-color: var(--accent-blue);
-            color: var(--bg-secondary);
-            border-color: var(--accent-blue);
-            transform: translateY(-1px);
-            box-shadow: 0 2px 6px rgba(var(--accent-blue-rgb, 109, 138, 150), 0.2);
-        }
+        @media (hover: hover) {
+            .next-button:hover {
+                background-color: var(--accent-blue);
+                color: var(--bg-secondary);
+                border-color: var(--accent-blue);
+                transform: translateY(-1px);
+                box-shadow: 0 2px 6px rgba(var(--accent-blue-rgb, 109, 138, 150), 0.2);
+            }
 
-        body.dark-mode .next-button:hover {
-            --accent-blue-rgb: 122, 160, 178;
+            body.dark-mode .next-button:hover {
+                --accent-blue-rgb: 122, 160, 178;
+            }
         }
 
         .next-button:active {
@@ -1665,9 +1720,11 @@
             transition: color 0.3s ease, transform 0.3s ease;
         }
 
-        .close:hover {
-            color: var(--accent-blue-hover);
-            transform: rotate(90deg);
+        @media (hover: hover) {
+            .close:hover {
+                color: var(--accent-blue-hover);
+                transform: rotate(90deg);
+            }
         }
 
         .modal-content h2 {
@@ -1809,8 +1866,10 @@
             border: 2px solid var(--bg-secondary);
         }
 
-        .leaderboard::-webkit-scrollbar-thumb:hover {
-            background-color: var(--accent-blue-hover);
+        @media (hover: hover) {
+            .leaderboard::-webkit-scrollbar-thumb:hover {
+                background-color: var(--accent-blue-hover);
+            }
         }
 
         .leaderboard::after {
@@ -1878,9 +1937,11 @@
             color: var(--accent-blue);
         }
 
-        .leaderboard:hover::after {
-            opacity: 0;
-            transition: opacity 0.3s ease;
+        @media (hover: hover) {
+            .leaderboard:hover::after {
+                opacity: 0;
+                transition: opacity 0.3s ease;
+            }
         }
 
         .tooltip {
@@ -1915,9 +1976,11 @@
             transition: opacity 0.2s ease;
         }
 
-        #no-explanation-message:hover .tooltip {
-            visibility: visible;
-            opacity: 1;
+        @media (hover: hover) {
+            #no-explanation-message:hover .tooltip {
+                visibility: visible;
+                opacity: 1;
+            }
         }
 
         .alert-modal {
@@ -1980,16 +2043,19 @@
             pointer-events: none;
         }
 
-        .nav-button:hover {
-            color: var(--accent-blue);
+        @media (hover: hover) {
+            .nav-button:hover {
+                color: var(--accent-blue);
+            }
+
+            .nav-button:hover::before {
+                width: 80px;
+                height: 80px;
+                opacity: 0.4;
+                filter: blur(10px);
+            }
         }
 
-        .nav-button:hover::before {
-            width: 80px;
-            height: 80px;
-            opacity: 0.4;
-            filter: blur(10px);
-        }
 
         @media screen and (max-width: 768px) {
             .leaderboard {
@@ -2027,6 +2093,49 @@
 
             .progress-number-orange {
                 margin-right: 0;
+            }
+        }
+
+        /* 手機模式下取消所有 hover 效果，以防止「粘性」hover，但保留 .active 等選中狀態 */
+        @media (hover: none) {
+            * {
+                -webkit-tap-highlight-color: transparent;
+            }
+
+            /* 取消 Tailwind 的 hover 效果 (針對 transform) */
+            [class*="hover:"]:hover,
+            .group:hover [class*="group-hover:"] {
+                transform: none !important;
+                transition: none !important;
+            }
+
+            /* 針對單元選擇按鈕 (unit selection buttons) 的 hover 進行取消，但保留選中狀態 */
+            /* 只有在沒有選中樣式類別時才重製邊框 */
+            .hover\:border-\[var\(--accent-blue\)\]:hover:not(.border-\[var\(--accent-blue\)\]) {
+                border-color: var(--border-primary) !important;
+            }
+
+            /* 針對主畫面題庫卡片的 group-hover 特別取消顏色變化，回到初始變數 */
+            .group:hover .group-hover\:bg-\[var\(--accent-blue\)\],
+            .group:hover .group-hover\:bg-white {
+                background-color: var(--bg-primary) !important;
+            }
+            .group:hover .group-hover\:border-\[var\(--accent-blue\)\],
+            .group:hover .group-hover\:border-white {
+                border-color: var(--border-secondary) !important;
+            }
+            .group:hover .group-hover\:text-white,
+            .group:hover .group-hover\:text-\[var\(--accent-blue\)\],
+            .group:hover .group-hover\:text-gray-500 {
+                color: var(--text-secondary) !important;
+            }
+            .group:hover .group-hover\:opacity-100 {
+                opacity: 0 !important;
+            }
+            
+            /* 讓按鈕在點擊時有明顯的反饋 */
+            .tab-btn:active, .card:active, .start-button:active, .answer-button:active, #unitModalList button:active {
+                opacity: 0.7;
             }
         }
     </style>
@@ -2807,17 +2916,17 @@
         function preloadImageAtIndex(index) {
             if (!data || !data[index]) return;
             const item = data[index];
-            
-            const fullPath = resolveImagePath(item); 
-            
+
+            const fullPath = resolveImagePath(item);
+
             if (!fullPath || preloadedImagePaths.has(fullPath) || pendingPreloadMap.has(fullPath)) return;
-        
+
             const img = new Image();
             img.decoding = 'async';
             if ('loading' in HTMLImageElement.prototype) {
                 img.loading = 'eager';
             }
-        
+
             pendingPreloadMap.set(fullPath, img);
             img.onload = () => {
                 preloadedImagePaths.add(fullPath);
@@ -3340,7 +3449,7 @@
                             return;
                         }
                     }
-                    
+
                     window.currentPlayer = (auth.currentUser.displayName || auth.currentUser.email || "使用者");
                     window.gameplayActive = true;
                     console.log("[createStartHandler] Set window.gameplayActive to true");
@@ -3751,7 +3860,7 @@
                         return;
                     }
                 }
-                
+
                 const container = document.getElementById("docContainer");
                 const content = document.getElementById("docContent");
                 container.style.display = 'block';
@@ -4232,7 +4341,7 @@
         function checkAns(input, ansArr) {
             if (!Array.isArray(ansArr)) return false;
             const normalizedInput = input.replace(/[\p{P}\s]/gu, "").toLowerCase().replace(/s/g, "");
-            return ansArr.some(ans => 
+            return ansArr.some(ans =>
                 ans.replace(/[\p{P}\s]/gu, "").toLowerCase().replace(/s/g, "") === normalizedInput
             );
         }
