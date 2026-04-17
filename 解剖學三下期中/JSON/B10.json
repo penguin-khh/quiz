@@ -23,7 +23,8 @@
         "num": "B10_3",
         "path": "B10/B10_3.webp",
         "answer": [
-            "(Left) Recurrent laryngeal nerve"
+            "Left Recurrent laryngeal nerve",
+            "Recurrent laryngeal nerve"
         ],
         "explanation": "在氣管旁，從下方穿入 thyroid gland 。",
         "description": ""
@@ -138,8 +139,10 @@
         "num": "B10_15",
         "path": "B10/B10_15.webp",
         "answer": [
-            "(temporal and zygomatic br. of) facial n.",
-            "(temporal and zygomatic branch of) facial nerve"
+            "Temporal and zygomatic br. of facial n.",
+            "Temporal and zygomatic branch of facial nerve",
+            "Facial n.",
+            "Facial nerve"
         ],
         "explanation": "Facial nerve 從 trunk 出來後被 parotid gland 包覆， 分為 5 個 branch，可用 parotid duct 定位。考試時指了 temporal branch 跟 zygomatic branch， 但沒有寫 be specific，故寫 facial n.即可。",
         "description": ""

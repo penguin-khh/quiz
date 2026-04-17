@@ -66,8 +66,9 @@
         "num": "B09_8",
         "path": "B09/B09_8.webp",
         "answer": [
-            "Mandibular n. / CN5-3",
-            "Mandibular nerve / CN5-3"
+            "Mandibular n.",
+            "Mandibular nerve",
+            "CN5-3"
         ],
         "explanation": "此孔洞為 Foramen ovale，CN5-3 由此穿出。",
         "description": ""
@@ -133,7 +134,8 @@
         "num": "B09_15",
         "path": "B09/B09_15.webp",
         "answer": [
-            "mandibular nerve(CN5-3)"
+            "Mandibular nerve",
+            "CN5-3"
         ],
         "explanation": "此孔洞為 Foramen ovale，mandibular nerve(CN5-3) 由此穿出。",
         "description": ""

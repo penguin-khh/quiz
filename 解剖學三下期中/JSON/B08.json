@@ -205,8 +205,9 @@
     "num": "B08_23",
     "path": "B08/B08_23.webp",
     "answer": [
-      "oculomotor n. (CN III)",
-      "oculomotor nerve (CN III)"
+      "Oculomotor n.",
+      "Oculomotor nerve",
+      "CN3"
     ],
     "explanation": "由位置可判斷出是控制眼球運動的 medial rectus m., 其支配 神經為 oculomotor n.",
     "description": ""
@@ -215,8 +216,9 @@
     "num": "B08_24",
     "path": "B08/B08_24.webp",
     "answer": [
-      "Trochlear n. (CN IV)",
-      "Trochlear nerve (CN IV)"
+      "Trochlear n.",
+      "Trochlear nerve",
+      "CN4"
     ],
     "explanation": "旁邊伴行的較粗神經(編號 18)為 oculomotor n. (CN III)",
     "description": ""

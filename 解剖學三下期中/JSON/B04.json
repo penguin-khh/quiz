@@ -72,7 +72,8 @@
         "num": "B04_8",
         "path": "B04/B04_8.webp",
         "answer": [
-            "Internal terminal filum(Filum terminale internum)"
+            "Filum terminale internum",
+            "Internal terminal filum"
         ],
         "explanation": "從 conus medullaris 一路延伸 到 dura sac 的尾端， 質地較粗，與一旁的 cauda equina 不同。其他：A = dura mater、B = conus medullaris、D = cauda equina",
         "description": ""
@@ -101,7 +102,8 @@
         "num": "B04_11",
         "path": "B04/B04_11.webp",
         "answer": [
-            "Axis (C2)"
+            "C2",
+            "Axis"
         ],
         "explanation": "凸起的是 dens(這題我也不清楚在做甚麼@@ 當作 笑話吧)。",
         "description": ""
