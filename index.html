@@ -2421,7 +2421,7 @@
     <header class="md-app-bar" id="mainHeader">
         <a href="#" class="app-bar-brand">
             <img src="icon.svg" alt="Logo" class="app-bar-logo">
-            <span class="hidden sm:inline">臺大醫測驗網</span>
+            <span>臺大醫測驗網</span>
         </a>
         <div class="app-bar-actions">
             <button id="dayNightToggle" class="day-night-toggle" aria-label="切換到夜晚模式">
@@ -3355,8 +3355,8 @@
         }
 
         function initDayNightToggle() {
-            const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-            isDay = !prefersDark;
+            // Default to light mode (isDay = true) regardless of system setting
+            isDay = true;
 
             if (isDay) {
                 renderSun();
@@ -3372,20 +3372,7 @@
 
             dayNightToggle.addEventListener('click', toggleTheme);
 
-            window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
-                isDay = !event.matches;
-                if (isDay) {
-                    document.body.classList.remove('dark-mode');
-                    renderSun();
-                    dayNightToggle.setAttribute('aria-label', '切換到夜晚模式');
-                } else {
-                    document.body.classList.add('dark-mode');
-                    renderMoon();
-                    dayNightToggle.setAttribute('aria-label', '切換到白天模式');
-                }
-                const bodyStyles = window.getComputedStyle(document.body);
-                document.documentElement.style.setProperty('--toggle-moon-mask', bodyStyles.getPropertyValue('--bg-primary'));
-            });
+            // Removed automatic system theme switching to respect "default always light" preference
         }
         async function writeScore(finalScore) {
             const uid = window.currentUserUid;
@@ -3801,7 +3788,7 @@
 
                     if (jsonPath.includes('/解剖學三下期中')) {
                         const userEmail = auth.currentUser.email || '';
-                        if (!userEmail.endsWith('@gmail.com')) {
+                        if (!userEmail.endsWith('@g.ntu.edu.tw')) {
                             showAlertModal('解剖學請使用學校 Gmail 登入');
                             window.gameplayActive = false;
                             return;
@@ -4225,7 +4212,7 @@
 
                 if (jsonPath.includes('/解剖學三下期中')) {
                     const userEmail = auth.currentUser.email || '';
-                    if (!userEmail.endsWith('@gmail.com')) {
+                    if (!userEmail.endsWith('@g.ntu.edu.tw')) {
                         showAlertModal('解剖學請使用學校 Gmail 登入');
                         return;
                     }
