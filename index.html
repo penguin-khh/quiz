@@ -3331,6 +3331,16 @@
                         window.gameplayActive = false;
                         return;
                     }
+
+                    if (jsonPath.includes('/解剖學三下期中')) {
+                        const userEmail = auth.currentUser.email || '';
+                        if (!userEmail.endsWith('@g.ntu.edu.tw')) {
+                            showAlertModal('解剖學請使用學校 Gmail 登入');
+                            window.gameplayActive = false;
+                            return;
+                        }
+                    }
+                    
                     window.currentPlayer = (auth.currentUser.displayName || auth.currentUser.email || "使用者");
                     window.gameplayActive = true;
                     console.log("[createStartHandler] Set window.gameplayActive to true");
@@ -3733,6 +3743,15 @@
                     showAlertModal('請先登入');
                     return;
                 }
+
+                if (jsonPath.includes('/解剖學三下期中')) {
+                    const userEmail = auth.currentUser.email || '';
+                    if (!userEmail.endsWith('@g.ntu.edu.tw')) {
+                        showAlertModal('解剖學請使用學校 Gmail 登入');
+                        return;
+                    }
+                }
+                
                 const container = document.getElementById("docContainer");
                 const content = document.getElementById("docContent");
                 container.style.display = 'block';
