@@ -4532,7 +4532,7 @@
 
                         const showAnsDiv = document.getElementById("showAnswer");
                         if (data[x] && data[x].answer) {
-                            showAnsDiv.innerHTML = `<strong style="color: #F59E0B;">答案：</strong>${data[x].answer.join(' / ')}`;
+                            showAnsDiv.innerHTML = `<strong style="color: #F59E0B;">答案</strong>${data[x].answer.join(' / ')}`;
                             console.log("[resumeButton] Displaying answer for resumed question:", data[x].answer.join(' / '));
                             if (data[x].answer.length > 0 && data[x].answer[0]) {
                                 addOrUpdateSpeakButton(data[x].answer[0], showAnsDiv);
