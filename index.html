@@ -2517,8 +2517,8 @@
                             <div class="resume-progress-fill h-full bg-[var(--accent-blue)]" id="resumeProgressFill">
                             </div>
                         </div>
-                        <span class="resume-progress-text text-xs text-gray-500 mt-2 block" id="resumeProgressText">已完成
-                            0%</span>
+                        <span class="resume-progress-text text-xs text-gray-500 mt-2 block"
+                            id="resumeProgressText">0%</span>
                     </div>
                     <div class="text-center mt-4">
                         <button id="restartProgress" class="restart-progress-btn">
@@ -2767,7 +2767,7 @@
                 if (resumeProgress && fill && text) {
                     resumeProgress.style.display = 'flex';
                     fill.style.width = `${percent}%`;
-                    text.textContent = `已完成 ${percent}%`;
+                    text.textContent = `${percent}%`;
                 }
                 document.querySelector('.progress-actions').style.display = 'block';
             } else {
@@ -4486,7 +4486,7 @@
                         if (resumeProgress && fill && text) {
                             resumeProgress.style.display = 'flex';
                             fill.style.width = `${percent}%`;
-                            text.textContent = `已完成 ${percent}%`;
+                            text.textContent = `${percent}%`;
                         }
                     } catch (e) { }
 
@@ -4813,7 +4813,7 @@
             var cardAnswerDiv = document.querySelector(".card-answer");
             cardAnswerDiv.style.display = "flex";
 
-            showAnsDiv.innerHTML = `<strong style="color: #F59E0B;">答案：</strong>${data[x].answer.join(' / ')}`;
+            showAnsDiv.innerHTML = `<strong style="color: #F59E0B;">答案 </strong>${data[x].answer.join(' / ')}`;
             if (data[x].answer && data[x].answer.length > 0) {
                 const primaryAnswerToSpeak = data[x].answer[0];
                 if (primaryAnswerToSpeak) {
@@ -5152,7 +5152,7 @@
                         content += `<img src="${sanitizedPath}" loading="lazy" decoding="async" alt="Image for ${sanitizedAlt}" style="max-width: 200px; margin-bottom: 8px; border-radius: 4px;">`;
                     } else { content += '<p><i>（沒跑出圖片）</i></p>'; }
                     const sanitizedAnswer = escapeHtml(answerText);
-                    content += `<p><strong>答案：</strong>${sanitizedAnswer}</p>`;
+                    content += `<p><strong>答案 </strong>${sanitizedAnswer}</p>`;
                     const explanationText = item.explanation?.trim();
                     if (explanationText && explanationText !== "\"\"" && explanationText !== "\"\"") {
                         const sanitizedExplanation = explanationText.replace(/<script.*?>.*?<\/script>/gi, '');
@@ -5454,7 +5454,7 @@
                             content += `<img src="${sanitizedPath}" loading="lazy" decoding="async" alt="Image for ${sanitizedAlt}" style="max-width: 150px; height:auto; margin-bottom: 8px; border-radius: 4px;">`;
                         } else { content += '<p><i>（沒跑出圖片）</i></p>'; }
                         const sanitizedAnswer = escapeHtml(answerText);
-                        content += `<p><strong>答案：</strong>${sanitizedAnswer}</p>`;
+                        content += `<p><strong>答案 </strong>${sanitizedAnswer}</p>`;
                         const explanationText = item.explanation?.trim();
                         if (explanationText && explanationText !== "\"\"" && explanationText !== "\"\"") {
                             const sanitizedExplanation = explanationText.replace(/<script.*?>.*?<\/script>/gi, '');
