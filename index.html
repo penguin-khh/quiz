@@ -1408,7 +1408,7 @@
         .progress {
             display: flex;
             justify-content: space-between;
-            margin-bottom: 24px;
+            margin-bottom: 10px;
             gap: 16px;
             padding: 0;
             background-color: transparent;
@@ -1459,7 +1459,7 @@
             justify-content: center;
             align-items: center;
             overflow: hidden;
-            margin-bottom: 24px;
+            margin-bottom: 10px;
             border-radius: 24px;
             background-color: var(--md-sys-color-surface-container);
             box-shadow: 0 2px 8px var(--shadow-color);
@@ -1564,7 +1564,7 @@
         }
 
         .answer-input-container {
-            margin-bottom: 24px;
+            margin-bottom: 10px;
         }
 
         .answer-input {
@@ -2597,8 +2597,6 @@
             </div>
             <button id="next" class="next-button">下一個</button>
         </div>
-
-        <div class="your-answer-label">這是什麼？</div>
         <div class="answer-input-container">
             <input id="answer" type="text" placeholder="把答案打在這" class="answer-input" autocomplete="off"
                 autocorrect="off" autocapitalize="off" spellcheck="false">
@@ -5176,7 +5174,7 @@
             if (!inputElement) return;
             const desktopBreakpoint = 1024;
             if (window.innerWidth >= desktopBreakpoint) {
-                inputElement.placeholder = '把答案打在這，你可以偷按按看 / 看看';
+                inputElement.placeholder = '把答案打在這，按 Enter 可直接輸入';
             } else {
                 inputElement.placeholder = '把答案打在這';
             }
