@@ -3600,7 +3600,7 @@
             cardAnswerDiv.style.display = "flex";
             document.querySelector('.answer-input-container').style.visibility = 'hidden';
             document.querySelector('.bottom-buttons').style.visibility = 'hidden';
-            document.querySelector('.your-answer-label').style.visibility = 'hidden';
+
             nextBtn.style.display = 'block';
 
             if (wrongList.length > 0) {
@@ -3676,7 +3676,7 @@
             document.querySelector('.card-answer').style.display = 'none';
             document.querySelector('.answer-input-container').style.visibility = 'visible';
             document.querySelector('.bottom-buttons').style.visibility = 'visible';
-            document.querySelector('.your-answer-label').style.visibility = 'visible';
+
             viewing = false;
 
             nextProb();
@@ -4541,7 +4541,7 @@
                         console.log("[resumeButton] Setting viewing to true. UI elements for answering will be hidden.");
                         document.querySelector('.answer-input-container').style.visibility = 'hidden';
                         document.querySelector('.bottom-buttons').style.visibility = 'hidden';
-                        document.querySelector('.your-answer-label').style.visibility = 'hidden';
+
 
                         const cardAnswerDiv = document.querySelector(".card-answer");
                         cardAnswerDiv.style.display = "flex";
@@ -4758,7 +4758,7 @@
             viewing = true;
             document.querySelector('.answer-input-container').style.visibility = 'hidden';
             document.querySelector('.bottom-buttons').style.visibility = 'hidden';
-            document.querySelector('.your-answer-label').style.visibility = 'hidden';
+
 
             var showAnsDiv = document.getElementById("showAnswer");
             var cardAnswerDiv = document.querySelector(".card-answer");
@@ -4807,7 +4807,7 @@
             viewing = true;
             document.querySelector('.answer-input-container').style.visibility = 'hidden';
             document.querySelector('.bottom-buttons').style.visibility = 'hidden';
-            document.querySelector('.your-answer-label').style.visibility = 'hidden';
+
 
             var showAnsDiv = document.getElementById("showAnswer");
             var cardAnswerDiv = document.querySelector(".card-answer");
@@ -4995,7 +4995,7 @@
             document.querySelector('.card-answer').style.display = 'none';
             document.querySelector('.answer-input-container').style.visibility = 'visible';
             document.querySelector('.bottom-buttons').style.visibility = 'visible';
-            document.querySelector('.your-answer-label').style.visibility = 'visible';
+
 
             resetTime();
             countdown();
