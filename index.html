@@ -6,14 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
-    <meta name="apple-mobile-web-app-title" content="臺大醫測驗網">
+    <meta name="apple-mobile-web-app-title" content="臺大醫跑臺機">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-    <meta name="description" content="國立臺灣大學醫學系必修課測驗網">
-    <meta name="keywords" content="國立臺灣大學醫學系必修課測驗網">
+    <meta name="description" content="國立臺灣大學醫學系必修課跑臺機">
+    <meta name="keywords" content="國立臺灣大學醫學系必修課跑臺機">
     <script type="text/JavaScript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.1/jquery.min.js"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
     <script src="https://cdn.tailwindcss.com"></script>
-    <title>臺大醫測驗網</title>
+    <title>臺大醫跑臺機</title>
     <link rel="icon" type="image/svg+xml" href="images/icon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2436,7 +2436,7 @@
     <header class="md-app-bar" id="mainHeader">
         <a href="#" class="app-bar-brand">
             <img src="images/icon.svg" alt="Logo" class="app-bar-logo">
-            <span>臺大醫測驗網</span>
+            <span>臺大醫跑臺機</span>
         </a>
         <div class="app-bar-actions">
             <button id="dayNightToggle" class="day-night-toggle" aria-label="切換到夜晚模式">
@@ -3636,7 +3636,7 @@
                     if (progressActionsEl) progressActionsEl.style.display = 'none';
                     if (startButtonsEl) startButtonsEl.style.display = 'flex';
                     fetchLeaderboard();
-                    document.title = "臺大醫測驗網";
+                    document.title = "臺大醫跑臺機";
                 }, 3000);
             }
         }
@@ -3857,7 +3857,7 @@
                     }
 
                     // Update Tab Title
-                    document.title = `${window.currentUnitName} ｜ 臺大醫測驗網`;
+                    document.title = `${window.currentUnitName} ｜ 臺大醫跑臺機`;
 
                     try {
                         let jsonData;
@@ -4019,7 +4019,7 @@
                                 ${quiz.title}
                                 ${quiz.subtitle ? `<span class="block text-xs font-normal text-[var(--text-secondary)] group-hover:text-[var(--accent-blue)] opacity-80 mt-1 transition-colors duration-300">${quiz.subtitle}</span>` : ''}
                             </h3>
-                            <div class="mt-auto w-full pt-4">
+                            <div class="mt-auto w-full">
                                  <div class="w-full bg-[var(--bg-primary)] border border-[var(--border-secondary)] text-[var(--text-secondary)] font-medium py-2.5 px-4 rounded-lg group-hover:bg-[var(--accent-blue)] group-hover:border-[var(--accent-blue)] group-hover:text-white transition-all duration-300 text-center text-sm shadow-sm flex justify-center items-center gap-2 relative">
                                     <span class="transition-transform duration-300 group-hover:-translate-x-2">選擇單元</span>
                                     <i data-lucide="arrow-right" class="w-4 h-4 opacity-0 scale-0 group-hover:opacity-100 group-hover:scale-100 transition-all duration-300 absolute right-6"></i>
@@ -4468,7 +4468,7 @@
                     if (prog.jsonPath) { window.currentJsonPath = prog.jsonPath; }
 
                     // Update Tab Title
-                    document.title = `${window.currentUnitName || '單元'} ｜ 臺大醫測驗網`;
+                    document.title = `${window.currentUnitName || '單元'} ｜ 臺大醫跑臺機`;
 
                     // update resume label and progress in case UI is visible
                     try {
