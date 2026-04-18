@@ -1525,8 +1525,8 @@
             height: 36px;
             border: none;
             border-radius: 999px;
-            background: rgba(0, 0, 0, 0.45);
-            color: #ffffff;
+            background: transparent;
+            color: var(--text-secondary);
             font-size: 20px;
             line-height: 1;
             display: flex;
@@ -1539,12 +1539,13 @@
         @media (hover: hover) {
             .star-toggle:hover {
                 transform: scale(1.05);
+                background-color: rgba(0, 0, 0, 0.08);
             }
         }
 
         .star-toggle.active {
             color: #F59E0B;
-            background: rgba(0, 0, 0, 0.6);
+            background: transparent;
         }
 
         .your-answer-label {
@@ -1571,7 +1572,7 @@
             color: var(--text-primary);
             outline: none;
             transition: all 0.2s cubic-bezier(0.2, 0, 0, 1);
-            border-radius: 12px;
+            border-radius: 24px;
         }
 
         .answer-input::placeholder {
@@ -1691,7 +1692,7 @@
             backdrop-filter: blur(8px);
             -webkit-backdrop-filter: blur(8px);
             padding: 20px;
-            border-radius: 10px;
+            border-radius: 24px;
             border: none;
             font-size: 1rem;
             z-index: 3;
@@ -2005,7 +2006,6 @@
         @media (hover: hover) {
             .close:hover {
                 color: var(--accent-blue-hover);
-                transform: rotate(90deg);
             }
         }
 
@@ -2345,10 +2345,6 @@
                 animation: elegantDropdownAppear 0.4s cubic-bezier(0.23, 1, 0.32, 1) forwards;
             }
 
-            #wrongArea span:not(.progress-number-orange),
-            #correctArea span:not(.progress-number-green) {
-                display: none;
-            }
 
             .progress-number-green {
                 margin-left: 0;
@@ -2602,7 +2598,8 @@
 
         <div class="your-answer-label">這是什麼？</div>
         <div class="answer-input-container">
-            <input id="answer" type="text" placeholder="把答案打在這" class="answer-input">
+            <input id="answer" type="text" placeholder="把答案打在這" class="answer-input" autocomplete="off"
+                autocorrect="off" autocapitalize="off" spellcheck="false">
         </div>
 
         <div class="bottom-buttons">
@@ -2647,7 +2644,8 @@
         <div class="modal-content">
             <span id="closeNicknameModal" class="close">×</span>
             <h2>編輯暱稱</h2>
-            <input type="text" id="nicknameInput" placeholder="請輸入新的暱稱">
+            <input type="text" id="nicknameInput" placeholder="請輸入新的暱稱" autocomplete="off" autocorrect="off"
+                autocapitalize="off" spellcheck="false">
             <div class="modal-actions" style="margin-top: 16px; text-align: right;">
                 <button id="saveNicknameBtn">儲存</button>
             </div>
@@ -4767,7 +4765,7 @@
             cardAnswerDiv.style.display = "flex";
 
             if (checkAns(userAnswer, data[x].answer)) {
-                showAnsDiv.innerHTML = `<strong style="color: #10B981;">正確</strong> 答案是：${data[x].answer.join(' / ')}`;
+                showAnsDiv.innerHTML = `<strong style="color: #10B981;">正確</strong> ${data[x].answer.join(' / ')}`;
                 if (data[x].answer && data[x].answer.length > 0) {
                     const primaryAnswerToSpeak = data[x].answer[0];
                     if (primaryAnswerToSpeak) {
@@ -4777,7 +4775,7 @@
                 showExplanation();
                 updateCorrect();
             } else {
-                showAnsDiv.innerHTML = `<strong style="color: #EF4444;">錯誤</strong> 正確答案是：${data[x].answer.join(' / ')}`;
+                showAnsDiv.innerHTML = `<strong style="color: #EF4444;">錯誤</strong> ${data[x].answer.join(' / ')}`;
                 if (data[x].answer && data[x].answer.length > 0) {
                     const primaryAnswerToSpeak = data[x].answer[0];
                     if (primaryAnswerToSpeak) {
@@ -4838,14 +4836,14 @@
 
             if (hasExplanation) {
                 const sanitizedExplanation = explanationText.replace(/<script.*?>.*?<\/script>/gi, '');
-                expDiv.innerHTML = `<strong>詳解</strong>${sanitizedExplanation}`;
+                expDiv.innerHTML = `${sanitizedExplanation}`;
             } else {
                 expDiv.innerHTML = `
                     <div id="no-explanation-message" style="position: relative; display: inline-block;">
                         <i>這題還沒有詳解⋯</i>
                     </div>
                     <div class="contribution-area" id="contribution-area" style="display: none;">
-                        <input id="explanation-input" placeholder="請輸入你的詳解⋯"></input>
+                        <input id="explanation-input" placeholder="請輸入你的詳解⋯" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></input>
                         <button id="submit-explanation-button" onclick="submitContribution()">送出</button>
                     </div>
                 `;
