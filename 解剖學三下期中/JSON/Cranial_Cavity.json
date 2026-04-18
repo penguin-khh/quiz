@@ -61,8 +61,8 @@
         "num": "Cranial_Cavity_7",
         "path": "Cranial_Cavity/Cranial_Cavity_7.webp",
         "answer": [
-            "(紅) Optic n., (黃) Mammillary body",
-            "(紅) Optic nerve, (黃) Mammillary body"
+            "Optic n. Mammillary body",
+            "Optic nerve Mammillary body"
         ],
         "explanation": "(紅) Optic n.形成 SCN。(黃) Mammillary body： 記得在 optic chiasm 下方兩顆白色球狀物體就是它。",
         "description": ""
@@ -90,8 +90,8 @@
         "num": "Cranial_Cavity_10",
         "path": "Cranial_Cavity/Cranial_Cavity_10.webp",
         "answer": [
-            "Facial n. + Vestibulocochlear n.",
-            "Facial nerve + Vestibulocochlear nerve"
+            "Facial n. Vestibulocochlear n.",
+            "Facial nerve Vestibulocochlear nerve"
         ],
         "explanation": "兩條 cranial nerve 都走入 temporal bone 中的 internal acoustic meatus。其他：3-vertebral a.、4+8 應該是 CN 9+10+11。",
         "description": ""
@@ -158,8 +158,8 @@
         "num": "Cranial_Cavity_17",
         "path": "Cranial_Cavity/Cranial_Cavity_17.webp",
         "answer": [
-            "Glossopharyngeal n.、Vagus n.",
-            "Glossopharyngeal nerve、Vagus nerve"
+            "Glossopharyngeal n. Vagus n.",
+            "Glossopharyngeal nerve Vagus nerve"
         ],
         "explanation": "從 medulla oblongata 的兩側發出。",
         "description": ""
@@ -307,8 +307,8 @@
         "num": "Cranial_Cavity_32",
         "path": "Cranial_Cavity/Cranial_Cavity_32.webp",
         "answer": [
-            "(藍) Basilar a. (黃) Anterior inferior cerebellar a.",
-            "(藍) Basilar artery (黃) Anterior inferior cerebellar artery"
+            "Basilar a. Anterior inferior cerebellar a.",
+            "Basilar artery Anterior inferior cerebellar artery"
         ],
         "explanation": "(藍) Basilar a.躺在 pons 正中間。(黃) Anterior inferior cerebellar a.：從 basilar a. 發出，發出位置 接近兩條 vertebral a.。",
         "description": ""

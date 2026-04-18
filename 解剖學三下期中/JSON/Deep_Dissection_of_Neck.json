@@ -3,8 +3,8 @@
         "num": "Deep_Dissection_of_Neck_1",
         "path": "Deep_Dissection_of_Neck/Deep_Dissection_of_Neck_1.webp",
         "answer": [
-            "1-Internal thoracic a., 2-Thyrocervical trunk",
-            "1-Internal thoracic artery, 2-Thyrocervical trunk"
+            "Internal thoracic a. Thyrocervical trunk",
+            "Internal thoracic artery Thyrocervical trunk"
         ],
         "explanation": "稍微端詳一下可以發現這張圖不是很經典，小心 variation 就在你身邊。7-inferior thyroid a. 和 8-transverse cervical a. 兩條分支跟 3-suprascapular a. 這條分支差得有點遠，這時候只好記得 1-internal thoracic a. 一般都在 2-Thyrocervical trunk 的對側，然後從走向判斷出 3 跟 8 是誰 。這張圖的優點可以看到 6-ascending cervical a. 從 7-inferior thyroid a. 發出。 其他 4-vagus n.，5-subclavian a.。",
         "description": ""
@@ -23,7 +23,8 @@
         "num": "Deep_Dissection_of_Neck_3",
         "path": "Deep_Dissection_of_Neck/Deep_Dissection_of_Neck_3.webp",
         "answer": [
-            "Superior/upper trunk of brachial plexus"
+            "Superior trunk of brachial plexus",
+            "Upper trunk of brachial plexus"
         ],
         "explanation": "老梗新把戲，穿出 scalene triangle(由 anterior scalene 與 middle scalene，以及 first rib 所形成的三角形區域)。",
         "description": ""
@@ -116,7 +117,7 @@
         "num": "Deep_Dissection_of_Neck_13",
         "path": "Deep_Dissection_of_Neck/Deep_Dissection_of_Neck_13.webp",
         "answer": [
-            "Splenius capitis, Levator Scapulae"
+            "Splenius capitis Levator Scapulae"
         ],
         "explanation": "posterior occipital triangle 的 muscle floor 組成 由上到下依序為：Splenius capitis → levator scapulae → posterior scalene muscle → middle scalene muscle → anterior scalene muscle。其他：1- SCM、 2-Lesser occipital n.、 3-clavicle、 4- External jugular v.",
         "description": ""
