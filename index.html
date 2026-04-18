@@ -2059,7 +2059,6 @@
         }
 
         .modal-content img {
-            max-width: 150px;
             height: auto;
             margin-bottom: 12px;
             border-radius: 6px;
@@ -5147,14 +5146,14 @@
                     if (resolvedPath) {
                         const sanitizedPath = escapeHtml(resolvedPath);
                         const sanitizedAlt = escapeHtml(primaryAnswer || 'item');
-                        content += `<img src="${sanitizedPath}" loading="lazy" decoding="async" alt="Image for ${sanitizedAlt}" style="max-width: 200px; margin-bottom: 8px; border-radius: 4px;">`;
+                        content += `<img src="${sanitizedPath}" loading="lazy" decoding="async" alt="Image for ${sanitizedAlt}">`;
                     } else { content += '<p><i>（沒跑出圖片）</i></p>'; }
                     const sanitizedAnswer = escapeHtml(answerText);
                     content += `<p><strong>答案 </strong>${sanitizedAnswer}</p>`;
                     const explanationText = item.explanation?.trim();
                     if (explanationText && explanationText !== "\"\"" && explanationText !== "\"\"") {
                         const sanitizedExplanation = explanationText.replace(/<script.*?>.*?<\/script>/gi, '');
-                        content += `<p style="font-size: 0.9rem; color: var(--text-secondary);"><em>解釋：</em>${sanitizedExplanation}</p>`;
+                        content += `<p style="color: var(--text-secondary);"><em>解釋：</em>${sanitizedExplanation}</p>`;
                     }
                     const errataValue = item.num !== undefined && item.num !== null && String(item.num).trim() !== ''
                         ? String(item.num)
