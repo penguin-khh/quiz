@@ -2398,6 +2398,66 @@
                 opacity: 0.7;
             }
         }
+
+        /* Rank Update Animations */
+        @keyframes rankTickUp {
+            0% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+
+            50% {
+                transform: translateY(20px);
+                opacity: 0;
+            }
+
+            51% {
+                transform: translateY(-20px);
+                opacity: 0;
+            }
+
+            100% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes rankTickDown {
+            0% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+
+            50% {
+                transform: translateY(-20px);
+                opacity: 0;
+            }
+
+            51% {
+                transform: translateY(20px);
+                opacity: 0;
+            }
+
+            100% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .rank-up-text {
+            color: #35854b !important;
+            animation: rankTickUp 0.6s cubic-bezier(0.2, 0, 0, 1) forwards;
+        }
+
+        .rank-down-text {
+            color: #BA1A1A !important;
+            animation: rankTickDown 0.6s cubic-bezier(0.2, 0, 0, 1) forwards;
+        }
+
+        #rank-display {
+            display: inline-block;
+            transition: color 0.4s ease;
+        }
     </style>
     <!-- 
     <script>
@@ -2569,7 +2629,7 @@
             </div>
 
             <div class="progress-item" id="correctArea">
-                <span id="correct" style="color: #34A853;">0</span>
+                <span id="correct" style="color: #35854b;">0</span>
                 <span>正確</span>
             </div>
         </div>
@@ -3172,6 +3232,7 @@
         var done;
         var score = 0;
         let initialLeaderboardEntries = [];
+        let lastUserRank = -1;
         var correctList = [];
         var wrongList = [];
         let questionQueue = [];
@@ -3523,8 +3584,10 @@
                             }
                         }
                         rankDisplay.textContent = userDisplayRank;
+                        lastUserRank = userDisplayRank;
                     } else {
                         rankDisplay.textContent = "N/A";
+                        lastUserRank = -1;
                     }
                 }
             } catch (err) {
@@ -3567,7 +3630,35 @@
             }
 
             const rankDisplay = document.getElementById("rank-display");
-            if (rankDisplay) rankDisplay.textContent = userDisplayRank;
+            if (rankDisplay) {
+                // If the user's rank status changed, apply animation and colors
+                if (typeof userDisplayRank === 'number' && typeof lastUserRank === 'number') {
+                    if (userDisplayRank < lastUserRank) {
+                        // Rank Improved (Number decreased, e.g., 5 -> 3)
+                        rankDisplay.classList.remove('rank-up-text', 'rank-down-text');
+                        void rankDisplay.offsetWidth; // trigger reflow
+                        rankDisplay.classList.add('rank-up-text');
+                        setTimeout(() => rankDisplay.classList.remove('rank-up-text'), 1500);
+                    } else if (userDisplayRank > lastUserRank) {
+                        // Rank Dropped (Number increased, e.g., 3 -> 5)
+                        rankDisplay.classList.remove('rank-up-text', 'rank-down-text');
+                        void rankDisplay.offsetWidth; // trigger reflow
+                        rankDisplay.classList.add('rank-down-text');
+                        setTimeout(() => rankDisplay.classList.remove('rank-down-text'), 1500);
+                    }
+                }
+
+                // Set the text immediately after the 50% mark of animation (which happens via timeout if needed, but here simple setting)
+                // Actually to make it look like a "tick", we update the text when it's invisible
+                if (userDisplayRank !== lastUserRank) {
+                    setTimeout(() => {
+                        rankDisplay.textContent = userDisplayRank;
+                    }, 300); // sync with 50% point of 0.6s animation
+                } else {
+                    rankDisplay.textContent = userDisplayRank;
+                }
+            }
+            lastUserRank = userDisplayRank;
         }
 
         function updateCorrect() {
@@ -5598,7 +5689,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 533.5 544.3">
                             <path fill="#4285F4"
                                 d="M533.5 278.4c0-18.6-1.6-37-4.9-54.8H272.1v103.7h146.9c-6.3 34-25.1 62.8-53.6 82v68.1h86.8c50.8-46.8 81.3-115.8 81.3-199z" />
-                            <path fill="#34A853"
+                            <path fill="#35854b"
                                 d="M272.1 544.3c72.9 0 134.1-24.1 178.8-65.3l-86.8-68.1c-24.1 16.2-55 25.8-92 25.8-70.7 0-130.6-47.7-152-111.8h-90.3v70.2c44.6 88.4 135.7 149.2 242.3 149.2z" />
                             <path fill="#FBBC05"
                                 d="M120.1 325c-10.2-30.4-10.2-63.3 0-93.7v-70.2H29.8c-39.7 80-39.7 174.1 0 254.1L120.1 325z" />
