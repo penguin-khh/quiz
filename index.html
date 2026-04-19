@@ -3484,9 +3484,13 @@
             try {
                 const snap = await get(ref(db, 'ntumedsa-quiz-histology-final'));
                 const dataObj = snap.val() || {};
-                const entries = Object.entries(dataObj).map(([uid, item]) => ({ uid, ...item }));
+                const entries = Object.entries(dataObj).map(([uid, item]) => ({
+                    uid,
+                    ...item,
+                    score: (item && typeof item.score === 'number') ? item.score : 0
+                }));
                 initialLeaderboardEntries = [...entries]; // Store for local rank counting
-                const sorted = entries.sort((a, b) => b.score - a.score);
+                const sorted = entries.sort((a, b) => (Number(b.score) || 0) - (Number(a.score) || 0));
 
                 if (listEl) listEl.innerHTML = '';
                 if (mobileListEl) mobileListEl.innerHTML = '';
@@ -3564,25 +3568,10 @@
                 const playerScore = playerData ? playerData.score : 0;
                 const scoreDisp = document.getElementById("score-display");
                 if (scoreDisp) scoreDisp.textContent = playerScore;
-                score = playerScore;
-
                 const rankDisplay = document.getElementById("rank-display");
                 if (rankDisplay) {
                     if (playerData) {
-                        let userDisplayRank = "N/A";
-                        let currentOverallRank = 0;
-                        let scoreForLastOverallRank = null;
-                        for (let i = 0; i < sorted.length; i++) {
-                            const entry = sorted[i];
-                            if (entry.score !== scoreForLastOverallRank) {
-                                currentOverallRank = i + 1;
-                                scoreForLastOverallRank = entry.score;
-                            }
-                            if (entry.uid === window.currentUserUid) {
-                                userDisplayRank = currentOverallRank;
-                                break;
-                            }
-                        }
+                        const userDisplayRank = getDisplayRankFromSorted(sorted, window.currentUserUid);
                         rankDisplay.textContent = userDisplayRank;
                         lastUserRank = userDisplayRank;
                     } else {
@@ -3591,12 +3580,30 @@
                     }
                 }
             } catch (err) {
-                console.error("讀排行榜失敗：", err);
+                console.error("讀取排行榜失敗：", err);
                 if (listEl) listEl.innerHTML = '<li>載入失敗</li>';
                 if (mobileListEl) mobileListEl.innerHTML = '<li>載入失敗</li>';
                 const rankDisplay = document.getElementById("rank-display");
                 if (rankDisplay) rankDisplay.textContent = "N/A";
             }
+        }
+
+        // Helper function to calculate competition rank (handles ties)
+        function getDisplayRankFromSorted(sortedList, targetUid) {
+            let currentOverallRank = 0;
+            let scoreForLastOverallRank = null;
+            for (let i = 0; i < sortedList.length; i++) {
+                const entry = sortedList[i];
+                const entryScore = (Number(entry.score) || 0);
+                if (entryScore !== scoreForLastOverallRank) {
+                    currentOverallRank = i + 1;
+                    scoreForLastOverallRank = entryScore;
+                }
+                if (entry.uid === targetUid) {
+                    return currentOverallRank;
+                }
+            }
+            return "N/A";
         }
 
         function updateRankLocally() {
@@ -3605,29 +3612,16 @@
 
             // Update or add current user in the local snapshot
             const userIndex = initialLeaderboardEntries.findIndex(e => e.uid === window.currentUserUid);
+            const numScore = Number(score) || 0;
             if (userIndex !== -1) {
-                initialLeaderboardEntries[userIndex].score = score;
+                initialLeaderboardEntries[userIndex].score = numScore;
             } else {
-                initialLeaderboardEntries.push({ uid: window.currentUserUid, name: window.currentPlayer || "You", score: score });
+                initialLeaderboardEntries.push({ uid: window.currentUserUid, name: window.currentPlayer || "You", score: numScore });
             }
 
-            // Calculate rank handling ties
-            const sorted = [...initialLeaderboardEntries].sort((a, b) => b.score - a.score);
-            let userDisplayRank = "N/A";
-            let currentOverallRank = 0;
-            let scoreForLastOverallRank = null;
-
-            for (let i = 0; i < sorted.length; i++) {
-                const entry = sorted[i];
-                if (entry.score !== scoreForLastOverallRank) {
-                    currentOverallRank = i + 1;
-                    scoreForLastOverallRank = entry.score;
-                }
-                if (entry.uid === window.currentUserUid) {
-                    userDisplayRank = currentOverallRank;
-                    break;
-                }
-            }
+            // Calculate rank handling ties with numeric safety
+            const sorted = [...initialLeaderboardEntries].sort((a, b) => (Number(b.score) || 0) - (Number(a.score) || 0));
+            const userDisplayRank = getDisplayRankFromSorted(sorted, window.currentUserUid);
 
             const rankDisplay = document.getElementById("rank-display");
             if (rankDisplay) {
