@@ -2028,11 +2028,6 @@
             transition: color 0.4s ease;
         }
 
-        .modal-content ol {
-            padding-left: 25px;
-            margin-bottom: 16px;
-        }
-
         .modal-content li {
             padding-bottom: 20px;
             border-bottom: 1px solid var(--border-primary);
@@ -3176,6 +3171,7 @@
         var viewing = false;
         var done;
         var score = 0;
+        let initialLeaderboardEntries = [];
         var correctList = [];
         var wrongList = [];
         let questionQueue = [];
@@ -3428,6 +3424,7 @@
                 const snap = await get(ref(db, 'ntumedsa-quiz-histology-final'));
                 const dataObj = snap.val() || {};
                 const entries = Object.entries(dataObj).map(([uid, item]) => ({ uid, ...item }));
+                initialLeaderboardEntries = [...entries]; // Store for local rank counting
                 const sorted = entries.sort((a, b) => b.score - a.score);
 
                 if (listEl) listEl.innerHTML = '';
@@ -3504,7 +3501,8 @@
                 }
                 const playerData = window.currentUserUid ? sorted.find(item => item.uid === window.currentUserUid) : null;
                 const playerScore = playerData ? playerData.score : 0;
-                document.getElementById("score-display").textContent = playerScore;
+                const scoreDisp = document.getElementById("score-display");
+                if (scoreDisp) scoreDisp.textContent = playerScore;
                 score = playerScore;
 
                 const rankDisplay = document.getElementById("rank-display");
@@ -3538,6 +3536,40 @@
             }
         }
 
+        function updateRankLocally() {
+            if (!initialLeaderboardEntries || initialLeaderboardEntries.length === 0) return;
+            if (!window.currentUserUid) return;
+
+            // Update or add current user in the local snapshot
+            const userIndex = initialLeaderboardEntries.findIndex(e => e.uid === window.currentUserUid);
+            if (userIndex !== -1) {
+                initialLeaderboardEntries[userIndex].score = score;
+            } else {
+                initialLeaderboardEntries.push({ uid: window.currentUserUid, name: window.currentPlayer || "You", score: score });
+            }
+
+            // Calculate rank handling ties
+            const sorted = [...initialLeaderboardEntries].sort((a, b) => b.score - a.score);
+            let userDisplayRank = "N/A";
+            let currentOverallRank = 0;
+            let scoreForLastOverallRank = null;
+
+            for (let i = 0; i < sorted.length; i++) {
+                const entry = sorted[i];
+                if (entry.score !== scoreForLastOverallRank) {
+                    currentOverallRank = i + 1;
+                    scoreForLastOverallRank = entry.score;
+                }
+                if (entry.uid === window.currentUserUid) {
+                    userDisplayRank = currentOverallRank;
+                    break;
+                }
+            }
+
+            const rankDisplay = document.getElementById("rank-display");
+            if (rankDisplay) rankDisplay.textContent = userDisplayRank;
+        }
+
         function updateCorrect() {
             correct++;
             document.getElementById("correct").innerText = correct;
@@ -3549,8 +3581,10 @@
 
             writeScore(pointsEarned)
                 .then((newTotalScore) => {
-                    if (typeof newTotalScore === 'number') score = newTotalScore;
-                    fetchLeaderboard();
+                    if (typeof newTotalScore === 'number') {
+                        score = newTotalScore;
+                        updateRankLocally();
+                    }
                     updateScoreDisplay();
                 })
                 .catch(err => console.error("寫入分數或更新排名失敗：", err));
@@ -3566,8 +3600,10 @@
 
             writeScore(pointsLost)
                 .then((newTotalScore) => {
-                    if (typeof newTotalScore === 'number') score = newTotalScore;
-                    fetchLeaderboard();
+                    if (typeof newTotalScore === 'number') {
+                        score = newTotalScore;
+                        updateRankLocally();
+                    }
                     updateScoreDisplay();
                 })
                 .catch(err => console.error("寫入分數或更新排名失敗：", err));
@@ -3583,8 +3619,10 @@
 
             writeScore(pointsLost)
                 .then((newTotalScore) => {
-                    if (typeof newTotalScore === 'number') score = newTotalScore;
-                    fetchLeaderboard();
+                    if (typeof newTotalScore === 'number') {
+                        score = newTotalScore;
+                        updateRankLocally();
+                    }
                     updateScoreDisplay();
                 })
                 .catch(err => console.error("寫入分數或更新排名失敗：", err));
@@ -3634,7 +3672,6 @@
                     if (resumeButtonEl) resumeButtonEl.style.display = 'none';
                     if (progressActionsEl) progressActionsEl.style.display = 'none';
                     if (startButtonsEl) startButtonsEl.style.display = 'flex';
-                    fetchLeaderboard();
                     document.title = "臺大醫跑臺機";
                 }, 3000);
             }
