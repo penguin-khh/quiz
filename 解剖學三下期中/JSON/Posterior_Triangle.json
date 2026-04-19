@@ -3,10 +3,10 @@
         "num": "Posterior_Triangle_1",
         "path": "Posterior_Triangle/Posterior_Triangle_1.webp",
         "answer": [
-            "Greaterauricular n.",
-            "Greaterauricular nerve"
+            "Greater auricular n.",
+            "Greater auricular nerve"
         ],
-        "explanation": "往耳垂走，且走向和 4-external jugular vein 大致平行，為 greaterauricular nerve。A-transverse cervical n.、B-Greaterauricular n.、C-lesser occipital n.、D-supraclavicular n. 為 cervical plexus 的 anterior rami 向後、向體表的分支。",
+        "explanation": "往耳垂走，且走向和 4-external jugular vein 大致平行，為 Greater auricular nerve。A-transverse cervical n.、B-Greater auricular n.、C-lesser occipital n.、D-supraclavicular n. 為 cervical plexus 的 anterior rami 向後、向體表的分支。",
         "description": ""
     },
     {
@@ -33,8 +33,8 @@
         "num": "Posterior_Triangle_4",
         "path": "Posterior_Triangle/Posterior_Triangle_4.webp",
         "answer": [
-            "Greaterauricular n.",
-            "Greaterauricular nerve"
+            "Greater auricular n.",
+            "Greater auricular nerve"
         ],
         "explanation": "C2-C3 fiber，橫跨過 SCM 表面，和 EJV 平行。",
         "description": ""
