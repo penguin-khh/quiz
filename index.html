@@ -3568,6 +3568,7 @@
                 const playerScore = playerData ? playerData.score : 0;
                 const scoreDisp = document.getElementById("score-display");
                 if (scoreDisp) scoreDisp.textContent = playerScore;
+                score = playerScore;
                 const rankDisplay = document.getElementById("rank-display");
                 if (rankDisplay) {
                     if (playerData) {
