@@ -21,7 +21,8 @@
         "num": "B07_3",
         "path": "B07/B07_3.webp",
         "answer": [
-            "Buccinator muscle"
+            "Buccinator muscle",
+            "Buccinator m."
         ],
         "explanation": "",
         "description": ""
@@ -39,7 +40,8 @@
         "num": "B07_5",
         "path": "B07/B07_5.webp",
         "answer": [
-            "Anterior scalene muscle"
+            "Anterior scalene muscle",
+            "Anterior scalene m."
         ],
         "explanation": "",
         "description": ""
@@ -106,7 +108,8 @@
         "num": "B07_12",
         "path": "B07/B07_12.webp",
         "answer": [
-            "Inferior rectus muscle"
+            "Inferior rectus muscle",
+            "Inferior rectus m."
         ],
         "explanation": "其他：1-Medial rectus muscle、4- lateral rectus muscle、5- sclera",
         "description": ""

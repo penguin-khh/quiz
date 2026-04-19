@@ -108,7 +108,8 @@
         "num": "Deep_Dissection_of_Neck_12",
         "path": "Deep_Dissection_of_Neck/Deep_Dissection_of_Neck_12.webp",
         "answer": [
-            "Longus colli"
+            "Longus colli muscle",
+            "Longus colli m."
         ],
         "explanation": "附著到 anterior arch of atlas。功能為 head & neck flexor。",
         "description": ""
@@ -117,7 +118,8 @@
         "num": "Deep_Dissection_of_Neck_13",
         "path": "Deep_Dissection_of_Neck/Deep_Dissection_of_Neck_13.webp",
         "answer": [
-            "Splenius capitis Levator Scapulae"
+            "Splenius capitis muscle Levator scapulae muscle",
+            "Splenius capitis m. Levator scapulae m."
         ],
         "explanation": "posterior occipital triangle 的 muscle floor 組成 由上到下依序為：Splenius capitis → levator scapulae → posterior scalene muscle → middle scalene muscle → anterior scalene muscle。其他：1- SCM、 2-Lesser occipital n.、 3-clavicle、 4- External jugular v.",
         "description": ""
