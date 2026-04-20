@@ -1431,7 +1431,6 @@
         }
 
         .progress-item:hover {
-            box-shadow: 0 8px 16px var(--shadow-color);
             background-color: var(--bg-secondary);
         }
 
@@ -3751,11 +3750,11 @@
 
                 // 清除之前的定時器以防重疊
                 if (endRoundTimeout) clearTimeout(endRoundTimeout);
-                
+
                 endRoundTimeout = setTimeout(() => {
                     // 在執行返回邏輯前確認使用者沒有開始新遊戲
                     if (window.gameplayActive) return;
-                    
+
                     const header = document.getElementById('mainHeader');
                     if (header) header.style.display = 'flex';
                     document.querySelector('.flashcard-container').style.display = 'none';
@@ -4835,7 +4834,7 @@
         }
         function startGame() {
             console.log("[startGame] Called. Setting up game event listeners.");
-            
+
             // 先清理舊的聽取器以防重複呼叫導致的跳題問題
             document.removeEventListener("keydown", enterKeyEvent);
             document.getElementById("submitAnswer").removeEventListener("click", submitUserAnswer);
