@@ -2732,6 +2732,7 @@
     <script type="module">
         let isComposing = false;
         let starredCache = {};
+        let endRoundTimeout = null; // 新增：用於管理遊戲結束後的自動返回定時器
         document.addEventListener('compositionstart', () => { isComposing = true; });
         document.addEventListener('compositionend', () => { isComposing = false; });
 
@@ -3736,6 +3737,7 @@
                 window.gameplayActive = false;
 
 
+                // 遊戲結束時一律清理全域事件聽取器
                 document.removeEventListener("keydown", enterKeyEvent);
                 const submitBtnEl = document.getElementById("submitAnswer");
                 if (submitBtnEl) submitBtnEl.removeEventListener("click", submitUserAnswer);
@@ -3747,7 +3749,13 @@
                 if (wrongAreaEl) wrongAreaEl.removeEventListener("click", showWrongList);
                 if (nextBtn) nextBtn.removeEventListener('click', nextProb);
 
-                setTimeout(() => {
+                // 清除之前的定時器以防重疊
+                if (endRoundTimeout) clearTimeout(endRoundTimeout);
+                
+                endRoundTimeout = setTimeout(() => {
+                    // 在執行返回邏輯前確認使用者沒有開始新遊戲
+                    if (window.gameplayActive) return;
+                    
                     const header = document.getElementById('mainHeader');
                     if (header) header.style.display = 'flex';
                     document.querySelector('.flashcard-container').style.display = 'none';
@@ -3932,6 +3940,8 @@
                         }
                     }
 
+                    if (endRoundTimeout) clearTimeout(endRoundTimeout);
+
                     window.currentPlayer = (auth.currentUser.displayName || auth.currentUser.email || "使用者");
                     window.gameplayActive = true;
                     console.log("[createStartHandler] Set window.gameplayActive to true");
@@ -3952,7 +3962,9 @@
 
                     const nextBtn = document.getElementById('next');
                     nextBtn.innerText = "下一個";
+                    nextBtn.style.display = 'block'; // 確保按鈕在新一局是顯示的
                     nextBtn.removeEventListener('click', startReviewWrong);
+                    nextBtn.removeEventListener('click', nextProb); // 先移除以防重複
                     nextBtn.addEventListener('click', nextProb);
 
                     // remember current unit info for resume label
@@ -4502,6 +4514,7 @@
                         showAlertModal("請先登入才能接續遊戲！");
                         return;
                     }
+                    if (endRoundTimeout) clearTimeout(endRoundTimeout);
                     window.currentPlayer = (auth.currentUser.displayName || auth.currentUser.email || "使用者");
 
                     window.gameplayActive = true;
@@ -4695,6 +4708,7 @@
             if (restartProgress) {
                 restartProgress.addEventListener('click', async () => {
                     console.log("[restartProgress] Clicked. Clearing game progress from Firebase.");
+                    if (endRoundTimeout) clearTimeout(endRoundTimeout);
                     window.gameplayActive = false;
                     console.log("[restartProgress] Set window.gameplayActive to false");
 
@@ -4821,6 +4835,14 @@
         }
         function startGame() {
             console.log("[startGame] Called. Setting up game event listeners.");
+            
+            // 先清理舊的聽取器以防重複呼叫導致的跳題問題
+            document.removeEventListener("keydown", enterKeyEvent);
+            document.getElementById("submitAnswer").removeEventListener("click", submitUserAnswer);
+            document.getElementById("dontKnow").removeEventListener("click", showAnswer);
+            document.getElementById("correctArea").removeEventListener("click", showCorrectList);
+            document.getElementById("wrongArea").removeEventListener("click", showWrongList);
+
             document.addEventListener("keydown", enterKeyEvent);
             document.getElementById("submitAnswer").addEventListener("click", submitUserAnswer);
             document.getElementById("dontKnow").addEventListener("click", showAnswer);
@@ -5269,7 +5291,7 @@
                     if (resolvedPath) {
                         const sanitizedPath = escapeHtml(resolvedPath);
                         const sanitizedAlt = escapeHtml(primaryAnswer || 'item');
-                        content += `<img src="${sanitizedPath}" loading="lazy" decoding="async" alt="Image for ${sanitizedAlt}">`;
+                        content += `<img src="${sanitizedPath}" loading="lazy" decoding="async" alt="請檢查網路連線">`;
                     } else { content += '<p><i>（沒跑出圖片）</i></p>'; }
                     const sanitizedAnswer = escapeHtml(answerText);
                     content += `<p><strong>答案 </strong>${sanitizedAnswer}</p>`;
