@@ -2991,6 +2991,11 @@
                 const password = document.getElementById('password').value;
                 const displayName = document.getElementById('displayName').value;
 
+                if (!email.endsWith('@g.ntu.edu.tw')) {
+                    showAlertModal('請使用學校 @g.ntu.edu.tw 帳號登入/註冊');
+                    return;
+                }
+
                 submitBtn.disabled = true;
                 submitBtn.textContent = isSignUpMode ? '註冊中...' : '登入中...';
 
@@ -3076,7 +3081,13 @@
         if (googleSignInBtn) {
             googleSignInBtn.addEventListener('click', async () => {
                 try {
-                    await signInWithPopup(auth, provider);
+                    const result = await signInWithPopup(auth, provider);
+                    const user = result.user;
+                    if (user.email && !user.email.endsWith('@g.ntu.edu.tw')) {
+                        await signOut(auth);
+                        showAlertModal('請使用學校 @g.ntu.edu.tw 帳號登入');
+                        return;
+                    }
                     showAlertModal('登入成功！');
                     loginModal.style.display = 'none';
                     resetForm();
@@ -3099,6 +3110,11 @@
             const menuEmail = document.getElementById('menu-email');
 
             if (user) {
+                if (user.email && !user.email.endsWith('@g.ntu.edu.tw')) {
+                    signOut(auth);
+                    showAlertModal('本系統僅限使用 @g.ntu.edu.tw 帳號');
+                    return;
+                }
                 window.currentUserUid = user.uid;
                 const name = user.displayName || user.email;
                 if (name) {
@@ -3930,13 +3946,11 @@
                         return;
                     }
 
-                    if (jsonPath.includes('/解剖學三下期中')) {
-                        const userEmail = auth.currentUser.email || '';
-                        if (!userEmail.endsWith('@g.ntu.edu.tw')) {
-                            showAlertModal('解剖學請使用學校 Gmail 登入');
-                            window.gameplayActive = false;
-                            return;
-                        }
+                    const userEmail = auth.currentUser.email || '';
+                    if (!userEmail.endsWith('@g.ntu.edu.tw')) {
+                        showAlertModal('請使用學校 @g.ntu.edu.tw 帳號登入以使用本系統');
+                        window.gameplayActive = false;
+                        return;
                     }
 
                     if (endRoundTimeout) clearTimeout(endRoundTimeout);
@@ -4358,12 +4372,10 @@
                     return;
                 }
 
-                if (jsonPath.includes('/解剖學三下期中')) {
-                    const userEmail = auth.currentUser.email || '';
-                    if (!userEmail.endsWith('@g.ntu.edu.tw')) {
-                        showAlertModal('解剖學請使用學校 Gmail 登入');
-                        return;
-                    }
+                const userEmail = auth.currentUser.email || '';
+                if (!userEmail.endsWith('@g.ntu.edu.tw')) {
+                    showAlertModal('請使用學校 @g.ntu.edu.tw 帳號登入以使用本系統');
+                    return;
                 }
 
                 const container = document.getElementById("docContainer");
