@@ -2504,8 +2504,18 @@
             </button>
             <div id="account-container" class="account-container">
                 <button id="signInBtn" style="display:none;"
-                    class="shrink-0 transition-transform hover:scale-105 bg-white text-black border border-gray-300 dark:bg-[var(--bg-secondary)] dark:border-[var(--border-primary)] dark:text-[var(--text-primary)] rounded-full px-4 py-[6px] text-sm font-medium m-0">
-                    登入
+                    class="shrink-0 transition-transform hover:scale-105 bg-white text-black border border-gray-300 dark:bg-[var(--bg-secondary)] dark:border-[var(--border-primary)] dark:text-[var(--text-primary)] rounded-full px-4 py-[6px] text-sm font-medium m-0 flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 533.5 544.3">
+                        <path fill="#4285F4"
+                            d="M533.5 278.4c0-18.6-1.6-37-4.9-54.8H272.1v103.7h146.9c-6.3 34-25.1 62.8-53.6 82v68.1h86.8c50.8-46.8 81.3-115.8 81.3-199z" />
+                        <path fill="#35854b"
+                            d="M272.1 544.3c72.9 0 134.1-24.1 178.8-65.3l-86.8-68.1c-24.1 16.2-55 25.8-92 25.8-70.7 0-130.6-47.7-152-111.8h-90.3v70.2c44.6 88.4 135.7 149.2 242.3 149.2z" />
+                        <path fill="#FBBC05"
+                            d="M120.1 325c-10.2-30.4-10.2-63.3 0-93.7v-70.2H29.8c-39.7 80-39.7 174.1 0 254.1L120.1 325z" />
+                        <path fill="#EA4335"
+                            d="M272.1 107.7c39.6-.6 77.8 14.5 106.6 42.2l79.6-79.6C406.2 24.8 340.2-1.2 272.1 0 165.6 0 74.5 60.8 29.8 149.2l90.3 70.2c21.4-64.1 81.3-111.7 152-111.7z" />
+                    </svg>
+                    <span>登入</span>
                 </button>
                 <div id="user-avatar" class="user-avatar" style="display:none;">U</div>
 
@@ -2905,201 +2915,35 @@
             if (resume) resume.disabled = !enabled;
         }
         setAuthControlsEnabled(false);
-        // 登入模態框控制
-        const loginModal = document.getElementById('loginModal');
-        const closeModal = document.getElementById('closeLoginModal');
-        const loginForm = document.getElementById('loginForm');
-        const toggleMode = document.getElementById('toggleMode');
-        const modalTitle = document.getElementById('modalTitle');
-        const displayNameInput = document.getElementById('displayName');
-        const submitBtn = document.getElementById('submitBtn');
-
-        let isSignUpMode = false;
-
         if (signInBtn) {
             signInBtn.addEventListener('click', async () => {
-                // 如果已登入，執行登出
                 if (auth.currentUser) {
                     try {
                         await signOut(auth);
-                        console.log('登出成功');
                         showAlertModal('已成功登出');
                     } catch (error) {
                         console.error('登出失敗:', error);
                         showAlertModal('登出失敗，請稍後再試');
                     }
                 } else {
-                    // 如果未登入，顯示登入模態框
-                    loginModal.style.display = 'flex';
-                    resetForm();
-                }
-            });
-        }
-
-        if (closeModal) {
-            closeModal.addEventListener('click', () => {
-                loginModal.style.display = 'none';
-            });
-        }
-
-        if (toggleMode) {
-            toggleMode.addEventListener('click', () => {
-                isSignUpMode = !isSignUpMode;
-                if (isSignUpMode) {
-                    modalTitle.textContent = '註冊';
-                    displayNameInput.style.display = 'block';
-                    displayNameInput.required = true;
-                    submitBtn.textContent = '註冊';
-                    toggleMode.textContent = '登入';
-                    document.querySelector('.login-toggle span').textContent = '已有帳號？';
-                } else {
-                    modalTitle.textContent = '登入';
-                    displayNameInput.style.display = 'none';
-                    displayNameInput.required = false;
-                    submitBtn.textContent = '登入';
-                    toggleMode.textContent = '註冊';
-                    document.querySelector('.login-toggle span').textContent = '還沒有帳號？';
-                }
-                hideForgotPasswordLink();
-            });
-        }
-
-        function resetForm() {
-            isSignUpMode = false;
-            modalTitle.textContent = '登入';
-            displayNameInput.style.display = 'none';
-            displayNameInput.required = false;
-            submitBtn.textContent = '登入';
-            toggleMode.textContent = '註冊';
-            document.querySelector('.login-toggle span').textContent = '還沒有帳號？';
-            loginForm.reset();
-            hideForgotPasswordLink();
-        }
-
-        // 點擊模態框外部關閉
-        window.addEventListener('click', (event) => {
-            if (event.target === loginModal) {
-                loginModal.style.display = 'none';
-            }
-        });
-
-        if (loginForm) {
-            loginForm.addEventListener('submit', async (e) => {
-                e.preventDefault();
-
-                const email = document.getElementById('email').value;
-                const password = document.getElementById('password').value;
-                const displayName = document.getElementById('displayName').value;
-
-                if (!email.endsWith('@g.ntu.edu.tw')) {
-                    showAlertModal('請使用學校 @g.ntu.edu.tw 帳號登入/註冊');
-                    return;
-                }
-
-                submitBtn.disabled = true;
-                submitBtn.textContent = isSignUpMode ? '註冊中...' : '登入中...';
-
-                try {
-                    if (isSignUpMode) {
-                        // 註冊新用戶
-                        const userCredential = await createUserWithEmailAndPassword(auth, email, password);
-                        const user = userCredential.user;
-
-                        // 更新用戶顯示名稱
-                        if (displayName) {
-                            await updateProfile(user, {
-                                displayName: displayName
-                            });
+                    try {
+                        const result = await signInWithPopup(auth, provider);
+                        const user = result.user;
+                        if (user.email && !user.email.endsWith('@g.ntu.edu.tw')) {
+                            await signOut(auth);
+                            showAlertModal('請使用學校 @g.ntu.edu.tw 帳號登入');
+                            return;
                         }
-
-                        console.log('註冊成功:', user);
-                        showAlertModal('註冊成功！');
-                    } else {
-                        // 登入現有用戶
-                        const userCredential = await signInWithEmailAndPassword(auth, email, password);
-                        console.log('登入成功:', userCredential.user);
                         showAlertModal('登入成功！');
+                        try { await fetchLeaderboard(); } catch (e) { console.error('[login] Failed to fetch leaderboard after Google login:', e); }
+                    } catch (error) {
+                        console.error('Google 登入失敗:', error);
+                        let msg = 'Google 登入失敗，請稍後再試。';
+                        if (error && error.code === 'auth/popup-closed-by-user') {
+                            msg = '已關閉登入視窗。';
+                        }
+                        showAlertModal(msg);
                     }
-
-                    loginModal.style.display = 'none';
-                    resetForm();
-                    // 登入後刷新排行榜
-                    try { await fetchLeaderboard(); } catch (e) { console.error('[login] Failed to fetch leaderboard after email login:', e); }
-
-                } catch (error) {
-                    console.error('認證失敗:', error);
-                    let errorMessage = '發生錯誤，請稍後再試。';
-
-                    switch (error.code) {
-                        case 'auth/operation-not-allowed':
-                            errorMessage = 'Email/Password 認證尚未啟用。請聯繫管理員。';
-                            break;
-                        case 'auth/email-already-in-use':
-                            errorMessage = '此電子郵件已被使用。';
-                            break;
-                        case 'auth/weak-password':
-                            errorMessage = '密碼強度不足，至少需要6個字符。';
-                            break;
-                        case 'auth/user-not-found':
-                            errorMessage = '找不到此用戶。';
-                            break;
-                        case 'auth/wrong-password':
-                            errorMessage = '密碼錯誤。';
-                            break;
-                        case 'auth/invalid-login-credentials':
-                            errorMessage = '登入憑證無效。請檢查您的電子郵件和密碼。';
-                            break;
-                        case 'auth/invalid-email':
-                            errorMessage = '電子郵件格式無效。';
-                            break;
-                        case 'auth/user-disabled':
-                            errorMessage = '此帳戶已被停用。';
-                            break;
-                    }
-
-                    // 顯示忘記密碼提示的錯誤類型
-                    const showForgotPasswordErrors = [
-                        'auth/wrong-password',
-                        'auth/invalid-login-credentials',
-                        'auth/email-already-in-use'
-                    ];
-
-                    showAlertModal(errorMessage);
-
-                    if (showForgotPasswordErrors.includes(error.code)) {
-                        showForgotPasswordLink();
-                    }
-                } finally {
-                    submitBtn.disabled = false;
-                    submitBtn.textContent = isSignUpMode ? '註冊' : '登入';
-                }
-            });
-        }
-
-        // Google 登入
-        const googleSignInBtn = document.getElementById('googleSignInBtn');
-        if (googleSignInBtn) {
-            googleSignInBtn.addEventListener('click', async () => {
-                try {
-                    const result = await signInWithPopup(auth, provider);
-                    const user = result.user;
-                    if (user.email && !user.email.endsWith('@g.ntu.edu.tw')) {
-                        await signOut(auth);
-                        showAlertModal('請使用學校 @g.ntu.edu.tw 帳號登入');
-                        return;
-                    }
-                    showAlertModal('登入成功！');
-                    loginModal.style.display = 'none';
-                    resetForm();
-                    // 登入後刷新排行榜
-                    try { await fetchLeaderboard(); } catch (e) { console.error('[login] Failed to fetch leaderboard after Google login:', e); }
-                } catch (error) {
-                    console.error('Google 登入失敗:', error);
-                    let msg = 'Google 登入失敗，請稍後再試。';
-                    if (error && error.code === 'auth/popup-closed-by-user') {
-                        msg = '已關閉登入視窗。';
-                    }
-                    showAlertModal(msg);
                 }
             });
         }
@@ -5701,40 +5545,7 @@
         }
     </script>
 
-    <div id="loginModal" class="login-modal">
-        <div class="login-modal-content">
-            <span class="close-modal" id="closeLoginModal">&times;</span>
-            <h2 id="modalTitle">登入</h2>
-            <form class="login-form" id="loginForm">
-                <input type="text" id="displayName" placeholder="暱稱" style="display: none;">
-                <input type="email" id="email" placeholder="Email" required>
-                <input type="password" id="password" placeholder="密碼" required>
-                <button type="submit" id="submitBtn">登入</button>
-                <div class="or-divider"><span>或</span></div>
-                <button type="button" id="googleSignInBtn" class="google-signin-btn"
-                    style="display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; padding: 10px 12px; border: 1px solid var(--border-color, #e0e0e0); border-radius: 6px; background: #fff; color: #333; cursor: pointer;">
-                    <span aria-hidden="true" style="display:inline-flex; width:18px; height:18px;">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 533.5 544.3">
-                            <path fill="#4285F4"
-                                d="M533.5 278.4c0-18.6-1.6-37-4.9-54.8H272.1v103.7h146.9c-6.3 34-25.1 62.8-53.6 82v68.1h86.8c50.8-46.8 81.3-115.8 81.3-199z" />
-                            <path fill="#35854b"
-                                d="M272.1 544.3c72.9 0 134.1-24.1 178.8-65.3l-86.8-68.1c-24.1 16.2-55 25.8-92 25.8-70.7 0-130.6-47.7-152-111.8h-90.3v70.2c44.6 88.4 135.7 149.2 242.3 149.2z" />
-                            <path fill="#FBBC05"
-                                d="M120.1 325c-10.2-30.4-10.2-63.3 0-93.7v-70.2H29.8c-39.7 80-39.7 174.1 0 254.1L120.1 325z" />
-                            <path fill="#EA4335"
-                                d="M272.1 107.7c39.6-.6 77.8 14.5 106.6 42.2l79.6-79.6C406.2 24.8 340.2-1.2 272.1 0 165.6 0 74.5 60.8 29.8 149.2l90.3 70.2c21.4-64.1 81.3-111.7 152-111.7z" />
-                        </svg>
-                    </span>
-                    <span>使用Google登入</span>
-                </button>
-            </form>
-            <div class="login-toggle">
-                <span>還沒有帳號？</span>
-                <a id="toggleMode">註冊</a>
-                <a id="forgotPasswordLink" class="forgot-password-link" style="display: none;">忘記密碼？</a>
-            </div>
-        </div>
-    </div>
+
 </body>
 
 </html>
