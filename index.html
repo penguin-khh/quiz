@@ -36,15 +36,26 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            background: rgba(255, 255, 255, 0.8);
-            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(20px);
             border-bottom: 1px solid var(--md-sys-color-surface-container);
-            z-index: 10;
+            z-index: 100;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .doc-header.header-hidden {
+            transform: translateY(-100%);
         }
 
         .doc-page {
             flex: 1;
             padding: 24px;
+            padding-top: 80px;
+            /* Offset for absolute header */
             overflow-y: auto;
             scroll-behavior: smooth;
         }
@@ -103,12 +114,31 @@
 
         .doc-stats-line {
             display: flex;
-            gap: 16px;
-            margin-bottom: 12px;
-            padding: 8px 16px;
-            background: var(--md-sys-color-primary-container);
-            border-radius: 12px;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+            padding: 6px 12px;
+            background: rgba(var(--md-sys-color-primary-rgb), 0.08);
+            border: 1px solid rgba(var(--md-sys-color-primary-rgb), 0.12);
+            border-radius: 100px;
             width: fit-content;
+            font-size: 0.85rem;
+            color: var(--md-sys-color-primary);
+            font-weight: 500;
+        }
+
+        .doc-stats-item {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .doc-stats-item.starred {
+            color: #EAB308;
+            background: rgba(234, 179, 8, 0.1);
+            padding: 2px 8px;
+            border-radius: 100px;
+            margin-left: -4px;
         }
 
         .doc-explanation summary::-webkit-details-marker {
@@ -943,10 +973,17 @@
         }
 
         .doc-text .errata-number {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            margin-top: 4px;
-            margin-bottom: 0;
+            font-size: 0.75rem;
+            color: var(--md-sys-color-outline);
+            background: var(--md-sys-color-surface-container);
+            padding: 4px 10px;
+            border-radius: 8px;
+            opacity: 0.9;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 600;
+            margin-top: 16px;
+            display: inline-block;
+            border: 1px solid rgba(var(--md-sys-color-outline-rgb), 0.1);
         }
 
 
@@ -1131,7 +1168,6 @@
             font-size: 0.8rem;
             color: var(--text-secondary);
             display: block;
-            margin-bottom: 8px;
         }
 
         .day-night-toggle {
@@ -2561,6 +2597,14 @@
         const auth = getAuth(app);
         const provider = new GoogleAuthProvider();
 
+        function isAllowedEmail(email) {
+            if (!email) return false;
+            const lowerEmail = email.toLowerCase();
+            if (!lowerEmail.endsWith('@g.ntu.edu.tw')) return false;
+            const prefix = lowerEmail.split('@')[0];
+            return prefix.substring(3, 6) === '401';
+        }
+
         async function loadAllJsonData() {
             const files = ['D.json', 'I.json', 'L.json', 'O.json', 'R.json', 'S.json', 'U.json'];
             let allData = [];
@@ -2626,8 +2670,8 @@
                 }
 
                 const userEmail = auth.currentUser.email || '';
-                if (!userEmail.endsWith('@g.ntu.edu.tw')) {
-                    showAlertModal('請使用學校 @g.ntu.edu.tw 帳號登入以使用本系統');
+                if (!isAllowedEmail(userEmail)) {
+                    showAlertModal('請使用醫學系 @g.ntu.edu.tw 帳號登入以使用本系統');
                     window.gameplayActive = false;
                     return;
                 }
@@ -3224,9 +3268,9 @@
                     try {
                         const result = await signInWithPopup(auth, provider);
                         const user = result.user;
-                        if (user.email && !user.email.endsWith('@g.ntu.edu.tw')) {
+                        if (!isAllowedEmail(user.email)) {
                             await signOut(auth);
-                            showAlertModal('請使用學校 @g.ntu.edu.tw 帳號登入');
+                            showAlertModal('請使用醫學系 @g.ntu.edu.tw 帳號登入');
                             return;
                         }
                         showAlertModal('登入成功！');
@@ -3249,9 +3293,9 @@
             const menuEmail = document.getElementById('menu-email');
 
             if (user) {
-                if (user.email && !user.email.endsWith('@g.ntu.edu.tw')) {
+                if (!isAllowedEmail(user.email)) {
                     signOut(auth);
-                    showAlertModal('本系統僅限使用 @g.ntu.edu.tw 帳號');
+                    showAlertModal('本系統僅限使用醫學系 @g.ntu.edu.tw 帳號');
                     return;
                 }
                 window.currentUserUid = user.uid;
@@ -4068,6 +4112,25 @@
 
             adjustPlaceholder();
             window.addEventListener('resize', adjustPlaceholder);
+
+            // Scroll hide header for Unit Review
+            const docPage = document.querySelector('.doc-page');
+            const docHeader = document.querySelector('.doc-header');
+            let lastScrollTop = 0;
+            if (docPage && docHeader) {
+                docPage.addEventListener('scroll', () => {
+                    let st = docPage.scrollTop;
+                    // Standard: Hide on scroll down, show on scroll up
+                    // But user asked: "hidden after i scroll up"
+                    // If they meant "scroll up" = finger up (scrolling down), then:
+                    if (st > lastScrollTop && st > 50) {
+                        docHeader.classList.add('header-hidden');
+                    } else {
+                        docHeader.classList.remove('header-hidden');
+                    }
+                    lastScrollTop = st <= 0 ? 0 : st;
+                }, { passive: true });
+            }
         }
 
         async function loadSpecificJsonData(jsonPath) {
@@ -4106,8 +4169,8 @@
                 }
 
                 const userEmail = auth.currentUser.email || '';
-                if (!userEmail.endsWith('@g.ntu.edu.tw')) {
-                    showAlertModal('請使用學校 @g.ntu.edu.tw 帳號登入以使用本系統');
+                if (!isAllowedEmail(userEmail)) {
+                    showAlertModal('請使用醫學系 @g.ntu.edu.tw 帳號登入以使用本系統');
                     return;
                 }
 
@@ -4205,23 +4268,32 @@
                         // Stats Header
                         const statsLine = document.createElement('div');
                         statsLine.className = 'doc-stats-line';
-                        statsLine.style.cssText = 'display:flex; gap:12px; margin-bottom:8px; font-size:0.85rem; color:var(--text-secondary);';
                         statsLine.innerHTML = `
-                            <span><i data-lucide="x-circle" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-right:4px;"></i>錯誤: ${itemMistakes}</span>
-                            ${itemIsStarred ? '<span style="color:#FACC15;"><i data-lucide="star" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-right:2px;fill:#FACC15;"></i>已標星號</span>' : ''}
+                            <div class="doc-stats-item">
+                                <i data-lucide="x-circle" style="width:14px;height:14px;"></i>
+                                <span>錯誤: ${itemMistakes}</span>
+                            </div>
+                            ${itemIsStarred ? `
+                            <div class="doc-stats-item starred">
+                                <i data-lucide="star" style="width:14px;height:14px;fill:currentColor;"></i>
+                                <span>已標星號</span>
+                            </div>` : ''}
                         `;
                         textWrapper.appendChild(statsLine);
 
                         if (item.description) {
                             const desc = document.createElement('p');
+                            desc.className = 'text-gray-600 italic mb-2';
                             desc.innerHTML = `<em>${escapeHtml(item.description)}</em>`;
                             textWrapper.appendChild(desc);
                         }
                         const ans = document.createElement('p');
                         const answerContent = Array.isArray(item.answer) ? item.answer.join(' / ') : '';
-                        ans.innerHTML = `<strong>${escapeHtml(answerContent)}</strong>`;
+                        ans.className = 'text-lg font-bold text-[var(--md-sys-color-on-surface)] mb-4';
+                        ans.innerHTML = `${escapeHtml(answerContent)}`;
                         textWrapper.appendChild(ans);
-                        if (item.explanation) {
+
+                        if (item.explanation || (item.num !== undefined && item.num !== null)) {
                             const details = document.createElement('details');
                             details.className = 'doc-explanation mt-4 group';
 
@@ -4232,22 +4304,34 @@
                                 查看詳解
                             `;
 
-                            const pre = document.createElement('pre');
-                            pre.className = 'mt-3 p-4 rounded-xl bg-gray-50 border border-gray-100 text-sm leading-relaxed text-[var(--text-secondary)] whitespace-pre-wrap font-sans';
-                            pre.textContent = item.explanation;
-
                             details.appendChild(summary);
-                            details.appendChild(pre);
+
+                            if (item.explanation) {
+                                const pre = document.createElement('pre');
+                                pre.className = 'mt-3 p-4 rounded-xl bg-gray-50 border border-gray-100 text-sm leading-relaxed text-[var(--text-secondary)] whitespace-pre-wrap font-sans';
+                                pre.textContent = item.explanation;
+                                details.appendChild(pre);
+                            }
+
+                            if (item.num !== undefined && item.num !== null && String(item.num).trim() !== '') {
+                                const errata = document.createElement('p');
+                                errata.className = 'errata-number';
+                                errata.textContent = `題號: ${item.num}`;
+                                details.appendChild(errata);
+                            }
+
                             textWrapper.appendChild(details);
                         }
-                        const errata = document.createElement('p');
-                        errata.className = 'errata-number';
-                        const errataValue = item.num !== undefined && item.num !== null && String(item.num).trim() !== ''
-                            ? String(item.num)
-                            : 'N/A';
-                        errata.textContent = `${errataValue}`;
-                        textWrapper.appendChild(errata);
                         entry.appendChild(textWrapper);
+
+                        // Re-initialize lucide icons for the new elements
+                        if (window.lucide) {
+                            window.lucide.createIcons({
+                                attrs: {
+                                    class: 'lucide-icon'
+                                }
+                            });
+                        }
                         content.appendChild(entry);
                         if (typeof lucide !== 'undefined') lucide.createIcons();
                     });
