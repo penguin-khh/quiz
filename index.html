@@ -4624,10 +4624,19 @@
         }
         function checkAns(input, ansArr) {
             if (!Array.isArray(ansArr)) return false;
-            const normalizedInput = input.replace(/[\p{P}\s]/gu, "").toLowerCase().replace(/s/g, "");
-            return ansArr.some(ans =>
-                ans.replace(/[\p{P}\s]/gu, "").toLowerCase().replace(/s/g, "") === normalizedInput
-            );
+            const normalize = (str) => {
+                if (typeof str !== 'string') return "";
+                return str.toLowerCase()
+                    .replace(/\bmuscles?\b/g, "m")
+                    .replace(/\bnerves?\b/g, "n")
+                    .replace(/\barter(ies|y)\b/g, "a")
+                    .replace(/\bveins?\b/g, "v")
+                    .replace(/\bligaments?\b/g, "lig")
+                    .replace(/[\p{P}\s]/gu, "")
+                    .replace(/s/g, "");
+            };
+            const normalizedInput = normalize(input);
+            return ansArr.some(ans => normalize(ans) === normalizedInput);
         }
         function submitUserAnswer() {
             console.log("[submitUserAnswer] Called. viewing:", viewing, "isComposing:", isComposing);
