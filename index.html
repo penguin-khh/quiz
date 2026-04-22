@@ -115,18 +115,7 @@
             display: none;
         }
 
-        /* Image Modal Redesign */
-        .modal-overlay {
-            background: rgba(0, 0, 0, 0.8);
-            backdrop-filter: blur(8px);
-        }
 
-        #modalAnswer {
-            font-family: 'Outfit', sans-serif;
-            background: linear-gradient(135deg, var(--md-sys-color-primary) 0%, var(--md-sys-color-secondary) 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
 
 
 
@@ -1970,12 +1959,30 @@
             display: flex;
             flex-direction: column;
             box-shadow: 0 4px 12px var(--shadow-color);
+            transition: max-height 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        @media (max-width: 1023px) {
+            .leaderboard {
+                max-height: 64px;
+                /* Only header height */
+                border-radius: 16px;
+            }
+
+            .leaderboard.is-expanded {
+                max-height: 500px;
+            }
         }
 
         .leaderboard-header {
             padding: 20px 24px;
             border-bottom: 1px solid var(--border-primary);
             background-color: var(--md-sys-color-surface-container);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            user-select: none;
         }
 
         .leaderboard h3 {
@@ -1986,6 +1993,22 @@
             color: var(--md-sys-color-primary);
             text-transform: uppercase;
             letter-spacing: 0.1em;
+        }
+
+        .leaderboard-toggle-icon {
+            display: none;
+            transition: transform 0.3s ease;
+            color: var(--md-sys-color-primary);
+        }
+
+        @media (max-width: 1023px) {
+            .leaderboard-toggle-icon {
+                display: block;
+            }
+        }
+
+        .leaderboard.is-expanded .leaderboard-toggle-icon {
+            transform: rotate(180deg);
         }
 
         .leaderboard ol {
@@ -2053,45 +2076,6 @@
         .leaderboard li.current-user .leaderboard-rank {
             background-color: var(--md-sys-color-primary);
             color: #fff;
-        }
-
-        .tooltip {
-            position: absolute;
-            bottom: calc(100% + 6px);
-            left: 50%;
-            transform: translateX(-22%);
-            background-color: #000;
-            color: #fff;
-            padding: 8px 16px;
-            border-radius: 999px;
-            font-size: 14px;
-            white-space: nowrap;
-            z-index: 3000;
-        }
-
-        .tooltip-arrow {
-            position: absolute;
-            top: 100%;
-            left: 50%;
-            transform: translateX(-22%);
-            width: 0;
-            height: 0;
-            border-left: 6px solid transparent;
-            border-right: 6px solid transparent;
-            border-top: 6px solid #000;
-        }
-
-        #no-explanation-message .tooltip {
-            visibility: hidden;
-            opacity: 0;
-            transition: opacity 0.2s ease;
-        }
-
-        @media (hover: hover) {
-            #no-explanation-message:hover .tooltip {
-                visibility: visible;
-                opacity: 1;
-            }
         }
 
         .alert-modal {
@@ -2306,33 +2290,10 @@
             transition: color 0.4s ease;
         }
     </style>
-    <!-- 
-    <script>
-        // 延遲加載大型字體檔案，確保主網頁優先渲染
-        function loadDeferredFonts() {
-            const fontStyle = document.createElement('style');
-            fontStyle.textContent = `
-                @font-face {
-                    font-family: 'ChongxiSeal';
-                    src: url('public/assets/fonts/chongxi_seal.woff') format('woff');
-                    font-weight: normal;
-                    font-style: normal;
-                    font-display: swap;
-                }
-            `;
-            document.head.appendChild(fontStyle);
-        }
-        // 在網頁初始渲染完成後再開始加載大型字體
-        if (window.requestIdleCallback) {
-            window.requestIdleCallback(loadDeferredFonts);
-        } else {
-            window.addEventListener('load', loadDeferredFonts);
-        }
-    </script>
-    -->
+
 </head>
 
-<body onload="init();">
+<body>
 
     <header class="md-app-bar" id="mainHeader">
         <a class="app-bar-brand">
@@ -2388,9 +2349,12 @@
             </div>
             <!-- Right side: Leaderboard -->
             <div class="w-full lg:w-80 shrink-0 order-1 lg:order-2">
-                <div class="leaderboard w-full hidden lg:flex">
-                    <div class="leaderboard-header">
+                <div class="leaderboard w-full">
+                    <div class="leaderboard-header" id="leaderboardToggle">
                         <h3 class="text-lg font-semibold">排行榜</h3>
+                        <div class="leaderboard-toggle-icon">
+                            <i data-lucide="chevron-down"></i>
+                        </div>
                     </div>
                     <ol id="boardList"></ol>
                 </div>
@@ -2534,6 +2498,7 @@
         </div>
     </div>
 
+
     <script>
         // Define critical UI handlers globally to avoid timing issues with module loading
         window.handleMainImageLoad = function (imgElement) {
@@ -2595,6 +2560,443 @@
         const db = getDatabase(app);
         const auth = getAuth(app);
         const provider = new GoogleAuthProvider();
+
+        async function loadAllJsonData() {
+            const files = ['D.json', 'I.json', 'L.json', 'O.json', 'R.json', 'S.json', 'U.json'];
+            let allData = [];
+            for (const file of files) {
+                try {
+                    const data = await new Promise((resolve, reject) => {
+                        $.getJSON(file).done(resolve).fail(reject);
+                    });
+                    if (Array.isArray(data)) {
+                        allData = allData.concat(data);
+                    }
+                } catch (e) {
+                    console.error(`Failed to load ${file}`, e);
+                }
+            }
+            return allData;
+        }
+
+        function buildUnitJsonPath(baseUrl, unitId) {
+            const base = `.${baseUrl}`;
+            const rawId = String(unitId || "").trim();
+            if (!rawId) return `${base}/JSON/`;
+            const normalizedId = rawId.replace(/^\.?\//, '');
+            if (normalizedId.startsWith('JSON/')) {
+                return `${base}/${normalizedId}`;
+            }
+            return `${base}/JSON/${normalizedId}`;
+        }
+
+        async function loadAllSubjectData(baseUrl) {
+            try {
+                const res = await fetch(`.${baseUrl}/unit.json`);
+                if (!res.ok) throw new Error('Network response was not ok');
+                const units = await res.json();
+                let allData = [];
+                for (const unit of units) {
+                    try {
+                        const unitJsonPath = buildUnitJsonPath(baseUrl, unit.id);
+                        const unitData = await new Promise((resolve, reject) => {
+                            $.getJSON(unitJsonPath).done(resolve).fail(reject);
+                        });
+                        if (Array.isArray(unitData)) {
+                            const enrichedData = unitData.map(item => ({ ...item, baseUrl: `.${baseUrl}` }));
+                            allData = allData.concat(enrichedData);
+                        }
+                    } catch (e) { console.error(`Failed to load ${unit.id}`, e); }
+                }
+                return allData;
+            } catch (e) {
+                console.error('Failed to load all data for', baseUrl, e);
+                return [];
+            }
+        }
+
+        function createStartHandler(jsonPath, explicitUnitName = null) {
+            return async function () {
+                console.log(`[createStartHandler] Starting game with ${jsonPath}`);
+
+                if (!auth.currentUser) {
+                    showAlertModal("請先登入！");
+                    window.gameplayActive = false;
+                    return;
+                }
+
+                const userEmail = auth.currentUser.email || '';
+                if (!userEmail.endsWith('@g.ntu.edu.tw')) {
+                    showAlertModal('請使用學校 @g.ntu.edu.tw 帳號登入以使用本系統');
+                    window.gameplayActive = false;
+                    return;
+                }
+
+                if (endRoundTimeout) clearTimeout(endRoundTimeout);
+
+                window.currentPlayer = (auth.currentUser.displayName || auth.currentUser.email || "使用者");
+                window.gameplayActive = true;
+
+                const header = document.getElementById('mainHeader');
+                if (header) header.style.display = 'none';
+                document.querySelector('.start-screen').style.display = 'none';
+                document.querySelector('.flashcard-container').style.display = 'flex';
+
+                document.getElementById("correct").innerHTML = correct;
+                document.getElementById("wrong").innerHTML = wrong;
+                updateScoreDisplay();
+                correctList = []; wrongList = [];
+
+                const nextBtn = document.getElementById('next');
+                nextBtn.innerText = "下一個";
+                nextBtn.style.display = 'block';
+                nextBtn.removeEventListener('click', startReviewWrong);
+                nextBtn.removeEventListener('click', nextProb);
+                nextBtn.addEventListener('click', nextProb);
+
+                try {
+                    if (explicitUnitName) {
+                        window.currentUnitName = explicitUnitName;
+                    } else {
+                        const clickedItem = Array.from(document.querySelectorAll('.dropdown-item'))
+                            .find(el => el.dataset.json === jsonPath);
+                        if (clickedItem) {
+                            window.currentUnitName = clickedItem.textContent.trim();
+                        } else {
+                            if (jsonPath === 'all') {
+                                window.currentUnitName = '全部';
+                            } else {
+                                window.currentUnitName = jsonPath.split('/')?.pop()?.replace(/\.json$/, '') || '單元';
+                            }
+                        }
+                    }
+                    window.currentJsonPath = jsonPath;
+                } catch (_) {
+                    window.currentUnitName = explicitUnitName || '單元';
+                    window.currentJsonPath = jsonPath;
+                }
+
+                document.title = `${window.currentUnitName} ｜ 臺大醫跑臺機`;
+
+                try {
+                    let jsonData;
+                    if (jsonPath.startsWith('all:')) {
+                        const baseUrl = jsonPath.split(':')[1];
+                        window.currentBaseUrl = '.' + baseUrl;
+                        jsonData = await loadAllSubjectData(baseUrl);
+                    } else if (jsonPath === 'all') {
+                        window.currentBaseUrl = '.';
+                        jsonData = await loadAllJsonData();
+                    } else {
+                        jsonData = await new Promise((resolve, reject) => {
+                            $.getJSON(jsonPath).done(resolve).fail(reject);
+                        });
+                        let baseUrl = '.';
+                        if (jsonPath.includes('/JSON/')) {
+                            baseUrl = jsonPath.split('/JSON/')[0];
+                        }
+                        window.currentBaseUrl = baseUrl;
+                        jsonData = jsonData.map(item => ({ ...item, baseUrl }));
+                    }
+
+                    data = jsonData;
+                    numOfProbs = data.length;
+                    if (numOfProbs === 0) throw new Error("No data loaded from JSON.");
+                    data = parseMultiAns(data);
+                    done = new Array(numOfProbs).fill(false);
+                    mistakesCount = await loadUnitMistakesFromFirebase(numOfProbs, window.currentJsonPath);
+                    unitStars = new Array(numOfProbs).fill(false);
+                    resetPreloadState();
+                    initializeQuestionQueue();
+                    startGame();
+                } catch (error) {
+                    console.error("Error processing JSON data:", error);
+                    showAlertModal("無法讀取遊戲資料");
+                    window.gameplayActive = false;
+                    document.querySelector('.start-screen').style.display = '';
+                    document.querySelector('.flashcard-container').style.display = 'none';
+                }
+            };
+        }
+
+        function selectModalUnit(unit, baseUrl, btnEl) {
+            if (unit.id === 'all') {
+                currentUnitUrl = `all:${baseUrl}`;
+            } else {
+                currentUnitUrl = buildUnitJsonPath(baseUrl, unit.id);
+            }
+            currentSelectedUnitName = unit.name;
+
+            document.querySelectorAll('#unitModalList button').forEach(b => {
+                b.classList.remove('border-[var(--accent-blue)]', 'bg-[var(--focus-ring)]');
+                b.classList.add('border-[var(--border-primary)]');
+            });
+
+            btnEl.classList.add('border-[var(--accent-blue)]', 'bg-[var(--focus-ring)]');
+            btnEl.classList.remove('border-[var(--border-primary)]');
+
+            const startBtn = document.getElementById('modalStartQuizBtn');
+            const tikuBtn = document.getElementById('modalOpenDocBtn');
+
+            startBtn.disabled = false;
+            startBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+
+            tikuBtn.textContent = "單元複習";
+            tikuBtn.disabled = false;
+            tikuBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+        }
+
+
+
+        const SUBJECT_DATA = [
+            { year: "二年級", title: "寄生蟲學", icon: "bug", url: "/content/parasitology-y2s2" },
+            { year: "三年級", title: "組織學", subtitle: "三上期中", icon: "microscope", url: "/content/histology-y3s1-mid" },
+            { year: "三年級", title: "組織學", subtitle: "三上期末", icon: "microscope", url: "/content/histology-y3s1-final" },
+            { year: "三年級", title: "組織學", subtitle: "三下期末", icon: "microscope", url: "/content/histology-y3s2" },
+            { year: "三年級", title: "大體解剖學", subtitle: "三上期中", icon: "skull", url: "/content/anatomy-y3s1-mid" },
+            { year: "三年級", title: "大體解剖學", subtitle: "三下期中", icon: "skull", url: "/content/anatomy-y3s2-mid" },
+            { year: "三年級", title: "大體解剖學", subtitle: "三下期末", icon: "skull", url: "/content/anatomy-y3s2-final" },
+        ];
+
+        function detectUserYear() {
+            if (!auth.currentUser || !auth.currentUser.email) return null;
+            const email = auth.currentUser.email.toLowerCase();
+            const match = email.match(/b(\d{2})/);
+            if (!match) return null;
+
+            const yearPrefix = parseInt(match[1]);
+            const admissionYearAD = 1911 + 100 + yearPrefix;
+            const now = new Date();
+            const currentYear = now.getFullYear();
+            const currentMonth = now.getMonth() + 1;
+            const currentAcademicYear = currentMonth >= 7 ? currentYear : currentYear - 1;
+            const yearNum = currentAcademicYear - admissionYearAD + 1;
+
+            const yearLabels = ["一年級", "二年級", "三年級", "四年級", "五年級", "六年級", "七年級"];
+            if (yearNum >= 1 && yearNum <= 7) {
+                return yearLabels[yearNum - 1];
+            }
+            return null;
+        }
+
+        async function openUnitModal(subject) {
+            currentSubject = subject;
+            currentUnitUrl = null;
+            currentSelectedUnitName = null;
+
+            const modal = document.getElementById('unitSelectionModal');
+            const title = document.getElementById('unitModalTitle');
+            const list = document.getElementById('unitModalList');
+            const startBtn = document.getElementById('modalStartQuizBtn');
+            const tikuBtn = document.getElementById('modalOpenDocBtn');
+
+            if (title) title.textContent = `${subject.title}`;
+            if (list) list.innerHTML = '<p class="text-center text-gray-500 my-4">載入單元中...</p>';
+            if (startBtn) {
+                startBtn.disabled = true;
+                startBtn.classList.add('opacity-50', 'cursor-not-allowed');
+            }
+            if (tikuBtn) {
+                tikuBtn.disabled = true;
+                tikuBtn.classList.add('opacity-50', 'cursor-not-allowed');
+            }
+
+            if (modal) modal.style.display = 'flex';
+
+            if (subject.url === '#') {
+                if (list) list.innerHTML = '<p class="text-center text-gray-500 my-4">尚無單元資料</p>';
+                return;
+            }
+
+            const prog = await loadProgressFromFirebase();
+
+            try {
+                const res = await fetch(`.${subject.url}/unit.json`);
+                if (!res.ok) throw new Error('Network response was not ok');
+                const units = await res.json();
+
+                if (list) {
+                    list.innerHTML = '';
+
+                    if (prog) {
+                        const total = Array.isArray(prog.data) ? prog.data.length : 0;
+                        const completed = Array.isArray(prog.done) ? prog.done.filter(Boolean).length : 0;
+                        const percent = total > 0 ? Math.round((completed / total) * 100) : 0;
+
+                        const progressBlock = document.createElement('div');
+                        progressBlock.className = 'p-5 bg-[var(--bg-secondary)] border border-[var(--accent-blue)] border-opacity-30 rounded-xl shadow-sm';
+                        progressBlock.innerHTML = `
+                            <div class="flex justify-between items-center mb-3">
+                                <span class="text-sm font-bold text-[var(--accent-blue)]">上次進度：${prog.unitName || '單元'}</span>
+                                <span class="text-xs font-black text-[#fff] bg-[var(--accent-blue)] bg-opacity-10 px-2 py-1 rounded-md">${percent}%</span>
+                            </div>
+                            <div class="h-2 bg-gray-100 rounded-full overflow-hidden mb-5">
+                                <div class="h-full bg-[var(--accent-blue)] transition-all duration-500" style="width: ${percent}%"></div>
+                            </div>
+                            <div class="flex gap-3">
+                                <button id="modalResumeBtn" class="flex-1 py-2.5 bg-[var(--accent-blue)] text-white rounded-lg text-sm font-bold hover:opacity-90 transition-all active:scale-95 shadow-md shadow-blue-100">接續上次</button>
+                                <button id="modalRestartBtn" class="flex-1 py-2.5 bg-white text-red-500 border border-red-100 rounded-lg text-sm font-bold hover:bg-red-50 transition-all active:scale-95">重新開始</button>
+                            </div>
+                        `;
+                        list.appendChild(progressBlock);
+
+                        document.getElementById('modalResumeBtn').onclick = () => {
+                            document.getElementById('unitSelectionModal').style.display = 'none';
+                            document.getElementById('resumeButton').click();
+                        };
+                        document.getElementById('modalRestartBtn').onclick = () => {
+                            if (confirm('確定要刪除此科目的所有目前進度並重新開始嗎？')) {
+                                document.getElementById('restartProgress').click();
+                                setTimeout(() => openUnitModal(subject), 500);
+                            }
+                        };
+
+                        const divider = document.createElement('div');
+                        divider.className = 'flex items-center gap-3 my-4 opacity-30';
+                        divider.innerHTML = '<hr class="flex-grow border-gray-300"><span class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">所有單元</span><hr class="flex-grow border-gray-300">';
+                        list.appendChild(divider);
+                    }
+
+                    const listContainer = document.createElement('div');
+                    listContainer.className = 'flex flex-col gap-2 w-full';
+
+                    const unitWithCounts = await Promise.all(units.map(async (unit) => {
+                        let questionCount = 0;
+                        try {
+                            const unitRes = await fetch(buildUnitJsonPath(subject.url, unit.id));
+                            if (unitRes.ok) {
+                                const unitData = await unitRes.json();
+                                questionCount = Array.isArray(unitData) ? unitData.length : 0;
+                            }
+                        } catch (e) { console.warn(`Failed count for ${unit.id}`, e); }
+                        return { ...unit, questionCount };
+                    }));
+
+                    const totalQuestionCount = unitWithCounts.reduce((sum, unit) => sum + (Number(unit.questionCount) || 0), 0);
+
+                    const allUnitsBtn = document.createElement('button');
+                    allUnitsBtn.className = 'w-full text-left px-4 py-3 rounded-lg border border-[var(--border-primary)] hover:border-[var(--accent-blue)] transition focus:outline-none focus:ring-2 focus:ring-[var(--focus-ring)] text-[var(--text-primary)]';
+                    allUnitsBtn.innerHTML = `
+                        <div class="flex items-center justify-between gap-3">
+                            <div class="min-w-0">
+                                <div class="font-bold text-[var(--text-primary)]">全部</div>
+                                <div class="text-xs text-[var(--text-secondary)] mt-0.5">整科所有單元</div>
+                            </div>
+                            <span class="shrink-0 inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold border border-[var(--border-secondary)] bg-[var(--bg-secondary)] text-[var(--text-secondary)]">
+                                ${totalQuestionCount} 題
+                            </span>
+                        </div>
+                    `;
+                    allUnitsBtn.onclick = (e) => selectModalUnit({ id: 'all', name: '全部' }, subject.url, e.currentTarget);
+                    listContainer.appendChild(allUnitsBtn);
+
+                    unitWithCounts.forEach(unit => {
+                        const btn = document.createElement('button');
+                        btn.className = 'w-full text-left px-4 py-3 rounded-lg border border-[var(--border-primary)] hover:border-[var(--accent-blue)] transition focus:outline-none focus:ring-2 focus:ring-[var(--focus-ring)] text-[var(--text-primary)]';
+                        btn.innerHTML = `
+                            <div class="flex items-center justify-between gap-3">
+                                <div class="min-w-0">
+                                    <div class="font-medium text-[var(--text-primary)] truncate">${unit.name}</div>
+                                </div>
+                                <span class="shrink-0 inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold border border-[var(--border-secondary)] bg-[var(--bg-secondary)] text-[var(--text-secondary)]">
+                                    ${unit.questionCount} 題
+                                </span>
+                            </div>
+                        `;
+                        btn.onclick = (e) => selectModalUnit(unit, subject.url, e.currentTarget);
+                        listContainer.appendChild(btn);
+                    });
+                    list.appendChild(listContainer);
+                }
+            } catch (e) {
+                console.error('Failed to load unit.json', e);
+                if (list) list.innerHTML = '<p class="text-center text-red-500 my-4">獲取單元失敗</p>';
+            }
+        }
+
+        function setupTabs() {
+            const quizContentContainer = document.getElementById('quiz-content-container');
+            if (!quizContentContainer) return;
+            quizContentContainer.innerHTML = '';
+
+            const groupedByYear = SUBJECT_DATA.reduce((acc, course) => {
+                const year = course.year;
+                if (!acc[year]) acc[year] = [];
+                acc[year].push(course);
+                return acc;
+            }, {});
+
+            const detectedYear = detectUserYear();
+            const isLoggedIn = !!auth.currentUser;
+            let yearOrder = ["一年級", "二年級", "三年級", "四年級", "五年級", "六年級"];
+
+            if (isLoggedIn && detectedYear && yearOrder.includes(detectedYear)) {
+                yearOrder = yearOrder.filter(y => y !== detectedYear);
+                yearOrder.unshift(detectedYear);
+            }
+
+            yearOrder.forEach((year) => {
+                if (!groupedByYear[year]) return;
+                const yearSection = document.createElement('section');
+                yearSection.className = 'mb-6';
+                const isTargetYear = isLoggedIn && year === detectedYear;
+                const isCollapsedByDefault = isLoggedIn && detectedYear && !isTargetYear;
+
+                const headerWrapper = document.createElement('div');
+                headerWrapper.className = `flex items-center justify-between px-4 py-4 rounded-2xl transition-all duration-300 ${isLoggedIn ? 'cursor-pointer hover:bg-[var(--md-sys-color-primary-container)]' : ''}`;
+
+                const yearTitle = document.createElement('h2');
+                yearTitle.className = "text-2xl font-bold text-[var(--md-sys-color-primary)] font-['Outfit'] border-l-4 border-[var(--md-sys-color-primary)] pl-4 ml-1";
+                yearTitle.textContent = year;
+                headerWrapper.appendChild(yearTitle);
+
+                if (isLoggedIn) {
+                    const chevron = document.createElement('div');
+                    chevron.className = `transition-transform duration-300 ${isCollapsedByDefault ? '' : 'rotate-180'}`;
+                    chevron.innerHTML = '<i data-lucide="chevron-down" class="w-6 h-6"></i>';
+                    headerWrapper.appendChild(chevron);
+                    headerWrapper.onclick = () => {
+                        const isHidden = grid.style.display === 'none';
+                        grid.style.display = isHidden ? 'grid' : 'none';
+                        chevron.classList.toggle('rotate-180', isHidden);
+                    };
+                }
+
+                yearSection.appendChild(headerWrapper);
+                const grid = document.createElement('div');
+                grid.className = 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 fade-in px-4 py-4 mx-auto w-full';
+                if (isCollapsedByDefault) grid.style.display = 'none';
+
+                groupedByYear[year].forEach((quiz) => {
+                    const card = document.createElement('div');
+                    card.className = "card group p-5 flex flex-col items-center h-full";
+                    if (quiz.url === "#") {
+                        card.classList.add("disabled");
+                    } else {
+                        card.onclick = () => openUnitModal(quiz);
+                    }
+                    card.innerHTML = `
+                        <div class="p-3 rounded-lg mb-4 icon-container transition-transform duration-300 group-hover:scale-110">
+                            <i data-lucide="${quiz.icon}" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-lg font-bold flex-grow text-[var(--heading-color)] group-hover:text-[var(--accent-blue)] transition-colors duration-300">
+                            ${quiz.title}
+                            ${quiz.subtitle ? `<span class="block text-xs font-normal text-[var(--text-secondary)] group-hover:text-[var(--accent-blue)] opacity-80 mt-1 transition-colors duration-300">${quiz.subtitle}</span>` : ''}
+                        </h3>
+                        <div class="mt-auto w-full">
+                             <div class="w-full bg-[var(--bg-primary)] border border-[var(--border-secondary)] text-[var(--text-secondary)] font-medium py-2.5 px-4 rounded-lg group-hover:bg-[var(--accent-blue)] group-hover:border-[var(--accent-blue)] group-hover:text-white transition-all duration-300 text-center text-sm shadow-sm flex justify-center items-center gap-2 relative">
+                                <span class="transition-transform duration-300 group-hover:-translate-x-2">選擇單元</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4 opacity-0 scale-0 group-hover:opacity-100 group-hover:scale-100 transition-all duration-300 absolute right-6"></i>
+                            </div>
+                        </div>
+                    `;
+                    grid.appendChild(card);
+                });
+                yearSection.appendChild(grid);
+                quizContentContainer.appendChild(yearSection);
+            });
+            if (typeof lucide !== 'undefined') lucide.createIcons();
+        }
 
         // Firebase progress management functions
         async function checkForExistingProgress() {
@@ -2877,6 +3279,7 @@
                     try { fetchLeaderboard(); } catch (e) { console.error('[auth] Failed to fetch leaderboard after login:', e); }
                     updateStarButtonState();
                 }
+                setupTabs();
             } else {
                 window.currentUserUid = null;
                 window.currentPlayer = null;
@@ -2950,17 +3353,32 @@
                 });
             }
             if (typeof lucide !== 'undefined') lucide.createIcons();
+
+            // Handle download link based on User Agent
+            const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+            const link = document.querySelector('a[href="profile.mobileconfig"]');
+            const downloadBlock = document.getElementById("download-block");
+
+            if (link) {
+                if (/android/i.test(userAgent)) {
+                    link.textContent = "安卓下載";
+                    link.setAttribute("href", "parasite_game_v1.apk");
+                    link.setAttribute("download", "Parasite.apk");
+                } else if (/iPad|iPhone|iPod/.test(userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
+                    link.textContent = "蘋果下載";
+                    link.setAttribute("href", "profile.mobileconfig");
+                    link.setAttribute("download", "Parasite.mobileconfig");
+                } else {
+                    if (downloadBlock) downloadBlock.style.display = "none";
+                }
+            }
         });
         window.currentPlayer = null;
-        var TIME = 31;
         var numOfProbs;
-        var tm;
         var data;
         var x;
-        var state = 0;
         var correct = 0;
         var wrong = 0;
-        var total = 0;
         var viewing = false;
         var done;
         var score = 0;
@@ -3001,7 +3419,7 @@
             dayNightIcon.classList.add('day');
             dayNightIcon.classList.remove('rotate');
         }
-        window.init = init;
+
 
         function renderMoon() {
             dayNightIcon.innerHTML = `
@@ -3550,6 +3968,7 @@
         }
 
 
+
         function init() {
             console.log("[init] Initializing application.");
             populateVoices();
@@ -3600,412 +4019,11 @@
                 }
             });
 
-            async function loadAllJsonData() {
-                const files = ['D.json', 'I.json', 'L.json', 'O.json', 'R.json', 'S.json', 'U.json'];
-                let allData = [];
-                for (const file of files) {
-                    try {
-                        const data = await new Promise((resolve, reject) => {
-                            $.getJSON(file).done(resolve).fail(reject);
-                        });
-                        if (Array.isArray(data)) {
-                            allData = allData.concat(data);
-                        }
-                    } catch (e) {
-                        console.error(`Failed to load ${file}`, e);
-                    }
-                }
-                return allData;
-            }
-
-            function buildUnitJsonPath(baseUrl, unitId) {
-                const base = `.${baseUrl}`;
-                const rawId = String(unitId || "").trim();
-                if (!rawId) return `${base}/JSON/`;
-                const normalizedId = rawId.replace(/^\.?\//, '');
-                if (normalizedId.startsWith('JSON/')) {
-                    return `${base}/${normalizedId}`;
-                }
-                return `${base}/JSON/${normalizedId}`;
-            }
-
-            async function loadAllSubjectData(baseUrl) {
-                try {
-                    const res = await fetch(`.${baseUrl}/unit.json`);
-                    if (!res.ok) throw new Error('Network response was not ok');
-                    const units = await res.json();
-                    let allData = [];
-                    for (const unit of units) {
-                        try {
-                            const unitJsonPath = buildUnitJsonPath(baseUrl, unit.id);
-                            const unitData = await new Promise((resolve, reject) => {
-                                $.getJSON(unitJsonPath).done(resolve).fail(reject);
-                            });
-                            if (Array.isArray(unitData)) {
-                                const enrichedData = unitData.map(item => ({ ...item, baseUrl: `.${baseUrl}` }));
-                                allData = allData.concat(enrichedData);
-                            }
-                        } catch (e) { console.error(`Failed to load ${unit.id}`, e); }
-                    }
-                    return allData;
-                } catch (e) {
-                    console.error('Failed to load all data for', baseUrl, e);
-                    return [];
-                }
-            }
-
-            function createStartHandler(jsonPath, explicitUnitName = null) {
-                return async function () {
-                    console.log(`[createStartHandler] Starting game with ${jsonPath}`);
-
-                    if (!auth.currentUser) {
-                        showAlertModal("請先登入！");
-                        window.gameplayActive = false;
-                        return;
-                    }
-
-                    const userEmail = auth.currentUser.email || '';
-                    if (!userEmail.endsWith('@g.ntu.edu.tw')) {
-                        showAlertModal('請使用學校 @g.ntu.edu.tw 帳號登入以使用本系統');
-                        window.gameplayActive = false;
-                        return;
-                    }
-
-                    if (endRoundTimeout) clearTimeout(endRoundTimeout);
-
-                    window.currentPlayer = (auth.currentUser.displayName || auth.currentUser.email || "使用者");
-                    window.gameplayActive = true;
-                    console.log("[createStartHandler] Set window.gameplayActive to true");
-
-                    const header = document.getElementById('mainHeader');
-                    if (header) header.style.display = 'none';
-                    document.querySelector('.start-screen').style.display = 'none';
-                    document.querySelector('.flashcard-container').style.display = 'flex';
-
-                    state = 1;
-                    total = 0;
-                    console.log("[createStartHandler] Starting session. Current global scores - Correct:", correct, "Wrong:", wrong);
-                    document.getElementById("correct").innerHTML = correct;
-                    document.getElementById("wrong").innerHTML = wrong;
-                    updateScoreDisplay();
-                    correctList = []; wrongList = [];
-
-                    console.log("[createStartHandler] Cleared correctList:", JSON.parse(JSON.stringify(correctList)), "wrongList:", JSON.parse(JSON.stringify(wrongList)));
-
-                    const nextBtn = document.getElementById('next');
-                    nextBtn.innerText = "下一個";
-                    nextBtn.style.display = 'block'; // 確保按鈕在新一局是顯示的
-                    nextBtn.removeEventListener('click', startReviewWrong);
-                    nextBtn.removeEventListener('click', nextProb); // 先移除以防重複
-                    nextBtn.addEventListener('click', nextProb);
-
-                    // remember current unit info for resume label
-                    try {
-                        if (explicitUnitName) {
-                            window.currentUnitName = explicitUnitName;
-                        } else {
-                            const clickedItem = Array.from(document.querySelectorAll('.dropdown-item'))
-                                .find(el => el.dataset.json === jsonPath);
-                            if (clickedItem) {
-                                window.currentUnitName = clickedItem.textContent.trim();
-                            } else {
-                                if (jsonPath === 'all') {
-                                    window.currentUnitName = '全部';
-                                } else {
-                                    window.currentUnitName = jsonPath.split('/')?.pop()?.replace(/\.json$/, '') || '單元';
-                                }
-                            }
-                        }
-                        window.currentJsonPath = jsonPath;
-                    } catch (_) {
-                        window.currentUnitName = explicitUnitName || '單元';
-                        window.currentJsonPath = jsonPath;
-                    }
-
-                    // Update Tab Title
-                    document.title = `${window.currentUnitName} ｜ 臺大醫跑臺機`;
-
-                    try {
-                        let jsonData;
-                        if (jsonPath.startsWith('all:')) {
-                            const baseUrl = jsonPath.split(':')[1];
-                            window.currentBaseUrl = '.' + baseUrl;
-                            jsonData = await loadAllSubjectData(baseUrl);
-                        } else if (jsonPath === 'all') {
-                            window.currentBaseUrl = '.';
-                            jsonData = await loadAllJsonData();
-                        } else {
-                            jsonData = await new Promise((resolve, reject) => {
-                                $.getJSON(jsonPath).done(resolve).fail(reject);
-                            });
-                            let baseUrl = '.';
-                            if (jsonPath.includes('/JSON/')) {
-                                baseUrl = jsonPath.split('/JSON/')[0];
-                            }
-                            window.currentBaseUrl = baseUrl;
-                            jsonData = jsonData.map(item => ({ ...item, baseUrl }));
-                        }
-
-                        data = jsonData;
-                        numOfProbs = data.length;
-                        if (numOfProbs === 0) throw new Error("No data loaded from JSON.");
-                        data = parseMultiAns(data);
-                        done = new Array(numOfProbs).fill(false);
-                        mistakesCount = await loadUnitMistakesFromFirebase(numOfProbs, window.currentJsonPath);
-                        unitStars = new Array(numOfProbs).fill(false);
-                        resetPreloadState();
-                        initializeQuestionQueue();
-                        console.log("[createStartHandler] Data loaded. numOfProbs:", numOfProbs, "Initial arrays created.");
-                        startGame();
-                    } catch (error) {
-                        console.error("Error processing JSON data:", error);
-                        showAlertModal("無法讀取遊戲資料");
-                        window.gameplayActive = false;
-                        document.querySelector('.start-screen').style.display = '';
-                        document.querySelector('.flashcard-container').style.display = 'none';
-                    }
-                };
-            }
 
 
 
-            window.init = init;
-            const SUBJECT_DATA = [
-                { year: "二年級", title: "寄生蟲學", icon: "bug", url: "/content/parasitology-y2s2" },
-                { year: "三年級", title: "組織學", subtitle: "三上期中", icon: "microscope", url: "/content/histology-y3s1-mid" },
-                { year: "三年級", title: "組織學", subtitle: "三上期末", icon: "microscope", url: "/content/histology-y3s1-final" },
-                { year: "三年級", title: "組織學", subtitle: "三下期末", icon: "microscope", url: "/content/histology-y3s2" },
-                { year: "三年級", title: "大體解剖學", subtitle: "三上期中", icon: "skull", url: "/content/anatomy-y3s1-mid" },
-                { year: "三年級", title: "大體解剖學", subtitle: "三下期中", icon: "skull", url: "/content/anatomy-y3s2-mid" },
-                { year: "三年級", title: "大體解剖學", subtitle: "三下期末", icon: "skull", url: "/content/anatomy-y3s2-final" },
-            ];
 
 
-
-            function setupTabs() {
-                const quizContentContainer = document.getElementById('quiz-content-container');
-                quizContentContainer.innerHTML = '';
-
-                const groupedByYear = SUBJECT_DATA.reduce((acc, course) => {
-                    const year = course.year;
-                    if (!acc[year]) acc[year] = [];
-                    acc[year].push(course);
-                    return acc;
-                }, {});
-
-                const yearOrder = [
-                    "一年級", "二年級", "三年級", "四年級",
-                    "五年級", "六年級"
-                ];
-
-                yearOrder.forEach((year, index) => {
-                    if (!groupedByYear[year]) return;
-
-                    const yearSection = document.createElement('section');
-                    yearSection.className = 'mb-12';
-
-                    const yearTitle = document.createElement('h2');
-                    yearTitle.className = "text-2xl font-bold mb-6 px-4 text-[var(--md-sys-color-primary)] font-['Outfit'] border-l-4 border-[var(--md-sys-color-primary)] ml-1";
-                    yearTitle.textContent = year;
-                    yearSection.appendChild(yearTitle);
-
-                    const grid = document.createElement('div');
-                    grid.className = 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 fade-in px-4 pb-4 mx-auto w-full';
-
-                    groupedByYear[year].forEach((quiz) => {
-                        const card = document.createElement('div');
-                        card.className = "card group p-5 flex flex-col items-center h-full";
-                        if (quiz.url === "#") {
-                            card.classList.add("disabled");
-                        } else {
-                            card.onclick = () => openUnitModal(quiz);
-                        }
-                        card.innerHTML = `
-                            <div class="p-3 rounded-lg mb-4 icon-container transition-transform duration-300 group-hover:scale-110">
-                                <i data-lucide="${quiz.icon}" class="w-7 h-7"></i>
-                            </div>
-                            <h3 class="text-lg font-bold flex-grow text-[var(--heading-color)] group-hover:text-[var(--accent-blue)] transition-colors duration-300">
-                                ${quiz.title}
-                                ${quiz.subtitle ? `<span class="block text-xs font-normal text-[var(--text-secondary)] group-hover:text-[var(--accent-blue)] opacity-80 mt-1 transition-colors duration-300">${quiz.subtitle}</span>` : ''}
-                            </h3>
-                            <div class="mt-auto w-full">
-                                 <div class="w-full bg-[var(--bg-primary)] border border-[var(--border-secondary)] text-[var(--text-secondary)] font-medium py-2.5 px-4 rounded-lg group-hover:bg-[var(--accent-blue)] group-hover:border-[var(--accent-blue)] group-hover:text-white transition-all duration-300 text-center text-sm shadow-sm flex justify-center items-center gap-2 relative">
-                                    <span class="transition-transform duration-300 group-hover:-translate-x-2">選擇單元</span>
-                                    <i data-lucide="arrow-right" class="w-4 h-4 opacity-0 scale-0 group-hover:opacity-100 group-hover:scale-100 transition-all duration-300 absolute right-6"></i>
-                                </div>
-                            </div>
-                        `;
-                        grid.appendChild(card);
-                    });
-
-                    yearSection.appendChild(grid);
-                    quizContentContainer.appendChild(yearSection);
-                });
-
-                lucide.createIcons();
-            }
-
-            async function openUnitModal(subject) {
-                currentSubject = subject;
-                currentUnitUrl = null;
-                currentSelectedUnitName = null;
-
-                const modal = document.getElementById('unitSelectionModal');
-                const title = document.getElementById('unitModalTitle');
-                const list = document.getElementById('unitModalList');
-                const startBtn = document.getElementById('modalStartQuizBtn');
-                const tikuBtn = document.getElementById('modalOpenDocBtn');
-
-                title.textContent = `${subject.title}`;
-                list.innerHTML = '<p class="text-center text-gray-500 my-4">載入單元中...</p>';
-                startBtn.disabled = true;
-                startBtn.classList.add('opacity-50', 'cursor-not-allowed');
-                tikuBtn.disabled = true;
-                tikuBtn.classList.add('opacity-50', 'cursor-not-allowed');
-
-                modal.style.display = 'flex';
-
-                if (subject.url === '#') {
-                    list.innerHTML = '<p class="text-center text-gray-500 my-4">尚無單元資料</p>';
-                    return;
-                }
-
-                // Check for progress
-                const prog = await loadProgressFromFirebase();
-
-                try {
-                    const res = await fetch(`.${subject.url}/unit.json`);
-                    if (!res.ok) throw new Error('Network response was not ok');
-                    const units = await res.json();
-
-                    list.innerHTML = '';
-
-                    if (prog) {
-                        const total = Array.isArray(prog.data) ? prog.data.length : 0;
-                        const completed = Array.isArray(prog.done) ? prog.done.filter(Boolean).length : 0;
-                        const percent = total > 0 ? Math.round((completed / total) * 100) : 0;
-                        
-                        const progressBlock = document.createElement('div');
-                        progressBlock.className = 'p-5 bg-[var(--bg-secondary)] border border-[var(--accent-blue)] border-opacity-30 rounded-xl shadow-sm';
-                        progressBlock.innerHTML = `
-                            <div class="flex justify-between items-center mb-3">
-                                <span class="text-sm font-bold text-[var(--accent-blue)]">上次進度：${prog.unitName || '單元'}</span>
-                                <span class="text-xs font-black text-[#fff] bg-[var(--accent-blue)] bg-opacity-10 px-2 py-1 rounded-md">${percent}%</span>
-                            </div>
-                            <div class="h-2 bg-gray-100 rounded-full overflow-hidden mb-5">
-                                <div class="h-full bg-[var(--accent-blue)] transition-all duration-500" style="width: ${percent}%"></div>
-                            </div>
-                            <div class="flex gap-3">
-                                <button id="modalResumeBtn" class="flex-1 py-2.5 bg-[var(--accent-blue)] text-white rounded-lg text-sm font-bold hover:opacity-90 transition-all active:scale-95 shadow-md shadow-blue-100">接續上次</button>
-                                <button id="modalRestartBtn" class="flex-1 py-2.5 bg-white text-red-500 border border-red-100 rounded-lg text-sm font-bold hover:bg-red-50 transition-all active:scale-95">重新開始</button>
-                            </div>
-                        `;
-                        list.appendChild(progressBlock);
-                        
-                        document.getElementById('modalResumeBtn').onclick = () => {
-                             document.getElementById('unitSelectionModal').style.display = 'none';
-                             document.getElementById('resumeButton').click();
-                        };
-                        document.getElementById('modalRestartBtn').onclick = () => {
-                             if(confirm('確定要刪除此科目的所有目前進度並重新開始嗎？')) {
-                                 document.getElementById('restartProgress').click();
-                                 setTimeout(() => openUnitModal(subject), 500); 
-                             }
-                        };
-
-                        // Divider
-                        const divider = document.createElement('div');
-                        divider.className = 'flex items-center gap-3 my-4 opacity-30';
-                        divider.innerHTML = '<hr class="flex-grow border-gray-300"><span class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">所有單元</span><hr class="flex-grow border-gray-300">';
-                        list.appendChild(divider);
-                    }
-
-                    const listContainer = document.createElement('div');
-                    listContainer.className = 'flex flex-col gap-2 w-full';
-
-                    const unitWithCounts = await Promise.all(units.map(async (unit) => {
-                        let questionCount = 0;
-                        try {
-                            const unitRes = await fetch(buildUnitJsonPath(subject.url, unit.id));
-                            if (unitRes.ok) {
-                                const unitData = await unitRes.json();
-                                questionCount = Array.isArray(unitData) ? unitData.length : 0;
-                            }
-                        } catch (e) {
-                            console.warn(`[openUnitModal] Failed to load unit count for ${unit.id}`, e);
-                        }
-                        return { ...unit, questionCount };
-                    }));
-
-                    const totalQuestionCount = unitWithCounts.reduce((sum, unit) => sum + (Number(unit.questionCount) || 0), 0);
-
-                    const allUnitsBtn = document.createElement('button');
-                    allUnitsBtn.className = 'w-full text-left px-4 py-3 rounded-lg border border-[var(--border-primary)] hover:border-[var(--accent-blue)] transition focus:outline-none focus:ring-2 focus:ring-[var(--focus-ring)] text-[var(--text-primary)]';
-                    allUnitsBtn.innerHTML = `
-                        <div class="flex items-center justify-between gap-3">
-                            <div class="min-w-0">
-                                <div class="font-bold text-[var(--text-primary)]">全部</div>
-                                <div class="text-xs text-[var(--text-secondary)] mt-0.5">整科所有單元</div>
-                            </div>
-                            <span class="shrink-0 inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold border border-[var(--border-secondary)] bg-[var(--bg-secondary)] text-[var(--text-secondary)]">
-                                ${totalQuestionCount} 題
-                            </span>
-                        </div>
-                    `;
-                    allUnitsBtn.onclick = (e) => selectModalUnit({ id: 'all', name: '全部' }, subject.url, e.currentTarget);
-                    listContainer.appendChild(allUnitsBtn);
-
-                    unitWithCounts.forEach(unit => {
-                        const btn = document.createElement('button');
-                        btn.className = 'w-full text-left px-4 py-3 rounded-lg border border-[var(--border-primary)] hover:border-[var(--accent-blue)] transition focus:outline-none focus:ring-2 focus:ring-[var(--focus-ring)] text-[var(--text-primary)]';
-                        btn.innerHTML = `
-                            <div class="flex items-center justify-between gap-3">
-                                <div class="min-w-0">
-                                    <div class="font-medium text-[var(--text-primary)] truncate">${unit.name}</div>
-                                </div>
-                                <span class="shrink-0 inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold border border-[var(--border-secondary)] bg-[var(--bg-secondary)] text-[var(--text-secondary)]">
-                                    ${unit.questionCount} 題
-                                </span>
-                            </div>
-                        `;
-                        btn.onclick = (e) => selectModalUnit(unit, subject.url, e.currentTarget);
-                        listContainer.appendChild(btn);
-                    });
-
-                    list.appendChild(listContainer);
-                } catch (e) {
-                    console.error('Failed to load unit.json', e);
-                    list.innerHTML = '<p class="text-center text-red-500 my-4">獲取單元失敗</p>';
-                }
-            }
-
-
-            function selectModalUnit(unit, baseUrl, btnEl) {
-                if (unit.id === 'all') {
-                    currentUnitUrl = `all:${baseUrl}`;
-                } else {
-                    currentUnitUrl = buildUnitJsonPath(baseUrl, unit.id);
-                }
-                currentSelectedUnitName = unit.name;
-
-                document.querySelectorAll('#unitModalList button').forEach(b => {
-                    b.classList.remove('border-[var(--accent-blue)]', 'bg-[var(--focus-ring)]');
-                    b.classList.add('border-[var(--border-primary)]');
-                });
-
-                btnEl.classList.add('border-[var(--accent-blue)]', 'bg-[var(--focus-ring)]');
-                btnEl.classList.remove('border-[var(--border-primary)]');
-
-                const startBtn = document.getElementById('modalStartQuizBtn');
-                const tikuBtn = document.getElementById('modalOpenDocBtn');
-
-                startBtn.disabled = false;
-                startBtn.classList.remove('opacity-50', 'cursor-not-allowed');
-
-                tikuBtn.textContent = "單元複習";
-                tikuBtn.disabled = false;
-                tikuBtn.classList.remove('opacity-50', 'cursor-not-allowed');
-            }
 
             document.getElementById('modalStartQuizBtn').addEventListener('click', () => {
                 if (currentUnitUrl) {
@@ -4033,6 +4051,18 @@
             });
 
             setupTabs();
+
+            // Mobile leaderboard toggle
+            const boardToggle = document.getElementById('leaderboardToggle');
+            const boardEl = document.querySelector('.leaderboard');
+            if (boardToggle && boardEl) {
+                boardToggle.onclick = () => {
+                    // Only toggle on mobile (width < 1024)
+                    if (window.innerWidth < 1024) {
+                        boardEl.classList.toggle('is-expanded');
+                    }
+                };
+            }
 
 
 
@@ -4230,42 +4260,7 @@
 
 
 
-        document.addEventListener("DOMContentLoaded", function () {
-            const userAgent = navigator.userAgent || navigator.vendor || window.opera;
-            const link = document.querySelector('a[href="profile.mobileconfig"]');
-            const downloadBlock = document.getElementById("download-block");
 
-            if (/android/i.test(userAgent)) {
-                link.textContent = "安卓下載";
-                link.setAttribute("href", "parasite_game_v1.apk");
-                link.setAttribute("download", "Parasite.apk");
-            } else if (/iPad|iPhone|iPod/.test(userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
-                link.textContent = "蘋果下載";
-                link.setAttribute("href", "profile.mobileconfig");
-                link.setAttribute("download", "Parasite.mobileconfig");
-            } else {
-                if (downloadBlock) downloadBlock.style.display = "none";
-            }
-        });
-        const userAgent = navigator.userAgent || navigator.vendor || window.opera;
-        const link = document.querySelector('a[href="profile.mobileconfig"]');
-        const downloadBlock = document.getElementById("download-block");
-
-        if (/android/i.test(userAgent)) {
-            if (link) {
-                link.textContent = "安卓下載";
-                link.setAttribute("href", "parasite_game_v1.apk");
-                link.setAttribute("download", "Parasite.apk");
-            }
-        } else if (/iPad|iPhone|iPod/.test(userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
-            if (link) {
-                link.textContent = "蘋果下載";
-                link.setAttribute("href", "profile.mobileconfig");
-                link.setAttribute("download", "Parasite.mobileconfig");
-            }
-        } else {
-            if (downloadBlock) downloadBlock.style.display = "none";
-        }
 
         const resumeBtn = document.getElementById('resumeButton');
         const restartProgress = document.getElementById('restartProgress');
@@ -4692,13 +4687,9 @@
                 updateWrong();
             }
 
-            total++;
+
         }
-        function hideExplanation() {
-            const expDiv = document.getElementById("showExplanation");
-            expDiv.innerHTML = "";
-            expDiv.style.display = "none";
-        }
+
         function showAnswer() {
             console.log("[showAnswer] Called (Don't Know). viewing:", viewing);
             if (viewing) {
@@ -4731,8 +4722,8 @@
             console.log("[showAnswer] correctList after update:", JSON.parse(JSON.stringify(correctList)));
             console.log("[showAnswer] wrongList after update:", JSON.parse(JSON.stringify(wrongList)));
 
-            total++;
-            console.log("[showAnswer] Exiting. total:", total, "viewing:", viewing);
+
+            console.log("[showAnswer] Exiting. viewing:", viewing);
         }
         function showExplanation() {
             var expDiv = document.getElementById("showExplanation");
@@ -4775,16 +4766,7 @@
 
             expDiv.style.display = "block";
         }
-        window.showContributionInput = function showContributionInput() {
-            const contribArea = document.getElementById('contribution-area');
-            const noExplanationMsg = document.getElementById('no-explanation-message');
-            if (contribArea) {
-                contribArea.style.display = 'flex';
-                if (noExplanationMsg) noExplanationMsg.style.display = 'none';
-                const textarea = document.getElementById('explanation-input');
-                if (textarea) textarea.focus();
-            }
-        }
+
         function hideContributionInput() {
             const contribArea = document.getElementById('contribution-area');
             const noExplanationMsg = document.getElementById('no-explanation-message');
@@ -4903,8 +4885,7 @@
             document.querySelector('.bottom-buttons').style.visibility = 'visible';
 
 
-            resetTime();
-            countdown();
+
 
             const imageUpdated = updateImage();
             if (!imageUpdated && !done.every(d => d)) {
@@ -5014,8 +4995,7 @@
             try { updateStarButtonState(); } catch (e) { }
             return true;
         }
-        function countdown() { }
-        function resetTime() { clearTimeout(tm); }
+
         function showWrongList() { displayListInModal(wrongList, "你答錯的"); }
         function showCorrectList() { displayListInModal(correctList, "你答對的"); }
         function escapeHtml(value) {
@@ -5284,7 +5264,7 @@
             });
         }
 
-
+        init();
     </script>
 
 
