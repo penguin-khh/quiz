@@ -4458,20 +4458,36 @@
                         textWrapper.className = 'doc-text';
 
                         // Stats Header
+                        // Stats Header Container
+                        const statsContainer = document.createElement('div');
+                        statsContainer.className = 'flex items-center gap-2 mb-4';
+
+                        // 1. Error Count Capsule
                         const statsLine = document.createElement('div');
                         statsLine.className = 'doc-stats-line';
+                        statsLine.style.marginBottom = '0';
                         statsLine.innerHTML = `
                             <div class="doc-stats-item">
                                 <i data-lucide="x-circle" style="width:14px;height:14px;"></i>
                                 <span>錯誤: ${itemMistakes}</span>
                             </div>
-                            ${itemIsStarred ? `
-                            <div class="doc-stats-item starred">
-                                <i data-lucide="star" style="width:14px;height:14px;fill:currentColor;"></i>
-                                <span>已標星號</span>
-                            </div>` : ''}
                         `;
-                        textWrapper.appendChild(statsLine);
+                        statsContainer.appendChild(statsLine);
+
+                        // 2. Starred Status Capsule
+                        if (itemIsStarred) {
+                            const starredItem = document.createElement('div');
+                            starredItem.className = 'doc-stats-item starred';
+                            starredItem.style.padding = '6px 12px';
+                            starredItem.style.fontSize = '0.85rem';
+                            starredItem.style.fontWeight = '500';
+                            starredItem.innerHTML = `
+                                <i data-lucide="star" style="width:14px;height:14px;fill:currentColor;"></i>
+                                <span class="ml-1">已標星號</span>
+                            `;
+                            statsContainer.appendChild(starredItem);
+                        }
+                        textWrapper.appendChild(statsContainer);
 
                         if (item.description) {
                             const desc = document.createElement('p');
