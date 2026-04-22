@@ -4,135 +4,135 @@
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="apple-mobile-web-app-title" content="臺大醫跑臺機">
-    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="apple-touch-icon" href="public/assets/icons/apple-touch-icon.png">
     <meta name="description" content="國立臺灣大學醫學系必修課跑臺機">
     <meta name="keywords" content="國立臺灣大學醫學系必修課跑臺機">
     <script type="text/JavaScript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.1/jquery.min.js"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <title>臺大醫跑臺機</title>
-    <link rel="icon" type="image/svg+xml" href="images/icon.svg">
+    <link rel="icon" type="image/svg+xml" href="public/assets/icons/icon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
+        /* Unit Review (Modern Design) */
         .doc-container {
             position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(0, 0, 0, 0.6);
-            display: flex;
-            justify-content: center;
-            align-items: center;
+            inset: 0;
+            background-color: var(--md-sys-color-surface);
             z-index: 2000;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .doc-header {
+            padding: 16px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--md-sys-color-surface-container);
+            z-index: 10;
         }
 
         .doc-page {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-color: var(--modal-bg);
-            color: var(--text-primary);
-            padding: 30px;
+            flex: 1;
+            padding: 24px;
             overflow-y: auto;
-            box-shadow: none;
-            border: none;
-            border-radius: 0;
-            z-index: 2001;
-        }
-
-        body.dark-mode .doc-page {
-            background-color: var(--modal-bg);
-            color: var(--text-primary);
+            scroll-behavior: smooth;
         }
 
         #docContent {
-            counter-reset: docEntryCounter;
-            padding-left: 25px;
+            max-width: 900px;
+            margin: 0 auto;
+            display: grid;
+            gap: 24px;
+            padding-bottom: 80px;
         }
 
         .doc-entry {
-            margin: 0 auto 25px auto;
-            padding: 0;
-            padding-bottom: 20px;
-            max-width: 650px;
-            border-bottom: 1px solid var(--border-primary);
+            background: #FFFFFF;
+            border-radius: 24px;
+            padding: 24px;
+            border: 1px solid var(--md-sys-color-surface-container);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
             position: relative;
         }
 
-        .doc-entry::before {
-            counter-increment: docEntryCounter;
-            content: counter(docEntryCounter) ".";
-            position: absolute;
-            left: -25px;
-            top: 0;
-            width: 20px;
-            text-align: right;
-            color: var(--text-primary);
-        }
-
-        .doc-entry:last-child {
-            border-bottom: none;
-            margin-bottom: 0;
-            padding-bottom: 0;
+        .doc-entry:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
         }
 
         .doc-entry img {
-            display: block;
-            max-width: 150px;
-            height: auto;
-            border-radius: 6px;
-            margin-bottom: 12px;
-            border: 1px solid var(--border-primary);
-            box-shadow: 0 2px 5px var(--shadow-color);
-            background-color: var(--bg-secondary);
-        }
-
-        .doc-text {
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
             max-width: 100%;
+            width: auto;
+            display: block;
+            margin: 0 auto;
+            max-height: 480px;
+            object-fit: contain;
+            border-radius: 16px;
+            margin-bottom: 20px;
+            background: var(--md-sys-color-surface-container);
         }
 
-        .doc-text p {
-            font-size: 1rem;
-            line-height: 1.7;
-            color: var(--text-primary);
-            margin-bottom: 0;
+        .doc-img-container {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 16px;
+            overflow: hidden;
+            margin-bottom: 16px;
         }
 
-        .doc-text p strong {
-            font-weight: 600;
+        .doc-text h4 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--md-sys-color-on-surface);
+            margin-bottom: 8px;
+            font-family: 'Outfit', sans-serif;
         }
 
-        .doc-text pre {
-            font-size: 0.9rem;
-            line-height: 1.5;
-            color: var(--text-secondary);
-            margin-top: 0;
-            white-space: pre-wrap;
-            word-break: break-word;
-            font-family: inherit;
-            background: none;
-            padding: 0;
-            border: none;
-            border-radius: 0;
+        .doc-stats-line {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 12px;
+            padding: 8px 16px;
+            background: var(--md-sys-color-primary-container);
+            border-radius: 12px;
+            width: fit-content;
+        }
+
+        .doc-explanation summary::-webkit-details-marker {
+            display: none;
+        }
+
+        /* Image Modal Redesign */
+        .modal-overlay {
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(8px);
+        }
+
+        #modalAnswer {
+            font-family: 'Outfit', sans-serif;
+            background: linear-gradient(135deg, var(--md-sys-color-primary) 0%, var(--md-sys-color-secondary) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
 
 
 
         @font-face {
             font-family: 'ChongxiSealSubset';
-            src: url('chongxi_seal_1773128553250/chongxi_seal.woff') format('woff');
+            src: url('public/assets/fonts/chongxi_seal.woff') format('woff');
             font-weight: normal;
             font-style: normal;
             font-display: swap;
@@ -187,41 +187,13 @@
             --focus-ring: rgba(109, 138, 150, 0.25);
             --modal-bg: #FFFFFF;
             --card-answer-bg: rgba(248, 249, 250, 0.95);
-            --toggle-icon-color: var(--md-sys-color-primary);
-            --toggle-moon-mask: #FFFFFF;
 
             background-color: var(--bg-primary);
             color: var(--text-primary);
             transition: background-color 0.3s cubic-bezier(0.2, 0, 0, 1), color 0.3s cubic-bezier(0.2, 0, 0, 1);
         }
 
-        body.dark-mode {
-            /* Material 3 Dark Mode Tokens */
-            --md-sys-color-primary: #95B9CD;
-            --md-sys-color-primary-rgb: 149, 185, 205;
-            --md-sys-color-on-primary: #053540;
-            --md-sys-color-primary-container: #3E4B55;
-            --md-sys-color-on-primary-container: #E7EEF1;
-            --md-sys-color-secondary: #A0B9C6;
-            --md-sys-color-surface: #1C1C1C;
-            --md-sys-color-on-surface: #E3E3E3;
-            --md-sys-color-surface-container: #2D2D2D;
-            --md-sys-color-outline: #8E9192;
-            --md-sys-color-outline-rgb: 142, 145, 146;
 
-            --bg-primary: var(--md-sys-color-surface);
-            --bg-secondary: #2D2D2D;
-            --text-primary: var(--md-sys-color-on-surface);
-            --text-secondary: #C4C7C5;
-            --text-muted: #8E918F;
-            --heading-color: #E3E3E3;
-            --border-primary: #444746;
-            --border-secondary: #5F6368;
-            --shadow-color: rgba(0, 0, 0, 0.5);
-            --modal-bg: #2D2D2D;
-            --toggle-icon-color: var(--md-sys-color-primary);
-            --toggle-moon-mask: #1C1C1C;
-        }
 
         .flashcard-title,
         .start-title {
@@ -241,9 +213,6 @@
             overflow: hidden;
             display: inline-block;
             line-height: 1.2;
-        }
-
-        body:not(.dark-mode) .start-title {
             color: #202124;
         }
 
@@ -260,11 +229,7 @@
             filter: blur(4px);
         }
 
-        body.dark-mode .start-title::before {
-            background: linear-gradient(to right, transparent, rgba(109, 138, 150, 0.2), transparent);
-            width: 15%;
-            filter: blur(8px);
-        }
+
 
         .start-subtitle {
             color: var(--text-secondary);
@@ -282,80 +247,7 @@
             border-bottom: 1px solid rgba(var(--md-sys-color-outline-rgb, 112, 121, 124), 0.05);
         }
 
-        #quiz-tabs {
-            border-bottom: 1px solid var(--border-primary);
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 2rem;
-            margin-bottom: 2.5rem;
-            padding: 0 10px;
-        }
 
-        @media (max-width: 768px) {
-            #quiz-tabs {
-                flex-wrap: nowrap;
-                overflow-x: auto;
-                justify-content: flex-start;
-                -webkit-overflow-scrolling: touch;
-                scrollbar-width: none;
-                /* Firefox */
-                gap: 1.5rem;
-                padding: 0 20px 5px 20px;
-                margin-bottom: 1.5rem;
-            }
-
-            #quiz-tabs::-webkit-scrollbar {
-                display: none;
-                /* Chrome, Safari, Edge */
-            }
-
-            .tab-btn {
-                flex: 0 0 auto;
-                white-space: nowrap;
-                padding: 12px 4px;
-            }
-        }
-
-        .tab-btn {
-            padding: 12px 16px;
-            font-size: 1rem;
-            font-family: 'Outfit', sans-serif;
-            font-weight: 600;
-            color: var(--text-muted);
-            background: none;
-            border: none;
-            cursor: pointer;
-            position: relative;
-            transition: color 0.2s cubic-bezier(0.2, 0, 0, 1);
-        }
-
-        .tab-btn::after {
-            content: '';
-            position: absolute;
-            bottom: -1px;
-            left: 50%;
-            width: 0;
-            height: 3px;
-            background-color: var(--md-sys-color-primary);
-            border-radius: 3px 3px 0 0;
-            transition: all 0.3s cubic-bezier(0.2, 0, 0, 1);
-            transform: translateX(-50%);
-        }
-
-        @media (hover: hover) {
-            .tab-btn:hover {
-                color: var(--md-sys-color-primary);
-            }
-        }
-
-        .tab-btn.active {
-            color: var(--md-sys-color-primary);
-        }
-
-        .tab-btn.active::after {
-            width: 100%;
-        }
 
         .card {
             background: var(--bg-secondary);
@@ -421,13 +313,6 @@
         }
 
         .tab-content {
-            display: none;
-            opacity: 0;
-            animation: fadeIn 0.4s ease forwards;
-        }
-
-        .tab-content.active {
-            display: block;
             opacity: 1;
         }
 
@@ -590,11 +475,7 @@
             }
         }
 
-        body.dark-mode #resumeButton {
-            background: transparent;
-            color: var(--text-primary);
-            border: 1px solid var(--border-secondary);
-        }
+
 
         /* Resume progress bar */
         .resume-progress {
@@ -648,18 +529,9 @@
         }
 
         /* Dark mode styles for sign in button */
-        body.dark-mode #signInBtn {
-            background-color: var(--bg-secondary) !important;
-            color: var(--text-primary) !important;
-            border: 1px solid var(--border-primary) !important;
-        }
 
-        @media (hover: hover) {
-            body.dark-mode #signInBtn:hover {
-                background-color: var(--bg-primary) !important;
-                border-color: var(--border-secondary) !important;
-            }
-        }
+
+        @media (hover: hover) {}
 
         #greeting {
             background-color: transparent;
@@ -670,10 +542,7 @@
         }
 
         /* Dark mode styles for greeting */
-        body.dark-mode #greeting {
-            background-color: transparent;
-            color: var(--text-primary);
-        }
+
 
         .edit-nickname-btn {
             display: inline-flex;
@@ -753,25 +622,13 @@
         }
 
         /* 暗色模式下的暱稱編輯樣式 */
-        body.dark-mode #nicknameInput {
-            background-color: var(--bg-primary);
-            color: var(--text-primary);
-            border: 1px solid var(--border-primary);
-        }
 
-        body.dark-mode #nicknameInput:focus {
-            border-color: var(--accent-green);
-            box-shadow: 0 0 0 2px rgba(135, 199, 168, 0.25);
-        }
 
-        body.dark-mode #nicknameInput::placeholder {
-            color: var(--text-muted);
-        }
 
-        body.dark-mode #saveNicknameBtn:disabled {
-            background-color: var(--border-primary);
-            color: var(--text-muted);
-        }
+
+
+
+
 
         /* 登入模態框樣式 */
         .login-modal {
@@ -1945,15 +1802,6 @@
             }
         }
 
-        #imageModal .modal-content {
-            overflow: visible !important;
-            scrollbar-width: none;
-        }
-
-        #imageModal .modal-content::-webkit-scrollbar {
-            display: none;
-        }
-
         .nav-button {
             all: unset;
             position: absolute;
@@ -2466,7 +2314,7 @@
             fontStyle.textContent = `
                 @font-face {
                     font-family: 'ChongxiSeal';
-                    src: url('fonts/chongxi_seal.woff') format('woff');
+                    src: url('public/assets/fonts/chongxi_seal.woff') format('woff');
                     font-weight: normal;
                     font-style: normal;
                     font-display: swap;
@@ -2488,20 +2336,10 @@
 
     <header class="md-app-bar" id="mainHeader">
         <a class="app-bar-brand">
-            <img src="images/icon.svg" alt="Logo" class="app-bar-logo">
+            <img src="public/assets/icons/icon.svg" alt="Logo" class="app-bar-logo">
             <span>臺大醫跑臺機</span>
         </a>
         <div class="app-bar-actions">
-            <button id="dayNightToggle" class="day-night-toggle" aria-label="切換到夜晚模式">
-                <svg id="dayNightIcon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"
-                    class="toggle-icon day"></svg>
-            </button>
-            <button id="openStarredTop" class="star-top" title="已加星號" aria-label="已加星號" style="display:none;">★</button>
-            <button id="openMobileLeaderboardBtn"
-                class="lg:hidden flex items-center justify-center w-[36px] h-[36px] bg-[var(--md-sys-color-surface-container)] border border-[var(--border-primary)] rounded-full text-[var(--accent-blue)] transition-transform hover:scale-105"
-                title="開啟排行榜" aria-label="開啟排行榜">
-                <i data-lucide="trophy" class="w-[18px] h-[18px]"></i>
-            </button>
             <div id="account-container" class="account-container">
                 <button id="signInBtn" style="display:none;"
                     class="shrink-0 transition-transform hover:scale-105 bg-white text-black border border-gray-300 dark:bg-[var(--bg-secondary)] dark:border-[var(--border-primary)] dark:text-[var(--text-primary)] rounded-full px-4 py-[6px] text-sm font-medium m-0 flex items-center gap-2">
@@ -2525,18 +2363,7 @@
                         <span id="menu-email" class="user-email">user@ntu.edu.tw</span>
                     </div>
                     <div class="menu-divider"></div>
-                    <div class="menu-item" id="menu-toggle-theme">
-                        <i data-lucide="moon"></i>
-                        <span>切換深色模式</span>
-                    </div>
-                    <div class="menu-item" id="menu-starred">
-                        <i data-lucide="star"></i>
-                        <span>已加星號內容</span>
-                    </div>
-                    <div class="menu-item" id="menu-leaderboard">
-                        <i data-lucide="trophy"></i>
-                        <span>查看排行榜</span>
-                    </div>
+
                     <div class="menu-item" id="menu-edit-nickname">
                         <i data-lucide="edit-3"></i>
                         <span>編輯暱稱</span>
@@ -2556,7 +2383,7 @@
         <div class="flex flex-col lg:flex-row gap-8 container mx-auto px-4 max-w-[1400px]">
             <!-- Left side: Subjects -->
             <div class="flex-grow order-2 lg:order-1">
-                <div id="quiz-tabs" class="mb-6 fade-in w-full"></div>
+
                 <main id="quiz-content-container" class="w-full flex-grow mb-10 overflow-y-visible"></main>
             </div>
             <!-- Right side: Leaderboard -->
@@ -2590,32 +2417,9 @@
                 </div>
             </div>
         </div>
-
-
-        <footer class="site-footer">
-            <p>&copy; 2026 NTUMEDSA</p>
-        </footer>
     </div>
 
-    <!-- Mobile Leaderboard Modal -->
-    <div id="mobileLeaderboardModal" class="modal" style="display:none; z-index: 100;">
-        <div
-            class="modal-content !p-0 !max-w-[95%] sm:!max-w-md overflow-hidden flex flex-col h-[60vh] max-h-[500px] m-auto bg-[var(--bg-secondary)] rounded-[28px] shadow-2xl border border-[var(--border-primary)]">
-            <div
-                class="flex items-center justify-between p-5 border-b border-[var(--border-primary)] bg-[var(--md-sys-color-surface-container)] relative shrink-0">
-                <h3
-                    class="text-lg font-bold m-0 text-center flex-grow text-[var(--md-sys-color-primary)] font-['Outfit'] uppercase tracking-widest">
-                    排行榜</h3>
-                <span id="closeMobileLeaderboard"
-                    class="cursor-pointer text-[var(--text-secondary)] hover:text-[var(--text-primary)] text-3xl font-light absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center rounded-full transition-colors">&times;</span>
-            </div>
-            <div class="overflow-y-auto w-full flex-grow bg-[var(--md-sys-color-surface)] p-0">
-                <div class="leaderboard m-0 border-none shadow-none bg-transparent w-full !max-w-none h-full">
-                    <ol id="mobileBoardList" class="p-0 m-0"></ol>
-                </div>
-            </div>
-        </div>
-    </div>
+
 
     <div class="flashcard-container">
         <div class="progress">
@@ -2690,17 +2494,12 @@
                     disabled>開始測驗</button>
                 <button id="modalOpenDocBtn"
                     class="start-button flex-1 py-3 bg-transparent border border-[var(--accent-blue)] text-[var(--accent-blue)] opacity-50 cursor-not-allowed transition-opacity disabled:pointer-events-none"
-                    disabled>開啟題庫</button>
+                    disabled>單元複習</button>
             </div>
         </div>
     </div>
 
-    <div id="starredModal" class="modal" style="display:none;">
-        <div class="modal-content">
-            <span id="closeStarredModal" class="close">×</span>
-            <div id="starredModalBody"></div>
-        </div>
-    </div>
+
     <div id="nicknameModal" class="modal" style="display:none;">
         <div class="modal-content">
             <span id="closeNicknameModal" class="close">×</span>
@@ -2716,47 +2515,58 @@
         <span class="close" onclick="closeAlertModal()">×</span>
         <div id="alertModalBody"></div>
     </div>
+    <!-- Modern Unit Review Overlay -->
     <div id="docContainer" class="doc-container" style="display:none;">
+        <div class="doc-header">
+            <div class="flex items-center gap-4">
+                <button onclick="document.getElementById('docContainer').style.display='none'"
+                    class="p-2 hover:bg-gray-100 rounded-full transition-colors">
+                    <i data-lucide="arrow-left" class="w-6 h-6"></i>
+                </button>
+                <h2 class="text-xl font-bold font-['Outfit']">單元複習</h2>
+            </div>
+            <div class="flex items-center gap-2">
+                <span id="docCount" class="text-sm font-medium px-3 py-1 bg-gray-100 rounded-full text-gray-600"></span>
+            </div>
+        </div>
         <div class="doc-page">
-            <span id="closeDoc" class="close">&times;</span>
             <div id="docContent"></div>
         </div>
     </div>
 
-    <div id="imageModal" class="modal" style="z-index:3000;">
-        <div class="modal-content">
-            <span id="closeImageModal" class="close" style="top: 4px; right: 10px;">&times;</span>
-            <button id="prevImageButton" class="nav-button nav-left" aria-label="上一題">‹</button>
-            <button id="nextImageButton" class="nav-button nav-right" aria-label="下一題">›</button>
-            <img id="modalImage" loading="lazy" decoding="async" src="" alt="Image preview"
-                style="max-width: 100%; height: auto; border-radius:6px;">
-            <div id="modalInfo" style="text-align:center;">
-                <p id="modalAnswer" style="font-weight:600;"></p>
-                <p id="modalExplanation" style="color:var(--text-secondary); margin-bottom: 4px;"></p>
-                <p id="modalNumber" class="modal-errata-number"></p>
-            </div>
-        </div>
-    </div>
-
+    <script>
+        // Define critical UI handlers globally to avoid timing issues with module loading
+        window.handleMainImageLoad = function (imgElement) {
+            if (imgElement && imgElement.classList) {
+                imgElement.classList.add('loaded');
+                const loadingScreen = imgElement.closest('.card-content')?.querySelector('.loading-screen');
+                if (loadingScreen) loadingScreen.style.display = 'none';
+            }
+        };
+    </script>
     <script type="module">
         let isComposing = false;
-        let starredCache = {};
+        let mistakesCount = [];
+        let unitStars = [];
+        let currentSubject = null;
+        let currentUnitUrl = null;
+        let currentSelectedUnitName = null;
         let endRoundTimeout = null; // 新增：用於管理遊戲結束後的自動返回定時器
         document.addEventListener('compositionstart', () => { isComposing = true; });
         document.addEventListener('compositionend', () => { isComposing = false; });
 
         const firebaseConfig = {
-            apiKey: "AIzaSyAjvO8nSRkKXUp7gopj-X7QsOGRBHTxj1s",
-            authDomain: "jedieason-trivia.firebaseapp.com",
-            databaseURL: "https://jedieason-trivia-default-rtdb.asia-southeast1.firebasedatabase.app",
-            projectId: "jedieason-trivia",
-            storageBucket: "jedieason-trivia.firebasestorage.app",
-            messagingSenderId: "379460583179",
-            appId: "1:379460583179:web:c9d36892128bb0ac066c0e",
-            measurementId: "G-5NK671LL2Z"
+            apiKey: "AIzaSyA4uo-2WwFCeH7l3uVpWxWXRQ3axj6F4Oo",
+            authDomain: "ntumedsa-quiz.firebaseapp.com",
+            databaseURL: "https://ntumedsa-quiz-default-rtdb.asia-southeast1.firebasedatabase.app",
+            projectId: "ntumedsa-quiz",
+            storageBucket: "ntumedsa-quiz.firebasestorage.app",
+            messagingSenderId: "849704409552",
+            appId: "1:849704409552:web:cc550540f94a719edf81d5",
+            measurementId: "G-6RZ5MZ3RLD"
         };
-        import { initializeApp } from "https://www.gstatic.com/firebasejs/9.17.1/firebase-app.js";
-        import { getAnalytics } from "https://www.gstatic.com/firebasejs/9.17.1/firebase-analytics.js";
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/12.12.1/firebase-app.js";
+        import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.12.1/firebase-analytics.js";
         import {
             getDatabase,
             ref,
@@ -2766,7 +2576,7 @@
             get,
             set,
             update
-        } from "https://www.gstatic.com/firebasejs/9.17.1/firebase-database.js";
+        } from "https://www.gstatic.com/firebasejs/12.12.1/firebase-database.js";
         import {
             getAuth,
             GoogleAuthProvider,
@@ -2778,7 +2588,7 @@
             signOut,
             onAuthStateChanged,
             sendPasswordResetEmail
-        } from "https://www.gstatic.com/firebasejs/9.17.1/firebase-auth.js";
+        } from "https://www.gstatic.com/firebasejs/12.12.1/firebase-auth.js";
 
         const app = initializeApp(firebaseConfig);
         const analytics = getAnalytics(app);
@@ -2803,7 +2613,7 @@
                 }
             }
 
-            // localStorage fallback removed - Firebase only
+            // Firebase only
 
             // Update UI based on progress availability
             if (hasProgress) {
@@ -2843,6 +2653,84 @@
             return hasProgress;
         }
 
+        function getSubjectKey(pathOverride) {
+            // Derived from pathOverride, currentUnitUrl or currentSubject.url
+            let path = pathOverride || "";
+            if (!path) {
+                if (typeof currentUnitUrl === 'string' && currentUnitUrl) {
+                    if (currentUnitUrl.startsWith('all:')) {
+                        path = currentUnitUrl.split(':')[1];
+                    } else {
+                        path = currentUnitUrl;
+                    }
+                } else if (currentSubject && currentSubject.url) {
+                    path = currentSubject.url;
+                }
+            }
+
+            if (!path) return "histology"; // Default fallback
+
+            // Extract key from path like "/content/histology-y3s1-mid"
+            const parts = path.split('/');
+            const contentIndex = parts.indexOf('content');
+            if (contentIndex !== -1 && parts[contentIndex + 1]) {
+                return parts[contentIndex + 1];
+            }
+            return "histology";
+        }
+
+        function toFirebaseSafeKey(value) {
+            if (!value) return "unknown-unit";
+            return encodeURIComponent(String(value)).replace(/\./g, "%2E");
+        }
+
+        function mergeMistakesCounts(base, incoming, length) {
+            const baseArr = Array.isArray(base) ? base : [];
+            const incomingArr = Array.isArray(incoming) ? incoming : [];
+            return new Array(length).fill(0).map((_, idx) => {
+                const baseVal = Number(baseArr[idx]) || 0;
+                const incomingVal = Number(incomingArr[idx]) || 0;
+                return Math.max(baseVal, incomingVal);
+            });
+        }
+
+        function buildUnitMistakesRef(jsonPathOverride) {
+            if (!window.currentUserUid) return null;
+            const normalizedPath = jsonPathOverride || window.currentJsonPath || "unknown-unit";
+            const category = getSubjectKey(normalizedPath);
+            const unitKey = toFirebaseSafeKey(normalizedPath);
+            return ref(db, `user-metadata/${window.currentUserUid}/unitMistakes/${category}/${unitKey}`);
+        }
+
+        async function loadUnitMistakesFromFirebase(length, jsonPathOverride) {
+            const fallback = new Array(length).fill(0);
+            if (!window.currentUserUid) return fallback;
+
+            try {
+                const unitMistakesRef = buildUnitMistakesRef(jsonPathOverride);
+                if (!unitMistakesRef) return fallback;
+                const snapshot = await get(unitMistakesRef);
+                if (!snapshot.exists()) return fallback;
+                const stored = snapshot.val();
+                const normalized = Array.isArray(stored) ? stored : [];
+                return new Array(length).fill(0).map((_, idx) => Number(normalized[idx]) || 0);
+            } catch (error) {
+                console.error("[loadUnitMistakesFromFirebase] Failed to load mistakes:", error);
+                return fallback;
+            }
+        }
+
+        async function saveUnitMistakesToFirebase(jsonPathOverride) {
+            if (!window.currentUserUid || !Array.isArray(mistakesCount)) return;
+            try {
+                const unitMistakesRef = buildUnitMistakesRef(jsonPathOverride);
+                if (!unitMistakesRef) return;
+                await set(unitMistakesRef, mistakesCount.map(v => Number(v) || 0));
+            } catch (error) {
+                console.error("[saveUnitMistakesToFirebase] Failed to save mistakes:", error);
+            }
+        }
+
         async function saveProgressToFirebase(progressData) {
             if (!window.currentUserUid) {
                 console.warn("[saveProgressToFirebase] No user logged in, cannot save progress to Firebase");
@@ -2850,9 +2738,12 @@
             }
 
             try {
-                const progressRef = ref(db, `user-metadata/${window.currentUserUid}/gameProgress/histology`);
+                const category = getSubjectKey();
+                const progressRef = ref(db, `user-metadata/${window.currentUserUid}/gameProgress/${category}`);
                 await set(progressRef, {
                     ...progressData,
+                    mistakesCount: mistakesCount || [],
+                    unitStars: unitStars || [],
                     lastUpdated: Date.now(),
                     timestamp: new Date().toISOString()
                 });
@@ -2871,7 +2762,8 @@
             }
 
             try {
-                const progressRef = ref(db, `user-metadata/${window.currentUserUid}/gameProgress/histology`);
+                const category = getSubjectKey();
+                const progressRef = ref(db, `user-metadata/${window.currentUserUid}/gameProgress/${category}`);
                 const snapshot = await get(progressRef);
 
                 if (snapshot.exists()) {
@@ -2895,7 +2787,8 @@
             }
 
             try {
-                const progressRef = ref(db, `user-metadata/${window.currentUserUid}/gameProgress/histology`);
+                const category = getSubjectKey();
+                const progressRef = ref(db, `user-metadata/${window.currentUserUid}/gameProgress/${category}`);
                 await set(progressRef, null);
                 console.log("[removeProgressFromFirebase] Progress removed successfully from Firebase");
                 return true;
@@ -2978,17 +2871,11 @@
                     setAuthControlsEnabled(true);
 
                     // Hide separate buttons as they are now in the menu
-                    const starTop = document.getElementById('openStarredTop');
-                    if (starTop) starTop.style.display = 'none';
-                    const themeToggle = document.getElementById('dayNightToggle');
-                    if (themeToggle) themeToggle.style.display = 'none';
-                    const leaderboardBtn = document.getElementById('openMobileLeaderboardBtn');
-                    if (leaderboardBtn) leaderboardBtn.style.display = 'none';
+                    const starBtn = document.getElementById('openStarredTop');
+                    if (starBtn) starBtn.style.display = 'none';
 
                     try { fetchLeaderboard(); } catch (e) { console.error('[auth] Failed to fetch leaderboard after login:', e); }
-                    loadStarredFromFirebase().then(() => {
-                        updateStarButtonState();
-                    }).catch(e => console.error('[onAuthStateChanged] Failed to load starred:', e));
+                    updateStarButtonState();
                 }
             } else {
                 window.currentUserUid = null;
@@ -3004,14 +2891,10 @@
                 setAuthControlsEnabled(false);
 
                 // Show separate buttons again if logged out
-                const starTop = document.getElementById('openStarredTop');
-                if (starTop) starTop.style.display = 'none'; // Keep hidden on logout usually
-                const themeToggle = document.getElementById('dayNightToggle');
-                if (themeToggle) themeToggle.style.display = 'flex';
-                const leaderboardBtn = document.getElementById('openMobileLeaderboardBtn');
-                if (leaderboardBtn) leaderboardBtn.style.display = 'flex';
+                const starBtn = document.getElementById('openStarredTop');
+                if (starBtn) starBtn.style.display = 'none'; // Keep hidden on logout usually
 
-                starredCache = {};
+                // starredCache = {}; // Removed global starredCache
                 updateStarButtonState();
                 fetchLeaderboard();
             }
@@ -3041,21 +2924,11 @@
                 });
 
                 // Menu Actions
-                document.getElementById('menu-toggle-theme').addEventListener('click', () => {
-                    document.getElementById('dayNightToggle').click();
-                });
 
-                document.getElementById('menu-starred').addEventListener('click', () => {
-                    const starsBtn = document.getElementById('openStarredTop');
-                    if (starsBtn) starsBtn.click();
-                    menu.classList.remove('active');
-                });
 
-                document.getElementById('menu-leaderboard').addEventListener('click', () => {
-                    const leaderboardBtn = document.getElementById('openMobileLeaderboardBtn');
-                    if (leaderboardBtn) leaderboardBtn.click();
-                    menu.classList.remove('active');
-                });
+
+
+
 
                 document.getElementById('menu-edit-nickname').addEventListener('click', () => {
                     const user = auth.currentUser;
@@ -3270,70 +3143,48 @@
             answerDisplayElement.appendChild(speakButton);
         }
 
-        function toggleTheme() {
-            isDay = !isDay;
-            if (isDay) {
-                document.body.classList.remove('dark-mode');
-                renderSun();
-                dayNightToggle.setAttribute('aria-label', '切換到夜晚模式');
-            } else {
-                document.body.classList.add('dark-mode');
-                renderMoon();
-                dayNightToggle.setAttribute('aria-label', '切換到白天模式');
-            }
-            const bodyStyles = window.getComputedStyle(document.body);
-            document.documentElement.style.setProperty('--toggle-moon-mask', bodyStyles.getPropertyValue('--bg-primary'));
-        }
 
-        function initDayNightToggle() {
-            // Default to light mode (isDay = true) regardless of system setting
-            isDay = true;
-
-            if (isDay) {
-                renderSun();
-                document.body.classList.remove('dark-mode');
-                dayNightToggle.setAttribute('aria-label', '切換到夜晚模式');
-            } else {
-                renderMoon();
-                document.body.classList.add('dark-mode');
-                dayNightToggle.setAttribute('aria-label', '切換到白天模式');
-            }
-            const bodyStyles = window.getComputedStyle(document.body);
-            document.documentElement.style.setProperty('--toggle-moon-mask', bodyStyles.getPropertyValue('--bg-primary'));
-
-            dayNightToggle.addEventListener('click', toggleTheme);
-
-            // Removed automatic system theme switching to respect "default always light" preference
-        }
-        async function writeScore(finalScore) {
+        async function writeScore(finalScore, correctInc = 0, wrongInc = 0) {
             const uid = window.currentUserUid;
-            if (!uid) throw new Error("使用者尚未登入");
-
+            if (!uid) {
+                console.warn("[writeScore] No user logged in, score not recorded to leaderboard.");
+                return { score, correct, wrong };
+            }
 
             if (!window.currentPlayer || window.currentPlayer.trim() === "") {
                 console.error("Player name is not set. Cannot write score to leaderboard.");
-
                 showAlertModal("玩家名稱未設定，無法記錄分數。請重新開始並輸入名稱。");
-                return score;
+                return { score, correct, wrong };
             }
 
-            const scoreRef = ref(db, `ntumedsa-quiz-histology-final/${uid}`);
+            const scoreRef = ref(db, `ntumedsa-quiz/${uid}`);
             try {
                 const snap = await get(scoreRef);
                 const prev = snap.val();
+
                 const prevScore = prev && typeof prev.score === 'number' ? prev.score : 0;
+                const prevCorrect = prev && typeof prev.correct === 'number' ? prev.correct : 0;
+                const prevWrong = prev && typeof prev.wrong === 'number' ? prev.wrong : 0;
+
                 const newScore = prevScore + finalScore;
+                const newCorrect = prevCorrect + correctInc;
+                const newWrong = prevWrong + wrongInc;
+
                 await update(scoreRef, {
                     name: window.currentPlayer,
                     score: newScore,
+                    correct: newCorrect,
+                    wrong: newWrong,
                     timestamp: Date.now()
                 });
-                return newScore;
+
+                return { score: newScore, correct: newCorrect, wrong: newWrong };
             } catch (err) {
                 console.error("寫入分數失敗：", err);
                 throw err;
             }
         }
+
 
         async function fetchLeaderboard() {
             const listEl = document.getElementById("boardList");
@@ -3342,7 +3193,7 @@
             if (mobileListEl) mobileListEl.innerHTML = '<li style="justify-content:center; opacity:0.6; border:none; padding:40px 0;">載入數據中...</li>';
 
             try {
-                const snap = await get(ref(db, 'ntumedsa-quiz-histology-final'));
+                const snap = await get(ref(db, 'ntumedsa-quiz'));
                 const dataObj = snap.val() || {};
                 const entries = Object.entries(dataObj).map(([uid, item]) => ({
                     uid,
@@ -3426,9 +3277,21 @@
                 }
                 const playerData = window.currentUserUid ? sorted.find(item => item.uid === window.currentUserUid) : null;
                 const playerScore = playerData ? playerData.score : 0;
+                const playerCorrect = (playerData && typeof playerData.correct === 'number') ? playerData.correct : 0;
+                const playerWrong = (playerData && typeof playerData.wrong === 'number') ? playerData.wrong : 0;
+
                 const scoreDisp = document.getElementById("score-display");
                 if (scoreDisp) scoreDisp.textContent = playerScore;
+
+                const correctDisp = document.getElementById("correct");
+                if (correctDisp) correctDisp.textContent = playerCorrect;
+
+                const wrongDisp = document.getElementById("wrong");
+                if (wrongDisp) wrongDisp.textContent = playerWrong;
+
                 score = playerScore;
+                correct = playerCorrect;
+                wrong = playerWrong;
                 const rankDisplay = document.getElementById("rank-display");
                 if (rankDisplay) {
                     if (playerData) {
@@ -3524,11 +3387,16 @@
             if (data && data[x]) {
                 correctList.push(data[x]);
             }
+            // Ensure array exists
+            if (!mistakesCount) mistakesCount = new Array(data.length).fill(0);
+            if (!unitStars) unitStars = new Array(data.length).fill(false);
 
-            writeScore(pointsEarned)
-                .then((newTotalScore) => {
-                    if (typeof newTotalScore === 'number') {
-                        score = newTotalScore;
+            writeScore(pointsEarned, 1, 0)
+                .then((result) => {
+                    if (result && typeof result.score === 'number') {
+                        score = result.score;
+                        correct = result.correct;
+                        wrong = result.wrong;
                         updateRankLocally();
                     }
                     updateScoreDisplay();
@@ -3542,17 +3410,26 @@
 
             if (data && data[x]) {
                 wrongList.push(data[x]);
+                // Ensure array exists and is padded
+                if (!mistakesCount) mistakesCount = new Array(data.length).fill(0);
+                if (mistakesCount[x] === undefined) mistakesCount[x] = 0;
+                mistakesCount[x]++;
             }
+            if (!unitStars) unitStars = new Array(data.length).fill(false);
 
-            writeScore(pointsLost)
-                .then((newTotalScore) => {
-                    if (typeof newTotalScore === 'number') {
-                        score = newTotalScore;
+            writeScore(pointsLost, 0, 1)
+                .then((result) => {
+                    if (result && typeof result.score === 'number') {
+                        score = result.score;
+                        correct = result.correct;
+                        wrong = result.wrong;
                         updateRankLocally();
                     }
                     updateScoreDisplay();
                 })
                 .catch(err => console.error("寫入分數或更新排名失敗：", err));
+
+            saveUnitMistakesToFirebase(window.currentJsonPath);
         }
         function updateUnknown() {
             wrong++;
@@ -3562,16 +3439,21 @@
             if (data && data[x]) {
                 wrongList.push(data[x]);
             }
+            if (!unitStars) unitStars = new Array(data.length).fill(false);
 
-            writeScore(pointsLost)
-                .then((newTotalScore) => {
-                    if (typeof newTotalScore === 'number') {
-                        score = newTotalScore;
+            writeScore(pointsLost, 0, 1)
+                .then((result) => {
+                    if (result && typeof result.score === 'number') {
+                        score = result.score;
+                        correct = result.correct;
+                        wrong = result.wrong;
                         updateRankLocally();
                     }
                     updateScoreDisplay();
                 })
                 .catch(err => console.error("寫入分數或更新排名失敗：", err));
+
+            saveUnitMistakesToFirebase(window.currentJsonPath);
         }
 
         function handleEndOfRound() {
@@ -3643,11 +3525,9 @@
 
             wrongList = [];
             correctList = [];
-            correct = 0;
-            wrong = 0;
-
             document.getElementById("correct").innerText = correct;
             document.getElementById("wrong").innerText = wrong;
+
 
 
             done = new Array(numOfProbs).fill(false);
@@ -3672,7 +3552,6 @@
 
         function init() {
             console.log("[init] Initializing application.");
-            initDayNightToggle();
             populateVoices();
 
 
@@ -3680,24 +3559,7 @@
             fetchLeaderboard();
             const leaderboardEl = document.querySelector('.leaderboard');
 
-            const mobileLeaderboardBtn = document.getElementById('openMobileLeaderboardBtn');
-            const mobileLeaderboardModal = document.getElementById('mobileLeaderboardModal');
-            const closeMobileLeaderboardBtn = document.getElementById('closeMobileLeaderboard');
-            if (mobileLeaderboardBtn && mobileLeaderboardModal) {
-                mobileLeaderboardBtn.addEventListener('click', () => {
-                    mobileLeaderboardModal.style.display = 'flex';
-                });
-            }
-            if (closeMobileLeaderboardBtn && mobileLeaderboardModal) {
-                closeMobileLeaderboardBtn.addEventListener('click', () => {
-                    mobileLeaderboardModal.style.display = 'none';
-                });
-            }
-            window.addEventListener('click', function (event) {
-                if (mobileLeaderboardModal && event.target === mobileLeaderboardModal) {
-                    mobileLeaderboardModal.style.display = 'none';
-                }
-            });
+
 
 
 
@@ -3756,6 +3618,17 @@
                 return allData;
             }
 
+            function buildUnitJsonPath(baseUrl, unitId) {
+                const base = `.${baseUrl}`;
+                const rawId = String(unitId || "").trim();
+                if (!rawId) return `${base}/JSON/`;
+                const normalizedId = rawId.replace(/^\.?\//, '');
+                if (normalizedId.startsWith('JSON/')) {
+                    return `${base}/${normalizedId}`;
+                }
+                return `${base}/JSON/${normalizedId}`;
+            }
+
             async function loadAllSubjectData(baseUrl) {
                 try {
                     const res = await fetch(`.${baseUrl}/unit.json`);
@@ -3764,8 +3637,9 @@
                     let allData = [];
                     for (const unit of units) {
                         try {
+                            const unitJsonPath = buildUnitJsonPath(baseUrl, unit.id);
                             const unitData = await new Promise((resolve, reject) => {
-                                $.getJSON(`.${baseUrl}/JSON/${unit.id}`).done(resolve).fail(reject);
+                                $.getJSON(unitJsonPath).done(resolve).fail(reject);
                             });
                             if (Array.isArray(unitData)) {
                                 const enrichedData = unitData.map(item => ({ ...item, baseUrl: `.${baseUrl}` }));
@@ -3809,12 +3683,13 @@
                     document.querySelector('.flashcard-container').style.display = 'flex';
 
                     state = 1;
-                    correct = 0; wrong = 0; total = 0;
-                    console.log("[createStartHandler] Resetting scores and lists. Correct:", correct, "Wrong:", wrong);
+                    total = 0;
+                    console.log("[createStartHandler] Starting session. Current global scores - Correct:", correct, "Wrong:", wrong);
                     document.getElementById("correct").innerHTML = correct;
                     document.getElementById("wrong").innerHTML = wrong;
                     updateScoreDisplay();
                     correctList = []; wrongList = [];
+
                     console.log("[createStartHandler] Cleared correctList:", JSON.parse(JSON.stringify(correctList)), "wrongList:", JSON.parse(JSON.stringify(wrongList)));
 
                     const nextBtn = document.getElementById('next');
@@ -3876,9 +3751,11 @@
                         if (numOfProbs === 0) throw new Error("No data loaded from JSON.");
                         data = parseMultiAns(data);
                         done = new Array(numOfProbs).fill(false);
+                        mistakesCount = await loadUnitMistakesFromFirebase(numOfProbs, window.currentJsonPath);
+                        unitStars = new Array(numOfProbs).fill(false);
                         resetPreloadState();
                         initializeQuestionQueue();
-                        console.log("[createStartHandler] Data loaded. numOfProbs:", numOfProbs, "Initial done array:", JSON.parse(JSON.stringify(done)));
+                        console.log("[createStartHandler] Data loaded. numOfProbs:", numOfProbs, "Initial arrays created.");
                         startGame();
                     } catch (error) {
                         console.error("Error processing JSON data:", error);
@@ -3892,76 +3769,21 @@
 
 
 
+            window.init = init;
             const SUBJECT_DATA = [
-                { year: "一年級", title: "微積分", icon: "function-square", url: "#" },
-                { year: "一年級", title: "普通生物學", icon: "dna", url: "#" },
-                { year: "一年級", title: "普通生物學實驗", icon: "test-tube-2", url: "#" },
-                { year: "一年級", title: "普通化學", icon: "flask-conical", url: "#" },
-                { year: "一年級", title: "普通化學實驗", icon: "beaker", url: "#" },
-                { year: "一年級", title: "有機化學", icon: "atom", url: "#" },
-                { year: "一年級", title: "有機化學實驗", icon: "test-tube", url: "#" },
-                { year: "一年級", title: "社會學", icon: "users-2", url: "#" },
-                { year: "一年級", title: "醫學與人文", icon: "book-heart", url: "#" },
-
-                { year: "二年級", title: "普通物理學", icon: "atom", url: "#" },
-                { year: "二年級", title: "普通物理學實驗", icon: "test-tube", url: "#" },
-                { year: "二年級", title: "普通心理學", icon: "brain-cog", url: "#" },
-                { year: "二年級", title: "寄生蟲學", icon: "bug", url: "/大二下｜寄生蟲學" },
-                { year: "二年級", title: "微生物學", icon: "syringe", url: "#" },
-                { year: "二年級", title: "生物化學", icon: "flask-conical", url: "#" },
-                { year: "二年級", title: "小組討論", icon: "users", url: "#" },
-                { year: "二年級", title: "生物統計與流行病學", icon: "bar-chart-3", url: "#" },
-                { year: "二年級", title: "環境與健康", icon: "leaf", url: "#" },
-                { year: "二年級", title: "衛生政策與健康保險", icon: "shield-check", url: "#" },
-                { year: "二年級", title: "醫學心理學", icon: "brain", url: "#" },
-                { year: "二年級", title: "醫療與社會", icon: "library", url: "#" },
-
-                { year: "三年級", title: "組織學", subtitle: "三上期中", icon: "microscope", url: "/histology" },
-                { year: "三年級", title: "組織學", subtitle: "三上期末", icon: "microscope", url: "/histology-final" },
-                { year: "三年級", title: "組織學", subtitle: "三下期末", icon: "microscope", url: "/組織學三下" },
-                { year: "三年級", title: "胚胎學", icon: "baby", url: "#" },
-                { year: "三年級", title: "生理學", icon: "heart-pulse", url: "#" },
-                { year: "三年級", title: "神經解剖學", icon: "brain-circuit", url: "#" },
-                { year: "三年級", title: "大體解剖學", subtitle: "三上期中", icon: "skull", url: "/anatomy" },
-                { year: "三年級", title: "大體解剖學", subtitle: "三下期中", icon: "skull", url: "/解剖學三下期中" },
-                { year: "三年級", title: "解剖生理小組討論", icon: "users-2", url: "#" },
-                //
-                { year: "四年級", title: "病理學", icon: "activity", url: "#" },
-                { year: "四年級", title: "藥理學", icon: "pilcrow", url: "#" },
-                { year: "四年級", title: "檢驗醫學", icon: "beaker", url: "#" },
-                { year: "四年級", title: "臨床醫學總論 I", icon: "book-open-check", url: "#" },
-                { year: "四年級", title: "臨床醫學總論 II", icon: "book-open-check", url: "#" },
-                { year: "四年級", title: "臨床醫學總論 III", icon: "book-open-check", url: "#" },
-                { year: "四年級", title: "病理藥理小組討論", icon: "message-square", url: "#" },
-
-                { year: "五年級", title: "內科學及臨床實習", icon: "stethoscope", url: "#" },
-                { year: "五年級", title: "外科學及臨床實習", icon: "scissors", url: "#" },
-                { year: "五年級", title: "門診醫學及急診醫學", icon: "siren", url: "#" },
-                { year: "五年級", title: "家庭社會與醫療", icon: "home", url: "#" },
-                { year: "五年級", title: "神經科學及臨床實習", icon: "brain-cog", url: "#" },
-                { year: "五年級", title: "復健科學及臨床實習", icon: "accessibility", url: "#" },
-                { year: "五年級", title: "婦產科學及臨床實習", icon: "person-standing", url: "#" },
-                { year: "五年級", title: "麻醉學概論", icon: "syringe", url: "#" },
-                { year: "五年級", title: "放射線學", icon: "radio-tower", url: "#" },
-                { year: "五年級", title: "生死學", icon: "cross", url: "#" },
-                { year: "五年級", title: "臨床病理討論", icon: "file-text", url: "#" },
-                { year: "五年級", title: "醫學臨床技能之理論與實務", icon: "award", url: "#" },
-
-                { year: "六年級", title: "內科學及臨床實習", icon: "stethoscope", url: "#" },
-                { year: "六年級", title: "外科學及臨床實習", icon: "scissors", url: "#" },
-                { year: "六年級", title: "精神科學及臨床實習", icon: "brain", url: "#" },
-                { year: "六年級", title: "小兒科學及臨床實習", icon: "baby", url: "#" },
-                { year: "六年級", title: "臨床倫理與法律", icon: "gavel", url: "#" }
+                { year: "二年級", title: "寄生蟲學", icon: "bug", url: "/content/parasitology-y2s2" },
+                { year: "三年級", title: "組織學", subtitle: "三上期中", icon: "microscope", url: "/content/histology-y3s1-mid" },
+                { year: "三年級", title: "組織學", subtitle: "三上期末", icon: "microscope", url: "/content/histology-y3s1-final" },
+                { year: "三年級", title: "組織學", subtitle: "三下期末", icon: "microscope", url: "/content/histology-y3s2" },
+                { year: "三年級", title: "大體解剖學", subtitle: "三上期中", icon: "skull", url: "/content/anatomy-y3s1-mid" },
+                { year: "三年級", title: "大體解剖學", subtitle: "三下期中", icon: "skull", url: "/content/anatomy-y3s2-mid" },
+                { year: "三年級", title: "大體解剖學", subtitle: "三下期末", icon: "skull", url: "/content/anatomy-y3s2-final" },
             ];
 
-            let currentSubject = null;
-            let currentUnitUrl = null;
-            let currentSelectedUnitName = null;
+
 
             function setupTabs() {
-                const quizTabsContainer = document.getElementById('quiz-tabs');
                 const quizContentContainer = document.getElementById('quiz-content-container');
-                quizTabsContainer.innerHTML = '';
                 quizContentContainer.innerHTML = '';
 
                 const groupedByYear = SUBJECT_DATA.reduce((acc, course) => {
@@ -3979,17 +3801,13 @@
                 yearOrder.forEach((year, index) => {
                     if (!groupedByYear[year]) return;
 
-                    const tabButton = document.createElement('button');
-                    tabButton.className = 'tab-btn flex-1 min-w-[80px] text-center';
-                    tabButton.textContent = year.split('【')[0];
-                    tabButton.dataset.target = `tab-${index}`;
-                    if (index === 0) tabButton.classList.add('active');
-                    quizTabsContainer.appendChild(tabButton);
+                    const yearSection = document.createElement('section');
+                    yearSection.className = 'mb-12';
 
-                    const contentPanel = document.createElement('div');
-                    contentPanel.id = `tab-${index}`;
-                    contentPanel.className = 'tab-content';
-                    if (index === 0) contentPanel.classList.add('active');
+                    const yearTitle = document.createElement('h2');
+                    yearTitle.className = "text-2xl font-bold mb-6 px-4 text-[var(--md-sys-color-primary)] font-['Outfit'] border-l-4 border-[var(--md-sys-color-primary)] ml-1";
+                    yearTitle.textContent = year;
+                    yearSection.appendChild(yearTitle);
 
                     const grid = document.createElement('div');
                     grid.className = 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 fade-in px-4 pb-4 mx-auto w-full';
@@ -4020,23 +3838,11 @@
                         grid.appendChild(card);
                     });
 
-                    contentPanel.appendChild(grid);
-                    quizContentContainer.appendChild(contentPanel);
+                    yearSection.appendChild(grid);
+                    quizContentContainer.appendChild(yearSection);
                 });
 
                 lucide.createIcons();
-
-                quizTabsContainer.addEventListener('click', (event) => {
-                    if (event.target.tagName !== 'BUTTON') return;
-
-                    const targetId = event.target.dataset.target;
-
-                    quizTabsContainer.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
-                    event.target.classList.add('active');
-
-                    quizContentContainer.querySelectorAll('.tab-content').forEach(panel => panel.classList.remove('active'));
-                    document.getElementById(targetId).classList.add('active');
-                });
             }
 
             async function openUnitModal(subject) {
@@ -4064,6 +3870,9 @@
                     return;
                 }
 
+                // Check for progress
+                const prog = await loadProgressFromFirebase();
+
                 try {
                     const res = await fetch(`.${subject.url}/unit.json`);
                     if (!res.ok) throw new Error('Network response was not ok');
@@ -4071,19 +3880,94 @@
 
                     list.innerHTML = '';
 
+                    if (prog) {
+                        const total = Array.isArray(prog.data) ? prog.data.length : 0;
+                        const completed = Array.isArray(prog.done) ? prog.done.filter(Boolean).length : 0;
+                        const percent = total > 0 ? Math.round((completed / total) * 100) : 0;
+                        
+                        const progressBlock = document.createElement('div');
+                        progressBlock.className = 'p-5 bg-[var(--bg-secondary)] border border-[var(--accent-blue)] border-opacity-30 rounded-xl shadow-sm';
+                        progressBlock.innerHTML = `
+                            <div class="flex justify-between items-center mb-3">
+                                <span class="text-sm font-bold text-[var(--accent-blue)]">上次進度：${prog.unitName || '單元'}</span>
+                                <span class="text-xs font-black text-[#fff] bg-[var(--accent-blue)] bg-opacity-10 px-2 py-1 rounded-md">${percent}%</span>
+                            </div>
+                            <div class="h-2 bg-gray-100 rounded-full overflow-hidden mb-5">
+                                <div class="h-full bg-[var(--accent-blue)] transition-all duration-500" style="width: ${percent}%"></div>
+                            </div>
+                            <div class="flex gap-3">
+                                <button id="modalResumeBtn" class="flex-1 py-2.5 bg-[var(--accent-blue)] text-white rounded-lg text-sm font-bold hover:opacity-90 transition-all active:scale-95 shadow-md shadow-blue-100">接續上次</button>
+                                <button id="modalRestartBtn" class="flex-1 py-2.5 bg-white text-red-500 border border-red-100 rounded-lg text-sm font-bold hover:bg-red-50 transition-all active:scale-95">重新開始</button>
+                            </div>
+                        `;
+                        list.appendChild(progressBlock);
+                        
+                        document.getElementById('modalResumeBtn').onclick = () => {
+                             document.getElementById('unitSelectionModal').style.display = 'none';
+                             document.getElementById('resumeButton').click();
+                        };
+                        document.getElementById('modalRestartBtn').onclick = () => {
+                             if(confirm('確定要刪除此科目的所有目前進度並重新開始嗎？')) {
+                                 document.getElementById('restartProgress').click();
+                                 setTimeout(() => openUnitModal(subject), 500); 
+                             }
+                        };
+
+                        // Divider
+                        const divider = document.createElement('div');
+                        divider.className = 'flex items-center gap-3 my-4 opacity-30';
+                        divider.innerHTML = '<hr class="flex-grow border-gray-300"><span class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">所有單元</span><hr class="flex-grow border-gray-300">';
+                        list.appendChild(divider);
+                    }
+
                     const listContainer = document.createElement('div');
                     listContainer.className = 'flex flex-col gap-2 w-full';
 
+                    const unitWithCounts = await Promise.all(units.map(async (unit) => {
+                        let questionCount = 0;
+                        try {
+                            const unitRes = await fetch(buildUnitJsonPath(subject.url, unit.id));
+                            if (unitRes.ok) {
+                                const unitData = await unitRes.json();
+                                questionCount = Array.isArray(unitData) ? unitData.length : 0;
+                            }
+                        } catch (e) {
+                            console.warn(`[openUnitModal] Failed to load unit count for ${unit.id}`, e);
+                        }
+                        return { ...unit, questionCount };
+                    }));
+
+                    const totalQuestionCount = unitWithCounts.reduce((sum, unit) => sum + (Number(unit.questionCount) || 0), 0);
+
                     const allUnitsBtn = document.createElement('button');
                     allUnitsBtn.className = 'w-full text-left px-4 py-3 rounded-lg border border-[var(--border-primary)] hover:border-[var(--accent-blue)] transition focus:outline-none focus:ring-2 focus:ring-[var(--focus-ring)] text-[var(--text-primary)]';
-                    allUnitsBtn.textContent = "全部";
+                    allUnitsBtn.innerHTML = `
+                        <div class="flex items-center justify-between gap-3">
+                            <div class="min-w-0">
+                                <div class="font-bold text-[var(--text-primary)]">全部</div>
+                                <div class="text-xs text-[var(--text-secondary)] mt-0.5">整科所有單元</div>
+                            </div>
+                            <span class="shrink-0 inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold border border-[var(--border-secondary)] bg-[var(--bg-secondary)] text-[var(--text-secondary)]">
+                                ${totalQuestionCount} 題
+                            </span>
+                        </div>
+                    `;
                     allUnitsBtn.onclick = (e) => selectModalUnit({ id: 'all', name: '全部' }, subject.url, e.currentTarget);
                     listContainer.appendChild(allUnitsBtn);
 
-                    units.forEach(unit => {
+                    unitWithCounts.forEach(unit => {
                         const btn = document.createElement('button');
                         btn.className = 'w-full text-left px-4 py-3 rounded-lg border border-[var(--border-primary)] hover:border-[var(--accent-blue)] transition focus:outline-none focus:ring-2 focus:ring-[var(--focus-ring)] text-[var(--text-primary)]';
-                        btn.textContent = unit.name;
+                        btn.innerHTML = `
+                            <div class="flex items-center justify-between gap-3">
+                                <div class="min-w-0">
+                                    <div class="font-medium text-[var(--text-primary)] truncate">${unit.name}</div>
+                                </div>
+                                <span class="shrink-0 inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold border border-[var(--border-secondary)] bg-[var(--bg-secondary)] text-[var(--text-secondary)]">
+                                    ${unit.questionCount} 題
+                                </span>
+                            </div>
+                        `;
                         btn.onclick = (e) => selectModalUnit(unit, subject.url, e.currentTarget);
                         listContainer.appendChild(btn);
                     });
@@ -4095,11 +3979,12 @@
                 }
             }
 
+
             function selectModalUnit(unit, baseUrl, btnEl) {
                 if (unit.id === 'all') {
                     currentUnitUrl = `all:${baseUrl}`;
                 } else {
-                    currentUnitUrl = `.${baseUrl}/JSON/${unit.id}`;
+                    currentUnitUrl = buildUnitJsonPath(baseUrl, unit.id);
                 }
                 currentSelectedUnitName = unit.name;
 
@@ -4117,6 +4002,7 @@
                 startBtn.disabled = false;
                 startBtn.classList.remove('opacity-50', 'cursor-not-allowed');
 
+                tikuBtn.textContent = "單元複習";
                 tikuBtn.disabled = false;
                 tikuBtn.classList.remove('opacity-50', 'cursor-not-allowed');
             }
@@ -4152,33 +4038,6 @@
 
             adjustPlaceholder();
             window.addEventListener('resize', adjustPlaceholder);
-        }
-
-        function populateImageModal(item) {
-            if (!item) return;
-            const modalImage = document.getElementById('modalImage');
-            if (modalImage) {
-                modalImage.src = resolveImagePath(item);
-                modalImage.alt = item.answer?.[0] || 'Image preview';
-                if ('fetchPriority' in modalImage) {
-                    modalImage.fetchPriority = 'high';
-                }
-            }
-            const modalAnswer = document.getElementById('modalAnswer');
-            if (modalAnswer) {
-                modalAnswer.textContent = Array.isArray(item.answer) ? item.answer.join(' / ') : '';
-            }
-            const modalExplanation = document.getElementById('modalExplanation');
-            if (modalExplanation) {
-                modalExplanation.textContent = item.explanation || '';
-            }
-            const modalNumber = document.getElementById('modalNumber');
-            if (modalNumber) {
-                const errataValue = item.num !== undefined && item.num !== null && String(item.num).trim() !== ''
-                    ? String(item.num)
-                    : 'N/A';
-                modalNumber.textContent = `${errataValue}`;
-            }
         }
 
         async function loadSpecificJsonData(jsonPath) {
@@ -4224,18 +4083,72 @@
 
                 const container = document.getElementById("docContainer");
                 const content = document.getElementById("docContent");
-                container.style.display = 'block';
-                content.innerHTML = '<p>載入中...</p>';
+                container.style.display = 'flex';
+                content.innerHTML = '<p class="text-center py-12 text-gray-500 font-medium">載入中...</p>';
 
                 try {
                     const dataArr = await loadSpecificJsonData(jsonPath);
                     window.docData = dataArr;
                     content.innerHTML = '';
-                    dataArr.forEach(item => {
+
+                    const docCountEl = document.getElementById('docCount');
+                    if (docCountEl) docCountEl.textContent = `共 ${dataArr.length} 題`;
+
+                    const category = getSubjectKey(jsonPath);
+                    let progStats = null;
+                    if (window.currentUserUid) {
+                        const progressRef = ref(db, `user-metadata/${window.currentUserUid}/gameProgress/${category}`);
+                        const snapshot = await get(progressRef);
+                        if (snapshot.exists()) progStats = snapshot.val();
+                    }
+
+                    // Sorting: Starred first (true > false), then MistakesCount (descending)
+                    dataArr.sort((a, b) => {
+                        let aMistakes = 0, aStarred = false;
+                        let bMistakes = 0, bStarred = false;
+                        if (progStats && progStats.data) {
+                            const aIdx = progStats.data.findIndex(p => (p.num && p.num === a.num) || (p.path && p.path === a.path));
+                            if (aIdx !== -1) {
+                                aMistakes = (progStats.mistakesCount && progStats.mistakesCount[aIdx]) || 0;
+                                aStarred = (progStats.unitStars && progStats.unitStars[aIdx]) || false;
+                            }
+                            const bIdx = progStats.data.findIndex(p => (p.num && p.num === b.num) || (p.path && p.path === b.path));
+                            if (bIdx !== -1) {
+                                bMistakes = (progStats.mistakesCount && progStats.mistakesCount[bIdx]) || 0;
+                                bStarred = (progStats.unitStars && progStats.unitStars[bIdx]) || false;
+                            }
+                        }
+                        if (aStarred !== bStarred) return aStarred ? -1 : 1;
+                        return bMistakes - aMistakes;
+                    });
+
+                    dataArr.forEach((item, index) => {
                         const entry = document.createElement('div');
                         entry.className = 'doc-entry';
+
+                        // Check stats from progress
+                        let itemMistakes = 0;
+                        let itemIsStarred = false;
+
+                        if (progStats) {
+                            // Try to find the item in progStats.data by matching num or path
+                            // Or if the order is exactly the same (usually is for Tiku)
+                            const matchedIdx = progStats.data.findIndex(pItem =>
+                                (pItem.num && pItem.num === item.num) || (pItem.path && pItem.path === item.path)
+                            );
+                            if (matchedIdx !== -1) {
+                                itemMistakes = (progStats.mistakesCount && progStats.mistakesCount[matchedIdx]) || 0;
+                                itemIsStarred = (progStats.unitStars && progStats.unitStars[matchedIdx]) || false;
+                            }
+                        }
+
                         if (item.path) {
+                            const imgContainer = document.createElement('div');
+                            imgContainer.className = 'doc-img-container';
+                            imgContainer.style.position = 'relative';
+
                             const img = document.createElement('img');
+                            // ... picref logic ...
                             let picref = item.path;
                             if (picref && !picref.startsWith('http')) {
                                 let itemBaseUrl = item.baseUrl || window.currentBaseUrl || '.';
@@ -4246,22 +4159,29 @@
                             }
                             img.src = picref;
                             img.alt = item.answer && item.answer[0] ? item.answer[0] : '';
-                            img.loading = 'lazy';
-                            img.decoding = 'async';
-                            if ('fetchPriority' in img) {
-                                img.fetchPriority = 'low';
-                            }
-                            entry.appendChild(img);
-                            img.style.cursor = 'pointer';
-                            img.addEventListener('click', () => {
-                                populateImageModal(item);
-                                document.getElementById('imageModal').style.display = 'flex';
-                                document.getElementById('imageModal').style.opacity = '1';
-                                window.modalIndex = dataArr.indexOf(item);
-                            });
+                            img.style.cursor = 'default';
+
+                            const relativeWrapper = document.createElement('div');
+                            relativeWrapper.style.position = 'relative';
+                            relativeWrapper.style.display = 'inline-block';
+                            relativeWrapper.appendChild(img);
+
+                            imgContainer.appendChild(relativeWrapper);
+                            entry.appendChild(imgContainer);
                         }
                         const textWrapper = document.createElement('div');
                         textWrapper.className = 'doc-text';
+
+                        // Stats Header
+                        const statsLine = document.createElement('div');
+                        statsLine.className = 'doc-stats-line';
+                        statsLine.style.cssText = 'display:flex; gap:12px; margin-bottom:8px; font-size:0.85rem; color:var(--text-secondary);';
+                        statsLine.innerHTML = `
+                            <span><i data-lucide="x-circle" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-right:4px;"></i>錯誤: ${itemMistakes}</span>
+                            ${itemIsStarred ? '<span style="color:#FACC15;"><i data-lucide="star" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-right:2px;fill:#FACC15;"></i>已標星號</span>' : ''}
+                        `;
+                        textWrapper.appendChild(statsLine);
+
                         if (item.description) {
                             const desc = document.createElement('p');
                             desc.innerHTML = `<em>${escapeHtml(item.description)}</em>`;
@@ -4272,9 +4192,23 @@
                         ans.innerHTML = `<strong>${escapeHtml(answerContent)}</strong>`;
                         textWrapper.appendChild(ans);
                         if (item.explanation) {
+                            const details = document.createElement('details');
+                            details.className = 'doc-explanation mt-4 group';
+
+                            const summary = document.createElement('summary');
+                            summary.className = 'flex items-center gap-2 cursor-pointer text-sm font-medium text-[var(--accent-blue)] hover:opacity-80 transition-opacity list-none';
+                            summary.innerHTML = `
+                                <i data-lucide="chevron-down" class="w-4 h-4 transition-transform group-open:rotate-180"></i>
+                                查看詳解
+                            `;
+
                             const pre = document.createElement('pre');
+                            pre.className = 'mt-3 p-4 rounded-xl bg-gray-50 border border-gray-100 text-sm leading-relaxed text-[var(--text-secondary)] whitespace-pre-wrap font-sans';
                             pre.textContent = item.explanation;
-                            textWrapper.appendChild(pre);
+
+                            details.appendChild(summary);
+                            details.appendChild(pre);
+                            textWrapper.appendChild(details);
                         }
                         const errata = document.createElement('p');
                         errata.className = 'errata-number';
@@ -4285,6 +4219,7 @@
                         textWrapper.appendChild(errata);
                         entry.appendChild(textWrapper);
                         content.appendChild(entry);
+                        if (typeof lucide !== 'undefined') lucide.createIcons();
                     });
                 } catch (err) {
                     console.error('[openTikuHandler] Failed to load data for doc view:', err);
@@ -4293,349 +4228,323 @@
             };
         };
 
-        // Event listeners for modals and image navigation
-        const closeImageModalBtn = document.getElementById('closeImageModal');
-        if (closeImageModalBtn) {
-            closeImageModalBtn.addEventListener('click', () => {
-                const imageModal = document.getElementById('imageModal');
-                if (imageModal) imageModal.style.display = 'none';
-            });
-        }
-        const prevBtn = document.getElementById('prevImageButton');
-        const nextBtn = document.getElementById('nextImageButton');
-        if (prevBtn) {
-            prevBtn.addEventListener('click', () => {
-                if (window.docData) {
-                    window.modalIndex = (window.modalIndex - 1 + window.docData.length) % window.docData.length;
-                    const it = window.docData[window.modalIndex];
-                    populateImageModal(it);
-                }
-            });
-            nextBtn.addEventListener('click', () => {
-                if (window.docData) {
-                    window.modalIndex = (window.modalIndex + 1) % window.docData.length;
-                    const it = window.docData[window.modalIndex];
-                    populateImageModal(it);
-                }
-            });
-            document.getElementById("closeDoc").addEventListener("click", function () {
-                document.getElementById("docContainer").style.display = 'none';
-            });
 
-            document.addEventListener("DOMContentLoaded", function () {
-                const userAgent = navigator.userAgent || navigator.vendor || window.opera;
-                const link = document.querySelector('a[href="profile.mobileconfig"]');
-                const downloadBlock = document.getElementById("download-block");
 
-                if (/android/i.test(userAgent)) {
-                    link.textContent = "安卓下載";
-                    link.setAttribute("href", "parasite_game_v1.apk");
-                    link.setAttribute("download", "Parasite.apk");
-                } else if (/iPad|iPhone|iPod/.test(userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
-                    link.textContent = "蘋果下載";
-                    link.setAttribute("href", "profile.mobileconfig");
-                    link.setAttribute("download", "Parasite.mobileconfig");
-                } else {
-                    if (downloadBlock) downloadBlock.style.display = "none";
-                }
-            });
+        document.addEventListener("DOMContentLoaded", function () {
             const userAgent = navigator.userAgent || navigator.vendor || window.opera;
             const link = document.querySelector('a[href="profile.mobileconfig"]');
             const downloadBlock = document.getElementById("download-block");
 
             if (/android/i.test(userAgent)) {
-                if (link) {
-                    link.textContent = "安卓下載";
-                    link.setAttribute("href", "parasite_game_v1.apk");
-                    link.setAttribute("download", "Parasite.apk");
-                }
+                link.textContent = "安卓下載";
+                link.setAttribute("href", "parasite_game_v1.apk");
+                link.setAttribute("download", "Parasite.apk");
             } else if (/iPad|iPhone|iPod/.test(userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
-                if (link) {
-                    link.textContent = "蘋果下載";
-                    link.setAttribute("href", "profile.mobileconfig");
-                    link.setAttribute("download", "Parasite.mobileconfig");
-                }
+                link.textContent = "蘋果下載";
+                link.setAttribute("href", "profile.mobileconfig");
+                link.setAttribute("download", "Parasite.mobileconfig");
             } else {
                 if (downloadBlock) downloadBlock.style.display = "none";
             }
+        });
+        const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+        const link = document.querySelector('a[href="profile.mobileconfig"]');
+        const downloadBlock = document.getElementById("download-block");
 
-            const resumeBtn = document.getElementById('resumeButton');
-            const restartProgress = document.getElementById('restartProgress');
-            if (resumeBtn) {
-                resumeBtn.addEventListener('click', async () => {
-                    console.log("[resumeButton] Clicked. Attempting to resume progress.");
-
-                    if (!auth.currentUser) {
-                        showAlertModal("請先登入才能接續遊戲！");
-                        return;
-                    }
-                    if (endRoundTimeout) clearTimeout(endRoundTimeout);
-                    window.currentPlayer = (auth.currentUser.displayName || auth.currentUser.email || "使用者");
-
-                    window.gameplayActive = true;
-                    console.log("[resumeButton] Set window.gameplayActive to true");
-
-                    const header = document.getElementById("mainHeader"); if (header) header.style.display = "none";
-
-                    document.querySelector('.start-screen').style.display = 'none';
-                    console.log("[resumeButton] Set start-screen display to 'none'.");
-                    document.querySelector('.progress-actions').style.display = 'block';
-                    const startBtns = document.querySelector('.start-buttons');
-                    if (startBtns) startBtns.style.display = 'none';
-
-                    // Load progress from Firebase (Firebase only)
-                    let prog = null;
-
-                    if (window.currentUserUid) {
-                        try {
-                            prog = await loadProgressFromFirebase();
-                            if (prog) {
-                                console.log("[resumeButton] Loaded progress from Firebase:", JSON.parse(JSON.stringify(prog)));
-                            }
-                        } catch (error) {
-                            console.error("[resumeButton] Error loading progress from Firebase:", error);
-                        }
-                    }
-
-                    if (!prog) {
-                        console.warn("[resumeButton] No progress found in Firebase or localStorage.");
-                        window.gameplayActive = false;
-                        document.getElementById('resumeButton').style.display = 'none';
-                        document.querySelector('.progress-actions').style.display = 'none';
-                        document.querySelector('.start-screen').style.display = '';
-                        return;
-                    }
-
-                    // Validate progress data
-                    if (!prog || typeof prog !== 'object') {
-                        console.error("[resumeButton] Invalid progress data format");
-                        showAlertModal('進度讀取失敗，已清除損壞的進度，請重新開始。');
-                        window.gameplayActive = false;
-                        document.getElementById('resumeButton').style.display = 'none';
-                        document.querySelector('.progress-actions').style.display = 'none';
-                        document.querySelector('.flashcard-container').style.display = 'none';
-                        document.querySelector('.start-screen').style.display = '';
-
-                        // Clear Firebase
-                        if (window.currentUserUid) {
-                            removeProgressFromFirebase();
-                        }
-                        return;
-                    }
-
-                    data = Array.isArray(prog.data) ? prog.data : [];
-                    console.log("[resumeButton] Loaded data from progress. Length:", data.length);
-                    if (data.length === 0) {
-                        console.error("Resumed data is empty. Clearing progress.");
-                        // Clear Firebase
-                        if (window.currentUserUid) {
-                            removeProgressFromFirebase();
-                        }
-                        window.gameplayActive = false;
-                        document.getElementById('resumeButton').style.display = 'none';
-                        document.querySelector('.progress-actions').style.display = 'none';
-                        const startBtns = document.querySelector('.start-buttons');
-                        if (startBtns) startBtns.style.display = 'flex';
-                        document.querySelector('.flashcard-container').style.display = 'none';
-                        document.querySelector('.start-screen').style.display = '';
-                        showAlertModal('進度讀取錯誤（無題目資料），已清除舊進度，請重新開始。');
-                        return;
-                    }
-                    numOfProbs = data.length;
-
-                    x = Number(prog.x) || 0;
-                    if (x < 0 || x >= numOfProbs) {
-                        console.warn(`[resumeButton] Resumed question index ${prog.x} is out of bounds for ${numOfProbs} questions. Resetting to 0.`);
-                        x = 0;
-                    }
-                    console.log("[resumeButton] Current question index x:", x);
-
-                    done = (Array.isArray(prog.done) && prog.done.length === numOfProbs) ? prog.done : new Array(numOfProbs).fill(false);
-                    console.log("[resumeButton] Loaded 'done' array:", JSON.parse(JSON.stringify(done)));
-
-                    // restore unit info if available
-                    if (prog.unitName) { window.currentUnitName = prog.unitName; }
-                    if (prog.jsonPath) { window.currentJsonPath = prog.jsonPath; }
-
-                    // Update Tab Title
-                    document.title = `${window.currentUnitName || '單元'} ｜ 臺大醫跑臺機`;
-
-                    // update resume label and progress in case UI is visible
-                    try {
-                        const unitNameText = (prog.unitName || window.currentUnitName || '單元');
-                        const total = Array.isArray(prog.data) ? prog.data.length : 0;
-                        const completed = Array.isArray(prog.done) ? prog.done.filter(Boolean).length : 0;
-                        const percent = total > 0 ? Math.round((completed / total) * 100) : 0;
-                        const resumeEl = document.getElementById('resumeButton');
-                        if (resumeEl) resumeEl.textContent = `繼續 ${unitNameText}`;
-                        const resumeProgress = document.getElementById('resumeProgress');
-                        const fill = document.getElementById('resumeProgressFill');
-                        const text = document.getElementById('resumeProgressText');
-                        if (resumeProgress && fill && text) {
-                            resumeProgress.style.display = 'flex';
-                            fill.style.width = `${percent}%`;
-                            text.textContent = `${percent}%`;
-                        }
-                    } catch (e) { }
-
-                    resetPreloadState();
-                    initializeQuestionQueue();
-
-                    correct = Number(prog.correct) || 0;
-                    wrong = Number(prog.wrong) || 0;
-
-
-
-                    if (typeof prog.score === 'number') {
-                        score = prog.score;
-                    }
-
-                    correctList = Array.isArray(prog.correctList) ? prog.correctList : [];
-                    wrongList = Array.isArray(prog.wrongList) ? prog.wrongList : [];
-                    console.log("[resumeButton] Loaded scores and lists. Correct:", correct, "Wrong:", wrong);
-                    console.log("[resumeButton] correctList:", JSON.parse(JSON.stringify(correctList)));
-                    console.log("[resumeButton] wrongList:", JSON.parse(JSON.stringify(wrongList)));
-
-
-                    updateScoreDisplay();
-                    fetchLeaderboard().catch(err => console.error("[resumeButton] Failed to fetch leaderboard on resume:", err));
-
-                    document.querySelector('.start-screen').style.display = 'none';
-                    if (header) header.style.display = "none";
-
-                    document.querySelector('.flashcard-container').style.display = 'flex';
-
-                    console.log("[resumeButton] Adding event listeners for game interactions.");
-                    document.addEventListener("keydown", enterKeyEvent);
-                    document.getElementById("submitAnswer").addEventListener("click", submitUserAnswer);
-                    document.getElementById("dontKnow").addEventListener("click", showAnswer);
-                    document.getElementById("correctArea").addEventListener("click", showCorrectList);
-                    document.getElementById("wrongArea").addEventListener("click", showWrongList);
-
-                    const nextButton = document.getElementById("next");
-                    nextButton.removeEventListener('click', startReviewWrong);
-                    nextButton.addEventListener("click", nextProb);
-
-                    document.getElementById('closeModal').addEventListener('click', function () {
-                        document.getElementById('modal').style.display = "none";
-                    });
-
-                    updateImage(true);
-
-                    if (done.every(d => d)) {
-                        handleEndOfRound();
-                    } else {
-                        viewing = true;
-                        console.log("[resumeButton] Setting viewing to true. UI elements for answering will be hidden.");
-                        document.querySelector('.answer-input-container').style.visibility = 'hidden';
-                        document.querySelector('.bottom-buttons').style.visibility = 'hidden';
-
-
-                        const cardAnswerDiv = document.querySelector(".card-answer");
-                        cardAnswerDiv.style.display = "flex";
-                        nextButton.style.display = 'block';
-
-                        const showAnsDiv = document.getElementById("showAnswer");
-                        if (data[x] && data[x].answer) {
-                            showAnsDiv.innerHTML = `<strong style="color: #F59E0B;">答案</strong>${data[x].answer.join(' / ')}`;
-                            console.log("[resumeButton] Displaying answer for resumed question:", data[x].answer.join(' / '));
-                            if (data[x].answer.length > 0 && data[x].answer[0]) {
-                                addOrUpdateSpeakButton(data[x].answer[0], showAnsDiv);
-                            }
-                        } else {
-                            showAnsDiv.innerHTML = "答案資訊錯誤";
-                            console.warn(`[resumeButton] No answer found for restored question index ${x}. data[x]:`, data[x]);
-                        }
-                        showExplanation();
-
-                        const answerInput = document.getElementById("answer");
-                        const desc = data[x]?.description;
-                        if (desc && desc.trim() !== "") {
-                            answerInput.placeholder = desc;
-                        } else {
-                            adjustPlaceholder();
-                        }
-                    }
-                    window.preloadNextImage();
-                    console.log("[resumeButton] Resume process finished.");
-                });
+        if (/android/i.test(userAgent)) {
+            if (link) {
+                link.textContent = "安卓下載";
+                link.setAttribute("href", "parasite_game_v1.apk");
+                link.setAttribute("download", "Parasite.apk");
             }
-            if (restartProgress) {
-                restartProgress.addEventListener('click', async () => {
-                    console.log("[restartProgress] Clicked. Clearing game progress from Firebase.");
-                    if (endRoundTimeout) clearTimeout(endRoundTimeout);
-                    window.gameplayActive = false;
-                    console.log("[restartProgress] Set window.gameplayActive to false");
+        } else if (/iPad|iPhone|iPod/.test(userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
+            if (link) {
+                link.textContent = "蘋果下載";
+                link.setAttribute("href", "profile.mobileconfig");
+                link.setAttribute("download", "Parasite.mobileconfig");
+            }
+        } else {
+            if (downloadBlock) downloadBlock.style.display = "none";
+        }
 
-                    // Clear progress from Firebase only
-                    if (window.currentUserUid) {
-                        const success = await removeProgressFromFirebase();
-                        if (success) {
-                            console.log("[restartProgress] Successfully cleared progress from Firebase");
-                        } else {
-                            console.warn("[restartProgress] Failed to clear progress from Firebase, but continuing...");
+        const resumeBtn = document.getElementById('resumeButton');
+        const restartProgress = document.getElementById('restartProgress');
+        if (resumeBtn) {
+            resumeBtn.addEventListener('click', async () => {
+                console.log("[resumeButton] Clicked. Attempting to resume progress.");
+
+                if (!auth.currentUser) {
+                    showAlertModal("請先登入才能接續遊戲！");
+                    return;
+                }
+                if (endRoundTimeout) clearTimeout(endRoundTimeout);
+                window.currentPlayer = (auth.currentUser.displayName || auth.currentUser.email || "使用者");
+
+                window.gameplayActive = true;
+                console.log("[resumeButton] Set window.gameplayActive to true");
+
+                const header = document.getElementById("mainHeader"); if (header) header.style.display = "none";
+
+                document.querySelector('.start-screen').style.display = 'none';
+                console.log("[resumeButton] Set start-screen display to 'none'.");
+                document.querySelector('.progress-actions').style.display = 'block';
+                const startBtns = document.querySelector('.start-buttons');
+                if (startBtns) startBtns.style.display = 'none';
+
+                // Load progress from Firebase (Firebase only)
+                let prog = null;
+
+                if (window.currentUserUid) {
+                    try {
+                        prog = await loadProgressFromFirebase();
+                        if (prog) {
+                            console.log("[resumeButton] Loaded progress from Firebase:", JSON.parse(JSON.stringify(prog)));
                         }
+                    } catch (error) {
+                        console.error("[resumeButton] Error loading progress from Firebase:", error);
                     }
-                    showAlertModal('進度已清除');
-                    const header = document.getElementById("mainHeader"); if (header) header.style.display = "flex";
+                }
 
-
-                    document.querySelector('.flashcard-container').style.display = 'none';
-                    document.querySelector('.start-screen').style.display = 'flex';
-
+                if (!prog) {
+                    console.warn("[resumeButton] No progress found in Firebase.");
+                    window.gameplayActive = false;
                     document.getElementById('resumeButton').style.display = 'none';
                     document.querySelector('.progress-actions').style.display = 'none';
-                    document.querySelector('.start-buttons').style.display = 'flex';
+                    document.querySelector('.start-screen').style.display = '';
+                    return;
+                }
 
-                    console.log("[restartProgress] Resetting in-memory scores and lists before restart.");
-                    correct = 0;
-                    wrong = 0;
-                    correctList = [];
-                    wrongList = [];
-                    done = [];
-                    x = -1;
-                    resetPreloadState();
+                // Validate progress data
+                if (!prog || typeof prog !== 'object') {
+                    console.error("[resumeButton] Invalid progress data format");
+                    showAlertModal('進度讀取失敗，已清除損壞的進度，請重新開始。');
+                    window.gameplayActive = false;
+                    document.getElementById('resumeButton').style.display = 'none';
+                    document.querySelector('.progress-actions').style.display = 'none';
+                    document.querySelector('.flashcard-container').style.display = 'none';
+                    document.querySelector('.start-screen').style.display = '';
+
+                    // Clear Firebase
+                    if (window.currentUserUid) {
+                        removeProgressFromFirebase();
+                    }
+                    return;
+                }
+
+                data = Array.isArray(prog.data) ? prog.data : [];
+                console.log("[resumeButton] Loaded data from progress. Length:", data.length);
+                if (data.length === 0) {
+                    console.error("Resumed data is empty. Clearing progress.");
+                    // Clear Firebase
+                    if (window.currentUserUid) {
+                        removeProgressFromFirebase();
+                    }
+                    window.gameplayActive = false;
+                    document.getElementById('resumeButton').style.display = 'none';
+                    document.querySelector('.progress-actions').style.display = 'none';
+                    const startBtns = document.querySelector('.start-buttons');
+                    if (startBtns) startBtns.style.display = 'flex';
+                    document.querySelector('.flashcard-container').style.display = 'none';
+                    document.querySelector('.start-screen').style.display = '';
+                    showAlertModal('進度讀取錯誤（無題目資料），已清除舊進度，請重新開始。');
+                    return;
+                }
+                numOfProbs = data.length;
+
+                x = Number(prog.x) || 0;
+                if (x < 0 || x >= numOfProbs) {
+                    console.warn(`[resumeButton] Resumed question index ${prog.x} is out of bounds for ${numOfProbs} questions. Resetting to 0.`);
+                    x = 0;
+                }
+                console.log("[resumeButton] Current question index x:", x);
+
+                done = (Array.isArray(prog.done) && prog.done.length === numOfProbs) ? prog.done : new Array(numOfProbs).fill(false);
+                console.log("[resumeButton] Loaded 'done' array:", JSON.parse(JSON.stringify(done)));
+
+                // restore unit info if available
+                if (prog.unitName) { window.currentUnitName = prog.unitName; }
+                if (prog.jsonPath) { window.currentJsonPath = prog.jsonPath; }
+
+                // Update Tab Title
+                document.title = `${window.currentUnitName || '單元'} ｜ 臺大醫跑臺機`;
+
+                // update resume label and progress in case UI is visible
+                try {
+                    const unitNameText = (prog.unitName || window.currentUnitName || '單元');
+                    const total = Array.isArray(prog.data) ? prog.data.length : 0;
+                    const completed = Array.isArray(prog.done) ? prog.done.filter(Boolean).length : 0;
+                    const percent = total > 0 ? Math.round((completed / total) * 100) : 0;
+                    const resumeEl = document.getElementById('resumeButton');
+                    if (resumeEl) resumeEl.textContent = `繼續 ${unitNameText}`;
+                    const resumeProgress = document.getElementById('resumeProgress');
+                    const fill = document.getElementById('resumeProgressFill');
+                    const text = document.getElementById('resumeProgressText');
+                    if (resumeProgress && fill && text) {
+                        resumeProgress.style.display = 'flex';
+                        fill.style.width = `${percent}%`;
+                        text.textContent = `${percent}%`;
+                    }
+                } catch (e) { }
+
+                resetPreloadState();
+                initializeQuestionQueue();
+
+                // Do not overwrite global all-time stats with unit-specific session stats
+                // correct = Number(prog.correct) || 0;
+                // wrong = Number(prog.wrong) || 0;
+                // score = prog.score;
 
 
+                correctList = Array.isArray(prog.correctList) ? prog.correctList : [];
+                wrongList = Array.isArray(prog.wrongList) ? prog.wrongList : [];
+                const storedMistakes = await loadUnitMistakesFromFirebase(numOfProbs, prog.jsonPath || window.currentJsonPath);
+                const progressMistakes = Array.isArray(prog.mistakesCount) ? prog.mistakesCount : new Array(numOfProbs).fill(0);
+                mistakesCount = mergeMistakesCounts(storedMistakes, progressMistakes, numOfProbs);
+                saveUnitMistakesToFirebase(prog.jsonPath || window.currentJsonPath);
+                unitStars = Array.isArray(prog.unitStars) ? prog.unitStars : new Array(numOfProbs).fill(false);
+                console.log("[resumeButton] Loaded scores and lists. Correct:", correct, "Wrong:", wrong);
+                console.log("[resumeButton] correctList:", JSON.parse(JSON.stringify(correctList)));
+                console.log("[resumeButton] wrongList:", JSON.parse(JSON.stringify(wrongList)));
 
-                    console.log("[restartProgress] Cleared correctList:", JSON.parse(JSON.stringify(correctList)), "wrongList:", JSON.parse(JSON.stringify(wrongList)));
 
-                    document.getElementById("correct").innerText = correct;
-                    document.getElementById("wrong").innerText = wrong;
-                    updateScoreDisplay();
+                updateScoreDisplay();
+                fetchLeaderboard().catch(err => console.error("[resumeButton] Failed to fetch leaderboard on resume:", err));
 
-                    const imageElement = document.getElementById("image");
-                    if (imageElement) {
-                        imageElement.src = "";
-                        imageElement.alt = "Parasite Image";
-                        imageElement.classList.remove('loaded');
-                    }
-                    const loadingScreen = document.querySelector('.loading-screen');
-                    if (loadingScreen) {
-                        loadingScreen.style.display = 'none';
-                    }
-                    const answerInput = document.getElementById("answer");
-                    if (answerInput) {
-                        answerInput.value = "";
-                    }
-                    const showAnswerDiv = document.getElementById("showAnswer");
-                    if (showAnswerDiv) {
-                        showAnswerDiv.innerHTML = "";
-                    }
-                    const showExplanationDiv = document.getElementById("showExplanation");
-                    if (showExplanationDiv) {
-                        showExplanationDiv.innerHTML = "";
-                        showExplanationDiv.style.display = "none";
-                    }
-                    const cardAnswerOverlay = document.querySelector(".card-answer");
-                    if (cardAnswerOverlay) {
-                        cardAnswerOverlay.style.display = "none";
-                    }
-                    adjustPlaceholder();
-                    console.log("[restartProgress] UI reset complete.");
+                document.querySelector('.start-screen').style.display = 'none';
+                if (header) header.style.display = "none";
+
+                document.querySelector('.flashcard-container').style.display = 'flex';
+
+                console.log("[resumeButton] Adding event listeners for game interactions.");
+                document.addEventListener("keydown", enterKeyEvent);
+                document.getElementById("submitAnswer").addEventListener("click", submitUserAnswer);
+                document.getElementById("dontKnow").addEventListener("click", showAnswer);
+                document.getElementById("correctArea").addEventListener("click", showCorrectList);
+                document.getElementById("wrongArea").addEventListener("click", showWrongList);
+
+                const nextButton = document.getElementById("next");
+                nextButton.removeEventListener('click', startReviewWrong);
+                nextButton.addEventListener("click", nextProb);
+
+                document.getElementById('closeModal').addEventListener('click', function () {
+                    document.getElementById('modal').style.display = "none";
                 });
-            }
+
+                updateImage(true);
+
+                if (done.every(d => d)) {
+                    handleEndOfRound();
+                } else {
+                    viewing = true;
+                    console.log("[resumeButton] Setting viewing to true. UI elements for answering will be hidden.");
+                    document.querySelector('.answer-input-container').style.visibility = 'hidden';
+                    document.querySelector('.bottom-buttons').style.visibility = 'hidden';
+
+
+                    const cardAnswerDiv = document.querySelector(".card-answer");
+                    cardAnswerDiv.style.display = "flex";
+                    nextButton.style.display = 'block';
+
+                    const showAnsDiv = document.getElementById("showAnswer");
+                    if (data[x] && data[x].answer) {
+                        showAnsDiv.innerHTML = `<strong style="color: #F59E0B;">答案</strong>${data[x].answer.join(' / ')}`;
+                        console.log("[resumeButton] Displaying answer for resumed question:", data[x].answer.join(' / '));
+                        if (data[x].answer.length > 0 && data[x].answer[0]) {
+                            addOrUpdateSpeakButton(data[x].answer[0], showAnsDiv);
+                        }
+                    } else {
+                        showAnsDiv.innerHTML = "答案資訊錯誤";
+                        console.warn(`[resumeButton] No answer found for restored question index ${x}. data[x]:`, data[x]);
+                    }
+                    showExplanation();
+
+                    const answerInput = document.getElementById("answer");
+                    const desc = data[x]?.description;
+                    if (desc && desc.trim() !== "") {
+                        answerInput.placeholder = desc;
+                    } else {
+                        adjustPlaceholder();
+                    }
+                }
+                window.preloadNextImage();
+                console.log("[resumeButton] Resume process finished.");
+            });
         }
+        if (restartProgress) {
+            restartProgress.addEventListener('click', async () => {
+                console.log("[restartProgress] Clicked. Clearing game progress from Firebase.");
+                if (endRoundTimeout) clearTimeout(endRoundTimeout);
+                window.gameplayActive = false;
+                console.log("[restartProgress] Set window.gameplayActive to false");
+
+                // Clear progress from Firebase only
+                if (window.currentUserUid) {
+                    const success = await removeProgressFromFirebase();
+                    if (success) {
+                        console.log("[restartProgress] Successfully cleared progress from Firebase");
+                    } else {
+                        console.warn("[restartProgress] Failed to clear progress from Firebase, but continuing...");
+                    }
+                }
+                showAlertModal('進度已清除');
+                const header = document.getElementById("mainHeader"); if (header) header.style.display = "flex";
+
+
+                document.querySelector('.flashcard-container').style.display = 'none';
+                document.querySelector('.start-screen').style.display = 'flex';
+
+                document.getElementById('resumeButton').style.display = 'none';
+                document.querySelector('.progress-actions').style.display = 'none';
+                document.querySelector('.start-buttons').style.display = 'flex';
+
+                console.log("[restartProgress] Clearing unit-specific progress before restart.");
+                correctList = [];
+                wrongList = [];
+
+                done = [];
+                x = -1;
+                resetPreloadState();
+
+
+
+                console.log("[restartProgress] Cleared correctList:", JSON.parse(JSON.stringify(correctList)), "wrongList:", JSON.parse(JSON.stringify(wrongList)));
+
+                document.getElementById("correct").innerText = correct;
+                document.getElementById("wrong").innerText = wrong;
+                updateScoreDisplay();
+
+                const imageElement = document.getElementById("image");
+                if (imageElement) {
+                    imageElement.src = "";
+                    imageElement.alt = "Parasite Image";
+                    imageElement.classList.remove('loaded');
+                }
+                const loadingScreen = document.querySelector('.loading-screen');
+                if (loadingScreen) {
+                    loadingScreen.style.display = 'none';
+                }
+                const answerInput = document.getElementById("answer");
+                if (answerInput) {
+                    answerInput.value = "";
+                }
+                const showAnswerDiv = document.getElementById("showAnswer");
+                if (showAnswerDiv) {
+                    showAnswerDiv.innerHTML = "";
+                }
+                const showExplanationDiv = document.getElementById("showExplanation");
+                if (showExplanationDiv) {
+                    showExplanationDiv.innerHTML = "";
+                    showExplanationDiv.style.display = "none";
+                }
+                const cardAnswerOverlay = document.querySelector(".card-answer");
+                if (cardAnswerOverlay) {
+                    cardAnswerOverlay.style.display = "none";
+                }
+                adjustPlaceholder();
+                console.log("[restartProgress] UI reset complete.");
+            });
+        }
+
 
         function sendToGoogleDocs(content) {
             const url = 'https://script.google.com/macros/s/AKfycbzWbgs69CkM1nsQKCdtSp26b0LKmCqpzqlAnuetqzgqfd3KVkcZSjWB19vmNhcvlXeO/exec';
@@ -5021,7 +4930,15 @@
             const savedWrongList = JSON.parse(JSON.stringify(wrongList));
 
             // Save progress to Firebase (Firebase only)
-            const progressData = { data, x, done, correct, wrong, score, correctList: savedCorrectList, wrongList: savedWrongList, unitName: window.currentUnitName || undefined, jsonPath: window.currentJsonPath || undefined };
+            const progressData = {
+                data, x, done, correct, wrong, score,
+                correctList: savedCorrectList,
+                wrongList: savedWrongList,
+                mistakesCount,
+                unitStars,
+                unitName: window.currentUnitName || undefined,
+                jsonPath: window.currentJsonPath || undefined
+            };
 
             if (window.currentUserUid) {
                 // Save to Firebase if user is logged in
@@ -5296,7 +5213,7 @@
                         await updateProfile(user, { displayName: trimmed });
                         try {
                             const uid = user.uid;
-                            const userNodeRef = ref(db, `ntumedsa-quiz-histology-final/${uid}`);
+                            const userNodeRef = ref(db, `ntumedsa-quiz/${uid}`);
                             await update(userNodeRef, { name: trimmed });
                         } catch (e) {
                             console.warn('同步更新排行榜名稱失敗：', e);
@@ -5330,82 +5247,11 @@
             window.preloadNextImage();
         };
 
-        window.preloadNextImage = function preloadNextImage() {
-            preloadUpcomingImages();
-        }
-
-        // ===== Starred feature (Firebase only) =====
-        function getCurrentItemKey(item) {
-            if (!item) return null;
-            if (item.num && String(item.num).trim() !== '') return `num:${String(item.num)}`;
-            if (item.path && String(item.path).trim() !== '') return `path:${String(item.path)}`;
-            return null;
-        }
-        async function loadStarredFromFirebase() {
-            if (!window.currentUserUid) { starredCache = {}; return starredCache; }
-            try {
-                const starredRef = ref(db, `user-metadata/${window.currentUserUid}/starred/histology`);
-                const snapshot = await get(starredRef);
-                if (snapshot.exists()) {
-                    const val = snapshot.val();
-                    starredCache = (val && typeof val === 'object') ? val : {};
-                } else {
-                    starredCache = {};
-                }
-            } catch (e) {
-                console.error('[starred] Failed to load from Firebase:', e);
-                starredCache = {};
-            }
-            return starredCache;
-        }
-        async function saveStarredToFirebase(map) {
-            if (!window.currentUserUid) return false;
-            try {
-                const starredRef = ref(db, `user-metadata/${window.currentUserUid}/starred/histology`);
-                await set(starredRef, map || {});
-                starredCache = map || {};
-                return true;
-            } catch (e) {
-                console.error('[starred] Failed to save to Firebase:', e);
-                return false;
-            }
-        }
-        function isItemStarred(item) {
-            const key = getCurrentItemKey(item);
-            if (!key) return false;
-            return !!starredCache[key];
-        }
-        async function setItemStarred(item, starred) {
-            if (!window.currentUserUid) {
-                showAlertModal('請先登入才能使用「星號」功能');
-                return;
-            }
-            const key = getCurrentItemKey(item);
-            if (!key) return;
-            const nextMap = { ...(starredCache || {}) };
-            if (starred) {
-                nextMap[key] = {
-                    num: item.num || '',
-                    path: item.path || '',
-                    answer: Array.isArray(item.answer) ? item.answer : [],
-                    explanation: item.explanation || '',
-                    description: item.description || '',
-                    baseUrl: item.baseUrl || window.currentBaseUrl || '.'
-                };
-            } else {
-                delete nextMap[key];
-            }
-            await saveStarredToFirebase(nextMap);
-        }
-        function getAllStarredItems() {
-            return Object.values(starredCache || {});
-        }
         function updateStarButtonState() {
             const starBtn = document.getElementById('starToggle');
             if (!starBtn) return;
-            const item = (typeof x !== 'undefined' && Array.isArray(data)) ? data[x] : null;
-            if (!item) { starBtn.classList.remove('active'); starBtn.textContent = '☆'; return; }
-            if (isItemStarred(item)) {
+            const isStarred = (typeof x !== 'undefined' && unitStars && unitStars[x]);
+            if (isStarred) {
                 starBtn.classList.add('active');
                 starBtn.textContent = '★';
             } else {
@@ -5416,133 +5262,29 @@
         const starBtnEl = document.getElementById('starToggle');
         if (starBtnEl) {
             starBtnEl.addEventListener('click', async function () {
-                const item = (typeof x !== 'undefined' && Array.isArray(data)) ? data[x] : null;
-                if (!item) return;
-                const nowStarred = !isItemStarred(item);
-                await setItemStarred(item, nowStarred);
+                if (typeof x === 'undefined' || !unitStars) return;
+                unitStars[x] = !unitStars[x];
                 updateStarButtonState();
-            });
-        }
-        const openStarredTopBtn = document.getElementById('openStarredTop');
-        if (openStarredTopBtn) {
-            openStarredTopBtn.addEventListener('click', async function () {
-                // Load latest from Firebase before showing
+
+                // Trigger an immediate save of progress to persist the star
+                const savedCorrectList = JSON.parse(JSON.stringify(correctList));
+                const savedWrongList = JSON.parse(JSON.stringify(wrongList));
+                const progressData = {
+                    data, x, done, correct, wrong, score,
+                    correctList: savedCorrectList,
+                    wrongList: savedWrongList,
+                    mistakesCount,
+                    unitStars,
+                    unitName: window.currentUnitName || undefined,
+                    jsonPath: window.currentJsonPath || undefined
+                };
                 if (window.currentUserUid) {
-                    try { await loadStarredFromFirebase(); } catch (e) { console.warn('[starred] refresh failed:', e); }
+                    saveProgressToFirebase(progressData);
                 }
-                const list = getAllStarredItems();
-                const body = document.getElementById('starredModalBody');
-                const modal = document.getElementById('starredModal');
-                let content = `<h2>已加星號 (${list.length})</h2>`;
-                if (list.length === 0) {
-                    content += '<p>尚未加入任何星號。</p>';
-                } else {
-                    content += '<ol>';
-                    list.forEach(item => {
-                        if (!item) return;
-                        content += '<li style="cursor:pointer;" class="starred-entry">';
-                        const answers = Array.isArray(item.answer) ? item.answer : [];
-                        const answerText = answers.length ? answers.join(' / ') : 'N/A';
-                        const primaryAnswer = answers.length ? answers[0] : 'item';
-                        const resolvedPath = resolveImagePath(item);
-                        if (resolvedPath) {
-                            const sanitizedPath = escapeHtml(resolvedPath);
-                            const sanitizedAlt = escapeHtml(primaryAnswer || 'item');
-                            content += `<img src="${sanitizedPath}" loading="lazy" decoding="async" alt="Image for ${sanitizedAlt}" style="max-width: 150px; height:auto; margin-bottom: 8px; border-radius: 4px;">`;
-                        } else { content += '<p><i>（沒跑出圖片）</i></p>'; }
-                        const sanitizedAnswer = escapeHtml(answerText);
-                        content += `<p><strong>答案 </strong>${sanitizedAnswer}</p>`;
-                        const explanationText = item.explanation?.trim();
-                        if (explanationText && explanationText !== "\"\"" && explanationText !== "\"\"") {
-                            const sanitizedExplanation = explanationText.replace(/<script.*?>.*?<\/script>/gi, '');
-                            content += `<p style="font-size: 0.9rem; color: var(--text-secondary);"><em>解釋：</em>${sanitizedExplanation}</p>`;
-                        }
-                        const errataValue = item.num !== undefined && item.num !== null && String(item.num).trim() !== ''
-                            ? String(item.num)
-                            : 'N/A';
-                        content += `<p class="modal-errata-number">${escapeHtml(errataValue)}</p>`;
-                        content += '</li>';
-                    });
-                    content += '</ol>';
-                }
-                content += `
-                        <div style="margin: 10px 0 0 0; text-align:center;">
-                            <button id="startStarredPractice" class="next-button" 
-                            style="display:block; margin:0 auto;">
-                            練習
-                            </button>
-                        </div>
-                        `;
-                body.innerHTML = content;
-                modal.style.display = 'flex';
-                const practiceBtn = body.querySelector('#startStarredPractice');
-                if (practiceBtn) {
-                    practiceBtn.addEventListener('click', async () => {
-                        const items = getAllStarredItems();
-                        if (!items || items.length === 0) {
-                            showAlertModal("尚未加入任何星號。");
-                            return;
-                        }
-                        if (!auth.currentUser) {
-                            showAlertModal("請先登入！");
-                            return;
-                        }
-
-                        // Close the modal and start a starred-only session
-                        modal.style.display = 'none';
-
-                        window.currentPlayer = (auth.currentUser.displayName || auth.currentUser.email || "使用者");
-                        window.gameplayActive = true;
-
-                        const header = document.getElementById('mainHeader');
-                        if (header) header.style.display = 'none';
-                        document.querySelector('.start-screen').style.display = 'none';
-                        document.querySelector('.flashcard-container').style.display = 'flex';
-
-                        state = 1;
-                        correct = 0; wrong = 0; total = 0;
-                        document.getElementById("correct").innerHTML = correct;
-                        document.getElementById("wrong").innerHTML = wrong;
-                        updateScoreDisplay();
-                        correctList = []; wrongList = [];
-
-                        const nextBtn = document.getElementById('next');
-                        nextBtn.innerText = "下一個";
-                        nextBtn.removeEventListener('click', startReviewWrong);
-                        nextBtn.addEventListener('click', nextProb);
-
-                        data = items;
-                        numOfProbs = data.length;
-                        data = parseMultiAns(data);
-                        done = new Array(numOfProbs).fill(false);
-                        resetPreloadState();
-                        initializeQuestionQueue();
-                        startGame();
-                    });
-                }
-                const entries = body.querySelectorAll('.starred-entry');
-                const listCopy = getAllStarredItems();
-                entries.forEach((el, idx) => {
-                    el.addEventListener('click', () => {
-                        const item = listCopy[idx];
-                        if (!item) return;
-                        const imageModal = document.getElementById('imageModal');
-                        if (typeof populateImageModal === 'function') {
-                            populateImageModal(item);
-                            imageModal.style.display = 'flex';
-                            imageModal.style.opacity = '1';
-                        }
-                    });
-                });
             });
         }
-        const closeStarredBtn = document.getElementById('closeStarredModal');
-        if (closeStarredBtn) {
-            closeStarredBtn.addEventListener('click', function () {
-                const modal = document.getElementById('starredModal');
-                modal.style.display = 'none';
-            });
-        }
+
+
     </script>
 
 
