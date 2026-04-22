@@ -2938,7 +2938,8 @@
                     data = parseMultiAns(data);
                     done = new Array(numOfProbs).fill(false);
                     mistakesCount = await loadUnitMistakesFromFirebase(numOfProbs, window.currentJsonPath);
-                    unitStars = new Array(numOfProbs).fill(false);
+                    unitStars = await loadUnitStarsFromFirebase(numOfProbs, window.currentJsonPath);
+                    updateStarButtonState();
                     resetPreloadState();
                     initializeQuestionQueue();
                     startGame();
@@ -3335,6 +3336,45 @@
             const category = getSubjectKey(normalizedPath);
             const unitKey = toFirebaseSafeKey(normalizedPath);
             return ref(db, `user-metadata/${window.currentUserUid}/unitMistakes/${category}/${unitKey}`);
+        }
+
+        function buildUnitStarsRef(jsonPathOverride) {
+            if (!window.currentUserUid) return null;
+            const normalizedPath = jsonPathOverride || window.currentJsonPath || "unknown-unit";
+            const category = getSubjectKey(normalizedPath);
+            const unitKey = toFirebaseSafeKey(normalizedPath);
+            return ref(db, `user-metadata/${window.currentUserUid}/unitStars/${category}/${unitKey}`);
+        }
+
+        async function loadUnitStarsFromFirebase(length, jsonPathOverride) {
+            if (!window.currentUserUid) return new Array(length).fill(false);
+            try {
+                const unitStarsRef = buildUnitStarsRef(jsonPathOverride);
+                if (!unitStarsRef) return new Array(length).fill(false);
+                const snapshot = await get(unitStarsRef);
+                if (snapshot.exists()) {
+                    let arr = snapshot.val();
+                    if (!Array.isArray(arr)) arr = [];
+                    if (arr.length < length) {
+                        arr = [...arr, ...new Array(length - arr.length).fill(false)];
+                    }
+                    return arr.slice(0, length);
+                }
+            } catch (error) {
+                console.error("[loadUnitStarsFromFirebase] Failed to load stars:", error);
+            }
+            return new Array(length).fill(false);
+        }
+
+        async function saveUnitStarsToFirebase(jsonPathOverride) {
+            if (!window.currentUserUid || !Array.isArray(unitStars)) return;
+            try {
+                const unitStarsRef = buildUnitStarsRef(jsonPathOverride);
+                if (!unitStarsRef) return;
+                await set(unitStarsRef, unitStars.map(v => !!v));
+            } catch (error) {
+                console.error("[saveUnitStarsToFirebase] Failed to save stars:", error);
+            }
         }
 
         async function loadUnitMistakesFromFirebase(length, jsonPathOverride) {
@@ -3937,11 +3977,12 @@
                 const scoreDisp = document.getElementById("score-display");
                 if (scoreDisp) scoreDisp.textContent = playerScore;
 
+                // 這裡永遠顯示當前會話的正確與錯誤，而非 Firebase 回傳的總計
                 const correctDisp = document.getElementById("correct");
-                if (correctDisp) correctDisp.textContent = playerCorrect;
+                if (correctDisp) correctDisp.innerText = sessionCorrect;
 
                 const wrongDisp = document.getElementById("wrong");
-                if (wrongDisp) wrongDisp.textContent = playerWrong;
+                if (wrongDisp) wrongDisp.innerText = sessionWrong;
 
                 score = playerScore;
                 correct = playerCorrect;
@@ -4086,8 +4127,8 @@
             saveUnitMistakesToFirebase(window.currentJsonPath);
         }
         function updateUnknown() {
-            wrong++;
-            document.getElementById("wrong").innerText = wrong;
+            sessionWrong++;
+            document.getElementById("wrong").innerText = sessionWrong;
             const pointsLost = -1;
 
             if (data && data[x]) {
@@ -4167,7 +4208,11 @@
         }
 
         function startReviewWrong() {
-            console.log("[startReviewWrong] Starting review of wrong answers.");
+            console.log("[startReviewWrong] Starting review of mistakes.");
+            sessionCorrect = 0;
+            sessionWrong = 0;
+            document.getElementById("correct").innerText = "0";
+            document.getElementById("wrong").innerText = "0";
             if (wrongList.length === 0) {
                 console.warn("[startReviewWrong] No wrong answers to review.");
                 handleEndOfRound();
@@ -4179,8 +4224,8 @@
 
             wrongList = [];
             correctList = [];
-            document.getElementById("correct").innerText = correct;
-            document.getElementById("wrong").innerText = wrong;
+            document.getElementById("correct").innerText = sessionCorrect;
+            document.getElementById("wrong").innerText = sessionWrong;
 
 
 
@@ -4692,7 +4737,8 @@
                 const progressMistakes = Array.isArray(prog.mistakesCount) ? prog.mistakesCount : new Array(numOfProbs).fill(0);
                 mistakesCount = mergeMistakesCounts(storedMistakes, progressMistakes, numOfProbs);
                 saveUnitMistakesToFirebase(prog.jsonPath || window.currentJsonPath);
-                unitStars = Array.isArray(prog.unitStars) ? prog.unitStars : new Array(numOfProbs).fill(false);
+                unitStars = await loadUnitStarsFromFirebase(numOfProbs, prog.jsonPath || window.currentJsonPath);
+                updateStarButtonState();
                 console.log("[resumeButton] Loaded scores and lists. Correct:", correct, "Wrong:", wrong);
                 console.log("[resumeButton] correctList:", JSON.parse(JSON.stringify(correctList)));
                 console.log("[resumeButton] wrongList:", JSON.parse(JSON.stringify(wrongList)));
@@ -4789,6 +4835,8 @@
                 document.querySelector('.start-buttons').style.display = 'flex';
 
                 console.log("[restartProgress] Clearing unit-specific progress before restart.");
+                sessionCorrect = 0;
+                sessionWrong = 0;
                 correctList = [];
                 wrongList = [];
 
@@ -4800,8 +4848,8 @@
 
                 console.log("[restartProgress] Cleared correctList:", JSON.parse(JSON.stringify(correctList)), "wrongList:", JSON.parse(JSON.stringify(wrongList)));
 
-                document.getElementById("correct").innerText = correct;
-                document.getElementById("wrong").innerText = wrong;
+                document.getElementById("correct").innerText = sessionCorrect;
+                document.getElementById("wrong").innerText = sessionWrong;
                 updateScoreDisplay();
 
                 const imageElement = document.getElementById("image");
@@ -5054,6 +5102,11 @@
                 `;
             }
 
+            const correctEl = document.getElementById("correct");
+            const wrongEl = document.getElementById("wrong");
+            if (correctEl) correctEl.innerText = sessionCorrect;
+            if (wrongEl) wrongEl.innerText = sessionWrong;
+
 
             const errorNum = data[x]?.num;
             const cardAnswerDiv = document.querySelector(".card-answer");
@@ -5099,9 +5152,9 @@
             if (scoreDisplay) scoreDisplay.textContent = score;
 
             const correctEl = document.getElementById("correct");
-            if (correctEl) correctEl.textContent = correct;
+            if (correctEl) correctEl.innerText = sessionCorrect;
             const wrongEl = document.getElementById("wrong");
-            if (wrongEl) wrongEl.textContent = wrong;
+            if (wrongEl) wrongEl.innerText = sessionWrong;
         }
         async function submitContribution() {
             let ip = 'unknown';
@@ -5575,6 +5628,7 @@
                     jsonPath: window.currentJsonPath || undefined
                 };
                 if (window.currentUserUid) {
+                    saveUnitStarsToFirebase(window.currentJsonPath);
                     saveProgressToFirebase(progressData);
                 }
             });
