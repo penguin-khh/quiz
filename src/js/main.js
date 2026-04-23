@@ -312,7 +312,7 @@ async function openUnitModal(subject) {
                 const percent = total > 0 ? Math.round((completed / total) * 100) : 0;
 
                 const progressBlock = document.createElement('div');
-                progressBlock.className = 'p-5 bg-[var(--md-sys-color-primary-container)] border border-[var(--md-sys-color-primary)] border-opacity-20 rounded-2xl shadow-sm mb-4';
+                progressBlock.className = 'p-5 bg-[var(--md-sys-color-primary-container)] border border-[var(--md-sys-color-primary)] border-opacity-20 rounded-2xl shadow-sm';
                 progressBlock.innerHTML = `
                     <div class="flex justify-between items-center mb-3">
                         <div class="flex items-center gap-2">
@@ -375,15 +375,14 @@ async function openUnitModal(subject) {
             allUnitsBtn.className = 'group w-full text-left px-5 py-4 rounded-2xl border border-[var(--border-primary)] hover:border-[var(--accent-blue)] hover:bg-[var(--md-sys-color-primary-container)] transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[var(--focus-ring)] text-[var(--text-primary)] relative overflow-hidden';
             allUnitsBtn.innerHTML = `
                 <div class="flex items-center justify-between gap-3 relative z-10">
-                    <div class="min-w-0">
+                    <div class="flex-1 min-w-0">
                         <div class="font-bold text-[var(--text-primary)] group-hover:text-[var(--accent-blue)] transition-colors">全部</div>
-                        <div class="text-xs text-[var(--text-secondary)] mt-1 opacity-70">整科所有單元</div>
+                        <div class="text-xs text-[var(--text-secondary)] mt-1 opacity-70 truncate">整科所有單元</div>
                     </div>
-                    <div class="flex items-center gap-2">
+                    <div class="flex items-center gap-2 shrink-0">
                         <span class="shrink-0 inline-flex items-center px-3 py-1 rounded-full text-xs font-bold border border-[var(--border-secondary)] bg-[var(--bg-secondary)] text-[var(--text-secondary)] group-hover:border-[var(--accent-blue)] group-hover:text-[var(--accent-blue)] transition-all">
                             ${totalQuestionCount} 題
                         </span>
-                        <i data-lucide="chevron-right" class="w-4 h-4 text-[var(--accent-blue)] opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all"></i>
                     </div>
                 </div>
             `;
@@ -395,14 +394,13 @@ async function openUnitModal(subject) {
                 btn.className = 'group w-full text-left px-5 py-4 rounded-2xl border border-[var(--border-primary)] hover:border-[var(--accent-blue)] hover:bg-[var(--md-sys-color-primary-container)] transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[var(--focus-ring)] text-[var(--text-primary)] relative overflow-hidden';
                 btn.innerHTML = `
                     <div class="flex items-center justify-between gap-3 relative z-10">
-                        <div class="min-w-0">
+                        <div class="flex-1 min-w-0">
                             <div class="font-semibold text-[var(--text-primary)] truncate group-hover:text-[var(--accent-blue)] transition-colors">${unit.name}</div>
                         </div>
-                        <div class="flex items-center gap-2">
+                        <div class="flex items-center gap-2 shrink-0">
                             <span class="shrink-0 inline-flex items-center px-3 py-1 rounded-full text-xs font-bold border border-[var(--border-secondary)] bg-[var(--bg-secondary)] text-[var(--text-secondary)] group-hover:border-[var(--accent-blue)] group-hover:text-[var(--accent-blue)] transition-all">
                                 ${unit.questionCount} 題
                             </span>
-                            <i data-lucide="chevron-right" class="w-4 h-4 text-[var(--accent-blue)] opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all"></i>
                         </div>
                     </div>
                 `;
