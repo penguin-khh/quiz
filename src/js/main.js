@@ -312,18 +312,27 @@ async function openUnitModal(subject) {
                 const percent = total > 0 ? Math.round((completed / total) * 100) : 0;
 
                 const progressBlock = document.createElement('div');
-                progressBlock.className = 'p-5 bg-[var(--bg-secondary)] border border-[var(--accent-blue)] border-opacity-30 rounded-xl shadow-sm';
+                progressBlock.className = 'p-5 bg-[var(--md-sys-color-primary-container)] border border-[var(--md-sys-color-primary)] border-opacity-20 rounded-2xl shadow-sm mb-4';
                 progressBlock.innerHTML = `
                     <div class="flex justify-between items-center mb-3">
-                        <span class="text-sm font-bold text-[var(--accent-blue)]">上次進度：${prog.unitName || '單元'}</span>
-                        <span class="text-xs font-black text-[#fff] bg-[var(--accent-blue)] bg-opacity-10 px-2 py-1 rounded-md">${percent}%</span>
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="history" class="w-4 h-4 text-[var(--accent-blue)]"></i>
+                            <span class="text-sm font-bold text-[var(--accent-blue)]">上次進度：${prog.unitName || '單元'}</span>
+                        </div>
+                        <span class="text-xs font-black text-white bg-[var(--accent-blue)] px-2 py-1 rounded-full">${percent}%</span>
                     </div>
-                    <div class="h-2 bg-gray-100 rounded-full overflow-hidden mb-5">
-                        <div class="h-full bg-[var(--accent-blue)] transition-all duration-500" style="width: ${percent}%"></div>
+                    <div class="h-2 bg-white bg-opacity-50 rounded-full overflow-hidden mb-5">
+                        <div class="h-full bg-[var(--accent-blue)] transition-all duration-700" style="width: ${percent}%"></div>
                     </div>
                     <div class="flex gap-3">
-                        <button id="modalResumeBtn" class="flex-1 py-2.5 bg-[var(--accent-blue)] text-white rounded-lg text-sm font-bold hover:opacity-90 transition-all active:scale-95 shadow-md shadow-blue-100">接續上次</button>
-                        <button id="modalRestartBtn" class="flex-1 py-2.5 bg-white text-red-500 border border-red-100 rounded-lg text-sm font-bold hover:bg-red-50 transition-all active:scale-95">重新開始</button>
+                        <button id="modalResumeBtn" class="flex-1 py-3 bg-[var(--accent-blue)] text-white rounded-xl text-sm font-bold hover:brightness-110 transition-all active:scale-95 shadow-lg shadow-blue-900/10 flex items-center justify-center gap-2">
+                            <i data-lucide="play" class="w-4 h-4"></i>
+                            <span>接續上次</span>
+                        </button>
+                        <button id="modalRestartBtn" class="flex-1 py-3 bg-white text-red-500 border border-red-50 rounded-xl text-sm font-bold hover:bg-red-50 transition-all active:scale-95 flex items-center justify-center gap-2">
+                            <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+                            <span>重新開始</span>
+                        </button>
                     </div>
                 `;
                 list.appendChild(progressBlock);
@@ -340,8 +349,8 @@ async function openUnitModal(subject) {
                 };
 
                 const divider = document.createElement('div');
-                divider.className = 'flex items-center gap-3 my-4 opacity-30';
-                divider.innerHTML = '<hr class="flex-grow border-gray-300"><span class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">所有單元</span><hr class="flex-grow border-gray-300">';
+                divider.className = 'flex items-center gap-3 my-6 opacity-40';
+                divider.innerHTML = '<hr class="flex-grow border-gray-300"><span class="text-[10px] font-bold text-gray-500 uppercase tracking-widest font-[\'Outfit\']">所有單元</span><hr class="flex-grow border-gray-300">';
                 list.appendChild(divider);
             }
 
@@ -363,16 +372,19 @@ async function openUnitModal(subject) {
             const totalQuestionCount = unitWithCounts.reduce((sum, unit) => sum + (Number(unit.questionCount) || 0), 0);
 
             const allUnitsBtn = document.createElement('button');
-            allUnitsBtn.className = 'w-full text-left px-4 py-3 rounded-lg border border-[var(--border-primary)] hover:border-[var(--accent-blue)] transition focus:outline-none focus:ring-2 focus:ring-[var(--focus-ring)] text-[var(--text-primary)]';
+            allUnitsBtn.className = 'group w-full text-left px-5 py-4 rounded-2xl border border-[var(--border-primary)] hover:border-[var(--accent-blue)] hover:bg-[var(--md-sys-color-primary-container)] transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[var(--focus-ring)] text-[var(--text-primary)] relative overflow-hidden';
             allUnitsBtn.innerHTML = `
-                <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center justify-between gap-3 relative z-10">
                     <div class="min-w-0">
-                        <div class="font-bold text-[var(--text-primary)]">全部</div>
-                        <div class="text-xs text-[var(--text-secondary)] mt-0.5">整科所有單元</div>
+                        <div class="font-bold text-[var(--text-primary)] group-hover:text-[var(--accent-blue)] transition-colors">全部</div>
+                        <div class="text-xs text-[var(--text-secondary)] mt-1 opacity-70">整科所有單元</div>
                     </div>
-                    <span class="shrink-0 inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold border border-[var(--border-secondary)] bg-[var(--bg-secondary)] text-[var(--text-secondary)]">
-                        ${totalQuestionCount} 題
-                    </span>
+                    <div class="flex items-center gap-2">
+                        <span class="shrink-0 inline-flex items-center px-3 py-1 rounded-full text-xs font-bold border border-[var(--border-secondary)] bg-[var(--bg-secondary)] text-[var(--text-secondary)] group-hover:border-[var(--accent-blue)] group-hover:text-[var(--accent-blue)] transition-all">
+                            ${totalQuestionCount} 題
+                        </span>
+                        <i data-lucide="chevron-right" class="w-4 h-4 text-[var(--accent-blue)] opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all"></i>
+                    </div>
                 </div>
             `;
             allUnitsBtn.onclick = (e) => selectModalUnit({ id: 'all', name: '全部' }, subject.url, e.currentTarget);
@@ -380,21 +392,25 @@ async function openUnitModal(subject) {
 
             unitWithCounts.forEach(unit => {
                 const btn = document.createElement('button');
-                btn.className = 'w-full text-left px-4 py-3 rounded-lg border border-[var(--border-primary)] hover:border-[var(--accent-blue)] transition focus:outline-none focus:ring-2 focus:ring-[var(--focus-ring)] text-[var(--text-primary)]';
+                btn.className = 'group w-full text-left px-5 py-4 rounded-2xl border border-[var(--border-primary)] hover:border-[var(--accent-blue)] hover:bg-[var(--md-sys-color-primary-container)] transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[var(--focus-ring)] text-[var(--text-primary)] relative overflow-hidden';
                 btn.innerHTML = `
-                    <div class="flex items-center justify-between gap-3">
+                    <div class="flex items-center justify-between gap-3 relative z-10">
                         <div class="min-w-0">
-                            <div class="font-medium text-[var(--text-primary)] truncate">${unit.name}</div>
+                            <div class="font-semibold text-[var(--text-primary)] truncate group-hover:text-[var(--accent-blue)] transition-colors">${unit.name}</div>
                         </div>
-                        <span class="shrink-0 inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold border border-[var(--border-secondary)] bg-[var(--bg-secondary)] text-[var(--text-secondary)]">
-                            ${unit.questionCount} 題
-                        </span>
+                        <div class="flex items-center gap-2">
+                            <span class="shrink-0 inline-flex items-center px-3 py-1 rounded-full text-xs font-bold border border-[var(--border-secondary)] bg-[var(--bg-secondary)] text-[var(--text-secondary)] group-hover:border-[var(--accent-blue)] group-hover:text-[var(--accent-blue)] transition-all">
+                                ${unit.questionCount} 題
+                            </span>
+                            <i data-lucide="chevron-right" class="w-4 h-4 text-[var(--accent-blue)] opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all"></i>
+                        </div>
                     </div>
                 `;
                 btn.onclick = (e) => selectModalUnit(unit, subject.url, e.currentTarget);
                 listContainer.appendChild(btn);
             });
             list.appendChild(listContainer);
+            if (typeof lucide !== 'undefined') lucide.createIcons();
         }
     } catch (e) {
         console.error('Failed to load unit.json', e);
