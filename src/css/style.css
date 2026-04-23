@@ -129,7 +129,7 @@
 
 @font-face {
     font-family: 'ChongxiSealSubset';
-    src: url('public/assets/fonts/chongxi_seal.woff') format('woff');
+    src: url('../../public/assets/fonts/chongxi_seal.woff?v=2') format('woff');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
@@ -1014,14 +1014,15 @@ body.dark-mode .md-app-bar {
     align-items: center;
     gap: 12px;
     font-family: "ChongxiSealSubset", "ChongxiSeal", serif;
-    font-size: 1.2rem;
-    color: var(--md-sys-color-primary);
+    color: #44545b;
     text-decoration: none;
     letter-spacing: 2px;
 }
 
 .app-bar-brand span {
-    margin-top: 4px;
+    font-family: "ChongxiSealSubset", "ChongxiSeal", serif;
+    font-weight: normal;
+    font-size: 25px;
 }
 
 .app-bar-logo {
