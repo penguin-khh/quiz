@@ -1,0 +1,9 @@
+export const SUBJECT_DATA = [
+    { year: "二年級", title: "寄生蟲學", icon: "bug", url: "/content/parasitology-y2s2" },
+    { year: "三年級", title: "組織學", subtitle: "三上期中", icon: "microscope", url: "/content/histology-y3s1-mid" },
+    { year: "三年級", title: "組織學", subtitle: "三上期末", icon: "microscope", url: "/content/histology-y3s1-final" },
+    { year: "三年級", title: "組織學", subtitle: "三下期末", icon: "microscope", url: "/content/histology-y3s2" },
+    { year: "三年級", title: "大體解剖學", subtitle: "三上期中", icon: "skull", url: "/content/anatomy-y3s1-mid" },
+    { year: "三年級", title: "大體解剖學", subtitle: "三下期中", icon: "skull", url: "/content/anatomy-y3s2-mid" },
+    { year: "三年級", title: "大體解剖學", subtitle: "三下期末", icon: "skull", url: "/content/anatomy-y3s2-final" },
+];
