@@ -1899,7 +1899,7 @@
             background-color: transparent;
             color: var(--accent-blue);
             border: 1px solid var(--accent-blue);
-            border-radius: 8px;
+            border-radius: 16px;
             cursor: pointer;
             transition: all 0.3s ease;
             align-self: center;
@@ -3418,7 +3418,6 @@
                 await set(progressRef, {
                     ...progressData,
                     mistakesCount: mistakesCount || [],
-                    unitStars: unitStars || [],
                     lastUpdated: Date.now(),
                     timestamp: new Date().toISOString()
                 });
@@ -3428,6 +3427,26 @@
                 console.error("[saveProgressToFirebase] Error saving progress to Firebase:", error);
                 return false;
             }
+        }
+
+        /**
+         * Helper to save all current session state to Firebase.
+         */
+        async function saveCurrentProgress() {
+            if (!window.currentUserUid) return;
+
+            const savedCorrectList = JSON.parse(JSON.stringify(correctList));
+            const savedWrongList = JSON.parse(JSON.stringify(wrongList));
+            const progressData = {
+                data, x, done,
+                correctList: savedCorrectList,
+                wrongList: savedWrongList,
+                mistakesCount,
+                unitStars,
+                unitName: window.currentUnitName || undefined,
+                jsonPath: window.currentJsonPath || undefined
+            };
+            return saveProgressToFirebase(progressData);
         }
 
         async function loadProgressFromFirebase() {
@@ -4081,6 +4100,7 @@
 
             if (data && data[x]) {
                 correctList.push(data[x]);
+                done[x] = true; // Mark as done when answered correctly
             }
             // Ensure array exists
             if (!mistakesCount) mistakesCount = new Array(data.length).fill(0);
@@ -4095,6 +4115,7 @@
                         updateRankLocally();
                     }
                     updateScoreDisplay();
+                    saveCurrentProgress(); // Save progress after answering
                 })
                 .catch(err => console.error("寫入分數或更新排名失敗：", err));
         }
@@ -4105,6 +4126,7 @@
 
             if (data && data[x]) {
                 wrongList.push(data[x]);
+                done[x] = true; // Mark as done when answered wrongly
                 // Ensure array exists and is padded
                 if (!mistakesCount) mistakesCount = new Array(data.length).fill(0);
                 if (mistakesCount[x] === undefined) mistakesCount[x] = 0;
@@ -4121,6 +4143,7 @@
                         updateRankLocally();
                     }
                     updateScoreDisplay();
+                    saveCurrentProgress(); // Save progress after answering
                 })
                 .catch(err => console.error("寫入分數或更新排名失敗：", err));
 
@@ -4133,6 +4156,7 @@
 
             if (data && data[x]) {
                 wrongList.push(data[x]);
+                done[x] = true; // Mark as done when answer is revealed (Don't Know)
             }
             if (!unitStars) unitStars = new Array(data.length).fill(false);
 
@@ -4145,6 +4169,7 @@
                         updateRankLocally();
                     }
                     updateScoreDisplay();
+                    saveCurrentProgress(); // Save progress after answering
                 })
                 .catch(err => console.error("寫入分數或更新排名失敗：", err));
 
@@ -4726,9 +4751,6 @@
                 initializeQuestionQueue();
 
                 // Do not overwrite global all-time stats with unit-specific session stats
-                // correct = Number(prog.correct) || 0;
-                // wrong = Number(prog.wrong) || 0;
-                // score = prog.score;
 
 
                 correctList = Array.isArray(prog.correctList) ? prog.correctList : [];
@@ -4743,6 +4765,8 @@
                 console.log("[resumeButton] correctList:", JSON.parse(JSON.stringify(correctList)));
                 console.log("[resumeButton] wrongList:", JSON.parse(JSON.stringify(wrongList)));
 
+                sessionCorrect = correctList.length;
+                sessionWrong = wrongList.length;
 
                 updateScoreDisplay();
                 fetchLeaderboard().catch(err => console.error("[resumeButton] Failed to fetch leaderboard on resume:", err));
@@ -4771,37 +4795,16 @@
 
                 if (done.every(d => d)) {
                     handleEndOfRound();
+                } else if (done[x] === true) {
+                    // 已經回答過了，顯示答案畫面
+                    restoreAnswerUI();
                 } else {
-                    viewing = true;
-                    console.log("[resumeButton] Setting viewing to true. UI elements for answering will be hidden.");
-                    document.querySelector('.answer-input-container').style.visibility = 'hidden';
-                    document.querySelector('.bottom-buttons').style.visibility = 'hidden';
-
-
-                    const cardAnswerDiv = document.querySelector(".card-answer");
-                    cardAnswerDiv.style.display = "flex";
-                    nextButton.style.display = 'block';
-
-                    const showAnsDiv = document.getElementById("showAnswer");
-                    if (data[x] && data[x].answer) {
-                        showAnsDiv.innerHTML = `<strong style="color: #F59E0B;">答案</strong>${data[x].answer.join(' / ')}`;
-                        console.log("[resumeButton] Displaying answer for resumed question:", data[x].answer.join(' / '));
-                        if (data[x].answer.length > 0 && data[x].answer[0]) {
-                            addOrUpdateSpeakButton(data[x].answer[0], showAnsDiv);
-                        }
-                    } else {
-                        showAnsDiv.innerHTML = "答案資訊錯誤";
-                        console.warn(`[resumeButton] No answer found for restored question index ${x}. data[x]:`, data[x]);
-                    }
-                    showExplanation();
-
-                    const answerInput = document.getElementById("answer");
-                    const desc = data[x]?.description;
-                    if (desc && desc.trim() !== "") {
-                        answerInput.placeholder = desc;
-                    } else {
-                        adjustPlaceholder();
-                    }
+                    // 還沒回答過，確保顯示輸入框
+                    viewing = false;
+                    document.querySelector('.answer-input-container').style.visibility = 'visible';
+                    document.querySelector('.bottom-buttons').style.visibility = 'visible';
+                    document.querySelector('.card-answer').style.display = 'none';
+                    document.getElementById("answer").focus();
                 }
                 window.preloadNextImage();
                 console.log("[resumeButton] Resume process finished.");
@@ -5081,6 +5084,30 @@
 
             console.log("[showAnswer] Exiting. viewing:", viewing);
         }
+
+        function restoreAnswerUI() {
+            console.log("[restoreAnswerUI] Called for index:", x);
+            if (!data || x === undefined || !data[x]) return;
+
+            viewing = true;
+            document.querySelector('.answer-input-container').style.visibility = 'hidden';
+            document.querySelector('.bottom-buttons').style.visibility = 'hidden';
+
+            var showAnsDiv = document.getElementById("showAnswer");
+            var cardAnswerDiv = document.querySelector(".card-answer");
+            cardAnswerDiv.style.display = "flex";
+
+            // Determine if it was correct or wrong for display purposes (optional, default to answer display)
+            // For simplicity, we just show the standard answer display
+            showAnsDiv.innerHTML = `<strong style="color: #F59E0B;">已回答 </strong>${data[x].answer.join(' / ')}`;
+            if (data[x].answer && data[x].answer.length > 0) {
+                const primaryAnswerToSpeak = data[x].answer[0];
+                if (primaryAnswerToSpeak) {
+                    addOrUpdateSpeakButton(primaryAnswerToSpeak, showAnsDiv);
+                }
+            }
+            showExplanation();
+        }
         function showExplanation() {
             var expDiv = document.getElementById("showExplanation");
             expDiv.innerHTML = '';
@@ -5268,35 +5295,6 @@
             document.getElementById("showExplanation").innerHTML = "";
             document.getElementById("showExplanation").style.display = "none";
 
-            const savedCorrectList = JSON.parse(JSON.stringify(correctList));
-            const savedWrongList = JSON.parse(JSON.stringify(wrongList));
-
-            // Save progress to Firebase (Firebase only)
-            const progressData = {
-                data, x, done, correct, wrong, score,
-                correctList: savedCorrectList,
-                wrongList: savedWrongList,
-                mistakesCount,
-                unitStars,
-                unitName: window.currentUnitName || undefined,
-                jsonPath: window.currentJsonPath || undefined
-            };
-
-            if (window.currentUserUid) {
-                // Save to Firebase if user is logged in
-                saveProgressToFirebase(progressData).then(success => {
-                    if (success) {
-                        console.log("[nextProb] Saved progress to Firebase. x:", x, "correct (round):", correct, "wrong (round):", wrong, "score (total from Firebase):", score);
-                    } else {
-                        console.warn("[nextProb] Failed to save to Firebase");
-                    }
-                }).catch(error => {
-                    console.error("[nextProb] Error saving to Firebase:", error);
-                });
-            }
-
-            console.log("[nextProb] Saved correctList:", JSON.parse(JSON.stringify(savedCorrectList)));
-            console.log("[nextProb] Saved wrongList:", JSON.parse(JSON.stringify(savedWrongList)));
             console.log("[nextProb] Exiting.");
         }
         function pickNewImage() {
@@ -5310,7 +5308,7 @@
             }
 
             const selectedIndex = questionQueue.shift();
-            done[selectedIndex] = true;
+            // done[selectedIndex] = true; // REMOVED: Only mark as done after answering
             console.log(`[pickNewImage] Selected index: ${selectedIndex}. Updated 'done' array:`, JSON.parse(JSON.stringify(done)));
             preloadUpcomingImages();
             return selectedIndex;
@@ -5330,6 +5328,7 @@
                     return false;
                 }
                 x = newX;
+                saveCurrentProgress(); // Save x immediately when moving to new question
             }
 
             if (x === -1 || data[x] === undefined) {
@@ -5623,13 +5622,12 @@
                     correctList: savedCorrectList,
                     wrongList: savedWrongList,
                     mistakesCount,
-                    unitStars,
                     unitName: window.currentUnitName || undefined,
                     jsonPath: window.currentJsonPath || undefined
                 };
                 if (window.currentUserUid) {
                     saveUnitStarsToFirebase(window.currentJsonPath);
-                    saveProgressToFirebase(progressData);
+                    saveCurrentProgress();
                 }
             });
         }
