@@ -1,0 +1,22 @@
+[
+    {
+        "id": "Gross_Anatomy_of_CNS.json",
+        "name": "Gross Anatomy of CNS"
+    },
+    {
+        "id": "Medulla.json",
+        "name": "Medulla"
+    },
+    {
+        "id": "Midbrain.json",
+        "name": "Midbrain"
+    },
+    {
+        "id": "Pons.json",
+        "name": "Pons"
+    },
+    {
+        "id": "Diencephalon.json",
+        "name": "Diencephalon"
+    }
+]
