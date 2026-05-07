@@ -2293,7 +2293,12 @@ function submitUserAnswer() {
     cardAnswerDiv.style.display = "flex";
 
     if (checkAns(userAnswer, data[x].answer)) {
-        showAnsDiv.innerHTML = `<strong style="color: #10B981;">正確</strong> ${data[x].answer.join(' / ')}`;
+        showAnsDiv.innerHTML = data[x].answer.map(ans => {
+            if (checkAns(userAnswer, [ans])) {
+                return `<span style="color: var(--accent-green);">${ans}</span>`;
+            }
+            return ans;
+        }).join(' / ');
         if (data[x].answer && data[x].answer.length > 0) {
             const primaryAnswerToSpeak = data[x].answer[0];
             if (primaryAnswerToSpeak) {
@@ -2303,7 +2308,7 @@ function submitUserAnswer() {
         showExplanation();
         updateCorrect();
     } else {
-        showAnsDiv.innerHTML = `<strong style="color: #EF4444;">錯誤</strong> ${data[x].answer.join(' / ')}`;
+        showAnsDiv.innerHTML = `<span style="color: var(--accent-red);">${userAnswer}</span> <span style="opacity: 0.3; margin: 0 8px;">|</span> ${data[x].answer.join(' / ')}`;
         if (data[x].answer && data[x].answer.length > 0) {
             const primaryAnswerToSpeak = data[x].answer[0];
             if (primaryAnswerToSpeak) {
@@ -2337,7 +2342,7 @@ function showAnswer() {
     var cardAnswerDiv = document.querySelector(".card-answer");
     cardAnswerDiv.style.display = "flex";
 
-    showAnsDiv.innerHTML = `<strong style="color: #F59E0B;">答案 </strong>${data[x].answer.join(' / ')}`;
+    showAnsDiv.innerHTML = data[x].answer.join(' / ');
     if (data[x].answer && data[x].answer.length > 0) {
         const primaryAnswerToSpeak = data[x].answer[0];
         if (primaryAnswerToSpeak) {
@@ -2367,7 +2372,7 @@ function restoreAnswerUI() {
 
     // Determine if it was correct or wrong for display purposes (optional, default to answer display)
     // For simplicity, we just show the standard answer display
-    showAnsDiv.innerHTML = `<strong style="color: #F59E0B;">已回答 </strong>${data[x].answer.join(' / ')}`;
+    showAnsDiv.innerHTML = data[x].answer.join(' / ');
     if (data[x].answer && data[x].answer.length > 0) {
         const primaryAnswerToSpeak = data[x].answer[0];
         if (primaryAnswerToSpeak) {
