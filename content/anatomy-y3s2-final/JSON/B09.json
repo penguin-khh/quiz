@@ -12,7 +12,8 @@
         "num": "B09_2",
         "path": "B09/B09_2.webp",
         "answer": [
-            "Glossopharyngeal n. (CN9)"
+            "Glossopharyngeal n.",
+            "CN9"
         ],
         "explanation": "CN9 與 stylopharyngeus m.伴行穿入 pharynx，為重要必考題。",
         "description": ""
@@ -30,7 +31,8 @@
         "num": "B09_4",
         "path": "B09/B09_4.webp",
         "answer": [
-            "Greater palatine a. / n."
+            "Greater palatine a.",
+            "n."
         ],
         "explanation": "穿過 greater palatine foramina，進入口腔內 palate 下方，支配 palate 的感覺。",
         "description": ""

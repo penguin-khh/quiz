@@ -174,7 +174,8 @@
         "num": "Thigh_Popliteal_fossa_20",
         "path": "Thigh_Popliteal_fossa/Thigh_Popliteal_fossa_20.webp",
         "answer": [
-            "Biceps femoris m. (long head)"
+            "Biceps femoris m.",
+            "long head"
         ],
         "explanation": "在大腿後外側。[Biceps femoris] (一) Long head Origin: ischial tuberosity (二) Short head Origin: linea aspera and lateral supracondylar line (三) 共同 Insertion: lateral head of fibula",
         "description": ""

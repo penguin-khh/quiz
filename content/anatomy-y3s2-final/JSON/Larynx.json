@@ -66,7 +66,8 @@
         "num": "Larynx_8",
         "path": "Larynx/Larynx_8.webp",
         "answer": [
-            "Internal laryngeal n. 或 Superior laryngeal a."
+            "Internal laryngeal n.",
+            "Superior laryngeal a."
         ],
         "explanation": "從 middle & inferior constrictor 之間鑽入 pharynx 再跑到 larynx，負責聲帶以上的感覺和 epiglottis 的感覺與味覺。 所以，internal laryngeal n. 只有 GSA fiber → 錯~~他也有 SVA 喔。",
         "description": ""
@@ -84,7 +85,8 @@
         "num": "Larynx_10",
         "path": "Larynx/Larynx_10.webp",
         "answer": [
-            "Recurrent laryngeal n. (Inferior laryngeal n.)"
+            "Recurrent laryngeal n.",
+            "Inferior laryngeal n."
         ],
         "explanation": "從 thyroid gland 的後方往上繞，從 inferior pharyngeal constrictor 的下緣和 inferior laryngeal a. 一起進入 larynx，支配除 cricothyroid 之外所有的 larynx intrinsic muscle 以及聲帶以下的感覺。",
         "description": ""
