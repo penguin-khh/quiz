@@ -112,7 +112,8 @@
         "num": "63",
         "path": "線蟲/IMG_5781.webp",
         "answer": [
-            "Strongyloides stercoralis"
+            "Strongyloides stercoralis",
+            "Strongyloides stercoralis R-form larva"
         ],
         "explanation": "糞線蟲桿狀幼蟲 (Rhabditiform larva, R-form larva)。食道為桿狀，具有食道球。口腔短。具有明顯的生殖原基 (genital primordium)。口腔深度：體寬=1:3。",
         "description": ""
@@ -158,7 +159,8 @@
         "num": "92",
         "path": "線蟲/ss_f-form.webp",
         "answer": [
-            "Strongyloides stercoralis"
+            "Strongyloides stercoralis",
+            "Strongyloides stercoralis F-form larva"
         ],
         "explanation": "糞線蟲絲狀幼蟲 (Filariform larva, F-form larva)。蟲體細長。無鞘 (與鉤蟲F-form larva有鞘區分)。食道長約為體長的1/2。尾部末端呈倒V字型 (notched tail)。",
         "description": ""

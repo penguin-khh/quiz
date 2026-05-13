@@ -582,7 +582,8 @@
         "num": "63",
         "path": "線蟲/IMG_5781.webp",
         "answer": [
-            "Strongyloides stercoralis"
+            "Strongyloides stercoralis",
+            "Strongyloides stercoralis R-form larva"
         ],
         "explanation": "Strongyloides stercoralis rhabditiform larva (R-form larva). The esophagus is rhabditiform, with an esophageal bulb. The buccal cavity is short. It has a prominent genital primordium. Buccal cavity depth to body width ratio is approximately 1:3.",
         "description": ""
@@ -653,7 +654,7 @@
     },
     {
         "num": "71",
-        "path": "egg/IMG_5789.webp",
+        "path": "原蟲/IMG_5789.webp",
         "answer": [
             "Isospora belli",
             "Cystoisospora belli"
@@ -861,7 +862,8 @@
         "num": "92",
         "path": "線蟲/ss_f-form.webp",
         "answer": [
-            "Strongyloides stercoralis"
+            "Strongyloides stercoralis",
+            "Strongyloides stercoralis F-form larva"
         ],
         "explanation": "Strongyloides stercoralis filariform larva (F-form larva). The body is slender. It is unsheathed (distinguishing it from the sheathed F-form larva of hookworms). The esophagus is about half the body length. The tail end is notched (inverted V-shape).",
         "description": ""
