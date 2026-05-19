@@ -1313,7 +1313,6 @@ body.dark-mode .star-top {
 .progress-item span:last-child {
     font-size: 0.6rem;
     opacity: 0.6;
-    letter-spacing: 0.2em;
     font-weight: 700;
     text-transform: uppercase;
     color: var(--text-secondary);
