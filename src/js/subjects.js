@@ -7,4 +7,5 @@ export const SUBJECT_DATA = [
     { year: "三年級", title: "大體解剖學", subtitle: "三下期中", icon: "skull", url: "/content/anatomy-y3s2-mid" },
     { year: "三年級", title: "大體解剖學", subtitle: "三下期末", icon: "skull", url: "/content/anatomy-y3s2-final" },
     { year: "三年級", title: "神經解剖學", subtitle: "三下實驗分類", icon: "brain-circuit", url: "/content/neuroanatomy-y3s2-final" },
+    { year: "三年級", title: "神經解剖學", subtitle: "三下小考", icon: "brain-circuit", url: "/content/neuroanatomy-y3s2-quiz" },
 ];
