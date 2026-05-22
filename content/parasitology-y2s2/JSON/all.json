@@ -1,7 +1,7 @@
 [
     {
-        "num": "1",
-        "path": "egg/IMG_5719.webp",
+        "num": "egg_1",
+        "path": "egg/egg_1.webp",
         "answer": [
             "Echinostoma malayanum",
             "Echinostoma revolutum"
@@ -19,8 +19,8 @@
         "description": ""
     },
     {
-        "num": "3",
-        "path": "egg/IMG_5721.webp",
+        "num": "egg_2",
+        "path": "egg/egg_2.webp",
         "answer": [
             "Schistosoma mansoni"
         ],
@@ -47,8 +47,8 @@
         "description": ""
     },
     {
-        "num": "6",
-        "path": "egg/IMG_5724.webp",
+        "num": "egg_3",
+        "path": "egg/egg_3.webp",
         "answer": [
             "Spirometra mansoni"
         ],
@@ -74,8 +74,8 @@
         "description": ""
     },
     {
-        "num": "9",
-        "path": "egg/IMG_5727.webp",
+        "num": "egg_4",
+        "path": "egg/egg_4.webp",
         "answer": [
             "Schistosoma japonicum"
         ],
@@ -83,8 +83,8 @@
         "description": ""
     },
     {
-        "num": "10",
-        "path": "egg/IMG_5728.webp",
+        "num": "egg_5",
+        "path": "egg/egg_5.webp",
         "answer": [
             "Toxocara canis",
             "Toxocara cati"
@@ -93,8 +93,8 @@
         "description": ""
     },
     {
-        "num": "11",
-        "path": "吸蟲/IMG_5729.webp",
+        "num": "吸蟲_1",
+        "path": "吸蟲/吸蟲_1.webp",
         "answer": [
             "Fasciola hepatica"
         ],
@@ -102,8 +102,8 @@
         "description": ""
     },
     {
-        "num": "12",
-        "path": "egg/IMG_5730.webp",
+        "num": "egg_6",
+        "path": "egg/egg_6.webp",
         "answer": [
             "Necator americanus",
             "Ancylostoma duodenale"
@@ -132,8 +132,8 @@
         "description": ""
     },
     {
-        "num": "15",
-        "path": "egg/IMG_5733.webp",
+        "num": "egg_7",
+        "path": "egg/egg_7.webp",
         "answer": [
             "Enterobius vermicularis"
         ],
@@ -150,8 +150,8 @@
         "description": ""
     },
     {
-        "num": "17",
-        "path": "egg/IMG_5735.webp",
+        "num": "egg_8",
+        "path": "egg/egg_8.webp",
         "answer": [
             "Capillaria philippinensis"
         ],
@@ -216,8 +216,8 @@
         "description": ""
     },
     {
-        "num": "24",
-        "path": "吸蟲/IMG_5742.webp",
+        "num": "吸蟲_2",
+        "path": "吸蟲/吸蟲_2.webp",
         "answer": [
             "Clonorchis sinensis"
         ],
@@ -243,8 +243,8 @@
         "description": ""
     },
     {
-        "num": "27",
-        "path": "egg/IMG_5745.webp",
+        "num": "egg_9",
+        "path": "egg/egg_9.webp",
         "answer": [
             "Schistosoma haematobium"
         ],
@@ -252,8 +252,8 @@
         "description": ""
     },
     {
-        "num": "28",
-        "path": "吸蟲/IMG_5746.webp",
+        "num": "吸蟲_3",
+        "path": "吸蟲/吸蟲_3.webp",
         "answer": [
             "Heterophyes heterophyes"
         ],
@@ -281,8 +281,8 @@
         "description": ""
     },
     {
-        "num": "31",
-        "path": "吸蟲/IMG_5749.webp",
+        "num": "吸蟲_4",
+        "path": "吸蟲/吸蟲_4.webp",
         "answer": [
             "Echinostoma malayanum",
             "Echinostoma revolutum"
@@ -291,8 +291,8 @@
         "description": ""
     },
     {
-        "num": "32",
-        "path": "egg/IMG_5750.webp",
+        "num": "egg_10",
+        "path": "egg/egg_10.webp",
         "answer": [
             "Diphyllobothrium latum"
         ],
@@ -319,8 +319,8 @@
         "description": ""
     },
     {
-        "num": "35",
-        "path": "egg/IMG_5753.webp",
+        "num": "egg_11",
+        "path": "egg/egg_11.webp",
         "answer": [
             "Ascaris lumbricoides"
         ],
@@ -328,8 +328,8 @@
         "description": ""
     },
     {
-        "num": "36",
-        "path": "吸蟲/IMG_5754.webp",
+        "num": "吸蟲_5",
+        "path": "吸蟲/吸蟲_5.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -377,8 +377,8 @@
         "description": "寫出生物學名"
     },
     {
-        "num": "41",
-        "path": "吸蟲/IMG_5759.webp",
+        "num": "吸蟲_6",
+        "path": "吸蟲/吸蟲_6.webp",
         "answer": [
             "Fasciolopsis buski"
         ],
@@ -405,8 +405,8 @@
         "description": "請寫出人是FH的線蟲"
     },
     {
-        "num": "44",
-        "path": "egg/IMG_5762.webp",
+        "num": "egg_12",
+        "path": "egg/egg_12.webp",
         "answer": [
             "Hymenolepis diminuta"
         ],
@@ -414,8 +414,8 @@
         "description": "殼有橫紋"
     },
     {
-        "num": "45",
-        "path": "egg/IMG_5763.webp",
+        "num": "egg_13",
+        "path": "egg/egg_13.webp",
         "answer": [
             "Dipylidium caninum"
         ],
@@ -432,8 +432,8 @@
         "description": ""
     },
     {
-        "num": "47",
-        "path": "egg/IMG_5765.webp",
+        "num": "egg_14",
+        "path": "egg/egg_14.webp",
         "answer": [
             "Trichuris trichiura"
         ],
@@ -450,8 +450,8 @@
         "description": ""
     },
     {
-        "num": "49",
-        "path": "egg/IMG_5767.webp",
+        "num": "egg_15",
+        "path": "egg/egg_15.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -478,8 +478,8 @@
         "description": ""
     },
     {
-        "num": "52",
-        "path": "吸蟲/IMG_5770.webp",
+        "num": "吸蟲_7",
+        "path": "吸蟲/吸蟲_7.webp",
         "answer": [
             "Fasciolopsis buski"
         ],
@@ -496,8 +496,8 @@
         "description": ""
     },
     {
-        "num": "54",
-        "path": "吸蟲/IMG_5772.webp",
+        "num": "吸蟲_8",
+        "path": "吸蟲/吸蟲_8.webp",
         "answer": [
             "Schistosoma japonicum"
         ],
@@ -515,8 +515,8 @@
         "description": ""
     },
     {
-        "num": "56",
-        "path": "egg/IMG_5774.webp",
+        "num": "egg_16",
+        "path": "egg/egg_16.webp",
         "answer": [
             "Taenia solium",
             "Taenia saginata"
@@ -552,8 +552,8 @@
         "description": ""
     },
     {
-        "num": "60",
-        "path": "吸蟲/IMG_5778.webp",
+        "num": "吸蟲_9",
+        "path": "吸蟲/吸蟲_9.webp",
         "answer": [
             "Schistosoma haematobium"
         ],
@@ -570,8 +570,8 @@
         "description": ""
     },
     {
-        "num": "62",
-        "path": "吸蟲/IMG_5780.webp",
+        "num": "吸蟲_10",
+        "path": "吸蟲/吸蟲_10.webp",
         "answer": [
             "Dicrocoelium dendriticum"
         ],
@@ -598,8 +598,8 @@
         "description": "這是哪隻寄生蟲的IH？"
     },
     {
-        "num": "65",
-        "path": "egg/IMG_5783.webp",
+        "num": "egg_17",
+        "path": "egg/egg_17.webp",
         "answer": [
             "Hymenolepis nana"
         ],
@@ -616,8 +616,8 @@
         "description": ""
     },
     {
-        "num": "67",
-        "path": "egg/IMG_5785.webp",
+        "num": "egg_18",
+        "path": "egg/egg_18.webp",
         "answer": [
             "Clonorchis sinensis"
         ],
@@ -663,8 +663,8 @@
         "description": ""
     },
     {
-        "num": "72",
-        "path": "egg/IMG_5790.webp",
+        "num": "egg_19",
+        "path": "egg/egg_19.webp",
         "answer": [
             "Heterophyes heterophyes",
             "Metagonimus yokogawai"
@@ -683,8 +683,8 @@
         "description": ""
     },
     {
-        "num": "74",
-        "path": "egg/IMG_5792.webp",
+        "num": "egg_20",
+        "path": "egg/egg_20.webp",
         "answer": [
             "Capillaria hepatica"
         ],
@@ -692,8 +692,8 @@
         "description": ""
     },
     {
-        "num": "75",
-        "path": "egg/IMG_5793.webp",
+        "num": "egg_21",
+        "path": "egg/egg_21.webp",
         "answer": [
             "Trichostrongylus orientalis"
         ],
@@ -753,8 +753,8 @@
         "description": ""
     },
     {
-        "num": "81",
-        "path": "egg/Diphyllobothrium latum-2.webp",
+        "num": "egg_22",
+        "path": "egg/egg_22.webp",
         "answer": [
             "Diphyllobothrium latum"
         ],
@@ -762,8 +762,8 @@
         "description": ""
     },
     {
-        "num": "82",
-        "path": "egg/Paragonimus westermani-2.webp",
+        "num": "egg_23",
+        "path": "egg/egg_23.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -771,8 +771,8 @@
         "description": ""
     },
     {
-        "num": "83",
-        "path": "egg/Hookworm-2.webp",
+        "num": "egg_24",
+        "path": "egg/egg_24.webp",
         "answer": [
             "Necator americanus",
             "Ancylostoma duodenale"
@@ -781,8 +781,8 @@
         "description": ""
     },
     {
-        "num": "84",
-        "path": "egg/Echinostoma malayanum-1.webp",
+        "num": "egg_25",
+        "path": "egg/egg_25.webp",
         "answer": [
             "Echinostoma malayanum",
             "Echinostoma revolutum"
@@ -791,8 +791,8 @@
         "description": ""
     },
     {
-        "num": "85",
-        "path": "egg/Fasciolopsis buski-1.webp",
+        "num": "egg_26",
+        "path": "egg/egg_26.webp",
         "answer": [
             "Fasciola hepatica",
             "Fasciolopsis buski"
@@ -801,8 +801,8 @@
         "description": ""
     },
     {
-        "num": "86",
-        "path": "吸蟲/heterophyes.webp",
+        "num": "吸蟲_11",
+        "path": "吸蟲/吸蟲_11.webp",
         "answer": [
             "Heterophyes heterophyes"
         ],
@@ -832,8 +832,8 @@
         "description": ""
     },
     {
-        "num": "89",
-        "path": "吸蟲/c_sinensis.webp",
+        "num": "吸蟲_12",
+        "path": "吸蟲/吸蟲_12.webp",
         "answer": [
             "Clonorchis sinensis"
         ],
@@ -841,8 +841,8 @@
         "description": ""
     },
     {
-        "num": "90",
-        "path": "吸蟲/s_haematobium.webp",
+        "num": "吸蟲_13",
+        "path": "吸蟲/吸蟲_13.webp",
         "answer": [
             "Schistosoma haematobium"
         ],
@@ -1172,7 +1172,7 @@
             "Trypanosoma cruzi",
             "Trypanosoma cruzi amastigote",
             "Leishmania donovani",
-            "Leishimania donovani amastigote"
+            "Leishmania donovani amastigote"
         ],
         "explanation": "無鞭毛體 (amastigote)。可見一個大點 (寄生蟲的細胞核) 與一個小點 (kinetoplast)。在組織細胞內。克氏錐蟲和利什曼原蟲的無鞭毛體形態上難以區分。",
         "description": ""
@@ -1189,7 +1189,7 @@
     },
     {
         "num": "126",
-        "path": "egg/form/IM-0029.webp",
+        "path": "原蟲/IM-0029.webp",
         "answer": [
             "Cystoisospora belli mature oocyst",
             "Cystoisospora belli oocyst",
@@ -1243,7 +1243,7 @@
     },
     {
         "num": "131",
-        "path": "egg/form/C_belli_spore_wtmt1.webp",
+        "path": "原蟲/C_belli_spore_wtmt1.webp",
         "answer": [
             "Cystoisospora belli immature oocyst",
             "Cystoisospora belli oocyst",
@@ -1537,8 +1537,8 @@
         "description": ""
     },
     {
-        "num": "157",
-        "path": "egg/ascaris-egg.webp",
+        "num": "egg_27",
+        "path": "egg/egg_27.webp",
         "answer": [
             "Ascaris lumbricoides"
         ],
@@ -1546,8 +1546,8 @@
         "description": ""
     },
     {
-        "num": "158",
-        "path": "egg/fasciola-egg.webp",
+        "num": "egg_28",
+        "path": "egg/egg_28.webp",
         "answer": [
             "Fasciola hepatica",
             "Fasciolopsis buski"
@@ -1605,8 +1605,8 @@
         "description": ""
     },
     {
-        "num": "164",
-        "path": "egg/heter-egg.webp",
+        "num": "egg_29",
+        "path": "egg/egg_29.webp",
         "answer": [
             "Metagonimus yokogawai",
             "Heterophyes heterophyes"
@@ -1615,8 +1615,8 @@
         "description": ""
     },
     {
-        "num": "165",
-        "path": "egg/heter-egg2.webp",
+        "num": "egg_30",
+        "path": "egg/egg_30.webp",
         "answer": [
             "Metagonimus yokogawai",
             "Heterophyes heterophyes"
@@ -1653,8 +1653,8 @@
         "description": ""
     },
     {
-        "num": "169",
-        "path": "egg/taenia-egg.webp",
+        "num": "egg_31",
+        "path": "egg/egg_31.webp",
         "answer": [
             "Taenia solium",
             "Taenia saginata"
@@ -1663,8 +1663,8 @@
         "description": ""
     },
     {
-        "num": "170",
-        "path": "egg/taenia-egg2.webp",
+        "num": "egg_32",
+        "path": "egg/egg_32.webp",
         "answer": [
             "Taenia solium",
             "Taenia saginata"
@@ -1682,8 +1682,8 @@
         "description": ""
     },
     {
-        "num": "172",
-        "path": "egg/pw-egg.webp",
+        "num": "egg_33",
+        "path": "egg/egg_33.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -1719,8 +1719,8 @@
         "description": ""
     },
     {
-        "num": "176",
-        "path": "吸蟲/pw.webp",
+        "num": "吸蟲_14",
+        "path": "吸蟲/吸蟲_14.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -1728,8 +1728,8 @@
         "description": ""
     },
     {
-        "num": "177",
-        "path": "吸蟲/fh.webp",
+        "num": "吸蟲_15",
+        "path": "吸蟲/吸蟲_15.webp",
         "answer": [
             "Fasciola hepatica"
         ],
@@ -1737,8 +1737,8 @@
         "description": ""
     },
     {
-        "num": "178",
-        "path": "egg/ev-egg.webp",
+        "num": "egg_34",
+        "path": "egg/egg_34.webp",
         "answer": [
             "Enterobius vermicularis"
         ],
@@ -1746,8 +1746,8 @@
         "description": ""
     },
     {
-        "num": "179",
-        "path": "吸蟲/cs.webp",
+        "num": "吸蟲_16",
+        "path": "吸蟲/吸蟲_16.webp",
         "answer": [
             "Clonorchis sinensis"
         ],
@@ -1755,8 +1755,8 @@
         "description": ""
     },
     {
-        "num": "180",
-        "path": "egg/ch-egg.webp",
+        "num": "egg_35",
+        "path": "egg/egg_35.webp",
         "answer": [
             "Capillaria hepatica"
         ],
@@ -1764,8 +1764,8 @@
         "description": ""
     },
     {
-        "num": "181",
-        "path": "egg/spirometra-egg.webp",
+        "num": "egg_36",
+        "path": "egg/egg_36.webp",
         "answer": [
             "Spirometra mansoni"
         ],
@@ -1773,8 +1773,8 @@
         "description": ""
     },
     {
-        "num": "182",
-        "path": "egg/t-ori-egg.webp",
+        "num": "egg_37",
+        "path": "egg/egg_37.webp",
         "answer": [
             "Trichostrongylus orientalis"
         ],
@@ -1782,8 +1782,8 @@
         "description": ""
     },
     {
-        "num": "183",
-        "path": "egg/al-egg-fer.webp",
+        "num": "egg_38",
+        "path": "egg/egg_38.webp",
         "answer": [
             "Ascaris lumbricoides"
         ],
@@ -1791,8 +1791,8 @@
         "description": ""
     },
     {
-        "num": "184",
-        "path": "egg/al-egg-fer-2.webp",
+        "num": "egg_39",
+        "path": "egg/egg_39.webp",
         "answer": [
             "Ascaris lumbricoides"
         ],
@@ -1800,8 +1800,8 @@
         "description": ""
     },
     {
-        "num": "185",
-        "path": "吸蟲/fasciolopsis.webp",
+        "num": "吸蟲_17",
+        "path": "吸蟲/吸蟲_17.webp",
         "answer": [
             "Fasciolopsis buski"
         ],
@@ -1809,8 +1809,8 @@
         "description": ""
     },
     {
-        "num": "186",
-        "path": "egg/sj-egg.webp",
+        "num": "egg_40",
+        "path": "egg/egg_40.webp",
         "answer": [
             "Schistosoma japonicum"
         ],
@@ -1828,8 +1828,8 @@
         "description": ""
     },
     {
-        "num": "188",
-        "path": "egg/cp-egg.webp",
+        "num": "egg_41",
+        "path": "egg/egg_41.webp",
         "answer": [
             "Capillaria philippinensis"
         ],
@@ -1846,8 +1846,8 @@
         "description": ""
     },
     {
-        "num": "190",
-        "path": "egg/ev-egg-2.webp",
+        "num": "egg_42",
+        "path": "egg/egg_42.webp",
         "answer": [
             "Enterobius vermicularis"
         ],
@@ -1855,8 +1855,8 @@
         "description": ""
     },
     {
-        "num": "191",
-        "path": "egg/trichruis-egg.webp",
+        "num": "egg_43",
+        "path": "egg/egg_43.webp",
         "answer": [
             "Trichuris trichiura"
         ],
@@ -1864,8 +1864,8 @@
         "description": ""
     },
     {
-        "num": "192",
-        "path": "egg/hookworm-egg.webp",
+        "num": "egg_44",
+        "path": "egg/egg_44.webp",
         "answer": [
             "Necator americanus",
             "Ancylostoma duodenale"
@@ -1874,8 +1874,8 @@
         "description": ""
     },
     {
-        "num": "193",
-        "path": "egg/hookworm-egg-2.webp",
+        "num": "egg_45",
+        "path": "egg/egg_45.webp",
         "answer": [
             "Necator americanus",
             "Ancylostoma duodenale"
@@ -1884,8 +1884,8 @@
         "description": ""
     },
     {
-        "num": "194",
-        "path": "egg/hookworm-egg-3.webp",
+        "num": "egg_46",
+        "path": "egg/egg_46.webp",
         "answer": [
             "Necator americanus",
             "Ancylostoma duodenale"
@@ -1921,8 +1921,8 @@
         "description": ""
     },
     {
-        "num": "198",
-        "path": "egg/echio-egg.webp",
+        "num": "egg_47",
+        "path": "egg/egg_47.webp",
         "answer": [
             "Echinostoma malayanum",
             "Echinostoma revolutum"
@@ -1931,8 +1931,8 @@
         "description": ""
     },
     {
-        "num": "199",
-        "path": "egg/sm-egg.webp",
+        "num": "egg_48",
+        "path": "egg/egg_48.webp",
         "answer": [
             "Schistosoma mansoni"
         ],
@@ -1950,8 +1950,8 @@
         "description": ""
     },
     {
-        "num": "201",
-        "path": "egg/d-latum-egg.webp",
+        "num": "egg_49",
+        "path": "egg/egg_49.webp",
         "answer": [
             "Diphyllobothrium latum"
         ],
@@ -1959,8 +1959,8 @@
         "description": ""
     },
     {
-        "num": "202",
-        "path": "egg/d-latum-egg-2.webp",
+        "num": "egg_50",
+        "path": "egg/egg_50.webp",
         "answer": [
             "Diphyllobothrium latum"
         ],
@@ -1968,8 +1968,8 @@
         "description": ""
     },
     {
-        "num": "203",
-        "path": "egg/h-nana-egg.webp",
+        "num": "egg_51",
+        "path": "egg/egg_51.webp",
         "answer": [
             "Hymenolepis nana"
         ],
@@ -1977,8 +1977,8 @@
         "description": ""
     },
     {
-        "num": "204",
-        "path": "egg/al-egg-fer-3.webp",
+        "num": "egg_52",
+        "path": "egg/egg_52.webp",
         "answer": [
             "Ascaris lumbricoides"
         ],
@@ -1986,8 +1986,8 @@
         "description": ""
     },
     {
-        "num": "205",
-        "path": "egg/al-egg-fer-4.webp",
+        "num": "egg_53",
+        "path": "egg/egg_53.webp",
         "answer": [
             "Ascaris lumbricoides"
         ],
@@ -2005,8 +2005,8 @@
         "description": ""
     },
     {
-        "num": "207",
-        "path": "egg/h-diminuta-egg.webp",
+        "num": "egg_54",
+        "path": "egg/egg_54.webp",
         "answer": [
             "Hymenolepis diminuta"
         ],
@@ -2033,8 +2033,8 @@
         "description": ""
     },
     {
-        "num": "210",
-        "path": "吸蟲/e-rev.webp",
+        "num": "吸蟲_18",
+        "path": "吸蟲/吸蟲_18.webp",
         "answer": [
             "Echinostoma revolutum"
         ],
@@ -2042,8 +2042,8 @@
         "description": ""
     },
     {
-        "num": "211",
-        "path": "吸蟲/e-malay.webp",
+        "num": "吸蟲_19",
+        "path": "吸蟲/吸蟲_19.webp",
         "answer": [
             "Echinostoma malayanum"
         ],
@@ -2051,8 +2051,8 @@
         "description": ""
     },
     {
-        "num": "212",
-        "path": "吸蟲/echinostoma-head.webp",
+        "num": "吸蟲_20",
+        "path": "吸蟲/吸蟲_20.webp",
         "answer": [
             "Echinostoma malayanum",
             "Echinostoma revolutum"
@@ -2061,8 +2061,8 @@
         "description": ""
     },
     {
-        "num": "213",
-        "path": "吸蟲/m-yoko.webp",
+        "num": "吸蟲_21",
+        "path": "吸蟲/吸蟲_21.webp",
         "answer": [
             "Metagonimus yokogawai"
         ],
@@ -2070,8 +2070,8 @@
         "description": ""
     },
     {
-        "num": "214",
-        "path": "吸蟲/sj.webp",
+        "num": "吸蟲_22",
+        "path": "吸蟲/吸蟲_22.webp",
         "answer": [
             "Schistosoma japonicum"
         ],
@@ -2079,8 +2079,8 @@
         "description": ""
     },
     {
-        "num": "215",
-        "path": "吸蟲/s-mansoni.webp",
+        "num": "吸蟲_23",
+        "path": "吸蟲/吸蟲_23.webp",
         "answer": [
             "Schistosoma mansoni"
         ],
@@ -2088,8 +2088,8 @@
         "description": ""
     },
     {
-        "num": "216",
-        "path": "吸蟲/s-haema.webp",
+        "num": "吸蟲_24",
+        "path": "吸蟲/吸蟲_24.webp",
         "answer": [
             "Schistosoma haematobium"
         ],
@@ -2097,8 +2097,8 @@
         "description": ""
     },
     {
-        "num": "217",
-        "path": "吸蟲/pw-1.webp",
+        "num": "吸蟲_25",
+        "path": "吸蟲/吸蟲_25.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -2106,8 +2106,8 @@
         "description": ""
     },
     {
-        "num": "218",
-        "path": "吸蟲/pw-2.webp",
+        "num": "吸蟲_26",
+        "path": "吸蟲/吸蟲_26.webp",
         "answer": [
             "Paragonimus westermani"
         ],
@@ -2115,8 +2115,8 @@
         "description": ""
     },
     {
-        "num": "219",
-        "path": "吸蟲/fasciolopsis-2.webp",
+        "num": "吸蟲_27",
+        "path": "吸蟲/吸蟲_27.webp",
         "answer": [
             "Fasciolopsis buski"
         ],
@@ -2124,8 +2124,8 @@
         "description": ""
     },
     {
-        "num": "220",
-        "path": "吸蟲/fasciolopsis-3.webp",
+        "num": "吸蟲_28",
+        "path": "吸蟲/吸蟲_28.webp",
         "answer": [
             "Fasciolopsis buski"
         ],
@@ -2133,8 +2133,8 @@
         "description": ""
     },
     {
-        "num": "221",
-        "path": "吸蟲/fasciola.webp",
+        "num": "吸蟲_29",
+        "path": "吸蟲/吸蟲_29.webp",
         "answer": [
             "Fasciola hepatica"
         ],
@@ -2142,8 +2142,8 @@
         "description": ""
     },
     {
-        "num": "222",
-        "path": "吸蟲/c-sinensis.webp",
+        "num": "吸蟲_30",
+        "path": "吸蟲/吸蟲_30.webp",
         "answer": [
             "Clonorchis sinensis"
         ],
@@ -2151,8 +2151,8 @@
         "description": ""
     },
     {
-        "num": "223",
-        "path": "吸蟲/pw-ih.webp",
+        "num": "吸蟲_31",
+        "path": "吸蟲/吸蟲_31.webp",
         "answer": [
             "Paragonimus westermani"
         ],

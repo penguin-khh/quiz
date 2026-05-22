@@ -96,7 +96,7 @@
             "Trypanosoma cruzi",
             "Trypanosoma cruzi amastigote",
             "Leishmania donovani",
-            "Leishimania donovani amastigote"
+            "Leishiania donovani amastigote"
         ],
         "explanation": "無鞭毛體 (amastigote)。可見一個大點 (寄生蟲的細胞核) 與一個小點 (kinetoplast)。在組織細胞內。克氏錐蟲和利什曼原蟲的無鞭毛體形態上難以區分。",
         "description": ""
@@ -113,7 +113,7 @@
     },
     {
         "num": "126",
-        "path": "egg/form/IM-0029.webp",
+        "path": "原蟲/IM-0029.webp",
         "answer": [
             "Cystoisospora belli mature oocyst",
             "Cystoisospora belli oocyst",
@@ -167,7 +167,7 @@
     },
     {
         "num": "131",
-        "path": "egg/form/C_belli_spore_wtmt1.webp",
+        "path": "原蟲/C_belli_spore_wtmt1.webp",
         "answer": [
             "Cystoisospora belli immature oocyst",
             "Cystoisospora belli oocyst",
