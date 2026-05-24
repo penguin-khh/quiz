@@ -2250,11 +2250,62 @@ function checkAns(input, ansArr) {
             .replace(/\barter(ies|y)\b/g, "a")
             .replace(/\bveins?\b/g, "v")
             .replace(/\bligaments?\b/g, "lig")
+            .replace(/\bof\b/g, "")
             .replace(/[\p{P}\s]/gu, "")
             .replace(/s/g, "");
     };
+    
+    let expandedAnsArr = [];
+    ansArr.forEach(ans => {
+        if (typeof ans !== 'string') return;
+        let variants = [ans];
+        
+        // 1. Handle "or" options like "A (or B)"
+        const orRegex = /(\w+)\s*\((?:or|OR)\s+([^)]+)\)/g;
+        let orMatch;
+        while ((orMatch = orRegex.exec(ans)) !== null) {
+            const fullMatch = orMatch[0];
+            const wordA = orMatch[1];
+            const wordB = orMatch[2].trim();
+            let nextVariants = [];
+            variants.forEach(v => {
+                nextVariants.push(v.replace(fullMatch, wordA));
+                nextVariants.push(v.replace(fullMatch, wordB));
+            });
+            variants = nextVariants;
+        }
+        
+        // 2. Handle optional parentheses like "(anterior limb)"
+        let finalVariants = [];
+        variants.forEach(v => {
+            let current = [v];
+            const localRegex = /\(([^)]+)\)/g;
+            let m;
+            while ((m = localRegex.exec(v)) !== null) {
+                const fullMatch = m[0];
+                const innerText = m[1].trim();
+                
+                // Skip labels
+                if (/^\d+$/.test(innerText) || innerText.length <= 1) {
+                    continue;
+                }
+                
+                let next = [];
+                current.forEach(c => {
+                    next.push(c.replace(fullMatch, innerText));
+                    next.push(c.replace(fullMatch, "").replace(/\s+/g, " "));
+                });
+                current = next;
+            }
+            finalVariants = finalVariants.concat(current);
+        });
+        
+        expandedAnsArr = expandedAnsArr.concat(finalVariants);
+    });
+    
+    const uniqueExpandedAnsArr = [...new Set(expandedAnsArr)];
     const normalizedInput = normalize(input);
-    return ansArr.some(ans => normalize(ans) === normalizedInput);
+    return uniqueExpandedAnsArr.some(ans => normalize(ans) === normalizedInput);
 }
 function submitUserAnswer() {
     console.log("[submitUserAnswer] Called. viewing:", viewing, "isComposing:", isComposing);
