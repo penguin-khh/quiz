@@ -8,12 +8,12 @@
         "name": "Medulla"
     },
     {
-        "id": "Midbrain.json",
-        "name": "Midbrain"
-    },
-    {
         "id": "Pons.json",
         "name": "Pons"
+    },
+    {
+        "id": "Midbrain.json",
+        "name": "Midbrain"
     },
     {
         "id": "Diencephalon.json",
