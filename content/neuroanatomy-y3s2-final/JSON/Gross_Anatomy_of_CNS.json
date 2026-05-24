@@ -113,8 +113,14 @@
     "num": "Gross_Anatomy_of_CNS_12",
     "path": "Gross_Anatomy_of_CNS/Gross_Anatomy_of_CNS_12.webp",
     "answer": [
-      "(1) Caudate nucleus (head) (2) Internal capsule (anterior limb)",
-      "Caudate nucleus (head) Internal capsule (anterior limb)"
+      "(1) Caudate nucleus (2) Internal capsule",
+      "(1) Caudate nucleus head (2) Internal capsule",
+      "(1) Caudate nucleus (2) Internal capsule anterior limb",
+      "(1) Caudate nucleus head (2) Internal capsule anterior limb",
+      "Caudate nucleus Internal capsule",
+      "Caudate nucleus head Internal capsule",
+      "Caudate nucleus Internal capsule anterior limb",
+      "Caudate nucleus head Internal capsule anterior limb"
     ],
     "explanation": "出處：atlas-2-7-cerebrum: horizontal-2",
     "description": ""
@@ -153,8 +159,10 @@
     "num": "Gross_Anatomy_of_CNS_16",
     "path": "Gross_Anatomy_of_CNS/Gross_Anatomy_of_CNS_16.webp",
     "answer": [
-      "(1) Anterior commissure (2) (body of) Fornix",
-      "Anterior commissure (body of) Fornix"
+      "(1) Anterior commissure (2) Fornix",
+      "(1) Anterior commissure (2) body of Fornix",
+      "Anterior commissure Fornix",
+      "Anterior commissure body of Fornix"
     ],
     "explanation": "出處：atlas-1-3-cerebrum: midsaggital view",
     "description": ""
@@ -223,8 +231,12 @@
     "num": "Gross_Anatomy_of_CNS_23",
     "path": "Gross_Anatomy_of_CNS/Gross_Anatomy_of_CNS_23.webp",
     "answer": [
-      "(1) Tectum (or corpora quadrigemina) (2) Septum pellucidum",
-      "Tectum (or corpora quadrigemina) Septum pellucidum"
+      "(1) Tectum (2) Septum pellucidum",
+      "(1) Corpora quadrigemina (2) Septum pellucidum",
+      "(1) corpora quadrigemina (2) Septum pellucidum",
+      "Tectum Septum pellucidum",
+      "Corpora quadrigemina Septum pellucidum",
+      "corpora quadrigemina Septum pellucidum"
     ],
     "explanation": "出處：atlas-1-2 Cerebrum: medial view",
     "description": ""
@@ -283,8 +295,10 @@
     "num": "Gross_Anatomy_of_CNS_29",
     "path": "Gross_Anatomy_of_CNS/Gross_Anatomy_of_CNS_29.webp",
     "answer": [
-      "(1) Gracile tubercle (Clava) (2) T6 以下 touch and proprioception",
-      "Gracile tubercle (Clava) T6 以下 touch and proprioception"
+      "(1) Gracile tubercle (2) T6 以下 touch and proprioception",
+      "(1) Clava (2) T6 以下 touch and proprioception",
+      "Gracile tubercle T6 以下 touch and proprioception",
+      "Clava T6 以下 touch and proprioception"
     ],
     "explanation": "補充：T6 以上 cuneate fasciculus；T6 以下 gracile fasciculus。出處：atlas-3-6 brainstem",
     "description": ""
@@ -333,8 +347,10 @@
     "num": "Gross_Anatomy_of_CNS_34",
     "path": "Gross_Anatomy_of_CNS/Gross_Anatomy_of_CNS_34.webp",
     "answer": [
-      "(1) Claustrum (2) Internal capsule (posterior limb)",
-      "Claustrum Internal capsule (posterior limb)"
+      "(1) Claustrum (2) Internal capsule",
+      "(1) Claustrum (2) Internal capsule posterior limb",
+      "Claustrum Internal capsule",
+      "Claustrum Internal capsule posterior limb"
     ],
     "explanation": "(1)注意他指的是中間有點褐色的部分。可參考：atlas-2-7-cerebrum: horizontal-2",
     "description": ""
@@ -413,8 +429,10 @@
     "num": "Gross_Anatomy_of_CNS_42",
     "path": "Gross_Anatomy_of_CNS/Gross_Anatomy_of_CNS_42.webp",
     "answer": [
-      "(1) Gracile tubercle (Clava) (2) Inferior colliculus",
-      "Gracile tubercle (Clava) Inferior colliculus"
+      "(1) Gracile tubercle (2) Inferior colliculus",
+      "(1) Clava (2) Inferior colliculus",
+      "Gracile tubercle Inferior colliculus",
+      "Clava Inferior colliculus"
     ],
     "explanation": "出處：atlas-3-6 brainstem",
     "description": ""
@@ -423,8 +441,10 @@
     "num": "Gross_Anatomy_of_CNS_43",
     "path": "Gross_Anatomy_of_CNS/Gross_Anatomy_of_CNS_43.webp",
     "answer": [
-      "(1) Globus pallidus (2) (Genu of) Corpus callosum",
-      "Globus pallidus (Genu of) Corpus callosum"
+      "(1) Globus pallidus (2) Corpus callosum",
+      "(1) Globus pallidus (2) Genu of Corpus callosum",
+      "Globus pallidus Corpus callosum",
+      "Globus pallidus Genu of Corpus callosum"
     ],
     "explanation": "注意：此片為 horizontal section。可參考：atlas-2-7-cerebrum: horizontal-2",
     "description": ""
