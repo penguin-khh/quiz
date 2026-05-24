@@ -23,10 +23,8 @@
     "num": "Diencephalon_3",
     "path": "Diencephalon/Diencephalon_3.webp",
     "answer": [
-      "(1) Fornix (2) Stria medullaris",
-      "(1) Fornix column (2) Stria medullaris",
-      "Fornix Stria medullaris",
-      "Fornix column Stria medullaris"
+      "(1) Fornix (column) (2) Stria medullaris",
+      "Fornix (column) Stria medullaris"
     ],
     "explanation": "出處：atlas-9-6-diencephalon-6",
     "description": ""
