@@ -3,8 +3,8 @@
         "num": "B11_1",
         "path": "B11/B11_1.webp",
         "answer": [
-            "A: Lateral leminiscus B: 聽覺",
-            "Lateral leminiscus 聽覺"
+            "A: Lateral lemniscus B: 聽覺",
+            "Lateral lemniscus 聽覺"
         ],
         "explanation": "考試圖片是圖譜的 pons-3，為 Level of Pons-Midbrain Junction (A) 在 Superior cerebellar peduncle 的外側，為 Trapezoid Body 延伸出的 fiber (B) Auditory pathway（聽覺）大致上為： Vestibulocochlear Nerve (CN VIII) → Trapezoid Body → Lateral Lemniscus → Inferior Colliculus → Medial Geniculate Body (MGB) → Auditory Cortex",
         "description": ""
@@ -36,7 +36,7 @@
             "A: Sulcus limitans B: Trochlear n.",
             "Sulcus limitans Trochlear n."
         ],
-        "explanation": "A: Rhomboid fossa 的 midian sulcus 的兩側 B: 唯一從腦幹背面冒出來的神經，很細 出處：atlas-3-5 brainstem",
+        "explanation": "A: Rhomboid fossa 的 median sulcus 的兩側 B: 唯一從腦幹背面冒出來的神經，很細 出處：atlas-3-5 brainstem",
         "description": ""
     },
     {

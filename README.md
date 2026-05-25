@@ -29,7 +29,7 @@ medquiz/
 
 ---
 
-## 命名規範規範 (Naming Conventions)
+## 命名規範 (Naming Conventions)
 
 為了維持系統自動化處理的準確性，請務必遵守以下命名慣例：
 
@@ -98,7 +98,7 @@ medquiz/
 
 ### 第五步：於 `index.html` 註冊科目入口
 完成資源配置後，須將科目資訊註冊至系統首頁：
-1. 開啟 `src/js/subject.js`。
+1. 開啟 `src/js/subjects.js`。
 2. 於對應年級區塊加入科目配置物件：
 
 ```javascript

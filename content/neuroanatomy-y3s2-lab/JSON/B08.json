@@ -153,8 +153,8 @@
     "num": "B08_26",
     "path": "B08/B08_26.webp",
     "answer": [
-      "(a)lenticular fasiculus (b)ansa lenticularis",
-      "lenticular fasiculus ansa lenticularis"
+      "(a)lenticular fasciculus (b)ansa lenticularis",
+      "lenticular fasciculus ansa lenticularis"
     ],
     "explanation": "",
     "description": ""
@@ -196,15 +196,15 @@
       "(A) posterior limb of internal capsule (B) column of fornix",
       "posterior limb of internal capsule column of fornix"
     ],
-    "explanation": "此為 diencephalon-4 左右的切片位置，圖片下方是 anterior，上方是 posteior，已經看不到 red nucleus，此高度為 diencephalon。\n在 3rd ventricle 旁邊的 column(被橫切)較為 ventral 的是 fornix(B)。在 thalamus 外側和 putamen, globus pallidus 的內側的是 internal capsule，這裡只有切到 posterior limb)",
+    "explanation": "此為 diencephalon-4 左右的切片位置，圖片下方是 anterior，上方是 posterior，已經看不到 red nucleus，此高度為 diencephalon。\n在 3rd ventricle 旁邊的 column(被橫切)較為 ventral 的是 fornix(B)。在 thalamus 外側和 putamen, globus pallidus 的內側的是 internal capsule，這裡只有切到 posterior limb)",
     "description": ""
   },
   {
     "num": "B08_31",
     "path": "B08/B08_31.webp",
     "answer": [
-      "(1)Cuneate fasiculus (2)T6 以上本體感覺",
-      "Cuneate fasiculus T6 以上本體感覺"
+      "(1)Cuneate fasciculus (2)T6 以上本體感覺",
+      "Cuneate fasciculus T6 以上本體感覺"
     ],
     "explanation": "註: 去年留下的答案給 cuneus nucleus (spinal cord 切片)，但 spinal cord 應該切不到 nucleus，所以就改指 fasiculus",
     "description": ""
