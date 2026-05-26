@@ -13,7 +13,8 @@
         "num": "7",
         "path": "原蟲/IMG_5725.webp",
         "answer": [
-            "Entamoeba coli"
+            "Entamoeba coli",
+            "Entamoeba coli trophozoite"
         ],
         "explanation": "大腸阿米巴營養體 (trophozoite)。僅有一個細胞核。其karyosome (核仁) 在核的偏中心位置 (靶心在旁邊)。會吃細菌，但不會吃RBC。大小：大於20 μm。核周染色質 (peripheral chromatin) 不均勻分佈在細胞核的周圍。",
         "description": ""
@@ -22,7 +23,8 @@
         "num": "16",
         "path": "form/IMG_5734.webp",
         "answer": [
-            "Trypanosoma cruzi"
+            "Trypanosoma cruzi",
+            "Trypanosoma cruzi trypomastigote"
         ],
         "explanation": "克氏錐蟲的錐鞭毛體 (Trypomastigote)。在血液中，其動基體 (kinetoplast) 為一個大點 (相較於岡比亞/羅得西亞錐蟲的kinetoplast為小點)。具有波動膜。常呈C型或S型。",
         "description": ""
@@ -31,7 +33,8 @@
         "num": "18",
         "path": "原蟲/IMG_5736.webp",
         "answer": [
-            "Entamoeba coli"
+            "Entamoeba coli",
+            "Entamoeba coli cyst"
         ],
         "explanation": "大腸阿米巴囊體 (cyst)。成熟的cyst大部分有8個細胞核 (痢疾阿米巴成熟cyst為4個核)。需調細調節輪才能看清楚所有核。未成熟囊體的類染色體 (chromatoidal body) 兩邊呈樹枝狀，似掃把狀。",
         "description": "有大於四個核"
@@ -44,7 +47,7 @@
             "Acanthamoeba castellanii"
         ],
         "explanation": "棘阿米巴蟲營養體 (trophozoite)。具有透明棘狀偽足 (acanthopodia)。有一個細胞核，其Karyosome (核仁) 很大。",
-        "description": "（08考古給的學名和09不一樣，但現在更新了09給的學名）"
+        "description": "（08考古給的學名和09不一樣，但現在更新了09給的學名，13給後者）"
     },
     {
         "num": "30",
@@ -61,7 +64,9 @@
         "path": "原蟲/IMG_5752.webp",
         "answer": [
             "Iodamoeba butschlii",
-            "Iodamoeba buetschlii"
+            "Iodamoeba buetschlii",
+            "Iodamoeba butschlii cyst",
+            "Iodamoeba buetschlii cyst"
         ],
         "explanation": "嗜碘阿米巴囊體 (cyst)。成熟的cyst只有1個細胞核。核內的karyosome (核仁) 很大，常偏在一側，形態不規則 (有時可見核膜與核仁間有纖維連接，似籃子 basket nucleus)。細胞質內有一個很大的糖原泡 (glycogen vacuole)，在新鮮標本中用碘液染色呈棕色。細胞核沒有核周染色質 (peripheral chromatin)。",
         "description": ""
@@ -70,7 +75,8 @@
         "num": "37",
         "path": "原蟲/IMG_5755.webp",
         "answer": [
-            "Plasmodium malariae"
+            "Plasmodium malariae",
+            "Plasmodium malariae trophozoite"
         ],
         "explanation": "三日瘧原蟲感染的紅血球 (RBC) 不會漲大。其晚期營養體 (late trophozoite) 常見特有的帶狀型 (band form)，瘧原蟲橫跨紅血球。沒有許氏點 (Schüffner's dots)。瘧色素較粗。",
         "description": ""
@@ -91,7 +97,8 @@
         "num": "53",
         "path": "原蟲/IMG_5771.webp",
         "answer": [
-            "Blastocystis hominis"
+            "Blastocystis hominis",
+            "Blastocystis hominis trophozoite"
         ],
         "explanation": "人芽胞原生物。常見形態為中央液泡型 (vacuolar form)，蟲體中央有一個大的液泡，將細胞質和細胞核擠壓到邊緣。可見周圍有多個細胞核。",
         "description": ""
@@ -100,7 +107,8 @@
         "num": "57",
         "path": "原蟲/IMG_5775.webp",
         "answer": [
-            "Endolimax nana"
+            "Endolimax nana",
+            "Endolimax nana cyst"
         ],
         "explanation": "微小阿米巴囊體 (cyst)。大小：小於 10 μm。形狀：短橢圓形。成熟的cyst大部分有4個細胞核。細胞核沒有核周染色質 (peripheral chromatin)。在顯微鏡下，核看起來像4個小點。",
         "description": "四個核"
@@ -109,7 +117,8 @@
         "num": "66",
         "path": "原蟲/IMG_5784.webp",
         "answer": [
-            "Plasmodium falciparum"
+            "Plasmodium falciparum",
+            "Plasmodium falciparum gametocyte"
         ],
         "explanation": "惡性瘧原蟲的配子體 (gametocyte)。大小配子均呈特有的香蕉狀或臘腸狀。大配子 (雌配子體) 細胞核較緊密，小配子 (雄配子體) 細胞核較鬆散。均含有瘧色素。",
         "description": ""
@@ -118,7 +127,8 @@
         "num": "68",
         "path": "原蟲/IMG_5786.webp",
         "answer": [
-            "Entamoeba histolytica"
+            "Entamoeba histolytica",
+            "Entamoeba histolytica trophozoite"
         ],
         "explanation": "痢疾阿米巴營養體 (trophozoite)。僅有一個細胞核。其karyosome (核仁) 在核的中心 (靶心在中心)。核周染色質 (peripheral chromatin) 均勻細緻地分佈在核膜內緣。重要特徵是常可見其吞噬的紅血球 (RBC) 在細胞質內 (呈深色點)。大小：大於20 μm，活動力強，偽足呈指狀快速伸出。",
         "description": ""
@@ -138,7 +148,9 @@
         "path": "原蟲/IMG_5789.webp",
         "answer": [
             "Isospora belli",
-            "Cystoisospora belli"
+            "Cystoisospora belli",
+            "Isospora belli mature oocyst",
+            "Cystoisospora belli mature oocyst"
         ],
         "explanation": "貝氏等胞球蟲成熟卵囊 (mature oocyst)。卵囊呈橢圓形。內含有2個孢子囊 (sporocyst)。每個孢子囊內又各有4個鐮刀形的 sporozoites (子孢子)。",
         "description": ""
@@ -157,7 +169,8 @@
         "num": "78",
         "path": "原蟲/IMG_5796.webp",
         "answer": [
-            "Plasmodium ovale"
+            "Plasmodium ovale",
+            "Plasmodium ovale trophozoite"
         ],
         "explanation": "卵形瘧原蟲感染的紅血球 (RBC) 會漲大，且常呈卵形，邊緣不規則，似破破爛爛的。有許氏點 (Schüffner's dots)，且較粗大明顯。圖為滋養體。",
         "description": ""
@@ -166,7 +179,8 @@
         "num": "79",
         "path": "原蟲/IMG_5797.webp",
         "answer": [
-            "Giardia lamblia"
+            "Giardia lamblia",
+            "Giardia lamblia trophozoite"
         ],
         "explanation": "梨形鞭毛蟲營養體 (trophozoite)。蟲體呈梨形，左右對稱。有2個細胞核。有4對鞭毛。腹面有一個大的吸盤。整體像一個笑臉。具有中體 (median bodies) 和軸絲 (axonemes)。活的trophozoite運動似落葉狀。",
         "description": ""
@@ -189,7 +203,7 @@
     },
     {
         "num": "124",
-        "path": "./form/IM-0027.webp",
+        "path": "form/IM-0027.webp",
         "answer": [
             "Trypanosoma cruzi",
             "Trypanosoma cruzi amastigote",
@@ -201,12 +215,26 @@
     },
     {
         "num": "125",
-        "path": "./form/IM-0028.webp",
+        "path": "form/IM-0028.webp",
         "answer": [
             "Toxoplasma gondii",
             "Toxoplasma gondii tachyzoite"
         ],
         "explanation": "弓形蟲速殖子 (tachyzoite)。蟲體呈弓形或新月形，有一個細胞核。常在腹腔滲出液或組織抹片中發現。",
+        "description": ""
+    },
+    {
+        "num": "126",
+        "path": "原蟲/IM-0029.webp",
+        "answer": [
+            "Cystoisospora belli mature oocyst",
+            "Cystoisospora belli oocyst",
+            "Cystoisospora belli",
+            "Isospora belli mature oocyst",
+            "Isospora belli oocyst",
+            "Isospora belli"
+        ],
+        "explanation": "貝氏等胞球蟲成熟卵囊 (mature oocyst)。內含2個孢子囊 (sporocyst)，每個孢子囊內有4個子孢子 (sporozoites)。",
         "description": ""
     },
     {
@@ -241,7 +269,7 @@
     },
     {
         "num": "130",
-        "path": "./form/IM-0032.webp",
+        "path": "form/IM-0032.webp",
         "answer": [
             "Plasmodium malariae",
             "Plasmodium malariae schizont"
@@ -250,8 +278,22 @@
         "description": ""
     },
     {
+        "num": "131",
+        "path": "原蟲/C_belli_spore_wtmt1.webp",
+        "answer": [
+            "Cystoisospora belli immature oocyst",
+            "Cystoisospora belli oocyst",
+            "Cystoisospora belli",
+            "Isospora belli immature oocyst",
+            "Isospora belli oocyst",
+            "Isospora belli"
+        ],
+        "explanation": "貝氏等胞球蟲未成熟卵囊 (immature oocyst)。卵囊內通常只有1個孢子母細胞 (sporoblast) 或稱為 sporocyst。",
+        "description": ""
+    },
+    {
         "num": "132",
-        "path": "./form/IM-0033.webp",
+        "path": "form/IM-0033.webp",
         "answer": [
             "Plasmodium malariae",
             "Plasmodium malariae trophozoite"
@@ -261,7 +303,7 @@
     },
     {
         "num": "133",
-        "path": "./form/IM-0034.webp",
+        "path": "form/IM-0034.webp",
         "answer": [
             "Entamoeba coli",
             "Entamoeba coli trophozoite"
@@ -271,7 +313,7 @@
     },
     {
         "num": "134",
-        "path": "./form/IM-0035.webp",
+        "path": "form/IM-0035.webp",
         "answer": [
             "Iodamoeba butschlii cyst",
             "Iodamoeba buetschlii cyst",
@@ -293,7 +335,7 @@
     },
     {
         "num": "136",
-        "path": "./form/IM-0037.webp",
+        "path": "form/IM-0037.webp",
         "answer": [
             "Trypanosoma cruzi trypomastigote",
             "Trypanosoma cruzi"
@@ -303,7 +345,7 @@
     },
     {
         "num": "137",
-        "path": "./form/IM-0038.webp",
+        "path": "form/IM-0038.webp",
         "answer": [
             "Plasmodium vivax",
             "Plasmodium vivax trophozoite"
@@ -313,7 +355,7 @@
     },
     {
         "num": "138",
-        "path": "./form/IM-0039.webp",
+        "path": "form/IM-0039.webp",
         "answer": [
             "Trichomonas vaginalis",
             "Trichomonas vaginalis trophozoite"
@@ -323,7 +365,7 @@
     },
     {
         "num": "139",
-        "path": "./form/IM-0040.webp",
+        "path": "form/IM-0040.webp",
         "answer": [
             "Entamoeba histolytica",
             "Entamoeba histolytica cyst"
@@ -333,7 +375,7 @@
     },
     {
         "num": "140",
-        "path": "./form/IM-0041.webp",
+        "path": "form/IM-0041.webp",
         "answer": [
             "Trypanosoma brucei gambiense",
             "Trypanosoma brucei rhodesiense",
@@ -349,7 +391,7 @@
     },
     {
         "num": "141",
-        "path": "./form/IM-0042.webp",
+        "path": "form/IM-0042.webp",
         "answer": [
             "Balantidium coli",
             "Balantidium coli cyst"
@@ -359,10 +401,11 @@
     },
     {
         "num": "142",
-        "path": "./form/IM-0043.webp",
+        "path": "form/IM-0043.webp",
         "answer": [
             "Acanthamoeba culbertsoni",
             "Acanthamoeba castellanii",
+            "Acanthamoeba culbertsoni trophozoite",
             "Acanthamoeba castellanii trophozoite"
         ],
         "explanation": "棘阿米巴蟲營養體。有透明棘狀偽足。一個細胞核，Karyosome很大。",
@@ -370,7 +413,7 @@
     },
     {
         "num": "143",
-        "path": "./form/IM-0044.webp",
+        "path": "form/IM-0044.webp",
         "answer": [
             "Entamoeba histolytica",
             "Entamoeba histolytica trophozoite"
@@ -380,7 +423,7 @@
     },
     {
         "num": "144",
-        "path": "./form/IM-0045.webp",
+        "path": "form/IM-0045.webp",
         "answer": [
             "Endolimax nana",
             "Endolimax nana cyst"
@@ -538,7 +581,8 @@
         "num": "266",
         "path": "原蟲/blast-hom.webp",
         "answer": [
-            "Blastocystis hominis"
+            "Blastocystis hominis",
+            "Blastocystis hominis trophozoite"
         ],
         "explanation": "人芽胞原生物營養體。常見型態為中間有一大空泡，周圍有多個細胞核。",
         "description": ""
