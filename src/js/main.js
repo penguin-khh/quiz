@@ -2244,15 +2244,19 @@ function checkAns(input, ansArr) {
     if (!Array.isArray(ansArr)) return false;
     const normalize = (str) => {
         if (typeof str !== 'string') return "";
-        return str.toLowerCase()
+        const substituted = str.toLowerCase()
             .replace(/\bmuscles?\b/g, "m")
             .replace(/\bnerves?\b/g, "n")
             .replace(/\barter(ies|y)\b/g, "a")
             .replace(/\bveins?\b/g, "v")
             .replace(/\bligaments?\b/g, "lig")
-            .replace(/\bof\b/g, "")
-            .replace(/[\p{P}\s]/gu, "")
-            .replace(/s/g, "");
+            .replace(/\bof\b/g, "");
+        const noPunctuation = substituted.replace(/[\p{P}]/gu, "");
+        const words = noPunctuation.trim().split(/\s+/);
+        const normalizedWords = words
+            .map(w => w.replace(/s/g, ""))
+            .filter(w => w.length > 0);
+        return normalizedWords.sort().join("");
     };
     
     let expandedAnsArr = [];
