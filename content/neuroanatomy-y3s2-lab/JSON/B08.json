@@ -273,8 +273,10 @@
     "num": "B08_40",
     "path": "B08/B08_40.webp",
     "answer": [
-      "(1)Ganglion cell (2)Lateral geniculate body (LGB)",
-      "Ganglion cell Lateral geniculate body (LGB)"
+      "(1)Ganglion cell (2)Lateral geniculate body",
+      "Ganglion cell Lateral geniculate body",
+      "(1)Ganglion cell (2)LGB",
+      "Ganglion cell LGB"
     ],
     "explanation": "(1) 所指構造是 optic tract，是 ganglion cells 的神經纖維\n(2) 藍色構造是 optic radiation，由 LGB 投射至 primary visual cortex",
     "description": ""

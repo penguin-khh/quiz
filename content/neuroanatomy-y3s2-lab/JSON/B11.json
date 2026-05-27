@@ -53,8 +53,14 @@
     "num": "B11_6",
     "path": "B11/B11_6.webp",
     "answer": [
-      "(1) Transverse pontine (pontocerebellar) fibers (2) Trigeminal nerve (CN V)",
-      "Transverse pontine (pontocerebellar) fibers Trigeminal nerve (CN V)"
+      "(1) Transverse pontine fibers (2) Trigeminal nerve",
+      "Transverse pontine fibers Trigeminal nerve",
+      "(1) Transverse pontine fibers (2) CN V",
+      "Transverse pontine fibers CN V",
+      "(1) pontocerebellar fibers (2) Trigeminal nerve",
+      "pontocerebellar fibers Trigeminal nerve",
+      "(1) pontocerebellar fibers (2) CN V",
+      "pontocerebellar fibers CN V"
     ],
     "explanation": "此切片為 pons 的 level of trigeminal nerve，有大量橫走 fiber，即 A: Transverse pontine (pontocerebellar) fibers，B 為很粗的 trigeminal nerve。\n【出處】atlas-7-2 pons-2",
     "description": "(1)A 箭頭所指為何種神經纖維？ (2)B 所指為何種神經？"
@@ -63,8 +69,14 @@
     "num": "B11_7",
     "path": "B11/B11_7.webp",
     "answer": [
-      "(1) Facial nerve (CN VII) (2) Abducens nerve (CN VI)",
-      "Facial nerve (CN VII) Abducens nerve (CN VI)"
+      "(1) Facial nerve (2) Abducens nerve",
+      "Facial nerve Abducens nerve",
+      "(1) Facial nerve (2) CN VI",
+      "Facial nerve CN VI",
+      "(1) CN VII (2) Abducens nerve",
+      "CN VII Abducens nerve",
+      "(1) CN VII (2) CN VI",
+      "CN VII CN VI"
     ],
     "explanation": "此切片為 pons 的 level of facial colliculus，facial colliculus 下方為 facial nerve 的轉折(genu)與 abducens nucleus，故 B 為 facial nerve，A 為 abducens nerve。\n【出處】atlas-7-1 pons-1",
     "description": "(1)綠色虛線 B 為什麼構造？(2) 綠色虛線 A 為什麼構造？"
@@ -163,8 +175,10 @@
     "num": "B11_17",
     "path": "B11/B11_17.webp",
     "answer": [
-      "(1) dentate nucleus (2) ventral lateral (VL) nucleus of thalamus",
-      "dentate nucleus ventral lateral (VL) nucleus of thalamus"
+      "(1) dentate nucleus (2) ventral lateral nucleus of thalamus",
+      "dentate nucleus ventral lateral nucleus of thalamus",
+      "(1) dentate nucleus (2) VL nucleus of thalamus",
+      "dentate nucleus VL nucleus of thalamus"
     ],
     "explanation": "此為小腦切片，可見鋸齒狀的 dentate nucleus，會經由 superior cerebellar peduncle 投射去對側的紅核 and Ventral lateral (VL) nucleus of thalamus。\n【出處】B11 Vol.6 p.32",
     "description": "(1) A 箭號所指構造？(2) 此構造投射到 thalamus 哪個腦區？"
@@ -433,8 +447,10 @@
     "num": "B11_44",
     "path": "B11/B11_44.webp",
     "answer": [
-      "(1) Mammillary body (2) Mammillothalamic fasciculus (Mammillothalamic tract)",
-      "Mammillary body Mammillothalamic fasciculus (Mammillothalamic tract)"
+      "(1) Mammillary body (2) Mammillothalamic fasciculus",
+      "Mammillary body Mammillothalamic fasciculus",
+      "(1) Mammillary body (2) Mammillothalamic tract",
+      "Mammillary body Mammillothalamic tract"
     ],
     "explanation": "Mammillothalamic fasciculus (MTf)始自 mammillary body，終點於 anterior nucleus of thalamus，是 memory enhancement 的重要 pathway，受損時會導致 Korsakoff syndrome。\n【出處】atlas-1-2-Cerebrum: medial view、B12 共筆 vol.8 p.41",
     "description": "請問紅色箭頭為何種構造？用何種構造投射到視丘？"

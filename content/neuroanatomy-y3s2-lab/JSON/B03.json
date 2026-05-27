@@ -163,8 +163,10 @@
     "num": "B03_17",
     "path": "B03/B03_17.webp",
     "answer": [
-      "(1) Cingulate cortex (cingulate gyrus) (2) Lentiform nucleus",
-      "Cingulate cortex (cingulate gyrus) Lentiform nucleus"
+      "(1) Cingulate cortex (2) Lentiform nucleus",
+      "Cingulate cortex Lentiform nucleus",
+      "(1) Cingulate gyrus (2) Lentiform nucleus",
+      "Cingulate gyrus Lentiform nucleus"
     ],
     "explanation": "出處：可參考 Nolte’s Human Brain 7e p.634 Figure25-2",
     "description": ""

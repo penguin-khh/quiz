@@ -173,8 +173,10 @@
     "num": "B04_18",
     "path": "B04/B04_18.webp",
     "answer": [
-      "(1) Posterior (dorsal) cochlear nucleus (2) Inferior vestibular nucleus",
-      "Posterior (dorsal) cochlear nucleus Inferior vestibular nucleus"
+      "(1) Posterior cochlear nucleus (2) Inferior vestibular nucleus",
+      "Posterior cochlear nucleus Inferior vestibular nucleus",
+      "(1) Dorsal cochlear nucleus (2) Inferior vestibular nucleus",
+      "Dorsal cochlear nucleus Inferior vestibular nucleus"
     ],
     "explanation": "(2) 豹紋\n出處：atlas-8-6 medulla-6",
     "description": ""

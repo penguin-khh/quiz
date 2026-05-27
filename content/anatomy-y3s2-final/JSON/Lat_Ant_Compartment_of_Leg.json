@@ -3,7 +3,8 @@
         "num": "Lat_Ant_Compartment_of_Leg_1",
         "path": "Lat_Ant_Compartment_of_Leg/Lat_Ant_Compartment_of_Leg_1.webp",
         "answer": [
-            "Peroneus tertius (Fibularis tertius) tendon"
+            "Peroneus tertius tendon",
+            "Fibularis tertius tendon"
         ],
         "explanation": "從 distal end of fibula 連到 base of 5th metatarsal bone，在 extensor digitorum longus 的外側，應該就能輕鬆判斷。他由 deep fibular n. 支配，負責 dorsiflexion & eversion of foot。注意到前小腿四肌: tibialis anterior, extensor digitorum longus, extensor hallucis longus, peroneus tertius 都是由 deep fibular n. 支配，而足背雙肌:extensor hallucis brevis & extensor digitorum brevis 則都由 lateral br. of deep fibular n. 支配。",
         "description": ""
@@ -21,7 +22,8 @@
         "num": "Lat_Ant_Compartment_of_Leg_3",
         "path": "Lat_Ant_Compartment_of_Leg/Lat_Ant_Compartment_of_Leg_3.webp",
         "answer": [
-            "Peroneus (Fibularis) tertius tendon"
+            "Peroneus tertius tendon",
+            "Fibularis tertius tendon"
         ],
         "explanation": "注意他連到 5th metatarsal base，不要寫成 extensor digitorum longus。他屬於前小腿四肌，由 deep fibular n. 支配。",
         "description": ""

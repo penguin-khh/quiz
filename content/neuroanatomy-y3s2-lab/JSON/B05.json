@@ -293,8 +293,10 @@
     "num": "B05_30",
     "path": "B05/B05_30.webp",
     "answer": [
-      "(1) Habenulointerpeduncular tract (Fasciculus retroflexus) (2) Fornix",
-      "Habenulointerpeduncular tract (Fasciculus retroflexus) Fornix"
+      "(1) Habenulointerpeduncular tract (2) Fornix",
+      "Habenulointerpeduncular tract Fornix",
+      "(1) Fasciculus retroflexus (2) Fornix",
+      "Fasciculus retroflexus Fornix"
     ],
     "explanation": "左圖為大腦 Coronal section，右圖為左圖中央部分放大。\nA 從第三腦室旁向下走到 Midbrain 且繞著 Red nucleus，為 Habenulo-interpeduncular tract。\nB 走在 Corpus callosum 下方，且能看出其從兩側向中間併攏。因此應為 Fornix。\n出處：atlas 2-3 2-4",
     "description": ""

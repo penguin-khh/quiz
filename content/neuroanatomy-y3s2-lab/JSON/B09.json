@@ -283,8 +283,10 @@
     "num": "B09_34",
     "path": "B09/B09_34.webp",
     "answer": [
-      "(A)ventrolateral nucleus of thalamus(VL) (B)anterior commissure",
-      "ventrolateral nucleus of thalamus(VL) anterior commissure"
+      "(A)ventrolateral nucleus of thalamus (B)anterior commissure",
+      "ventrolateral nucleus of thalamus anterior commissure",
+      "(A)VL (B)anterior commissure",
+      "VL anterior commissure"
     ],
     "explanation": "",
     "description": ""
@@ -373,8 +375,10 @@
     "num": "B09_43",
     "path": "B09/B09_43.webp",
     "answer": [
-      "(A)Pyramids (B)Olive (olivary nucleus)",
-      "Pyramids Olive (olivary nucleus)"
+      "(A)Pyramids (B)Olive",
+      "Pyramids Olive",
+      "(A)Pyramids (B)olivary nucleus",
+      "Pyramids olivary nucleus"
     ],
     "explanation": "",
     "description": ""
