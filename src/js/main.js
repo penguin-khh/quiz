@@ -2251,7 +2251,7 @@ function checkAns(input, ansArr) {
             .replace(/\bveins?\b/g, "v")
             .replace(/\bligaments?\b/g, "lig")
             .replace(/\bof\b/g, "");
-        const noPunctuation = substituted.replace(/[\p{P}]/gu, "");
+        const noPunctuation = substituted.replace(/[\p{P}]/gu, " ");
         const words = noPunctuation.trim().split(/\s+/);
         const normalizedWords = words
             .map(w => w.replace(/s/g, ""))
