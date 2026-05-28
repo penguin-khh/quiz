@@ -12,8 +12,7 @@
     "num": "06102",
     "path": "midterm-image/b06/06102.webp",
     "answer": [
-      "White adipose tissue",
-      "osmic acid"
+      "White adipose tissue osmic acid"
     ],
     "explanation": "圖中未被染上顏色的細胞中心呈空泡狀，僅少許的細胞質和核被擠到邊緣，此為white adipose的特徵。染色的結果呈現黑色，則是利用osmic acid（鋨酸）做特殊染色，以滲透作用固定油滴，靠近中央的細胞反而因固定液不易滲透而留下空泡。若是以HE stain方法染色，油滴在玻片製作的過程中，會被酒精溶解，成為空泡。",
     "description": "寫出整個範圍的組織名稱與製備方式"
@@ -79,8 +78,7 @@
     "num": "06109",
     "path": "midterm-image/b06/06109.webp",
     "answer": [
-      "Cilia",
-      "basal body"
+      "Cilia basal body"
     ],
     "explanation": "圖中所見之組織乍看下為多層上皮，但實際上為含有basal cell的pseudostratified columnar epithelium。而黃色箭頭所指之構造，在LM下較為整齊，且可分辨出一絲一絲的結構，為cilia的特徵。而在cilia下方，呈現深色的一條細線則為basal body，作為axoneme的發生和固著點。",
     "description": "寫出黃色箭頭所指區域之結構名稱及紅色箭頭所指之深紅色線之名稱。"
@@ -135,8 +133,7 @@
     "num": "06115",
     "path": "midterm-image/b06/06115.webp",
     "answer": [
-      "Bone",
-      "decalcified bone"
+      "Bone decalcified bone"
     ],
     "explanation": "圖中可見一整片被染成淡紅色的組織，左側有些線狀排列的空洞，右側則有圓形的大型空洞，組織內則有許多小黑點，沿平行線狀空洞或圍繞圓形空洞排列，由此可知此組織為bone。此外，由於此切片被染色為紅色，代表含有有機質，而非含鈣的無機質，故為decalcified bone。",
     "description": " 寫出視野下組織名稱及製備方法"
@@ -217,8 +214,7 @@
     "num": "06124",
     "path": "midterm-image/b06/06124.webp",
     "answer": [
-      "Mast cell",
-      "metachromasia"
+      "Mast cell metachromasia"
     ],
     "explanation": "圖中採用的染劑為toluidine blue，應將細胞染為藍色，但此細胞卻被染為紅色，也可觀察出細胞中含有許多顆粒，此為mast cell的特徵。而toluidine blue因染上mast cell中大量的陰離子，使得染劑結構變大，改變折光率，因此變為紅色，此現象稱為metachromasia。",
     "description": " 寫出染上紅色的細胞名稱，並寫出將染劑由藍轉紅的特性為何"
@@ -263,8 +259,7 @@
     "num": "06129",
     "path": "midterm-image/b06/06129.webp",
     "answer": [
-      "Tendon",
-      "skeletal muscle"
+      "Tendon skeletal muscle"
     ],
     "explanation": "右側的組織有橫紋，細胞核位於細胞邊緣呈橢圓形，且有多核的現象，染色也較紅，為skeletal muscle。圖中左側的組織無橫紋，纖維的走向固定，細胞核呈長條型且位於細胞中央，應為connective tissue。與skeletal muscle相接的connective tissue，稱為tendon，可將skeletal muscle附著於骨骼上。",
     "description": " 依序寫出黃色虛線左右兩邊組織名稱"
@@ -283,8 +278,7 @@
     "num": "06131",
     "path": "midterm-image/b06/06131.webp",
     "answer": [
-      "Elastic cartilage",
-      "orcein"
+      "Elastic cartilage orcein"
     ],
     "explanation": "圖中組織有許多橢圓形、圓形空腔，空腔中為一個個細胞，顯然為cartilage。背景則有許多以特殊染色呈現的elastic fiber，故此組織為elastic cartilage。圖中elastic fiber被染成紅棕色，使用染劑為orcein。",
     "description": " 寫出視野下組織名稱及染色方法"

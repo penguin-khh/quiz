@@ -40,8 +40,7 @@
     "num": "204122",
     "path": "D/204122.webp",
     "answer": [
-      "Gall bladder",
-      "simple columnar epithelium"
+      "Gall bladder simple columnar epithelium"
     ],
     "explanation": "Gall bladder最上面的mucosa epithelium為simple columnar epithelium（人身上最高），且無goblet cell，具有非常明顯凸起的rugae/villi。往下可再劃分成muscularis externa和adventitia/serosa。 \n（與其他消化道最明顯的差別在於沒有submucosa和muscularis mucosa這兩層）",
     "description": "圖片中為何種器官？其上皮為何種組織？"
@@ -60,8 +59,7 @@
     "num": "204124",
     "path": "D/204124.webp",
     "answer": [
-      "Best’s carmine",
-      "glycogen"
+      "Best’s carmine glycogen"
     ],
     "explanation": "Best’s carmine主要針對glycogen particle染紅色。在hepatocyte中含有大量的glycogen particle，所以在此玻片中會被染出大量的紅色顆粒。 \n（比較：Carmine染紅細胞核；Best’s carmine染紅glycogen particle）",
     "description": "請問染色方法及紅色物質名稱？"
@@ -277,8 +275,7 @@
     "num": "208205",
     "path": "D/208205.webp",
     "answer": [
-      "Peyer's patch",
-      "ileum"
+      "Peyer's patch ileum"
     ],
     "explanation": "管壁有villi短而非葉狀，碩大而明顯的lymphatic nodule。\n【出處】08共筆Vol.15 P.22",
     "description": "圖中的器官及圈圈中構造名稱？"
@@ -314,8 +311,7 @@
     "num": "208223",
     "path": "D/208223.webp",
     "answer": [
-      "Pancreas",
-      "acinar cell"
+      "Pancreas acinar cell"
     ],
     "explanation": "此圖可見淡染的蘭氏小島，可知為Pancreas。Pancreas相對深染的部分為exocrine portion，其中acinar cell核較圓、深染，而centroacinar cell核較扁平、淡染。\n【出處】08共筆Vol.15 P.37, 38",
     "description": "A圖器官為何？B圖中藍色框框所指細胞名稱？"
@@ -361,8 +357,7 @@
     "num": "209205",
     "path": "D/209205.webp",
     "answer": [
-      "Intestine gland",
-      "Paneth cell"
+      "Intestine gland Paneth cell"
     ],
     "explanation": "注意此紅色為重要的特殊染色，被染色的部分是Paneth cell位於小腸intestinal gland 的最底部，與抗菌有關。\n【出處】09共筆 Vol.15 P.8",
     "description": "下圖為何細胞，在哪裡出現"
@@ -380,8 +375,7 @@
     "num": "2092019",
     "path": "D/2092019.webp",
     "answer": [
-      "duodenum",
-      "muscularis mucosae"
+      "duodenum muscularis mucosae"
     ],
     "explanation": "圖左上角有像是villi被橫切的構造，而且可以看到goblet cell，應為小腸。問題所指部分的右下角那區有像gland的構造，可以直接推測出是Brunner’s gland，這是duodenum的切片。因此問題所指的部分即為muscularis mucosae。注意muscularis mucosae因為有Brunner’s gland的duct穿過，而在duodenum呈不連續，也是本題答題重要依據。\n【出處】09共筆 Vol.15 P.13-14",
     "description": "寫出兩條虛線之間的構造？位於何處？"
@@ -482,8 +476,7 @@
     "num": "207207",
     "path": "D/207207.webp",
     "answer": [
-      "Muscularis mucosae",
-      "duodenum"
+      "Muscularis mucosae duodenum"
     ],
     "explanation": "為GI tract 的Muscularis mucosae，又可見其Brunner’s gland穿過muscularis mucosae，為鑑別duodenum最重要的特色。\n【出處】07共筆Vol.16 P.19",
     "description": "寫出兩條虛線之間的構造？位於何處？"
@@ -585,8 +578,7 @@
     "num": "210211",
     "path": "D/210211.webp",
     "answer": [
-      "Paneth cell",
-      "Small Intestine"
+      "Paneth cell Small Intestine"
     ],
     "explanation": "細胞位在 intestinal gland 的最底部,且細胞頂端具\neosinophilic 的granules。細胞基部為 basophilic。",
     "description": "請寫出藍色箭頭所指的構造？在哪個器官裡？"
@@ -898,8 +890,7 @@
     "num": "207110",
     "path": "D/207110.webp",
     "answer": [
-      "Kupffer cell; in liver",
-      "vital stain"
+      "Kupffer cell; in liver vital stain"
     ],
     "explanation": "此為用vital stain染色的liver。使用vital stain主要是為了染Kupffer cell。Kupffer cell是macrophage在肝臟的名稱，所以在trypan blue活體染色染成藍色。核比較大且會突出lumen，皆位於sinusoid中。",
     "description": "箭頭所指為何細胞，分布於何器官？"
@@ -1075,8 +1066,7 @@
     "num": "206211",
     "path": "D/206211.webp",
     "answer": [
-      "Cilia",
-      "SEM"
+      "Cilia SEM"
     ],
     "explanation": "纖毛在 SEM 下呈鬚狀，圖中標示 G 的地方是無鬚狀構造的\n凹陷處，為 goblet cell。",
     "description": "紅色箭頭之構造為何？用何種顯微鏡觀察？（Be specific）"
@@ -1085,8 +1075,8 @@
     "num": "206215",
     "path": "D/206215.webp",
     "answer": [
-      "Anus",
-      "Rectum"
+      "A: Anus B: Rectum",
+      "Anus Rectum"
     ],
     "explanation": "視野下可見由 simple columnar epithelium with many goblet \ncells 過渡到 stratified squamous epithelium，可推知為 rectal_x0002_anal junction",
     "description": "整個範圍是哪兩種器官（A = ? ； B = ?）的交界？"

@@ -41,8 +41,7 @@
     "num": "10105",
     "path": "midterm-image/b10/10105.webp",
     "answer": [
-      "plasma cell",
-      "分泌抗體"
+      "plasma cell 分泌抗體"
     ],
     "explanation": "橢圓形的細胞細胞核偏一邊，這是 plasma cell，功能是分泌抗體",
     "description": "請問圖中箭頭所指細胞為何？它的功能是什麼？"
@@ -51,8 +50,8 @@
     "num": "10106",
     "path": "midterm-image/b10/10106.webp",
     "answer": [
-      "A：white adipocyte",
-      "B：brown adipocyte"
+      "A：white adipocyte B：brown adipocyte",
+      "white adipocyte brown adipocyte"
     ],
     "explanation": "Brown adipocyte：核在細胞中間，一細胞質含有多個脂肪油滴。White adipocyte ： 胞內儲藏的油滴會融合成一個大的脂肪油滴，而將細胞核、細胞質及其他胞器擠至細胞邊緣，因此細胞核呈扁平，且只有少少的胞器。",
     "description": "下面兩者分別是哪種脂肪細胞？"
@@ -162,8 +161,8 @@
     "num": "10118",
     "path": "midterm-image/b10/10118.webp",
     "answer": [
-      "A:Dense irregular connective tissue",
-      "B:Smooth muscle"
+      "A:Dense irregular connective tissue B:Smooth muscle",
+      "Dense irregular connective tissue Smooth muscle"
     ],
     "explanation": "此張圖像素較低，不易判斷，但主要可以觀察到上方Fiber多、排列緊密但不規則，因此為Dense irregular CT下方細胞核為紡錘型、細胞排列更緊密，為Smooth muscle",
     "description": "分別寫出A與B之組織名稱"
@@ -273,8 +272,8 @@
     "num": "10130",
     "path": "midterm-image/b10/10130.webp",
     "answer": [
-      "A: skeletal muscle",
-      "B: tendon"
+      "A: skeletal muscle B: tendon",
+      "skeletal muscle tendon"
     ],
     "explanation": "此為muscle-tendon junction, 上方箭頭可見橫紋故為skeletal muscle, 下方箭頭可見fibroblast,且排列緊密為tendon(或dense regular connective tissue)",
     "description": "請問下圖所指的組織結構為何？A:上面箭頭 B:下面箭頭"
@@ -283,8 +282,8 @@
     "num": "10131",
     "path": "midterm-image/b10/10131.webp",
     "answer": [
-      "A:cardiac muscle",
-      "B:smooth muscle"
+      "A:cardiac muscle B:smooth muscle",
+      "cardiac muscle smooth muscle"
     ],
     "explanation": "Ａ：細胞會分岔，心間盤，有橫紋，故為cardiac muscleＢ：細胞和在中間，紡錘形",
     "description": "請問下圖所指的組織結構為何？"
@@ -293,8 +292,7 @@
     "num": "10132",
     "path": "midterm-image/b10/10132.webp",
     "answer": [
-      "basal body",
-      "Pseudostratified columnar epithelium with cilia"
+      "basal body Pseudostratified columnar epithelium with cilia"
     ],
     "explanation": "看起來像多層，但最下層的 basal cells 是間隔出現，有的地方有、有的地方沒有，上方細胞皆有連接到 basement membrane，所以是 pseudostratified columnar epithelium cilia比 microvilli 長且比 stereocilia 整齊 ，cilia 底部有 electron dense 的構造，為 basal body",
     "description": "請問下圖所指的組織結構為何？紅色箭頭為何"
@@ -303,8 +301,8 @@
     "num": "10133",
     "path": "midterm-image/b10/10133.webp",
     "answer": [
-      "A:hyaline cartilage",
-      "B:elastic cartilage"
+      "A:hyaline cartilage B:elastic cartilage",
+      "hyaline cartilage elastic cartilage"
     ],
     "explanation": "A: 1. 可見空腔狀結構 lacuna，內有軟骨細胞(chondrocyte)。 2. 每 3 到 5 個 lacunae 形成一個 isogenic group。B: Orcein stains 染 elastic fibers 呈現棕色，為特殊染色，且可見到 lacuna 中間有細胞，推測是軟骨組織。",
     "description": "寫出A和B兩張圖片中的組織名稱？"
@@ -322,8 +320,8 @@
     "num": "10135",
     "path": "midterm-image/b10/10135.webp",
     "answer": [
-      "A:cornified stratified squamous epithelium",
-      "B:dense irregular CNT"
+      "A:cornified stratified squamous epithelium B:dense irregular CNT",
+      "cornified stratified squamous epithelium dense irregular CNT"
     ],
     "explanation": "Epidermis 上方有一層淡粉色透明角質層，所以是 cornified; Dermis 由上往下可分為 Papillary layer 與 Reticular layer，前者 屬 loose CNT，後者為 dense irregular CNT",
     "description": "請寫出AB分別是什麼組織？"

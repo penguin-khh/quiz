@@ -144,10 +144,8 @@
     "num": "05216",
     "path": "midterm-image/b05lab/05216.webp",
     "answer": [
-      "A",
-      "tight junction",
-      "B",
-      "desmosome"
+      "A: tight junction B: desmosome",
+      "tight junction desmosome"
     ],
     "explanation": "(A) 靠近細胞上表面的junction是緊緊連接的tight junction。\n(B) desmosome是electron-dense的plaque和旁邊很多條狀的intermediate filament（雙邊毛刷）。",
     "description": "A是什麼junction？B是什麼？"

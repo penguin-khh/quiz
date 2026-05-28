@@ -1,5 +1,5 @@
 [
-{
+  {
     "num": "07201",
     "path": "midterm-image/b07lab/07201.webp",
     "answer": [
@@ -22,8 +22,7 @@
     "num": "07203",
     "path": "midterm-image/b07lab/07203.webp",
     "answer": [
-      "Apocrine",
-      "myoepithelial cell"
+      "Apocrine myoepithelial cell"
     ],
     "explanation": "Apocrine sweat gland中每顆細胞的頂端都好像有一顆東西要跑出來，管徑比merocrine sweat gland的duct portion要來的大。\nApocrine sweat gland分泌的地方就是它的管道，所以每一個管道的外面都圍著一圈比較粉紅色的myoepithelial cell。\n【出處】07共筆 Vol.9 P.38",
     "description": "圖中腺體為何種分泌方式？箭頭所指為何種細胞？ "
@@ -42,8 +41,7 @@
     "num": "07205",
     "path": "midterm-image/b07lab/07205.webp",
     "answer": [
-      "White adipose tissue",
-      "osmic acid"
+      "White adipose tissue osmic acid"
     ],
     "explanation": "脂肪組織可被osmic acid（鋨酸）利用滲透作用固定，並被染成黑色或棕黑色，可完整保存。切片周圍的脂肪細胞固定較佳，靠近中央的因固定液不易滲透而留下空泡。\n【出處】共筆 Vol.4 P.41",
     "description": "圖中為何種組織？何種染色方式？"
@@ -175,8 +173,7 @@
     "num": "07221",
     "path": "midterm-image/b07lab/07221.webp",
     "answer": [
-      "手腳掌",
-      "Meissner's corpuscle"
+      "手腳掌 Meissner's corpuscle"
     ],
     "explanation": "此組織為thick skin，可見視野上方stratum granulosum與下方stratum corneum之間有顏色不同的stratum lucidum（本圖不明顯），並可見很厚的角質層。於epidermis和dermis交界處的dermal papilla中可以觀察到橢圓形的結構，裡頭有橫走的fiber，主要有Schwann cell組成，細胞排列方向通常與corpuscle的長軸垂直。Meissner's corpuscle在指腹、指尖最容易看見，在皮膚表面用來感受觸覺。\n【出處】07共筆 Vol.9 P.7, 32, 48",
     "description": "圖中組織會出現在人體何處？箭頭處可能有什麼受器？"

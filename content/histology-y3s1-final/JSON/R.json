@@ -57,8 +57,7 @@
     "num": "210135",
     "path": "R/210135.webp",
     "answer": [
-      "Pseudostratified columnar epithelium with cilia and goblet cell",
-      "basal cell"
+      "Pseudostratified columnar epithelium with cilia and goblet cell basal cell"
     ],
     "explanation": "看似多層細胞，但其實細胞均位於 basement membrane 上，可知道是 pseudostratified columnar epithelium，其上可見一根根的構造，因判斷為 cilia（microvilli 只會是地毯狀）箭頭所指深染紅線為 cilia 基部的 basal body",
     "description": "這是什麼組織? 底下為何種細胞？"
@@ -122,8 +121,7 @@
     "num": "205107",
     "path": "R/205107.webp",
     "answer": [
-      "Goblet cell",
-      "Pseudostratified ciliated columnar epithelium with goblet cell"
+      "Goblet cell Pseudostratified ciliated columnar epithelium with goblet cell"
     ],
     "explanation": "從頂部可見cilia，細胞排列看似多層，實際上每顆細胞都與basal membrane相連，為ciliated pseudostratified columnar epithelium，其之間又可見單細胞腺體goblet cell，其具有空泡狀mucinogen granule。 ",
     "description": "圖中為何種組織？箭頭指的為何種細胞？"
@@ -150,8 +148,7 @@
     "num": "208208",
     "path": "R/208208.webp",
     "answer": [
-      "Basement membrane",
-      "trachea"
+      "Basement membrane trachea"
     ],
     "explanation": "箭頭上皮底下厚厚的一層，閉著眼睛也要寫basement membrane。 切片經Orcein-Picroindigocarmine-carmine特殊染色 Orcein：將elastic fiber染成紅棕色。 Indigocarmine：將collagen fiber與reticular fiber染成藍綠色。 Picric acid：將肌肉與上皮組織染成淡黃色。 Carmine：將細胞核染成紅色。\n【出處】08共筆Vol.10 P.7；09共筆Vol.10 P.17",
     "description": "請問圖中虛線所圍住的構造是？位於哪種器官？（特殊染色）"
@@ -319,9 +316,7 @@
     "num": "210220",
     "path": "R/210220.webp",
     "answer": [
-      "Submucosa",
-      "Tracheal gland",
-      "mixed / submucosal gland"
+      "Submucosa Tracheal gland"
     ],
     "explanation": "用C.Hyaline cartilage 以及 D. Trachealis mucle可知道為trachea 的lumen，而在其submucosa的腺體就是tracheal gland",
     "description": "請問A 位於哪個部分? 又A 為何種構造?"
@@ -511,9 +506,7 @@
     "num": "207117",
     "path": "R/207117.webp",
     "answer": [
-      "TEM",
-      "ciliated columnar epithelium",
-      "goblet cell; SEM"
+      "TEM ciliated columnar epithelium goblet cell; SEM"
     ],
     "explanation": "帶有一條一條cilia的柱狀epithelium為ciliated columnar epithelium，中間夾雜充滿分泌小泡的goblet cell。TEM拍攝畫面為平面，SEM為立體。",
     "description": "下面兩圖為何種顯微鏡？何種細胞？"

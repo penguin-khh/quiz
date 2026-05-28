@@ -1,11 +1,9 @@
-
 [
   {
     "num": "07101",
     "path": "midterm-image/b07/10701.webp",
     "answer": [
-      "Pseudostratified columnar epithelium with cilia and goblet cell",
-      "basal body"
+      "Pseudostratified columnar epithelium with cilia and goblet cell basal body"
     ],
     "explanation": "看似多層細胞，但其實細胞均位於basement membrane上，可知道是pseudostratified columnar epithelium，其上可見一根根的構造，因判斷為cilia（microvilli只會是地毯狀）\n箭頭所指深染紅線為cilia基部的basal body\n【出處】共筆Vol.2 p.7, 21",
     "description": "組織名稱及深紅色線之名稱？"
@@ -23,8 +21,7 @@
     "num": "07103",
     "path": "midterm-image/b07/10703.webp",
     "answer": [
-      "SEM",
-      "rER"
+      "SEM rER"
     ],
     "explanation": "07的影片裡助教給的答案是SEM，或許是畫質太差導致截圖看不出立體感。rER上有許多核糖體。\n【出處】共筆 Vol.1 p.5,14,15",
     "description": "下圖是由哪種顯微鏡所得之影像？藍色虛線範圍內為何種胞器？"
@@ -62,8 +59,7 @@
     "num": "07107",
     "path": "midterm-image/b07/10707.webp",
     "answer": [
-      "Elastic cartilage",
-      "orcein stain"
+      "Elastic cartilage orcein stain"
     ],
     "explanation": "看見多個lacunae，為軟骨，其Ground substance中有一絲一絲被特殊染色的elastic fiber，因此為elastic cartilage。Elastic fiber使用orcein染色呈紅棕色\n【出處】07共筆Vol.6 P.10",
     "description": "下圖是何種組織？使用哪種染色方式？"
@@ -72,8 +68,7 @@
     "num": "07108",
     "path": "midterm-image/b07/10708.webp",
     "answer": [
-      "Epidermis",
-      "cornified stratified squamous epithelium"
+      "Epidermis cornified stratified squamous epithelium"
     ],
     "explanation": "Epidermis位於皮膚最表層，由cornified stratified squamous epithelium組成，上方不規則組織為角質層（無細胞核）。\n【出處】共筆Vol.3 p.24, 07共筆Vol.9 p.2",
     "description": "寫出Ａ層之名稱與Ａ層之組織名稱？"
@@ -102,8 +97,8 @@
     "num": "07111",
     "path": "midterm-image/b07/10711.webp",
     "answer": [
-      "A: granular layer",
-      "B: molecular layer"
+      "A: granular layer B: molecular layer",
+      "granular layer molecular layer"
     ],
     "explanation": "此為小腦構造，Granular layer位於內層，由大量granular neuron組成，在HE stain下剩下顆粒小而深染的細胞核。Molecular layer位於最外層，細胞數少，含大量unmyelinated nerve fiber，因此在HE stain下較紅（淡色）。中間層為Purkinje cell。\n【出處】07共筆Vol.8 p.37",
     "description": "A、B的組織名稱？（不要理黃圈圈）"
@@ -139,8 +134,8 @@
     "num": "07115",
     "path": "midterm-image/b07/10715.webp",
     "answer": [
-      "A: Keratohyalin granule",
-      "B: Thick skin"
+      "A: Keratohyalin granule B: Thick skin",
+      "Keratohyalin granule Thick skin"
     ],
     "explanation": "箭頭所指為epidermis的stratum granulosum，此層細胞具有basophilic的keratohyalin granules，因此在HE stain下呈深染藍紫色。上層淡染構造由上而下分別為Stratum corneum和Stratum lucidum，其中後者只存在於thick skin中，且thick skin的Stratum corneum較thin skin厚\n【出處】07共筆Vol.9 p.6,7",
     "description": "Ａ：寫出範圍內深色顆粒名稱？Ｂ：視野下屬於薄皮膚或厚皮膚？"
@@ -149,8 +144,8 @@
     "num": "07116",
     "path": "midterm-image/b07/10716.webp",
     "answer": [
-      "上：Smooth muscle",
-      "下：Cardiac muscle"
+      "上：Smooth muscle 下：Cardiac muscle",
+      "Smooth muscle Cardiac muscle"
     ],
     "explanation": "心肌細胞橫切面空隙較多\n【出處】共筆Vol.2 p.58, 66",
     "description": "上下分別爲何種組織？"
@@ -179,8 +174,8 @@
     "num": "07119",
     "path": "midterm-image/b07/10719.webp",
     "answer": [
-      "A: dermal papilla",
-      "B: dermis/ hypodermis"
+      "A: dermal papilla B: dermis/ hypodermis",
+      "dermal papilla dermis/ hypodermis"
     ],
     "explanation": "A為Meissner’s corpuscle，呈龍卷風狀，為觸覺受器，位於Dermal papilla；B為Pacinian corpuscle，位於dermis和hypodermis之間，為壓力和震動的受器。\n【出處】07共筆Vol.9 P.31, 32",
     "description": "Ａ、Ｂ各位於皮膚何處？"
@@ -208,8 +203,8 @@
     "num": "07122",
     "path": "midterm-image/b07/10722.webp",
     "answer": [
-      "A: dense irregular connective tissue",
-      "B: smooth muscle"
+      "A: dense irregular connective tissue B: smooth muscle",
+      "dense irregular connective tissue smooth muscle"
     ],
     "explanation": "1. 細胞核的數量：DCNT的fiber多細胞少，smooth muscle細胞核較多\n2. 細胞核型態：fibroblast較細長，smooth muscle核較圓\n（但這張圖都看不出來）\n3. 此圖的smooth muscle似乎有contraction band\n【出處】共筆Vol.4 p.27, Vol.2 p.72",
     "description": "分別寫出Ａ及Ｂ之組織名稱？（傳下來的影片畫質太差…也找不到其他相似圖片）"
@@ -218,8 +213,8 @@
     "num": "07123",
     "path": "midterm-image/b07/10723.webp",
     "answer": [
-      "A: smooth muscle",
-      "B: tendon(dense regular)"
+      "A: smooth muscle B: tendon(dense regular)",
+      "smooth muscle tendon(dense regular)"
     ],
     "explanation": "同上題，另外dense regular CNT的fiber排列緊密\n【出處】共筆Vol.4 p.29",
     "description": "分別寫出Ａ及Ｂ之組織名稱？"
@@ -269,8 +264,8 @@
     "num": "07128",
     "path": "midterm-image/b07/10728.webp",
     "answer": [
-      "左: tendon(dense regular CNT)",
-      "右: skeletal muscle"
+      "左: tendon(dense regular CNT) 右: skeletal muscle",
+      "tendon(dense regular CNT) skeletal muscle"
     ],
     "explanation": "Tendon fiber排列緊密、核細長；skeletal muscle核在fiber邊緣，且有橫紋（此圖看不出來）\n【出處】共筆Vol.2 p.56, 57",
     "description": "分別寫出左右兩邊組織名稱？"
@@ -289,8 +284,8 @@
     "num": "07130",
     "path": "midterm-image/b07/10730.webp",
     "answer": [
-      "上：fibrocartilage",
-      "下：dense regular CNT/ tendon"
+      "上：fibrocartilage 下：dense regular CNT/ tendon",
+      "fibrocartilage dense regular CNT/ tendon"
     ],
     "explanation": "fibrocartilage的chondrocyte排成鏈狀，和fibroblast比起來核較圓，且周圍有lacunae\n【出處】07共筆Vol.6 p.11",
     "description": "上下分別為何種組織？"

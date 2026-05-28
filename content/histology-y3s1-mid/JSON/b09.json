@@ -113,8 +113,8 @@
     "num": "09115",
     "path": "midterm-image/b09/09115.webp",
     "answer": [
-      "A: tendon",
-      "B: skeletal muscle fiber"
+      "A: tendon B: skeletal muscle fiber",
+      "tendon skeletal muscle fiber"
     ],
     "explanation": "上方組織多核、有橫紋、核位於邊緣，為骨骼肌。下方組織核長條狀、無橫紋、核位於細胞中央、不規則fiber多，為dense regular CNT。",
     "description": "寫出 A,B 的構造分別為何？"
@@ -141,8 +141,8 @@
     "num": "09118",
     "path": "midterm-image/b09/09118.webp",
     "answer": [
-      "A: non-cornified stratified squamous epithelium",
-      "B: dense irregular connective tissue"
+      "A: non-cornified stratified squamous epithelium B: dense irregular connective tissue",
+      "non-cornified stratified squamous epithelium dense irregular connective tissue"
     ],
     "explanation": "(A) 多層細胞，越上面越扁平，最表面一層為squamous，且表面無角質化，所以是non-cornified stratified squamous epithelium。(B) 分布在表皮下方的真皮(dermis)。",
     "description": "圖中 A,B 分別為何種組織？"
@@ -188,8 +188,8 @@
     "num": "09124",
     "path": "midterm-image/b09/09124.webp",
     "answer": [
-      "A: cardiac muscle cell",
-      "B: Purkinje fiber"
+      "A: cardiac muscle cell B: Purkinje fiber",
+      "cardiac muscle cell Purkinje fiber"
     ],
     "explanation": "由細胞核在細胞中間可辨認為心肌細胞，非skeletal muscle cell，而Purkinje cell為特化心肌細胞，顏色更淺、細胞更大。",
     "description": "寫出 A,B 分別為何種細胞？"
@@ -246,8 +246,8 @@
     "num": "09131",
     "path": "midterm-image/b09/09131.webp",
     "answer": [
-      "A: fibrous cartilage",
-      "B: tendon"
+      "A: fibrous cartilage B: tendon",
+      "fibrous cartilage tendon"
     ],
     "explanation": "A:有lacuna，是chondrocyte，又排列整齊鏈狀，所以是fibrous cartilage。B:核長条型，fiber走向固定，為tendon。",
     "description": "寫出 A,B 分別為何種組織？"
@@ -283,8 +283,8 @@
     "num": "09135",
     "path": "midterm-image/b09/09135.webp",
     "answer": [
-      "A: tunica adventitia",
-      "B: vasa vasorum"
+      "A: tunica adventitia B: vasa vasorum",
+      "tunica adventitia vasa vasorum"
     ],
     "explanation": "在血管分層中最外層的為tunica adventitia，其中可能有vasa vasorum幫忙運輸養分及廢物。",
     "description": "寫出圖中為何種組織以及紅線匡起處為何構造？"

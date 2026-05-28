@@ -41,8 +41,8 @@
     "num": "11105",
     "path": "midterm-image/b11/11105.webp",
     "answer": [
-      "左：fibrocartilage",
-      "右：tendon"
+      "左：fibrocartilage 右：tendon",
+      "fibrocartilage tendon"
     ],
     "explanation": "左:有lacuna，是chondrocyte，又排列整齊鏈狀，所以是fibrocartilage。 右:核長條型，fiber走向固定，為tendon。",
     "description": "左右分別是什麼？"
@@ -69,8 +69,8 @@
     "num": "11108",
     "path": "midterm-image/b11/11108.webp",
     "answer": [
-      "A. smooth muscle",
-      "B. cardiac muscle"
+      "A. smooth muscle B. cardiac muscle",
+      "smooth muscle cardiac muscle"
     ],
     "explanation": "A.細胞排列較為緊密；B.細胞間空隙較大",
     "description": "下列圖片中A，B各為何種組織？"
@@ -107,8 +107,7 @@
     "num": "11112",
     "path": "midterm-image/b11/11112.webp",
     "answer": [
-      "Smooth muscle",
-      "contraction"
+      "Smooth muscle contraction"
     ],
     "explanation": "深紅色的深染帶狀為 contraction bands。收縮的平滑肌兩端的細胞質會往中心集中，故較深染。細胞核顏色也較深，且部分細胞核呈螺旋狀或可樂果狀（corkscrew）。",
     "description": "這是什麼組織？它現在在做什麼？"
@@ -182,8 +181,7 @@
     "num": "11120",
     "path": "midterm-image/b11/11120.webp",
     "answer": [
-      "Fenestration",
-      "of fenestrated capillary"
+      "Fenestration (of fenestrated capillary)"
     ],
     "explanation": "細胞質有很多孔洞叫 fenestration，通透性增加，所以有物質交換的功能。",
     "description": "請問箭頭所指的「構造」名稱為何"
@@ -231,8 +229,8 @@
     "num": "11125",
     "path": "midterm-image/b11/11125.webp",
     "answer": [
-      "A: Brown Adipose tissue",
-      "B: White adipose tissue"
+      "A: Brown Adipose tissue B: White adipose tissue",
+      "Brown Adipose tissue White adipose tissue"
     ],
     "explanation": "Brown Adipose tissue核旁有需多小油滴，沒有合成大油滴，旁有粒線體；White adipose tissue油滴大，細胞胞器被擠到旁邊。 ",
     "description": "請問A、B分別是什麼組織？"
@@ -269,8 +267,7 @@
     "num": "11129",
     "path": "midterm-image/b11/11129.webp",
     "answer": [
-      "Cilia",
-      "Basal body"
+      "Cilia Basal body"
     ],
     "explanation": "可見一絲一絲的構造，且長度比stereocilia短，故為cilia；在cilia底部呈深紅色線條構造是由basal body所構成",
     "description": "請問下圖黃色區域的構造為何？紅色箭頭為何"
@@ -288,8 +285,7 @@
     "num": "11131",
     "path": "midterm-image/b11/11131.webp",
     "answer": [
-      "Goblet cell",
-      "PAS"
+      "Goblet cell PAS"
     ],
     "explanation": "Goblet cell 為空泡狀的分泌細胞，可用PAS染色",
     "description": "深紫色細胞為何？用何者染色方式製備？"
@@ -307,10 +303,7 @@
     "num": "11133",
     "path": "midterm-image/b11/11133.webp",
     "answer": [
-      "White Adipose tissue",
-      "Adipose tissue",
-      "osmic acid",
-      "fixation"
+      "White Adipose tissue (osmic acid fixation)"
     ],
     "explanation": "Osmic acid 染色並固定脂肪，被染到的地方呈現黑色。",
     "description": "這是什麼組織？製備方法為何？"
@@ -329,8 +322,7 @@
     "num": "11135",
     "path": "midterm-image/b11/11135.webp",
     "answer": [
-      "Mast cell",
-      "metachromasia"
+      "Mast cell metachromasia"
     ],
     "explanation": "Mast cell特徵為顆粒豐富，中間略呈中空狀的大型細胞。Mast cell的異染性是因為Toluidine blue stains granules被mast cell中的大量陰離子抓住，使染劑折射率改變(藍色變為紫紅色)。",
     "description": "請問下列呈紅色的細胞為何？並寫出將染劑由藍轉紅的特性為何？"

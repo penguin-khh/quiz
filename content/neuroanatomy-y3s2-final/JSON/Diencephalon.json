@@ -163,8 +163,8 @@
     "num": "Diencephalon_17",
     "path": "Diencephalon/Diencephalon_17.webp",
     "answer": [
-      "(1) 3rd ventricle (2) Crus of fornix",
-      "3rd ventricle Crus of fornix"
+      "(1) 3rd ventricle (2) Crus of fornix (3) Anterior limb of internal capsule",
+      "3rd ventricle Crus of fornix Anterior limb of internal capsule"
     ],
     "explanation": "出處：atlas-9-7-diencephalon-7",
     "description": ""
@@ -173,8 +173,8 @@
     "num": "Diencephalon_18",
     "path": "Diencephalon/Diencephalon_18.webp",
     "answer": [
-      "(1) Interthalamic adhesion (2) Internal segment of globus pallidus (3) Anterior limb of internal capsule",
-      "Interthalamic adhesion Internal segment of globus pallidus Anterior limb of internal capsule"
+      "(1) Interthalamic adhesion (2) Internal segment of globus pallidus",
+      "Interthalamic adhesion Internal segment of globus pallidus"
     ],
     "explanation": "(1) Massa intermedia。出處：atlas-9-4-diencephalon-4",
     "description": ""
