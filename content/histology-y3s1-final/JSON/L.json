@@ -512,10 +512,8 @@
     "num": "206223",
     "path": "L/206223.webp",
     "answer": [
-      "Noncornified",
-      "epithelium",
-      "squamous",
-      "stratified"
+      "non-cornified stratified squamous epithelium",
+      "noncornified stratified squamous epithelium"
     ],
     "explanation": "可見有許多 lymph nodule，且有深、分叉成人字形的 crypt，\n判斷為 palatine tonsil，其具有 noncornified stratified squamous \nepithelium。",
     "description": "寫出方框範圍內為何種上皮組織？"

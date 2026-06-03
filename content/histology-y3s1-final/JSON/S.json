@@ -87,10 +87,8 @@
     "num": "206202",
     "path": "S/206202.webp",
     "answer": [
-      "A: sublingual B: submandibular",
-      "gland",
-      "sublingual",
-      "sublingual submandibular"
+      "A: sublingual gland B: submandibular gland",
+      "sublingual gland submandibular gland"
     ],
     "explanation": "A 是以 mucous acini 為主的 mixed gland。有極為淡染的\nmucous acini，核扁平且被擠到 basal side。\nB 可看到白色的 mucous acini 和較深染的 serous acini 交錯的\n腺體。且以 serous acini 為主。另外還可看到 mixed gland 中\nserous cell 被擠到細胞外圍所形成的半月形 serous demilune。",
     "description": "寫出 A 及 B 所指之器官名稱（Be specific）"
@@ -318,10 +316,8 @@
     "num": "206213",
     "path": "S/206213.webp",
     "answer": [
-      "A: intercalated B: striated duct",
-      "duct",
-      "intercalated",
-      "intercalated striated duct"
+      "A: intercalated duct B: striated duct",
+      "intercalated duct striated duct"
     ],
     "explanation": "A 處構造由 low cuboid 細胞圍成，管腔不大，為 intercalated \nduct。\nB 處的上皮細胞比 intercalated duct 高，lumen 也較大。基底\n部有紅色條紋為 basal striation。",
     "description": "寫出 A、B 的構造名稱"
