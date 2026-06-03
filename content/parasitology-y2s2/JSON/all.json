@@ -450,7 +450,8 @@
         "num": "48",
         "path": "舌蟲、蛭類、節肢動物/IMG_5766.webp",
         "answer": [
-            "陰蝨"
+            "陰蝨",
+            "Crab louse"
         ],
         "explanation": "陰蝨 (Phthirus pubis)。蟲體短而寬，略呈螃蟹狀。六隻腳，前對足細小，中後對足粗壯，末端有強大的鉤爪，適於抓握陰毛或粗毛。腹部節片癒合不明顯。",
         "description": ""
@@ -2530,7 +2531,7 @@
         "path": "form/pf-ring-form.webp",
         "answer": [
             "Plasmodium falciparum",
-            "Plasmodium falciparum trophozoite"
+            "Plasmodium falciparum ring form"
         ],
         "explanation": "惡性瘧原蟲的配子體呈香蕉狀。其環狀體(ring form trophozoite)常見於血液抹片，可見多個環狀體感染同一紅血球，或貼邊環 (appliqué form)。",
         "description": ""

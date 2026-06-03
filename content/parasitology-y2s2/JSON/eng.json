@@ -450,7 +450,8 @@
         "num": "48",
         "path": "舌蟲、蛭類、節肢動物/IMG_5766.webp",
         "answer": [
-            "陰蝨"
+            "陰蝨",
+            "Crab louse"
         ],
         "explanation": "Phthirus pubis (crab louse). The body is short and wide, somewhat crab-shaped. It has six legs; the first pair is slender, while the middle and hind pairs are stout, ending in strong claws adapted for grasping pubic or coarse hair. Abdominal segments are indistinctly fused.",
         "description": ""
@@ -2530,7 +2531,7 @@
         "path": "form/pf-ring-form.webp",
         "answer": [
             "Plasmodium falciparum",
-            "Plasmodium falciparum trophozoite"
+            "Plasmodium falciparum ring form"
         ],
         "explanation": "Gametocytes of Plasmodium falciparum are banana-shaped. Its ring form trophozoites are commonly seen in blood smears; multiple ring forms may infect a single red blood cell, or an appliqué form (ring at the periphery) may be seen.",
         "description": ""
