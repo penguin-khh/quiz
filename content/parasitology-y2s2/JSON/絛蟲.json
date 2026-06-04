@@ -26,7 +26,7 @@
             "Pseudophyllidea"
         ],
         "explanation": "假葉目(擬葉目)絛蟲成蟲的體節，其生殖孔位於體節的中間。圓葉目絛蟲的生殖孔在體節側面。",
-        "description": ""
+        "description": "這是圓葉目絛蟲還是擬葉目絛蟲？"
     },
     {
         "num": "19",
@@ -61,7 +61,9 @@
         "path": "絛蟲/IMG_5773.webp",
         "answer": [
             "Taenia solium",
-            "Taenia saginata"
+            "Taenia saginata",
+            "Taenia solium cysticercus",
+            "Taenia saginata cysticercus"
         ],
         "explanation": "豬肉絛蟲或牛肉絛蟲的囊尾幼蟲 (cysticercus)。為乳白色半透明囊泡，內含一個反折的頭節 (scolex)。大小約0.5-1公分。寄生於中間宿主的肌肉等組織中。",
         "description": ""
