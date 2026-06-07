@@ -2360,8 +2360,8 @@ function submitUserAnswer() {
                 addOrUpdateSpeakButton(primaryAnswerToSpeak, showAnsDiv);
             }
         }
-        showExplanation();
         updateCorrect();
+        showExplanation();
     } else {
         showAnsDiv.innerHTML = `<span style="color: var(--accent-red);">${userAnswer}</span> <span style="opacity: 0.3; margin: 0 8px;">|</span> ${data[x].answer.join(' / ')}`;
         if (data[x].answer && data[x].answer.length > 0) {
@@ -2370,8 +2370,8 @@ function submitUserAnswer() {
                 addOrUpdateSpeakButton(primaryAnswerToSpeak, showAnsDiv);
             }
         }
-        showExplanation();
         updateWrong();
+        showExplanation();
     }
 
 
@@ -2404,8 +2404,8 @@ function showAnswer() {
             addOrUpdateSpeakButton(primaryAnswerToSpeak, showAnsDiv);
         }
     }
-    showExplanation();
     updateUnknown();
+    showExplanation();
     console.log("[showAnswer] correctList after update:", JSON.parse(JSON.stringify(correctList)));
     console.log("[showAnswer] wrongList after update:", JSON.parse(JSON.stringify(wrongList)));
 
@@ -2464,20 +2464,18 @@ function showExplanation() {
 
 
     const errorNum = data[x]?.num;
-    const cardAnswerDiv = document.querySelector(".card-answer");
-
-
-    const existingErrorNum = cardAnswerDiv.querySelector('.error-number');
-    if (existingErrorNum) {
-        existingErrorNum.remove();
+    const numBadge = document.getElementById("explanation-num-badge");
+    if (numBadge) {
+        numBadge.textContent = errorNum ? `${errorNum}` : "";
+        numBadge.style.display = errorNum ? "block" : "none";
     }
 
-
-    if (errorNum && cardAnswerDiv) {
-        const errorDiv = document.createElement('div');
-        errorDiv.className = 'error-number';
-        errorDiv.textContent = `${errorNum}`;
-        cardAnswerDiv.appendChild(errorDiv);
+    // Handle "我是對的" button visibility
+    const iAmRightBtn = document.getElementById("iAmRightBtn");
+    if (iAmRightBtn) {
+        const currentQuestion = data[x];
+        const isInWrongList = currentQuestion && wrongList.some(item => item === currentQuestion || (item.num && item.num === currentQuestion.num && item.path === currentQuestion.path));
+        iAmRightBtn.style.display = isInWrongList ? "block" : "none";
     }
 
     expDiv.style.display = "block";
@@ -2683,6 +2681,15 @@ function updateImage(isResuming = false) {
     try { updateStarButtonState(); } catch (e) { }
     // Update comment count for the new question
     try { updateCommentCount(); } catch (e) { }
+    // Update badge number
+    try {
+        const errorNum = data[x]?.num;
+        const numBadge = document.getElementById("explanation-num-badge");
+        if (numBadge) {
+            numBadge.textContent = errorNum ? `${errorNum}` : "";
+            numBadge.style.display = errorNum ? "block" : "none";
+        }
+    } catch (e) { }
     return true;
 }
 
@@ -3080,5 +3087,54 @@ document.getElementById('commentInput')?.addEventListener('keydown', (e) => {
         sendComment();
     }
 });
+
+async function handleIAmRight() {
+    const currentQuestion = data[x];
+    if (!currentQuestion) return;
+
+    // Find the question in wrongList
+    const idx = wrongList.findIndex(item => item === currentQuestion || (item.num && item.num === currentQuestion.num && item.path === currentQuestion.path));
+    if (idx !== -1) {
+        // Remove from wrongList
+        wrongList.splice(idx, 1);
+        // Add to correctList if not already there
+        if (!correctList.includes(currentQuestion)) {
+            correctList.push(currentQuestion);
+        }
+
+        // Update session stats
+        if (sessionWrong > 0) sessionWrong--;
+        sessionCorrect++;
+
+        // Update UI
+        document.getElementById("wrong").innerText = sessionWrong;
+        document.getElementById("correct").innerText = sessionCorrect;
+
+        // Correct the database stats: finalScore = 0, correctInc = 1, wrongInc = -1
+        try {
+            const result = await writeScore(0, 1, -1);
+            if (result && typeof result.score === 'number') {
+                score = result.score;
+                correct = result.correct;
+                wrong = result.wrong;
+                updateRankLocally();
+            }
+            updateScoreDisplay();
+            saveCurrentProgress();
+        } catch (err) {
+            console.error("[handleIAmRight] Error writing score:", err);
+        }
+
+        showAlertModal("已將此題變更為回答正確！");
+
+        // Hide the button
+        const btn = document.getElementById("iAmRightBtn");
+        if (btn) btn.style.display = "none";
+    } else {
+        showAlertModal("此題尚未被記錄為錯誤。");
+    }
+}
+
+document.getElementById('iAmRightBtn')?.addEventListener('click', handleIAmRight);
 
 init();

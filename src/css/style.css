@@ -1900,6 +1900,35 @@ body.dark-mode .contribution-area button.loading::after {
     box-shadow: none;
 }
 
+.i-am-right-btn {
+    display: block;
+    padding: 10px 22px;
+    font-size: 1rem;
+    font-weight: 500;
+    background-color: transparent;
+    color: var(--accent-blue);
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    align-self: center;
+}
+
+@media (hover: hover) {
+    .i-am-right-btn:hover {
+        background-color: rgba(var(--accent-blue-rgb, 109, 138, 150), 0.08);
+    }
+    
+    body.dark-mode .i-am-right-btn:hover {
+        --accent-blue-rgb: 122, 160, 178;
+    }
+}
+
+.i-am-right-btn:active {
+    opacity: 0.8;
+}
+
+
 .modal {
     display: none;
     position: fixed;
