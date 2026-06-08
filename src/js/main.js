@@ -34,6 +34,9 @@ let isComposing = false;
 let mistakesCount = [];
 let unitStars = [];
 let currentQuestionAccuracyText = "N/A";
+let currentQuestionCorrectCount = 0;
+let currentQuestionTotalCount = 0;
+const statsCache = new Map();
 let currentSubject = null;
 let currentUnitUrl = null;
 let currentUnitName = null;
@@ -795,6 +798,59 @@ async function recordQuestionAttempt(isCorrect) {
     }
 }
 
+function updateAccuracyUI() {
+    const accuracyDisplayEl = document.getElementById("accuracy-display");
+    if (currentQuestionTotalCount > 0) {
+        const percent = Math.round((currentQuestionCorrectCount / currentQuestionTotalCount) * 100);
+        const percentText = `${percent}%`;
+        currentQuestionAccuracyText = percentText;
+        if (accuracyDisplayEl) {
+            accuracyDisplayEl.textContent = percentText;
+        }
+        updateAnswerAccuracyBadge(percentText);
+    } else {
+        currentQuestionAccuracyText = "N/A";
+        if (accuracyDisplayEl) accuracyDisplayEl.textContent = "N/A";
+        updateAnswerAccuracyBadge("N/A");
+    }
+}
+
+async function preloadStatsForIndex(qIndex) {
+    const path = getQuestionStatsPath(qIndex);
+    if (!path) return;
+    if (statsCache.has(path)) return;
+
+    statsCache.set(path, null);
+
+    try {
+        const statsRef = ref(db, path);
+        const snapshot = await get(statsRef);
+        if (snapshot.exists()) {
+            const val = snapshot.val();
+            statsCache.set(path, {
+                correctCount: val.correctCount || 0,
+                totalCount: val.totalCount || 0
+            });
+        } else {
+            statsCache.set(path, {
+                correctCount: 0,
+                totalCount: 0
+            });
+        }
+    } catch (e) {
+        console.error(`[preloadStatsForIndex] Error preloading stats for index ${qIndex}:`, e);
+        statsCache.delete(path);
+    }
+}
+
+function preloadUpcomingStats() {
+    if (!questionQueue.length) return;
+    const count = Math.min(PRELOAD_AHEAD_COUNT, questionQueue.length);
+    for (let i = 0; i < count; i++) {
+        preloadStatsForIndex(questionQueue[i]);
+    }
+}
+
 async function updateQuestionStatsAndProgress() {
     // 1. Update remaining progress
     try {
@@ -816,12 +872,19 @@ async function updateQuestionStatsAndProgress() {
 
     // 2. Fetch and update statistical correct rate for the current question
     try {
-        const accuracyDisplayEl = document.getElementById("accuracy-display");
-        
         const path = getQuestionStatsPath(x);
         if (!path) {
-            currentQuestionAccuracyText = "N/A";
-            if (accuracyDisplayEl) accuracyDisplayEl.textContent = "N/A";
+            currentQuestionCorrectCount = 0;
+            currentQuestionTotalCount = 0;
+            updateAccuracyUI();
+            return;
+        }
+
+        const cached = statsCache.get(path);
+        if (cached) {
+            currentQuestionCorrectCount = cached.correctCount || 0;
+            currentQuestionTotalCount = cached.totalCount || 0;
+            updateAccuracyUI();
             return;
         }
 
@@ -829,23 +892,22 @@ async function updateQuestionStatsAndProgress() {
         const snapshot = await get(statsRef);
         if (snapshot.exists()) {
             const val = snapshot.val();
-            const correctCount = val.correctCount || 0;
-            const totalCount = val.totalCount || 0;
-            if (totalCount > 0) {
-                const percent = Math.round((correctCount / totalCount) * 100);
-                const percentText = `${percent}%`;
-                currentQuestionAccuracyText = percentText;
-                if (accuracyDisplayEl) {
-                    accuracyDisplayEl.textContent = percentText;
-                }
-                updateAnswerAccuracyBadge(percentText);
-                return;
-            }
+            currentQuestionCorrectCount = val.correctCount || 0;
+            currentQuestionTotalCount = val.totalCount || 0;
+        } else {
+            currentQuestionCorrectCount = 0;
+            currentQuestionTotalCount = 0;
         }
-        currentQuestionAccuracyText = "N/A";
-        if (accuracyDisplayEl) accuracyDisplayEl.textContent = "N/A";
+        statsCache.set(path, {
+            correctCount: currentQuestionCorrectCount,
+            totalCount: currentQuestionTotalCount
+        });
+        updateAccuracyUI();
     } catch (e) {
         console.error("[updateQuestionStatsAndProgress] Error updating stats:", e);
+        currentQuestionCorrectCount = 0;
+        currentQuestionTotalCount = 0;
+        updateAccuracyUI();
     }
 }
 
@@ -1197,6 +1259,7 @@ function preloadUpcomingImages() {
     for (let i = 0; i < count; i++) {
         preloadImageAtIndex(questionQueue[i]);
     }
+    preloadUpcomingStats();
 }
 
 function addOrUpdateSpeakButton(answerToSpeak, answerDisplayElement) {
@@ -1505,9 +1568,20 @@ function updateCorrect() {
         })
         .catch(err => console.error("寫入分數或更新排名失敗：", err));
 
+    // Update statistical correct rate locally & immediately
+    currentQuestionTotalCount++;
+    currentQuestionCorrectCount++;
+    const path = getQuestionStatsPath(x);
+    if (path) {
+        statsCache.set(path, {
+            correctCount: currentQuestionCorrectCount,
+            totalCount: currentQuestionTotalCount
+        });
+    }
+    updateQuestionStatsAndProgress();
+
     recordQuestionAttempt(true)
-        .then(() => updateQuestionStatsAndProgress())
-        .catch(err => console.error("更新答對率失敗：", err));
+        .catch(err => console.error("更新 Firebase 答對率失敗：", err));
 }
 function updateWrong() {
     sessionWrong++;
@@ -1539,9 +1613,19 @@ function updateWrong() {
 
     saveUnitMistakesToFirebase(window.currentJsonPath);
 
+    // Update statistical correct rate locally & immediately
+    currentQuestionTotalCount++;
+    const pathWrong = getQuestionStatsPath(x);
+    if (pathWrong) {
+        statsCache.set(pathWrong, {
+            correctCount: currentQuestionCorrectCount,
+            totalCount: currentQuestionTotalCount
+        });
+    }
+    updateQuestionStatsAndProgress();
+
     recordQuestionAttempt(false)
-        .then(() => updateQuestionStatsAndProgress())
-        .catch(err => console.error("更新答對率失敗：", err));
+        .catch(err => console.error("更新 Firebase 答對率失敗：", err));
 }
 function updateUnknown() {
     sessionWrong++;
@@ -2379,7 +2463,8 @@ function checkAns(input, ansArr) {
             .replace(/\barter(ies|y)\b/g, "a")
             .replace(/\bveins?\b/g, "v")
             .replace(/\bligaments?\b/g, "lig")
-            .replace(/\bof\b/g, "");
+            .replace(/\bof\b/g, "")
+            .replace(/\bto\b/g, "");
         const noPunctuation = substituted.replace(/[\p{P}]/gu, " ");
         const words = noPunctuation.trim().split(/\s+/);
         const normalizedWords = words
