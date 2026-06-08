@@ -801,9 +801,10 @@ async function updateQuestionStatsAndProgress() {
         const progressDisplayEl = document.getElementById("progress-display");
         if (progressDisplayEl && Array.isArray(done)) {
             const completed = done.filter(Boolean).length;
+            const current = Math.min(completed + 1, done.length);
             progressDisplayEl.innerHTML = `
                 <div style="display: inline-flex; align-items: center; justify-content: center; position: relative; font-family: 'Outfit', sans-serif;">
-                    <span style="font-size: 1.25rem; font-weight: 800; color: var(--md-sys-color-primary); transform: translateY(-3px); line-height: 1;">${completed}</span>
+                    <span style="font-size: 1.25rem; font-weight: 800; color: var(--md-sys-color-primary); transform: translateY(-3px); line-height: 1;">${current}</span>
                     <span style="font-size: 1.25rem; font-weight: 300; opacity: 0.35; transform: rotate(16deg) scaleY(1.25) translateY(-1px); margin: 0; color: var(--text-secondary); line-height: 1;">/</span>
                     <span style="font-size: 0.9rem; font-weight: 600; opacity: 0.6; transform: translateY(4px); color: var(--text-secondary); line-height: 1;">${done.length}</span>
                 </div>
