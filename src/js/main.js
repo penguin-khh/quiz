@@ -11,7 +11,8 @@ import {
     update,
     onValue,
     push,
-    off
+    off,
+    runTransaction
 } from "https://www.gstatic.com/firebasejs/12.12.1/firebase-database.js";
 import {
     getAuth,
@@ -32,6 +33,7 @@ import { SUBJECT_DATA } from './subjects.js';
 let isComposing = false;
 let mistakesCount = [];
 let unitStars = [];
+let currentQuestionAccuracyText = "N/A";
 let currentSubject = null;
 let currentUnitUrl = null;
 let currentUnitName = null;
@@ -759,6 +761,121 @@ async function removeProgressFromFirebase() {
         return false;
     }
 }
+
+function getQuestionStatsPath(xIndex) {
+    if (!data || xIndex === undefined || !data[xIndex]) return null;
+    const subjectKey = getSubjectKey();
+    const unitKey = toFirebaseSafeKey(window.currentJsonPath);
+    const questionNum = data[xIndex].num || `q-${xIndex}`;
+    return `question-stats/${subjectKey}/${unitKey}/${questionNum}`;
+}
+
+async function recordQuestionAttempt(isCorrect) {
+    if (!window.currentUserUid) return; // Only logged in users contribute to stats
+    const path = getQuestionStatsPath(x);
+    if (!path) return;
+
+    try {
+        const statsRef = ref(db, path);
+        await runTransaction(statsRef, (currentData) => {
+            if (currentData === null) {
+                return {
+                    correctCount: isCorrect ? 1 : 0,
+                    totalCount: 1
+                };
+            } else {
+                return {
+                    correctCount: (currentData.correctCount || 0) + (isCorrect ? 1 : 0),
+                    totalCount: (currentData.totalCount || 0) + 1
+                };
+            }
+        });
+    } catch (error) {
+        console.error("[recordQuestionAttempt] Error:", error);
+    }
+}
+
+async function updateQuestionStatsAndProgress() {
+    // 1. Update remaining progress
+    try {
+        const progressDisplayEl = document.getElementById("progress-display");
+        if (progressDisplayEl && Array.isArray(done)) {
+            const completed = done.filter(Boolean).length;
+            progressDisplayEl.innerHTML = `
+                <div style="display: inline-flex; align-items: center; justify-content: center; position: relative; font-family: 'Outfit', sans-serif;">
+                    <span style="font-size: 1.25rem; font-weight: 800; color: var(--md-sys-color-primary); transform: translateY(-3px); line-height: 1;">${completed}</span>
+                    <span style="font-size: 1.25rem; font-weight: 300; opacity: 0.35; transform: rotate(16deg) scaleY(1.25) translateY(-1px); margin: 0; color: var(--text-secondary); line-height: 1;">/</span>
+                    <span style="font-size: 0.9rem; font-weight: 600; opacity: 0.6; transform: translateY(4px); color: var(--text-secondary); line-height: 1;">${done.length}</span>
+                </div>
+            `;
+        }
+    } catch (e) {
+        console.error("[updateQuestionStatsAndProgress] Error updating progress:", e);
+    }
+
+    // 2. Fetch and update statistical correct rate for the current question
+    try {
+        const accuracyDisplayEl = document.getElementById("accuracy-display");
+        
+        const path = getQuestionStatsPath(x);
+        if (!path) {
+            currentQuestionAccuracyText = "N/A";
+            if (accuracyDisplayEl) accuracyDisplayEl.textContent = "N/A";
+            return;
+        }
+
+        const statsRef = ref(db, path);
+        const snapshot = await get(statsRef);
+        if (snapshot.exists()) {
+            const val = snapshot.val();
+            const correctCount = val.correctCount || 0;
+            const totalCount = val.totalCount || 0;
+            if (totalCount > 0) {
+                const percent = Math.round((correctCount / totalCount) * 100);
+                const percentText = `${percent}%`;
+                currentQuestionAccuracyText = percentText;
+                if (accuracyDisplayEl) {
+                    accuracyDisplayEl.textContent = percentText;
+                }
+                updateAnswerAccuracyBadge(percentText);
+                return;
+            }
+        }
+        currentQuestionAccuracyText = "N/A";
+        if (accuracyDisplayEl) accuracyDisplayEl.textContent = "N/A";
+    } catch (e) {
+        console.error("[updateQuestionStatsAndProgress] Error updating stats:", e);
+    }
+}
+
+function getAccuracyBadge(percentText) {
+    if (!percentText || percentText === "N/A") return '';
+    return `<span class="accuracy-badge" style="margin-left: 8px; padding: 2px 8px; background-color: var(--md-sys-color-primary-container, #e8f0fe); color: #808ca3; border-radius: 8px; font-size: 0.8rem; font-weight: 700; display: inline-flex; align-items: center; vertical-align: middle;">答對率 ${percentText}</span>`;
+}
+
+function updateAnswerAccuracyBadge(percentText) {
+    const showAnsDiv = document.getElementById("showAnswer");
+    if (!showAnsDiv) return;
+    
+    let badge = showAnsDiv.querySelector('.accuracy-badge');
+    if (badge) {
+        if (!percentText || percentText === "N/A") {
+            badge.remove();
+        } else {
+            badge.textContent = `答對率 ${percentText}`;
+        }
+    } else {
+        if (viewing && percentText && percentText !== "N/A") {
+            const badgeHtml = getAccuracyBadge(percentText);
+            const speakBtn = showAnsDiv.querySelector('.speak-answer-icon-button');
+            if (speakBtn) {
+                speakBtn.insertAdjacentHTML('beforebegin', badgeHtml);
+            } else {
+                showAnsDiv.insertAdjacentHTML('beforeend', badgeHtml);
+            }
+        }
+    }
+}
 const signInBtn = document.getElementById('signInBtn');
 function setAuthControlsEnabled(enabled) {
     const openDoc = document.getElementById('openDocBtn');
@@ -1386,6 +1503,10 @@ function updateCorrect() {
             saveCurrentProgress(); // Save progress after answering
         })
         .catch(err => console.error("寫入分數或更新排名失敗：", err));
+
+    recordQuestionAttempt(true)
+        .then(() => updateQuestionStatsAndProgress())
+        .catch(err => console.error("更新答對率失敗：", err));
 }
 function updateWrong() {
     sessionWrong++;
@@ -1416,6 +1537,10 @@ function updateWrong() {
         .catch(err => console.error("寫入分數或更新排名失敗：", err));
 
     saveUnitMistakesToFirebase(window.currentJsonPath);
+
+    recordQuestionAttempt(false)
+        .then(() => updateQuestionStatsAndProgress())
+        .catch(err => console.error("更新答對率失敗：", err));
 }
 function updateUnknown() {
     sessionWrong++;
@@ -1442,6 +1567,9 @@ function updateUnknown() {
         .catch(err => console.error("寫入分數或更新排名失敗：", err));
 
     saveUnitMistakesToFirebase(window.currentJsonPath);
+
+    updateQuestionStatsAndProgress()
+        .catch(err => console.error("更新進度與答對率失敗：", err));
 }
 
 function handleEndOfRound() {
@@ -2353,7 +2481,7 @@ function submitUserAnswer() {
                 return `<span style="color: var(--accent-green);">${ans}</span>`;
             }
             return ans;
-        }).join(' / ');
+        }).join(' / ') + getAccuracyBadge(currentQuestionAccuracyText);
         if (data[x].answer && data[x].answer.length > 0) {
             const primaryAnswerToSpeak = data[x].answer[0];
             if (primaryAnswerToSpeak) {
@@ -2363,7 +2491,7 @@ function submitUserAnswer() {
         updateCorrect();
         showExplanation();
     } else {
-        showAnsDiv.innerHTML = `<span style="color: var(--accent-red);">${userAnswer}</span> <span style="opacity: 0.3; margin: 0 8px;">|</span> ${data[x].answer.join(' / ')}`;
+        showAnsDiv.innerHTML = `<span style="color: var(--accent-red);">${userAnswer}</span> <span style="opacity: 0.3; margin: 0 8px;">|</span> ${data[x].answer.join(' / ')}` + getAccuracyBadge(currentQuestionAccuracyText);
         if (data[x].answer && data[x].answer.length > 0) {
             const primaryAnswerToSpeak = data[x].answer[0];
             if (primaryAnswerToSpeak) {
@@ -2397,7 +2525,7 @@ function showAnswer() {
     var cardAnswerDiv = document.querySelector(".card-answer");
     cardAnswerDiv.style.display = "flex";
 
-    showAnsDiv.innerHTML = data[x].answer.join(' / ');
+    showAnsDiv.innerHTML = data[x].answer.join(' / ') + getAccuracyBadge(currentQuestionAccuracyText);
     if (data[x].answer && data[x].answer.length > 0) {
         const primaryAnswerToSpeak = data[x].answer[0];
         if (primaryAnswerToSpeak) {
@@ -2427,7 +2555,7 @@ function restoreAnswerUI() {
 
     // Determine if it was correct or wrong for display purposes (optional, default to answer display)
     // For simplicity, we just show the standard answer display
-    showAnsDiv.innerHTML = data[x].answer.join(' / ');
+    showAnsDiv.innerHTML = data[x].answer.join(' / ') + getAccuracyBadge(currentQuestionAccuracyText);
     if (data[x].answer && data[x].answer.length > 0) {
         const primaryAnswerToSpeak = data[x].answer[0];
         if (primaryAnswerToSpeak) {
@@ -2681,6 +2809,8 @@ function updateImage(isResuming = false) {
     try { updateStarButtonState(); } catch (e) { }
     // Update comment count for the new question
     try { updateCommentCount(); } catch (e) { }
+    // Update question stats and progress
+    try { updateQuestionStatsAndProgress(); } catch (e) { }
     // Update badge number
     try {
         const errorNum = data[x]?.num;

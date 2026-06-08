@@ -124,15 +124,28 @@
 
             <div class="progress-item !bg-transparent !border-none !shadow-none !cursor-default !gap-1"
                 style="min-width:auto;">
-                <div style="display:flex; align-items:center; gap:8px;">
-                    <span id="score-display" style="font-size:1.5rem; font-weight:800;">0</span>
-                    <span style="opacity:0.2; font-size:1.2rem; font-weight:300;">|</span>
-                    <span id="rank-display"
-                        style="font-size:1.5rem; font-weight:800; color:var(--md-sys-color-primary);">N/A</span>
+                <div style="display:flex; align-items:center; gap:12px;">
+                    <div style="display:flex; flex-direction:column; align-items:center; gap:2px; min-width:45px;">
+                        <span id="score-display" style="font-size:1.5rem; font-weight:800;">0</span>
+                        <span
+                            style="font-size:0.6rem; opacity:0.6; letter-spacing:0.2em; font-weight:700; text-transform:uppercase;">分數</span>
+                    </div>
+                    <span style="opacity:0.2; font-size:1.2rem; font-weight:300; align-self:stretch; display:flex; align-items:center;">|</span>
+                    <div style="display:flex; flex-direction:column; align-items:center; gap:0px; min-width:60px;">
+                        <div id="progress-display" style="height: 1.8rem; display: flex; align-items: center; justify-content: center; overflow: visible;">
+                            -
+                        </div>
+                        <span
+                            style="font-size:0.6rem; opacity:0.6; letter-spacing:0.2em; font-weight:700; text-transform:uppercase; margin-top: 2px;">進度</span>
+                    </div>
+                    <span style="opacity:0.2; font-size:1.2rem; font-weight:300; align-self:stretch; display:flex; align-items:center;">|</span>
+                    <div style="display:flex; flex-direction:column; align-items:center; gap:2px; min-width:45px;">
+                        <span id="rank-display"
+                            style="font-size:1.5rem; font-weight:800; color:var(--md-sys-color-primary);">N/A</span>
+                        <span
+                            style="font-size:0.6rem; opacity:0.6; letter-spacing:0.2em; font-weight:700; text-transform:uppercase;">排名</span>
+                    </div>
                 </div>
-                <span
-                    style="font-size:0.6rem; opacity:0.6; letter-spacing:0.2em; font-weight:700; text-transform:uppercase;">分數
-                    & 排名</span>
             </div>
 
             <div class="progress-item" id="correctArea">
@@ -142,7 +155,9 @@
         </div>
 
         <div class="card-content">
-            <div id="explanation-num-badge" style="position: absolute; top: 16px; left: 16px; z-index: 2; opacity: 0.4; font-size: 0.8rem; color: var(--text-muted); font-weight: 500; pointer-events: none; display: none;"></div>
+            <div id="explanation-num-badge"
+                style="position: absolute; top: 16px; left: 16px; z-index: 2; opacity: 0.4; font-size: 0.8rem; color: var(--text-muted); font-weight: 500; pointer-events: none; display: none;">
+            </div>
             <button id="starToggle" class="star-toggle" aria-label="加入星號">☆</button>
             <div class="loading-screen">
                 <div class="spinner"></div>
