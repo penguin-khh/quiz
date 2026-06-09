@@ -43,6 +43,16 @@ let currentJsonPathGlobal = '';
 let viewingIndex = -1;
 let timerFrameId = null;
 
+function isSameQuestion(q1, q2) {
+    if (!q1 || !q2) return false;
+    if (q1 === q2) return true;
+    if (q1.question && q1.question === q2.question) return true;
+    if (q1.path && q1.path === q2.path) return true;
+    if (q1.num && q1.num === q2.num) return true;
+    return false;
+}
+
+
 // LateX rendering helper
 function renderLatex(element) {
     if (typeof renderMathInElement === 'function') {
@@ -517,23 +527,23 @@ async function viewQuestion(index) {
         }
     }
 
+    // Show 我是對的 only when this confirmed question is in the wrongList
+    const mcIAmRightBtn = document.getElementById('mcIAmRightBtn');
+    if (mcIAmRightBtn) {
+        if (isConfirmed) {
+            const isInWrongList = state.wrongList.some(item => isSameQuestion(item, q));
+            mcIAmRightBtn.style.display = isInWrongList ? 'inline-block' : 'none';
+        } else {
+            mcIAmRightBtn.style.display = 'none';
+        }
+    }
+
     if (index === state.x) {
         // We are on the current active question
         if (backBtn) backBtn.style.display = 'none';
         if (backBtnExpl) backBtnExpl.style.display = 'none';
         if (mcDontKnowBtn) mcDontKnowBtn.style.display = isConfirmed ? 'none' : 'block';
         acceptingAnswers = !isConfirmed;
-
-        // Show 我是對的 only when this confirmed question is in the wrongList
-        const mcIAmRightBtn = document.getElementById('mcIAmRightBtn');
-        if (mcIAmRightBtn) {
-            if (isConfirmed) {
-                const isInWrongList = state.wrongList.some(item => item === q);
-                mcIAmRightBtn.style.display = isInWrongList ? 'inline-block' : 'none';
-            } else {
-                mcIAmRightBtn.style.display = 'none';
-            }
-        }
 
         if (isConfirmed) {
             confirmBtnEl.style.display = 'none';
@@ -664,14 +674,7 @@ function createProgressDots() {
         `;
         
         dot.addEventListener('click', () => {
-            if (!acceptingAnswers || state.done[i]) {
-                viewQuestion(i);
-            } else {
-                state.questionQueue = state.questionQueue.filter(idx => idx !== i);
-                state.x = i;
-                saveCurrentProgress();
-                viewQuestion(i);
-            }
+            viewQuestion(i);
         });
         container.appendChild(dot);
     });
@@ -687,10 +690,11 @@ function updateDotsUI() {
         dot.classList.remove('correct', 'wrong', 'current-progress', 'viewing');
         
         if (state.done[i]) {
-            const q = state.data[i];
-            if (q && q.isCorrect) {
+            const isCorrect = state.correctList.some(q => isSameQuestion(q, state.data[i]));
+            const isWrong = state.wrongList.some(q => isSameQuestion(q, state.data[i]));
+            if (isCorrect) {
                 dot.classList.add('correct');
-            } else {
+            } else if (isWrong) {
                 dot.classList.add('wrong');
             }
         }
@@ -755,7 +759,7 @@ function updateStatsUI(index) {
     // Show 1-based current question number (how many have been seen including current)
     const completed = state.done.filter(Boolean).length;
     const total = state.done.length;
-    const displayNum = Math.min(completed + 1, total);
+    const displayNum = total - (state.questionQueue ? state.questionQueue.length : 0);
     
     if (scoreEl) scoreEl.textContent = state.score;
     if (progressEl) {
@@ -810,7 +814,7 @@ async function handleMcIAmRight() {
     const q = state.data[state.x];
     if (!q) return;
 
-    const idx = state.wrongList.findIndex(item => item === q);
+    const idx = state.wrongList.findIndex(item => isSameQuestion(item, q));
     if (idx === -1) {
         showAlertModal('此題尚未被記錄為錯誤。');
         return;
@@ -818,7 +822,7 @@ async function handleMcIAmRight() {
 
     // Move from wrongList → correctList
     state.wrongList.splice(idx, 1);
-    if (!state.correctList.includes(q)) {
+    if (!state.correctList.some(item => isSameQuestion(item, q))) {
         state.correctList.push(q);
     }
 
@@ -841,6 +845,7 @@ async function handleMcIAmRight() {
     const mcIAmRightBtn = document.getElementById('mcIAmRightBtn');
     if (mcIAmRightBtn) mcIAmRightBtn.style.display = 'none';
     updateStatsUI(state.x);
+    updateDotsUI();
     saveCurrentProgress();
     showAlertModal('已將此題變更為回答正確！');
 }

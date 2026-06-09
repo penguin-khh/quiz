@@ -197,7 +197,7 @@
                 style="display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; width: 100%; margin-top: 12px;">
                 <div style="display: flex; justify-content: flex-start; gap: 8px;">
                     <button id="iAmRightBtn" class="i-am-right-btn" style="display: none;">我是對的</button>
-                    <button id="fcBackProgressBtnExpl" class="i-am-right-btn" style="display: none; background: var(--accent-blue); color: white; border: none;">回當前進度</button>
+                    <button id="fcBackProgressBtnExpl" class="i-am-right-btn" style="display: none; background: var(--accent-blue); color: white; border: none;">回到原題目</button>
                 </div>
                 <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
                     <button id="toggleCommentsInner" class="comment-toggle-btn">
@@ -217,7 +217,7 @@
 
         <div class="bottom-buttons">
             <button id="dontKnow" class="dont-know-button">母災</button>
-            <button id="fcBackProgressBtn" class="dont-know-button" style="display: none; background: var(--accent-blue); color: white; border: none;">回當前進度</button>
+            <button id="fcBackProgressBtn" class="dont-know-button" style="display: none; background: var(--accent-blue); color: white; border: none;">回到原題目</button>
             <button id="toggleComments" class="comment-toggle-btn">
                 <i data-lucide="message-square" class="w-4 h-4"></i>
                 <span class="comment-count-text">留言 (0)</span>
@@ -294,7 +294,7 @@
 
                 <!-- Confirm button right after the last option -->
                 <button id="mcConfirmBtn" class="confirm-button">確定</button>
-                <button id="mcBackProgressBtn" class="dont-know-button" style="display: none; background: var(--accent-blue); color: white; border: none; margin-top: 12px; align-self: flex-end;">回當前進度</button>
+                <button id="mcBackProgressBtn" class="dont-know-button" style="display: none; background: var(--accent-blue); color: white; border: none; margin-top: 12px; align-self: flex-end;">回到原題目</button>
             </div>
 
             <!-- Explanation card INSIDE card-content so it scrolls with the question -->
@@ -304,8 +304,8 @@
                 </div>
                 <div class="card-answer-actions" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
                     <div class="left-actions" style="display: flex; gap: 8px; align-items: center;">
-                        <button id="mcIAmRightBtn" style="display: none;">我是對的</button>
-                        <button id="mcBackProgressBtnExpl" style="display: none;">回當前進度</button>
+                        <button id="mcIAmRightBtn" class="i-am-right-btn" style="display: none;">我是對的</button>
+                        <button id="mcBackProgressBtnExpl" style="display: none;">回到原題目</button>
                     </div>
                     <button id="mcNextBtn">下一題</button>
                 </div>

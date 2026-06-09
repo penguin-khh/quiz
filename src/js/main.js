@@ -1775,7 +1775,8 @@ function startReviewWrong() {
 
     done = new Array(numOfProbs).fill(false);
     resetPreloadState();
-    initializeQuestionQueue();
+    const isMultipleChoice = (data && data.length > 0 && data[0].options !== undefined);
+    initializeQuestionQueue(isMultipleChoice);
     x = -1;
 
     const nextBtn = document.getElementById('next');
@@ -2266,8 +2267,9 @@ if (resumeBtn) {
             }
         } catch (e) { }
 
+        const isMultipleChoice = (prog.data && prog.data.length > 0 && prog.data[0].options !== undefined);
         resetPreloadState();
-        initializeQuestionQueue();
+        initializeQuestionQueue(isMultipleChoice);
 
         // Do not overwrite global all-time stats with unit-specific session stats
 
@@ -2290,7 +2292,6 @@ if (resumeBtn) {
         updateScoreDisplay();
         fetchLeaderboard().catch(err => console.error("[resumeButton] Failed to fetch leaderboard on resume:", err));
 
-        const isMultipleChoice = (prog.data && prog.data.length > 0 && prog.data[0].options !== undefined);
         if (isMultipleChoice) {
             resumeMultipleChoiceQuiz(prog.data, prog.jsonPath, prog.unitName, prog);
         } else {
@@ -2853,7 +2854,8 @@ function nextProb() {
 function pickNewImage() {
     console.log("[pickNewImage] Called. Current 'done' array:", JSON.parse(JSON.stringify(done)));
     if (!questionQueue.length) {
-        initializeQuestionQueue();
+        const isMultipleChoice = (data && data.length > 0 && data[0].options !== undefined);
+        initializeQuestionQueue(isMultipleChoice);
     }
 
     if (!questionQueue.length) {

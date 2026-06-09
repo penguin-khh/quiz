@@ -35,6 +35,16 @@ const iAmRightBtn = document.getElementById("iAmRightBtn");
 let tm;
 const state = getSessionState();
 
+function isSameQuestion(q1, q2) {
+    if (!q1 || !q2) return false;
+    if (q1 === q2) return true;
+    if (q1.question && q1.question === q2.question) return true;
+    if (q1.path && q1.path === q2.path) return true;
+    if (q1.num && q1.num === q2.num) return true;
+    return false;
+}
+
+
 // Swear words for Easter egg
 const lowerCaseSwearWords = [
     "幹", "gan", "fuck", "shit", "bitch", "asshole", "crap", "piss", "dick", "pussy"
@@ -49,6 +59,12 @@ export function startFlashcardQuiz(jsonData, jsonPath, unitName) {
     if (mainHeader) mainHeader.style.display = 'none';
     flashcardContainer.style.display = 'flex';
     document.getElementById('multipleChoiceContainer').style.display = 'none';
+
+    // Show progress bar and hide progress dots in Flashcard mode
+    const progressEl = flashcardContainer.querySelector('.progress');
+    if (progressEl) progressEl.style.display = 'flex';
+    const progressDots = document.getElementById('fcProgressDots');
+    if (progressDots) progressDots.style.display = 'none';
 
     // Setup listener bindings
     setupEventListeners();
@@ -68,6 +84,12 @@ export function resumeFlashcardQuiz(jsonData, jsonPath, unitName, prog) {
     flashcardContainer.style.display = 'flex';
     document.getElementById('multipleChoiceContainer').style.display = 'none';
 
+    // Show progress bar and hide progress dots in Flashcard mode
+    const progressEl = flashcardContainer.querySelector('.progress');
+    if (progressEl) progressEl.style.display = 'flex';
+    const progressDots = document.getElementById('fcProgressDots');
+    if (progressDots) progressDots.style.display = 'none';
+
     // Setup listener bindings
     setupEventListeners();
 
@@ -82,16 +104,31 @@ export function resumeFlashcardQuiz(jsonData, jsonPath, unitName, prog) {
 
 function setupEventListeners() {
     document.removeEventListener("keydown", enterKeyEvent);
-    document.getElementById("submitAnswer").removeEventListener("click", submitUserAnswer);
-    document.getElementById("dontKnow").removeEventListener("click", showAnswer);
-
     document.addEventListener("keydown", enterKeyEvent);
-    document.getElementById("submitAnswer").addEventListener("click", submitUserAnswer);
-    document.getElementById("dontKnow").addEventListener("click", showAnswer);
 
+    // Clone submitAnswer to strip old listeners
+    const submitBtn = document.getElementById("submitAnswer");
+    if (submitBtn) {
+        const newSubmitBtn = submitBtn.cloneNode(true);
+        submitBtn.parentNode.replaceChild(newSubmitBtn, submitBtn);
+        newSubmitBtn.addEventListener("click", submitUserAnswer);
+    }
+
+    // Clone dontKnow to strip old listeners
+    const dontKnowBtn = document.getElementById("dontKnow");
+    if (dontKnowBtn) {
+        const newDontKnowBtn = dontKnowBtn.cloneNode(true);
+        dontKnowBtn.parentNode.replaceChild(newDontKnowBtn, dontKnowBtn);
+        newDontKnowBtn.addEventListener("click", showAnswer);
+    }
+
+    // Clone next to strip old listeners
     const nextButton = document.getElementById("next");
-    nextButton.removeEventListener('click', nextProb);
-    nextButton.addEventListener("click", nextProb);
+    if (nextButton) {
+        const newNextButton = nextButton.cloneNode(true);
+        nextButton.parentNode.replaceChild(newNextButton, nextButton);
+        newNextButton.addEventListener("click", nextProb);
+    }
 
     // Bind Back Progress Buttons
     const backBtn = document.getElementById('fcBackProgressBtn');
@@ -347,7 +384,7 @@ function showExplanation() {
 
     if (iAmRightBtn) {
         const currentQuestion = state.data[state.x];
-        const isInWrongList = currentQuestion && state.wrongList.some(item => item === currentQuestion || (item.num && item.num === currentQuestion.num && item.path === currentQuestion.path));
+        const isInWrongList = currentQuestion && state.wrongList.some(item => isSameQuestion(item, currentQuestion));
         iAmRightBtn.style.display = isInWrongList ? "block" : "none";
     }
 
@@ -520,7 +557,7 @@ function updateStatsUI(index) {
     if (scoreEl) scoreEl.textContent = state.score;
     
     if (progressEl && Array.isArray(state.done)) {
-        const displayIndex = index + 1; 
+        const displayIndex = total - (state.questionQueue ? state.questionQueue.length : 0); 
         progressEl.innerHTML = `
             <div style="display: inline-flex; align-items: center; justify-content: center; position: relative; font-family: 'Outfit', sans-serif;">
                 <span style="font-size: 1.25rem; font-weight: 800; color: var(--md-sys-color-primary); transform: translateY(-3px); line-height: 1;">${displayIndex}</span>
@@ -571,14 +608,7 @@ function createProgressDots() {
         `;
         
         dot.addEventListener('click', () => {
-            if (state.viewing || state.done[i]) {
-                viewQuestion(i);
-            } else {
-                state.questionQueue = state.questionQueue.filter(idx => idx !== i);
-                state.x = i;
-                saveCurrentProgress();
-                viewQuestion(i);
-            }
+            viewQuestion(i);
         });
         container.appendChild(dot);
     });
@@ -594,8 +624,8 @@ function updateDotsUI() {
         dot.classList.remove('correct', 'wrong', 'current-progress', 'viewing');
         
         if (state.done[i]) {
-            const isCorrect = state.correctList.some(q => q === state.data[i] || (q.num && q.num === state.data[i].num && q.path === state.data[i].path));
-            const isWrong = state.wrongList.some(q => q === state.data[i] || (q.num && q.num === state.data[i].num && q.path === state.data[i].path));
+            const isCorrect = state.correctList.some(q => isSameQuestion(q, state.data[i]));
+            const isWrong = state.wrongList.some(q => isSameQuestion(q, state.data[i]));
             if (isCorrect) {
                 dot.classList.add('correct');
             } else if (isWrong) {
@@ -676,8 +706,8 @@ function viewQuestion(index) {
             }
         }
     } else {
-        if (backBtn) backBtn.style.display = isConfirmed ? 'none' : 'block';
-        if (backBtnExpl) backBtnExpl.style.display = isConfirmed ? 'block' : 'none';
+        if (backBtn) backBtn.style.display = 'none';
+        if (backBtnExpl) backBtnExpl.style.display = 'block';
         if (nextBtn) nextBtn.style.display = 'none';
         if (dontKnowBtn) dontKnowBtn.style.display = 'none';
         if (submitBtn) submitBtn.style.display = 'none';
@@ -700,14 +730,14 @@ function restoreAnswerUIForIndex(index) {
     if (!state.data || index === undefined || !state.data[index]) return;
 
     const primaryAns = state.data[index].answer;
-    const isCorrect = state.correctList.some(q => q === state.data[index] || (q.num && q.num === state.data[index].num && q.path === state.data[index].path));
+    const isCorrect = state.correctList.some(q => isSameQuestion(q, state.data[index]));
     const showAnsDiv = document.getElementById("showAnswer");
     
     if (showAnsDiv) {
         if (isCorrect) {
             showAnsDiv.innerHTML = primaryAns.map(ans => `<span style="color: var(--accent-green);">${ans}</span>`).join(' / ') + getAccuracyBadge();
         } else {
-            const isInWrongList = state.wrongList.some(q => q === state.data[index] || (q.num && q.num === state.data[index].num && q.path === state.data[index].path));
+            const isInWrongList = state.wrongList.some(q => isSameQuestion(q, state.data[index]));
             if (isInWrongList) {
                 showAnsDiv.innerHTML = `<span style="color: var(--accent-red);">${primaryAns.join(' / ')}</span>` + getAccuracyBadge();
             } else {
@@ -757,7 +787,7 @@ function showExplanationForIndex(index) {
 
     if (iAmRightBtn) {
         const currentQuestion = state.data[index];
-        const isInWrongList = currentQuestion && state.wrongList.some(item => item === currentQuestion || (item.num && item.num === currentQuestion.num && item.path === currentQuestion.path));
+        const isInWrongList = currentQuestion && state.wrongList.some(item => isSameQuestion(item, currentQuestion));
         iAmRightBtn.style.display = isInWrongList ? "block" : "none";
     }
 

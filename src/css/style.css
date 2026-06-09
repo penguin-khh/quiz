@@ -2521,7 +2521,7 @@ body.dark-mode .contribution-area button.loading::after {
 }
 
 .progress-dot.correct .dot-fill {
-    fill: #0b57d0;
+    fill: #137333;
 }
 
 .progress-dot.wrong .dot-fill {
@@ -2534,19 +2534,19 @@ body.dark-mode .contribution-area button.loading::after {
 
 .progress-dot.current-progress .dot-stroke {
     display: block;
-    stroke: var(--accent-blue, #0b57d0);
+    stroke: #1a73e8;
     stroke-width: 1.5;
 }
 
 .progress-dot.viewing .dot-stroke {
     display: block;
-    stroke: var(--border-secondary, #d3e3fd);
+    stroke: #d2e3fc;
     stroke-width: 1.5;
 }
 
 .progress-dot.current-progress.viewing .dot-stroke {
     display: block;
-    stroke: var(--accent-blue, #0b57d0);
+    stroke: #1a73e8;
     stroke-width: 1.5;
 }
 
@@ -2576,4 +2576,37 @@ body.dark-mode .contribution-area button.loading::after {
     opacity: 1;
     visibility: visible;
     transform: translateX(-50%) translateY(0);
+}
+
+/* Restore markdown list styles overridden by Tailwind CSS preflight */
+#mc-question-text ol,
+#mcExplanationText ol,
+#showExplanation ol,
+#modalBody ol,
+#docContent ol,
+#mc-options-container ol {
+    list-style-type: decimal !important;
+    padding-left: 24px !important;
+    margin: 8px 0 !important;
+}
+
+#mc-question-text ul,
+#mcExplanationText ul,
+#showExplanation ul,
+#modalBody ul,
+#docContent ul,
+#mc-options-container ul {
+    list-style-type: disc !important;
+    padding-left: 24px !important;
+    margin: 8px 0 !important;
+}
+
+#mc-question-text li,
+#mcExplanationText li,
+#showExplanation li,
+#modalBody li,
+#docContent li,
+#mc-options-container li {
+    list-style-type: inherit !important;
+    margin-bottom: 4px !important;
 }
