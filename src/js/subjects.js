@@ -10,4 +10,5 @@ export const SUBJECT_DATA = [
     { year: "三年級", title: "神經解剖學", subtitle: "三下實驗分類", icon: "brain-circuit", url: "/content/y3s2-neuroanatomy-final" },
     { year: "三年級", title: "神經解剖學", subtitle: "三下小考", icon: "brain-circuit", url: "/content/y3s2-neuroanatomy-quiz" },
     { year: "三年級", title: "神經解剖學", subtitle: "三下期末Lab", icon: "brain-circuit", url: "/content/y3s2-neuroanatomy-lab" },
+    { year: "三年級", title: "生理學", subtitle: "三下實驗", icon: "activity", url: "/content/y3s2-physiology-lab" },
 ];

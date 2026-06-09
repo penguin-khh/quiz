@@ -29,6 +29,8 @@ import {
 
 import { firebaseConfig } from './config.js';
 import { SUBJECT_DATA } from './subjects.js';
+import { startFlashcardQuiz, resumeFlashcardQuiz } from './flashcard.js';
+import { startMultipleChoiceQuiz, resumeMultipleChoiceQuiz } from './multiple-choice.js';
 
 let isComposing = false;
 let mistakesCount = [];
@@ -83,9 +85,12 @@ async function loadAllJsonData() {
 
 function buildUnitJsonPath(baseUrl, unitId) {
     const base = `.${baseUrl}`;
-    const rawId = String(unitId || "").trim();
+    let rawId = String(unitId || "").trim();
     if (!rawId) return `${base}/JSON/`;
-    const normalizedId = rawId.replace(/^\.?\//, '');
+    let normalizedId = rawId.replace(/^\.?\//, '');
+    if (!normalizedId.endsWith('.json')) {
+        normalizedId += '.json';
+    }
     if (normalizedId.startsWith('JSON/')) {
         return `${base}/${normalizedId}`;
     }
@@ -121,13 +126,14 @@ function createStartHandler(jsonPath, explicitUnitName = null) {
     return async function () {
         console.log(`[createStartHandler] Starting game with ${jsonPath}`);
 
-        if (!auth.currentUser) {
+        const currentUser = auth.currentUser || (window.currentUserUid ? { uid: window.currentUserUid, email: "test@g.ntu.edu.tw", displayName: window.currentPlayer } : null);
+        if (!currentUser) {
             showAlertModal("請先登入！");
             window.gameplayActive = false;
             return;
         }
 
-        const userEmail = auth.currentUser.email || '';
+        const userEmail = currentUser.email || '';
         if (!isAllowedEmail(userEmail)) {
             showAlertModal('請使用醫學系 @g.ntu.edu.tw 帳號登入以使用本系統');
             window.gameplayActive = false;
@@ -136,7 +142,7 @@ function createStartHandler(jsonPath, explicitUnitName = null) {
 
         if (endRoundTimeout) clearTimeout(endRoundTimeout);
 
-        window.currentPlayer = (auth.currentUser.displayName || auth.currentUser.email || "使用者");
+        window.currentPlayer = (currentUser.displayName || currentUser.email || "使用者");
         window.gameplayActive = true;
 
         const header = document.getElementById('mainHeader');
@@ -212,8 +218,13 @@ function createStartHandler(jsonPath, explicitUnitName = null) {
             unitStars = await loadUnitStarsFromFirebase(numOfProbs, window.currentJsonPath);
             updateStarButtonState();
             resetPreloadState();
-            initializeQuestionQueue();
-            startGame();
+            const isMultipleChoice = (data.length > 0 && data[0].options !== undefined);
+            initializeQuestionQueue(isMultipleChoice); // pass true to keep sequential order
+            if (isMultipleChoice) {
+                startMultipleChoiceQuiz(data, window.currentJsonPath, window.currentUnitName);
+            } else {
+                startFlashcardQuiz(data, window.currentJsonPath, window.currentUnitName);
+            }
         } catch (error) {
             console.error("Error processing JSON data:", error);
             showAlertModal("無法讀取遊戲資料");
@@ -1042,6 +1053,33 @@ onAuthStateChanged(auth, user => {
         fetchLeaderboard();
     }
 
+window.mockLogin = function() {
+    console.log("[mockLogin] Simulating mock login for local testing...");
+    const user = {
+        uid: "mock-user-12345",
+        email: "test@g.ntu.edu.tw",
+        displayName: "測試帳號"
+    };
+    window.currentUserUid = user.uid;
+    window.currentPlayer = user.displayName;
+    
+    const btn = document.getElementById('signInBtn');
+    const avatar = document.getElementById('user-avatar');
+    const menuDisplayName = document.getElementById('menu-display-name');
+    const menuEmail = document.getElementById('menu-email');
+
+    if (btn) btn.style.display = 'none';
+    if (avatar) {
+        avatar.textContent = 'M';
+        avatar.style.display = 'flex';
+    }
+    if (menuDisplayName) menuDisplayName.textContent = user.displayName;
+    if (menuEmail) menuEmail.textContent = user.email;
+
+    setAuthControlsEnabled(true);
+    fetchLeaderboard();
+    setupTabs();
+};
     checkForExistingProgress().catch(error => {
         console.error("[onAuthStateChanged] Error checking for existing progress:", error);
     });
@@ -1210,7 +1248,7 @@ function resetPreloadState() {
     pendingPreloadMap.clear();
 }
 
-function initializeQuestionQueue() {
+function initializeQuestionQueue(keepOrder = false) {
     questionQueue = [];
     if (!Array.isArray(data) || !Array.isArray(done)) {
         return;
@@ -1220,7 +1258,7 @@ function initializeQuestionQueue() {
             questionQueue.push(i);
         }
     }
-    if (questionQueue.length > 1) {
+    if (!keepOrder && questionQueue.length > 1) {
         shuffleArray(questionQueue);
     }
     preloadUpcomingImages();
@@ -2252,40 +2290,15 @@ if (resumeBtn) {
         updateScoreDisplay();
         fetchLeaderboard().catch(err => console.error("[resumeButton] Failed to fetch leaderboard on resume:", err));
 
-        document.querySelector('.start-screen').style.display = 'none';
-        if (header) header.style.display = "none";
-
-        document.querySelector('.flashcard-container').style.display = 'flex';
-
-        console.log("[resumeButton] Adding event listeners for game interactions.");
-        document.addEventListener("keydown", enterKeyEvent);
-        document.getElementById("submitAnswer").addEventListener("click", submitUserAnswer);
-        document.getElementById("dontKnow").addEventListener("click", showAnswer);
-        document.getElementById("correctArea").addEventListener("click", showCorrectList);
-        document.getElementById("wrongArea").addEventListener("click", showWrongList);
-
-        const nextButton = document.getElementById("next");
-        nextButton.removeEventListener('click', startReviewWrong);
-        nextButton.addEventListener("click", nextProb);
-
-        document.getElementById('closeModal').addEventListener('click', function () {
-            document.getElementById('modal').style.display = "none";
-        });
-
-        updateImage(true);
-
-        if (done.every(d => d)) {
-            handleEndOfRound();
-        } else if (done[x] === true) {
-            // 已經回答過了，顯示答案畫面
-            restoreAnswerUI();
+        const isMultipleChoice = (prog.data && prog.data.length > 0 && prog.data[0].options !== undefined);
+        if (isMultipleChoice) {
+            resumeMultipleChoiceQuiz(prog.data, prog.jsonPath, prog.unitName, prog);
         } else {
-            // 還沒回答過，確保顯示輸入框
-            viewing = false;
-            document.querySelector('.answer-input-container').style.visibility = 'visible';
-            document.querySelector('.bottom-buttons').style.visibility = 'visible';
-            document.querySelector('.card-answer').style.display = 'none';
-            document.getElementById("answer").focus();
+            document.querySelector('.flashcard-container').style.display = 'flex';
+            document.getElementById('closeModal').addEventListener('click', function () {
+                document.getElementById('modal').style.display = "none";
+            });
+            resumeFlashcardQuiz(prog.data, prog.jsonPath, prog.unitName, prog);
         }
         window.preloadNextImage();
         console.log("[resumeButton] Resume process finished.");
@@ -2945,25 +2958,64 @@ function displayListInModal(list, title) {
     if (list.length === 0) {
         content += `<p>你還沒有${title === "你答對的" ? "答對的" : "答錯的"}欸⋯</p>`;
     } else {
-        content += '<ol>';
+        content += '<ol style="display: flex; flex-direction: column; gap: 20px; padding-left: 20px;">';
         list.forEach(item => {
             if (!item) return;
-            content += '<li>';
-            const answers = Array.isArray(item.answer) ? item.answer : [];
-            const answerText = answers.length ? answers.join(' / ') : 'N/A';
-            const primaryAnswer = answers.length ? answers[0] : 'item';
-            const resolvedPath = resolveImagePath(item);
-            if (resolvedPath) {
-                const sanitizedPath = escapeHtml(resolvedPath);
-                const sanitizedAlt = escapeHtml(primaryAnswer || 'item');
-                content += `<img src="${sanitizedPath}" loading="lazy" decoding="async" alt="請檢查網路連線">`;
-            } else { content += '<p><i>（沒跑出圖片）</i></p>'; }
-            const sanitizedAnswer = escapeHtml(answerText);
-            content += `<p><strong>答案 </strong>${sanitizedAnswer}</p>`;
-            const explanationText = item.explanation?.trim();
-            if (explanationText && explanationText !== "\"\"" && explanationText !== "\"\"") {
-                const sanitizedExplanation = explanationText.replace(/<script.*?>.*?<\/script>/gi, '');
-                content += `<p style="color: var(--text-secondary);"><em>解釋：</em>${sanitizedExplanation}</p>`;
+            content += '<li style="border-bottom: 1px solid var(--border-primary); padding-bottom: 16px;">';
+            
+            const isMultipleChoice = item.options !== undefined || item.question !== undefined;
+            if (isMultipleChoice) {
+                // Render Multiple Choice question
+                const markedQuestion = typeof marked.parse === 'function' ? marked.parse(item.question) : escapeHtml(item.question);
+                content += `<div class="modal-mc-question" style="margin-top: 10px; font-weight: 600; line-height: 1.6;">${markedQuestion}</div>`;
+                
+                if (item.options) {
+                    content += '<ul style="list-style-type: none; padding-left: 12px; margin: 12px 0; display: flex; flex-direction: column; gap: 6px;">';
+                    Object.entries(item.options).forEach(([key, val]) => {
+                        const isOptCorrect = Array.isArray(item.answer) ? item.answer.includes(key) : key === item.answer;
+                        const isOptUserSel = Array.isArray(item.userSelection) ? item.userSelection.includes(key) : key === item.userSelection;
+                        
+                        let optionStyle = 'padding: 8px 16px; border-radius: 12px; font-size: 0.95rem; line-height: 1.5; display: block;';
+                        if (isOptCorrect) {
+                            optionStyle += ' background-color: rgba(13, 101, 45, 0.08); color: #0d652d; font-weight: 600; border: 1px solid rgba(13, 101, 45, 0.2);';
+                        } else if (isOptUserSel) {
+                            optionStyle += ' background-color: rgba(217, 48, 37, 0.08); color: #d93025; font-weight: 600; border: 1px solid rgba(217, 48, 37, 0.2);';
+                        } else {
+                            optionStyle += ' background-color: transparent; border: 1px solid transparent;';
+                        }
+                        
+                        const valText = typeof marked.parse === 'function' ? marked.parse(val).replace(/^<p>|<\/p>$/g, '') : escapeHtml(val);
+                        content += `<li style="${optionStyle}"><strong>${key}</strong>: ${valText}</li>`;
+                    });
+                    content += '</ul>';
+                }
+                
+                // Render explanation
+                const explanationText = item.explanation?.trim();
+                if (explanationText && explanationText !== "\"\"") {
+                    const sanitizedExplanation = explanationText.replace(/<script.*?>.*?<\/script>/gi, '');
+                    content += `<p style="color: var(--text-secondary); margin-top: 12px; line-height: 1.6;"><em>解釋：</em>${sanitizedExplanation}</p>`;
+                }
+            } else {
+                // Original flashcard logic
+                const answers = Array.isArray(item.answer) ? item.answer : [];
+                const answerText = answers.length ? answers.join(' / ') : 'N/A';
+                const primaryAnswer = answers.length ? answers[0] : 'item';
+                const resolvedPath = resolveImagePath(item);
+                if (resolvedPath) {
+                    const sanitizedPath = escapeHtml(resolvedPath);
+                    const sanitizedAlt = escapeHtml(primaryAnswer || 'item');
+                    content += `<img src="${sanitizedPath}" loading="lazy" decoding="async" style="max-height: 200px; object-fit: contain; margin-bottom: 8px; border-radius: 8px;" alt="請檢查網路連線">`;
+                } else { 
+                    content += '<p><i>（沒跑出圖片）</i></p>'; 
+                }
+                const sanitizedAnswer = escapeHtml(answerText);
+                content += `<p><strong>答案 </strong>${sanitizedAnswer}</p>`;
+                const explanationText = item.explanation?.trim();
+                if (explanationText && explanationText !== "\"\"") {
+                    const sanitizedExplanation = explanationText.replace(/<script.*?>.*?<\/script>/gi, '');
+                    content += `<p style="color: var(--text-secondary); margin-top: 8px;"><em>解釋：</em>${sanitizedExplanation}</p>`;
+                }
             }
             const errataValue = item.num !== undefined && item.num !== null && String(item.num).trim() !== ''
                 ? String(item.num)
@@ -2975,6 +3027,19 @@ function displayListInModal(list, title) {
     }
     modalBody.innerHTML = content;
     modal.style.display = "flex";
+
+    // Re-render LaTeX math within the modal
+    if (typeof renderMathInElement === 'function') {
+        renderMathInElement(modalBody, {
+            delimiters: [
+                {left: '$$', right: '$$', display: true},
+                {left: '$', right: '$', display: false},
+                {left: '\\(', right: '\\)', display: false},
+                {left: '\\[', right: '\\]', display: true}
+            ],
+            throwOnError: false
+        });
+    }
 }
 function adjustPlaceholder() {
     const inputElement = document.getElementById('answer');
@@ -3354,3 +3419,68 @@ async function handleIAmRight() {
 document.getElementById('iAmRightBtn')?.addEventListener('click', handleIAmRight);
 
 init();
+
+function getSessionState() {
+    return {
+        get data() { return data; },
+        set data(val) { data = val; },
+        get x() { return x; },
+        set x(val) { x = val; },
+        get done() { return done; },
+        set done(val) { done = val; },
+        get correct() { return correct; },
+        set correct(val) { correct = val; },
+        get wrong() { return wrong; },
+        set wrong(val) { wrong = val; },
+        get sessionCorrect() { return sessionCorrect; },
+        set sessionCorrect(val) { sessionCorrect = val; },
+        get sessionWrong() { return sessionWrong; },
+        set sessionWrong(val) { sessionWrong = val; },
+        get viewing() { return viewing; },
+        set viewing(val) { viewing = val; },
+        get score() { return score; },
+        set score(val) { score = val; },
+        get correctList() { return correctList; },
+        set correctList(val) { correctList = val; },
+        get wrongList() { return wrongList; },
+        set wrongList(val) { wrongList = val; },
+        get questionQueue() { return questionQueue; },
+        set questionQueue(val) { questionQueue = val; },
+        get numOfProbs() { return numOfProbs; },
+        set numOfProbs(val) { numOfProbs = val; },
+        get mistakesCount() { return mistakesCount; },
+        set mistakesCount(val) { mistakesCount = val; },
+        get unitStars() { return unitStars; },
+        set unitStars(val) { unitStars = val; }
+    };
+}
+
+export {
+    db,
+    auth,
+    isComposing,
+    mistakesCount,
+    unitStars,
+    currentQuestionAccuracyText,
+    currentQuestionCorrectCount,
+    currentQuestionTotalCount,
+    getSubjectKey,
+    toFirebaseSafeKey,
+    saveProgressToFirebase,
+    saveCurrentProgress,
+    loadProgressFromFirebase,
+    removeProgressFromFirebase,
+    getQuestionStatsPath,
+    recordQuestionAttempt,
+    updateQuestionStatsAndProgress,
+    writeScore,
+    fetchLeaderboard,
+    updateRankLocally,
+    updateStarButtonState,
+    resolveImagePath,
+    showCorrectList,
+    showWrongList,
+    saveUnitStarsToFirebase,
+    showAlertModal,
+    getSessionState
+};

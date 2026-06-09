@@ -10,16 +10,39 @@
     <link rel="apple-touch-icon" href="public/assets/icons/apple-touch-icon.png">
     <meta name="description" content="國立臺灣大學醫學系必修課跑臺機">
     <meta name="keywords" content="國立臺灣大學醫學系必修課跑臺機">
+    <script>
+        // Suppress Safari + Firebase long-polling conflict.
+        // Safari extensions inject `SafariAppExtensionPage` into all iframes;
+        // Firebase's JSONP transport also tries to declare the same `var` inside the
+        // same iframe scope, causing a SyntaxError. This does NOT affect functionality
+        // — Firebase automatically retries with WebSocket after the failure.
+        (function () {
+            var _prev = window.onerror;
+            window.onerror = function (msg, src, line, col, err) {
+                if (typeof msg === 'string' && msg.indexOf('SafariAppExtensionPage') !== -1) {
+                    return true; // suppress
+                }
+                if (_prev) return _prev.apply(this, arguments);
+                return false;
+            };
+        })();
+    </script>
     <script type="text/JavaScript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.1/jquery.min.js"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex/dist/contrib/auto-render.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex/dist/katex.min.css">
     <title>臺大醫跑臺機</title>
     <link rel="icon" type="image/svg+xml" href="public/assets/icons/icon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="src/css/style.css">
+    <link rel="stylesheet" href="src/css/style.css?v=1.0.1">
+    <link rel="stylesheet" href="src/css/flashcard.css?v=1.0.1">
+    <link rel="stylesheet" href="src/css/multiple-choice.css?v=1.0.1">
 
 </head>
 
@@ -117,9 +140,9 @@
 
     <div class="flashcard-container">
         <div class="progress">
-            <div class="progress-item" id="wrongArea">
-                <span id="wrong">0</span>
-                <span>錯誤</span>
+            <div class="progress-item" id="correctArea">
+                <span id="correct">0</span>
+                <span>正確</span>
             </div>
 
             <div class="progress-item !bg-transparent !border-none !shadow-none !cursor-default !gap-1"
@@ -131,7 +154,7 @@
                             style="font-size:0.6rem; opacity:0.6; letter-spacing:0.2em; font-weight:700; text-transform:uppercase;">分數</span>
                     </div>
                     <span style="opacity:0.2; font-size:1.2rem; font-weight:300; align-self:stretch; display:flex; align-items:center;">|</span>
-                    <div style="display:flex; flex-direction:column; align-items:center; gap:0px; min-width:60px;">
+                    <div style="display:flex; flex-direction:column; align-items:center; gap:0px; min-width:60px;" id="fc-progress-display-wrapper">
                         <div id="progress-display" style="height: 1.8rem; display: flex; align-items: center; justify-content: center; overflow: visible;">
                             -
                         </div>
@@ -148,13 +171,14 @@
                 </div>
             </div>
 
-            <div class="progress-item" id="correctArea">
-                <span id="correct">0</span>
-                <span>正確</span>
+            <div class="progress-item" id="wrongArea">
+                <span id="wrong">0</span>
+                <span>錯誤</span>
             </div>
         </div>
 
         <div class="card-content">
+            <div id="fcProgressDots" class="progress-dots" style="display: flex; margin-bottom: 16px; justify-content: center; width: 100%;"></div>
             <div id="explanation-num-badge"
                 style="position: absolute; top: 16px; left: 16px; z-index: 2; opacity: 0.4; font-size: 0.8rem; color: var(--text-muted); font-weight: 500; pointer-events: none; display: none;">
             </div>
@@ -171,8 +195,9 @@
             <div id="showExplanation"></div>
             <div class="card-answer-actions"
                 style="display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; width: 100%; margin-top: 12px;">
-                <div style="display: flex; justify-content: flex-start;">
+                <div style="display: flex; justify-content: flex-start; gap: 8px;">
                     <button id="iAmRightBtn" class="i-am-right-btn" style="display: none;">我是對的</button>
+                    <button id="fcBackProgressBtnExpl" class="i-am-right-btn" style="display: none; background: var(--accent-blue); color: white; border: none;">回當前進度</button>
                 </div>
                 <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
                     <button id="toggleCommentsInner" class="comment-toggle-btn">
@@ -192,6 +217,7 @@
 
         <div class="bottom-buttons">
             <button id="dontKnow" class="dont-know-button">母災</button>
+            <button id="fcBackProgressBtn" class="dont-know-button" style="display: none; background: var(--accent-blue); color: white; border: none;">回當前進度</button>
             <button id="toggleComments" class="comment-toggle-btn">
                 <i data-lucide="message-square" class="w-4 h-4"></i>
                 <span class="comment-count-text">留言 (0)</span>
@@ -217,6 +243,78 @@
                     <i data-lucide="send" class="w-5 h-5"></i>
                 </button>
             </div>
+        </div>
+    </div>
+
+    <!-- Multiple Choice Container -->
+    <div id="multipleChoiceContainer" class="flashcard-container multiple-choice-container" style="display:none;">
+        <div class="progress">
+            <div class="progress-item" id="mcCorrectArea" style="cursor: pointer;">
+                <span id="mcCorrect">0</span>
+                <span>正確</span>
+            </div>
+
+            <div class="progress-item !bg-transparent !border-none !shadow-none !cursor-default !gap-1"
+                style="min-width:auto;">
+                <div style="display:flex; align-items:center; gap:12px;">
+                    <div style="display:flex; flex-direction:column; align-items:center; gap:2px; min-width:45px;">
+                        <span id="mc-score-display" style="font-size:1.5rem; font-weight:800;">0</span>
+                        <span style="font-size:0.6rem; opacity:0.6; letter-spacing:0.2em; font-weight:700; text-transform:uppercase;">分數</span>
+                    </div>
+                    <span style="opacity:0.2; font-size:1.2rem; font-weight:300; align-self:stretch; display:flex; align-items:center;">|</span>
+                    <div style="display:flex; flex-direction:column; align-items:center; gap:0px; min-width:60px;" id="mc-progress-display-wrapper">
+                        <div id="mc-progress-display" style="height: 1.8rem; display: flex; align-items: center; justify-content: center; overflow: visible;">
+                            -
+                        </div>
+                        <span style="font-size:0.6rem; opacity:0.6; letter-spacing:0.2em; font-weight:700; text-transform:uppercase; margin-top: 2px;">進度</span>
+                    </div>
+                    <span style="opacity:0.2; font-size:1.2rem; font-weight:300; align-self:stretch; display:flex; align-items:center;">|</span>
+                    <div style="display:flex; flex-direction:column; align-items:center; gap:2px; min-width:45px;">
+                        <span id="mc-rank-display" style="font-size:1.5rem; font-weight:800; color:var(--md-sys-color-primary);">N/A</span>
+                        <span style="font-size:0.6rem; opacity:0.6; letter-spacing:0.2em; font-weight:700; text-transform:uppercase;">排名</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="progress-item" id="mcWrongArea" style="cursor: pointer;">
+                <span id="mcWrong">0</span>
+                <span>錯誤</span>
+            </div>
+        </div>
+
+        <div class="card-content">
+            <div id="mcProgressDots" class="progress-dots" style="display: flex; margin-bottom: 16px; justify-content: center; width: 100%;"></div>
+            <button id="mcStarToggle" class="star-toggle" aria-label="加入星號">☆</button>
+            <!-- Origin badge: absolute bottom-right, same as flashcard -->
+            <div id="mc-origin" style="position: absolute; bottom: 16px; right: 16px; z-index: 2; opacity: 0.45; font-size: 0.75rem; color: var(--text-muted); font-weight: 500; pointer-events: none; display: none;"></div>
+            <div class="question-content" id="mc-question-text"></div>
+            <!-- Wrap options and confirm buttons to align them perfectly to the same right boundary -->
+            <div style="width: 100%; max-width: 720px; margin: 0 auto; display: flex; flex-direction: column;">
+                <div class="options" id="mc-options-container" style="margin-bottom: 24px; width: 100%;"></div>
+
+                <!-- Confirm button right after the last option -->
+                <button id="mcConfirmBtn" class="confirm-button">確定</button>
+                <button id="mcBackProgressBtn" class="dont-know-button" style="display: none; background: var(--accent-blue); color: white; border: none; margin-top: 12px; align-self: flex-end;">回當前進度</button>
+            </div>
+
+            <!-- Explanation card INSIDE card-content so it scrolls with the question -->
+            <div class="card-answer" id="mcExplanationCard" style="display: none;">
+                <div class="card-answer-body">
+                    <div id="mcExplanationText" style="font-size: 1rem; line-height: 1.7; color: var(--text-primary);"></div>
+                </div>
+                <div class="card-answer-actions" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                    <div class="left-actions" style="display: flex; gap: 8px; align-items: center;">
+                        <button id="mcIAmRightBtn" style="display: none;">我是對的</button>
+                        <button id="mcBackProgressBtnExpl" style="display: none;">回當前進度</button>
+                    </div>
+                    <button id="mcNextBtn">下一題</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Keep hidden to preserve keys listener compatibility in multiple-choice.js -->
+        <div class="answer-input-container" style="display: none;">
+            <input id="mcAnswerInput" type="text" placeholder="輸入 A, B, C, D 選擇答案" class="answer-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
         </div>
     </div>
 

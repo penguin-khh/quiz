@@ -1,30 +1,30 @@
 [
     {
-        "id": "../histology-final/D.json",
+        "id": "../../y3s1-histology-final/JSON/D.json",
         "name": "肝膽腸胰"
     },
     {
-        "id": "../histology-final/I.json",
+        "id": "../../y3s1-histology-final/JSON/I.json",
         "name": "皮膚"
     },
     {
-        "id": "../histology-final/L.json",
+        "id": "../../y3s1-histology-final/JSON/L.json",
         "name": "淋巴及血球生成"
     },
     {
-        "id": "../histology-final/O.json",
+        "id": "../../y3s1-histology-final/JSON/O.json",
         "name": "口腔"
     },
     {
-        "id": "../histology-final/R.json",
+        "id": "../../y3s1-histology-final/JSON/R.json",
         "name": "呼吸系統"
     },
     {
-        "id": "../histology-final/S.json",
+        "id": "../../y3s1-histology-final/JSON/S.json",
         "name": "唾腺、食道、胃"
     },
     {
-        "id": "../histology-final/U.json",
+        "id": "../../y3s1-histology-final/JSON/U.json",
         "name": "泌尿系統"
     }
 ]
