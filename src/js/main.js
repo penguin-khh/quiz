@@ -579,7 +579,7 @@ function getSubjectKey(pathOverride) {
 
     if (!path) return "histology"; // Default fallback
 
-    // Extract key from path like "/content/histology-y3s1-mid"
+    // Extract key from path like "/content/y3s1-histology-mid"
     const parts = path.split('/');
     const contentIndex = parts.indexOf('content');
     if (contentIndex !== -1 && parts[contentIndex + 1]) {

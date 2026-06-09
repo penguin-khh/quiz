@@ -8,7 +8,7 @@
 medquiz/
 ├── index.html          # 系統核心程式 (包含題庫目錄註冊與 Firebase 配置)
 ├── content/            # 題庫資源根目錄
-│   └── [subject-folder]/   # 科目資料夾 (例如: anatomy-y3s2-final)
+│   └── [subject-folder]/   # 科目資料夾 (例如: y3s2-anatomy-final)
 │       ├── unit.json       # 單元索引檔 (定義該科目內的所有單元)
 │       ├── JSON/           # 單元題目資料目錄 (.json)
 │       │   ├── B04.json
@@ -21,7 +21,7 @@ medquiz/
 │               └── B05_1.webp
 ```
 
-- **`index.html`**: 系統核心，所有科目的入口皆須於此檔案的 `SUBJECT_DATA` 陣列中進行註冊。
+- **`index.html`**: 系統核心，所有科目的入口皆須於 `src/js/subjects.js` 的 `SUBJECT_DATA` 陣列中進行註冊。
 - **科目資料夾**: 存放於 `content/` 下，命名規範見下文。
 - **`unit.json`**: 科目內的單元索引。
 - **`JSON/`**: 存放格式化題目資料。
@@ -34,9 +34,9 @@ medquiz/
 為了維持系統自動化處理的準確性，請務必遵守以下命名慣例：
 
 ### 1. 科目資料夾命名
-規範格式：`[學科]-[學年][學期]-[考試階段]`
-- 範例：`anatomy-y3s2-final` (大體解剖-三年級下學期-期末考)
-- 範例：`histology-y3s1-mid` (組織學-三年級上學期-期中考)
+規範格式：`[學年][學期]-[學科]-[考試階段]`
+- 範例：`y3s2-anatomy-final` (三年級下學期-大體解剖-期末考)
+- 範例：`y3s1-histology-mid` (三年級上學期-組織學-期中考)
 
 ### 2. 單元檔案與目錄
 - **JSON 檔案**：建議使用簡短代碼或英文描述，如 `B04.json`, `Heart.json`。
@@ -54,7 +54,7 @@ medquiz/
 ## 題庫新增步驟
 
 ### 第一步：建立科目資料夾
-於 `content/` 目錄下建立新資料夾（例如：`neuro-y3s2-mid`）。
+於 `content/` 目錄下建立新資料夾（例如：`y3s2-neuro-mid`）。
 並於該資料夾內建立 `JSON/` 與 `images/` 兩個子目錄。
 
 ### 第二步：配置單元索引檔 `unit.json`
@@ -107,7 +107,7 @@ medquiz/
   title: "神經解剖學", 
   subtitle: "三下期中", 
   icon: "brain", 
-  url: "/content/neuro-y3s2-mid" 
+  url: "/content/y3s2-neuro-mid" 
 },
 ```
 
