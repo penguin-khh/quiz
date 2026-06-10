@@ -1248,7 +1248,10 @@ function resetPreloadState() {
     pendingPreloadMap.clear();
 }
 
-function initializeQuestionQueue(keepOrder = false) {
+function initializeQuestionQueue(keepOrder) {
+    if (keepOrder === undefined) {
+        keepOrder = (data && data.length > 0 && data[0].options !== undefined);
+    }
     questionQueue = [];
     if (!Array.isArray(data) || !Array.isArray(done)) {
         return;
@@ -2212,7 +2215,16 @@ if (resumeBtn) {
             return;
         }
 
-        data = Array.isArray(prog.data) ? prog.data : [];
+        let resumedData = prog.data;
+        if (resumedData && typeof resumedData === 'object' && !Array.isArray(resumedData)) {
+            const arr = [];
+            const keys = Object.keys(resumedData).map(Number).filter(n => !isNaN(n)).sort((a, b) => a - b);
+            keys.forEach(k => {
+                arr.push(resumedData[k]);
+            });
+            resumedData = arr;
+        }
+        data = Array.isArray(resumedData) ? resumedData : [];
         console.log("[resumeButton] Loaded data from progress. Length:", data.length);
         if (data.length === 0) {
             console.error("Resumed data is empty. Clearing progress.");
@@ -2267,7 +2279,7 @@ if (resumeBtn) {
             }
         } catch (e) { }
 
-        const isMultipleChoice = (prog.data && prog.data.length > 0 && prog.data[0].options !== undefined);
+        const isMultipleChoice = (data && data.length > 0 && data[0].options !== undefined);
         resetPreloadState();
         initializeQuestionQueue(isMultipleChoice);
 

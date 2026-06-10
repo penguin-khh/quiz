@@ -173,6 +173,11 @@ export function resumeMultipleChoiceQuiz(jsonData, jsonPath, unitName, prog) {
     setupEventListeners();
     createProgressDots();
 
+    // Ensure the current active question index is not in the queue to prevent duplicate rendering
+    if (state.questionQueue && state.questionQueue.includes(state.x)) {
+        state.questionQueue = state.questionQueue.filter(idx => idx !== state.x);
+    }
+
     if (state.done.every(d => d)) {
         handleEndOfRound();
     } else if (state.done[state.x] === true) {
@@ -299,17 +304,10 @@ function dontKnow() {
     nextBtnEl.style.display = 'block';
 
     const q = state.data[state.x];
+    const isMulti = Array.isArray(q.answer) && q.answer.length > 1;
+    q.userSelection = isMulti ? [] : null;
     q.isCorrect = false;
     state.done[state.x] = true;
-
-    // Apply color highlights to correct options
-    optionsContainerEl.querySelectorAll('.option-button').forEach(btn => {
-        const option = btn.dataset.option;
-        const isOptCorrect = q.isMultiSelect ? q.answer.includes(option) : option === q.answer;
-        if (isOptCorrect) {
-            btn.classList.add('correct');
-        }
-    });
 
     updateWrong();
     viewQuestion(state.x);
@@ -357,7 +355,11 @@ function handleInputTyping(event) {
 function nextQuestion() {
     stopTimer();
     if (state.done.every(d => d)) {
-        handleEndOfRound();
+        if (state.wrongList && state.wrongList.length > 0) {
+            redoWrongQuestions();
+        } else {
+            handleEndOfRound();
+        }
         return;
     }
 
@@ -380,6 +382,44 @@ function nextQuestion() {
     saveCurrentProgress();
 
     viewQuestion(state.x);
+}
+
+function redoWrongQuestions() {
+    console.log("[mc] Redoing wrong questions. Mistakes count:", state.wrongList.length);
+    const wrongQs = [...state.wrongList];
+    
+    // Clean user selections for the new attempt
+    wrongQs.forEach(q => {
+        if (q.userSelection !== undefined) {
+            delete q.userSelection;
+        }
+        if (q.isCorrect !== undefined) {
+            delete q.isCorrect;
+        }
+    });
+
+    state.data = wrongQs;
+    state.done = new Array(wrongQs.length).fill(false);
+    state.wrongList = [];
+    state.correctList = [];
+    state.sessionCorrect = 0;
+    state.sessionWrong = 0;
+
+    state.questionQueue = Array.from({length: wrongQs.length}, (_, i) => i);
+    state.x = state.questionQueue.shift();
+
+    selectedOption = null;
+    selectedOptions = [];
+    acceptingAnswers = true;
+
+    confirmBtnEl.style.display = 'block';
+    confirmBtnEl.disabled = true;
+    nextBtnEl.style.display = 'none';
+    explanationCardEl.style.display = 'none';
+
+    createProgressDots();
+    viewQuestion(state.x);
+    saveCurrentProgress();
 }
 
 async function viewQuestion(index) {
@@ -431,13 +471,29 @@ async function viewQuestion(index) {
             const isConfirmed = state.done[index];
             if (isConfirmed) {
                 const userSel = q.userSelection;
-                const isOptCorrect = q.isMultiSelect ? q.answer.includes(key) : key === q.answer;
-                const isOptSelected = q.isMultiSelect ? (Array.isArray(userSel) && userSel.includes(key)) : key === userSel;
-
-                if (isOptCorrect) {
-                    button.classList.add('correct');
-                } else if (isOptSelected) {
-                    button.classList.add('incorrect');
+                if (q.isMultiSelect) {
+                    const userSelArr = Array.isArray(userSel) ? userSel : [];
+                    if (userSelArr.includes(key)) {
+                        button.classList.add('selected');
+                    }
+                    if (Array.isArray(q.answer) && q.answer.includes(key)) {
+                        if (userSelArr.includes(key)) {
+                            button.classList.add('correct');
+                        } else {
+                            button.classList.add('missing');
+                        }
+                    } else if (userSelArr.includes(key)) {
+                        button.classList.add('incorrect');
+                    }
+                } else {
+                    if (userSel === key) {
+                        button.classList.add('selected');
+                    }
+                    if (key === q.answer) {
+                        button.classList.add('correct');
+                    } else if (userSel === key) {
+                        button.classList.add('incorrect');
+                    }
                 }
             } else {
                 // If it is the current active question and not confirmed, register click listener
@@ -549,6 +605,11 @@ async function viewQuestion(index) {
             confirmBtnEl.style.display = 'none';
             nextBtnEl.style.display = 'block';
             stopTimer();
+            if (state.done.every(d => d) && state.wrongList && state.wrongList.length > 0) {
+                nextBtnEl.textContent = "重做錯題";
+            } else {
+                nextBtnEl.textContent = "下一題";
+            }
         } else {
             confirmBtnEl.style.display = 'block';
             if (q.isMultiSelect) {
@@ -634,15 +695,33 @@ function confirmAnswer() {
     // Apply color highlights to options
     optionsContainerEl.querySelectorAll('.option-button').forEach(btn => {
         const option = btn.dataset.option;
-        btn.classList.remove('selected');
-
-        const isOptCorrect = q.isMultiSelect ? q.answer.includes(option) : option === q.answer;
-        const isOptSelected = q.isMultiSelect ? selectedOptions.includes(option) : option === selectedOption;
-
-        if (isOptCorrect) {
-            btn.classList.add('correct');
-        } else if (isOptSelected) {
-            btn.classList.add('incorrect');
+        
+        if (q.isMultiSelect) {
+            if (selectedOptions.includes(option)) {
+                btn.classList.add('selected');
+            } else {
+                btn.classList.remove('selected');
+            }
+            if (Array.isArray(q.answer) && q.answer.includes(option)) {
+                if (selectedOptions.includes(option)) {
+                    btn.classList.add('correct');
+                } else {
+                    btn.classList.add('missing');
+                }
+            } else if (selectedOptions.includes(option)) {
+                btn.classList.add('incorrect');
+            }
+        } else {
+            if (selectedOption === option) {
+                btn.classList.add('selected');
+            } else {
+                btn.classList.remove('selected');
+            }
+            if (option === q.answer) {
+                btn.classList.add('correct');
+            } else if (selectedOption === option) {
+                btn.classList.add('incorrect');
+            }
         }
     });
 

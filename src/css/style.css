@@ -2607,6 +2607,7 @@ body.dark-mode .contribution-area button.loading::after {
 #modalBody li,
 #docContent li,
 #mc-options-container li {
+    display: list-item !important;
     list-style-type: inherit !important;
     margin-bottom: 4px !important;
 }
