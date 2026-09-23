@@ -66,5 +66,9 @@
     {
         "id": "b11lab.json",
         "name": "B11 實驗小考"
+    },
+    {
+        "id": "b12lab.json",
+        "name": "B12 實驗小考"
     }
 ]
