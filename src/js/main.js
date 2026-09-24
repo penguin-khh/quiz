@@ -2562,12 +2562,12 @@ function submitUserAnswer() {
     console.log("[submitUserAnswer] User answer (raw):", userAnswerRaw, "(lower):", lowerUserAnswer);
 
 
-    if (lowerUserAnswer && lowerCaseSwearWords.some(swearWord => lowerUserAnswer.includes(swearWord))) {
+    /*if (lowerUserAnswer && lowerCaseSwearWords.some(swearWord => lowerUserAnswer.includes(swearWord))) {
         window.open('https://youtu.be/HmIMmFAV4BY', '_blank');
         document.getElementById("answer").value = "";
         console.log("[submitUserAnswer] Swear word detected. Bailing.");
         return;
-    }
+    }*/ //Prevent swear word identification
 
     if (viewing) {
         console.log("[submitUserAnswer] Bailed: viewing is true.");

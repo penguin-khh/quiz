@@ -277,11 +277,11 @@ function submitUserAnswer() {
     var userAnswerRaw = answerInput.value;
     var lowerUserAnswer = userAnswerRaw.replace(/[\p{P}\s]/gu, "").toLowerCase();
 
-    if (lowerUserAnswer && lowerCaseSwearWords.some(swearWord => lowerUserAnswer.includes(swearWord))) {
+    /*if (lowerUserAnswer && lowerCaseSwearWords.some(swearWord => lowerUserAnswer.includes(swearWord))) {
         window.open('https://youtu.be/HmIMmFAV4BY', '_blank');
         answerInput.value = "";
         return;
-    }
+    }*/ //Prevent swear word identification
 
     if (state.viewing) return;
     clearTimeout(tm);
