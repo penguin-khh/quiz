@@ -46,9 +46,11 @@ function isSameQuestion(q1, q2) {
 
 
 // Swear words for Easter egg
-const lowerCaseSwearWords = [
+/*const lowerCaseSwearWords = [
     "幹", "gan", "fuck", "shit", "bitch", "asshole", "crap", "piss", "dick", "pussy"
-];
+];*/
+// But some answers (e.g. "Sympathetic ganglion") become unavaliable
+const lowerCaseSwearWords = [].map(word=>word.toLowerCase());
 
 export function startFlashcardQuiz(jsonData, jsonPath, unitName) {
     console.log("[flashcard] startFlashcardQuiz");
