@@ -1754,6 +1754,8 @@ function handleEndOfRound() {
     }
 }
 
+window.handleEndOfRound = handleEndOfRound;
+
 function startReviewWrong() {
     console.log("[startReviewWrong] Starting review of mistakes.");
     sessionCorrect = 0;
