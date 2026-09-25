@@ -415,6 +415,10 @@ function nextProb() {
     showAnsDiv.innerHTML = "";
     showExplanationDiv.innerHTML = "";
     showExplanationDiv.style.display = "none";
+    const numBadge = document.getElementById("explanation-num-badge");
+    if(numBadge){
+        numBadge.style.display = "none";
+    }
 
     viewQuestion(state.x);
 }
