@@ -1,0 +1,103 @@
+[
+    {
+        "num": "head_01",
+        "path": "head/head_01.webp",
+        "answer": [
+            "External occipital protuberance",
+            "inion"
+        ],
+        "explanation": "所標示的是頭骨後方明顯的單一突起（非條狀的 crest，須注意題目如何標示），所以判斷是 external occipital protuberance。",
+        "description": "（下面）箭頭所指的地方是什麼？"
+    },
+    {
+        "num": "head_02",
+        "path": "head/head_02.webp",
+        "answer": [
+            "Anterior clinoid process"
+        ],
+        "explanation": "看出是 cranial fossa，標示的是前半蝶骨上左右對稱的明顯凸起，推斷是 anterior clinoid process。",
+        "description": "大的紅色箭頭所指的構造叫做什麼？"
+    },
+    {
+        "num": "head_03",
+        "path": "head/head_03.webp",
+        "answer": [
+            "Supraorbital foramen"
+        ],
+        "explanation": "所指的是頭骨眼眶上方的洞，可推斷是 supraorbital foramen。",
+        "description": "箭頭所指構造為？"
+    },
+    {
+        "num": "head_04",
+        "path": "head/head_04.webp",
+        "answer": [
+            "Internal acoustic meatus"
+        ],
+        "explanation": "位於 temporal bone 的 petrous part，並沒有和 external acoustic meatus 相通（external acoustic meatus 到中耳就停下來），與 stylomastoid foramen 相通。",
+        "description": "紅色箭頭所指孔洞為何？"
+    },
+    {
+        "num": "head_05",
+        "path": "head/head_05.webp",
+        "answer": [
+            "Carotid canal"
+        ],
+        "explanation": "在 foramen lacerum 旁邊。",
+        "description": "請問11號是什麼構造？"
+    },
+    {
+        "num": "head_06",
+        "path": "head/head_06.webp",
+        "answer": [
+            "Foramen rotundum"
+        ],
+        "explanation": "(1) 在 greater wing 上靠近 anterior clinoid process，位於 superior orbital fissure 後方的孔洞，連接 pterygopalatine fossa。 (2) 有 CN V2（三叉神經第二個分支，maxillary nerve）。",
+        "description": "請問紅色箭頭所指的構造是什麼？"
+    },
+    {
+        "num": "head_07",
+        "path": "head/head_07.webp",
+        "answer": [
+            "Crista galli"
+        ],
+        "explanation": "為 ethmoid bone 垂直 orbital plate 向上突起，形狀像雞冠。是 falx cerebri 重要的附著點，往下延伸到鼻腔的位置成為 perpendicular plate。",
+        "description": "紅色箭頭所指構造為？"
+    },
+    {
+        "num": "head_08",
+        "path": "head/head_08.webp",
+        "answer": [
+            "Mental foramen"
+        ],
+        "explanation": "位於下顎前方，為 mandibular canal 的出口，inferior alveolar nerve（V3 分支之一）末端由此穿出，為 mental nerve。",
+        "description": "紅色箭頭所指構造為？"
+    },
+    {
+        "num": "head_09",
+        "path": "head/head_09.webp",
+        "answer": [
+            "Lateral pterygoid process",
+            "Lateral pterygoid plate"
+        ],
+        "explanation": "凸出的構造是為了讓咀嚼肌（masticatory muscle）附著，控制嘴巴的閉合。",
+        "description": "黃色箭頭所指為何種構造？"
+    },
+    {
+        "num": "head_10",
+        "path": "head/head_10.webp",
+        "answer": [
+            "Bregma"
+        ],
+        "explanation": "先看出這是 skull 的 superior view，中央可見一條前後走向的 sagittal suture。箭頭所指位置在 sagittal suture 的前端，並與左右橫向延伸的 coronal suture 相交，因此此交會點為 bregma。可用來判斷方向：bregma 在 anterior，lambda 在 posterior。",
+        "description": "請問紅色箭頭所指交界處為何？"
+    },
+    {
+        "num": "head_11",
+        "path": "head/head_11.webp",
+        "answer": [
+            "Frontal crest"
+        ],
+        "explanation": "先判斷此處位於 anterior cranial fossa。紅色箭頭所指為 frontal bone 內面正中線的骨性隆起，因此為 frontal crest。它位在 ethmoid bone 的 crista galli anterior，兩者在顱底正中線前後相接，且都與 falx cerebri 的附著有關。",
+        "description": "請問紅色箭頭所指構造為何？"
+    }
+]

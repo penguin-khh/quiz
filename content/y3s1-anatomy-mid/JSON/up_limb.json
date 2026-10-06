@@ -1,0 +1,75 @@
+[
+    {
+        "num": "up_limb_01",
+        "path": "up_limb/up_limb_01.webp",
+        "answer": [
+            "Pisiform"
+        ],
+        "explanation": "首先確定問的是腕骨（有放整個手掌），位於近端偏小指那側且明顯凸起，可確定是 Pisiform。",
+        "description": "請問紅色標示的是何構造？"
+    },
+    {
+        "num": "up_limb_02",
+        "path": "up_limb/up_limb_02.webp",
+        "answer": [
+            "Lesser tubercle of humerus"
+        ],
+        "explanation": "看骨頭形狀確定是 humerus，題目指的是近端較貼近身體側的突起，因此是 lesser tubercle of humerus。",
+        "description": "請問紅色斜線是何構造？"
+    },
+    {
+        "num": "up_limb_03",
+        "path": "up_limb/up_limb_03.webp",
+        "answer": [
+            "Suprascapular notch"
+        ],
+        "explanation": "看出骨頭是肩胛骨，題目標示的是上方凹下去的小口，推斷是 suprascapular notch。",
+        "description": "標示紅框構造為何？"
+    },
+    {
+        "num": "up_limb_04",
+        "path": "up_limb/up_limb_04.webp",
+        "answer": [
+            "Head of radius"
+        ],
+        "explanation": "從骨頭形狀確定是 radius。",
+        "description": "藍色圈起的構造為何？"
+    },
+    {
+        "num": "up_limb_05",
+        "path": "up_limb/up_limb_05.webp",
+        "answer": [
+            "Styloid process of ulna"
+        ],
+        "explanation": "從 olecranon 的構造可以明顯看出是 ulna，其問的是遠端的突起構造，判斷是 styloid process of ulna（記得寫骨頭名稱）。",
+        "description": "（左邊）標示綠色的構造為？"
+    },
+    {
+        "num": "up_limb_06",
+        "path": "up_limb/up_limb_06.webp",
+        "answer": [
+            "Glenoid cavity",
+            "Glenoid cavity of scapula"
+        ],
+        "explanation": "帽型結構，容納 humerus 的半球狀 proximal end（又稱 head），使其可在範圍內進行旋轉。",
+        "description": "紅圈的結構是？"
+    },
+    {
+        "num": "up_limb_07",
+        "path": "up_limb/up_limb_07.webp",
+        "answer": [
+            "Coronoid process of ulna"
+        ],
+        "explanation": "由整體形狀可判別為ulna的 proximal 端。因此 C 為 ulna 的 coranoid process。記得寫出骨頭名稱，因為四處都有 coronoid process。",
+        "description": "標示C的構造為何？"
+    },
+    {
+        "num": "up_limb_08",
+        "path": "up_limb/up_limb_08.webp",
+        "answer": [
+            "Trochlea of humerus"
+        ],
+        "explanation": "(1) 意思為「滑輪」，trochlear notch of ulna 將其如手掌包覆之。 (2) 位在 humerus 的 medial side，結構由 anterior 延伸到 posterior。",
+        "description": "紅色圈起的構造為？"
+    }
+]

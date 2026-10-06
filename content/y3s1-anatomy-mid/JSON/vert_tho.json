@@ -1,0 +1,39 @@
+[
+    {
+        "num": "vert_tho_01",
+        "path": "vert_tho/vert_tho_01.webp",
+        "answer": [
+            "Xiphoid process",
+            "Xiphoid process of sternum"
+        ],
+        "explanation": "從長直的扁平骨確認是 sternum，而末端尖尖的構造就是 xiphoid process。",
+        "description": "箭頭所指的構造為何？"
+    },
+    {
+        "num": "vert_tho_02",
+        "path": "vert_tho/vert_tho_02.webp",
+        "answer": [
+            "Posterior sacral foramina"
+        ],
+        "explanation": "(1) 為 sacrum 上的孔洞，有兩排，一排四個，spinal nerve 在此分支並穿出。 (2) 相當於典型 vertebrae 的 intervertebral foramen。(3)比較凸的那面，所以是posterior view。",
+        "description": "請問紅線所指的是什麼構造？"
+    },
+    {
+        "num": "vert_tho_03",
+        "path": "vert_tho/vert_tho_03.webp",
+        "answer": [
+            "Lamina of cervical vertebra"
+        ],
+        "explanation": "Pedicle 向後突出連接的兩片寬扁骨板，左右對稱。",
+        "description": "請問紅色區域構造是？（Be specific）"
+    },
+    {
+        "num": "vert_tho_04",
+        "path": "vert_tho/vert_tho_04.webp",
+        "answer": [
+            "Lumbar vertebra"
+        ],
+        "explanation": "(1) vertebral body 較大、process 較短且粗。 (2) Transverse process 沒有 facet。",
+        "description": "以下圖中為何種脊椎？"
+    }
+]

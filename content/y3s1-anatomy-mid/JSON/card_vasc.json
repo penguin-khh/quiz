@@ -1,0 +1,60 @@
+[
+    {
+        "num": "card_vasc_01",
+        "path": "card_vasc/card_vasc_01.webp",
+        "answer": [
+            "Azygos vein",
+            "Azygos v."
+        ],
+        "explanation": "擺放的是人體模型，所指的是貼近胸椎右側的血管，可得知是 azygos v.。",
+        "description": "請寫出綠色箭頭所指構造"
+    },
+    {
+        "num": "card_vasc_02",
+        "path": "card_vasc/card_vasc_02.webp",
+        "answer": [
+            "Basilar artery",
+            "Basilar a."
+        ],
+        "explanation": "左右兩條 vertebral arteries 於腦底（pons 橋腦）處匯集形成。",
+        "description": "綠色箭頭所指的構造為？"
+    },
+    {
+        "num": "card_vasc_03",
+        "path": "card_vasc/card_vasc_03.webp",
+        "answer": [
+            "Right vertebral artery",
+            "Right vertebral a."
+        ],
+        "explanation": "Subclavian artery（鎖骨下動脈）的第一對分支，和 internal carotid artery 一樣在頸部沒有分支。左右兩條椎動脈穿過 C6 至 C1 的 transverse foramen，再通過枕骨大孔（foramen magnum）進入顱內，先於腦底匯合再形成分支。",
+        "description": "圖中綠色的構造為？（穿過頸椎那條直的）"
+    },
+    {
+        "num": "card_vasc_04",
+        "path": "card_vasc/card_vasc_04.webp",
+        "answer": [
+            "Left renal vein",
+            "Left renal v."
+        ],
+        "explanation": "屬於 Veins of abdomen 腹腔靜脈。",
+        "description": "綠色箭頭所指的構造為？"
+    },
+    {
+        "num": "card_vasc_05",
+        "path": "card_vasc/card_vasc_05.webp",
+        "answer": [
+            "Ascending aorta"
+        ],
+        "explanation": "源自左心室向上走，只有一對分支，即兩條冠狀動脈（coronary arteries）自基部分支而出。",
+        "description": "綠色箭頭（較粗的）所指構造為？"
+    },
+    {
+        "num": "card_vasc_06",
+        "path": "card_vasc/card_vasc_06.webp",
+        "answer": [
+            "Tricuspid valve"
+        ],
+        "explanation": "右心房通往右心室的瓣膜，從心室端看狀似降落傘，有彈性且硬度大，防止心室收縮時血液逆流（左二右三）。",
+        "description": "紅色箭頭所指構造為？"
+    }
+]

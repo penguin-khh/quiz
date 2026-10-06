@@ -1,0 +1,65 @@
+[
+    {
+        "num": "low_limb_01",
+        "path": "low_limb/low_limb_01.webp",
+        "answer": [
+            "Calcaneal tuberosity"
+        ],
+        "explanation": "應可看得出是腳骨，其後方有大塊突起便推斷是 calcaneus；此題標示的是後方突起的構造，也就是 calcaneal tuberosity。",
+        "description": "（左下角）紫色區域的構造是什麼？"
+    },
+    {
+        "num": "low_limb_02",
+        "path": "low_limb/low_limb_02.webp",
+        "answer": [
+            "Adductor tubercle"
+        ],
+        "explanation": "先確定是 femur，題目指的是內側較上方的突起（須注意跟 medial condyle 做區分），可推斷是 adductor tubercle（可運用 adductor magnus 在內側幫助記憶）。",
+        "description": "藍點所在的是哪個構造？"
+    },
+    {
+        "num": "low_limb_03",
+        "path": "low_limb/low_limb_03.webp",
+        "answer": [
+            "Greater sciatic notch"
+        ],
+        "explanation": "題目標示的是骨盆邊緣凹下去的部分，其範圍是 ischial spine 與 P.I.I.S.，判斷是 greater sciatic notch。",
+        "description": "紅色標示的構造為何？"
+    },
+    {
+        "num": "low_limb_04",
+        "path": "low_limb/low_limb_04.webp",
+        "answer": [
+            "Medial condyle of tibia"
+        ],
+        "explanation": "看骨頭形狀判斷是 tibia，可利用 medial malleolus 判斷上下左右，確認題目問的是上方內側的大塊突起，便是 medial condyle of tibia。",
+        "description": "（左邊）紅點標示處為何構造？"
+    },
+    {
+        "num": "low_limb_05",
+        "path": "low_limb/low_limb_05.webp",
+        "answer": [
+            "Lateral malleolus"
+        ],
+        "explanation": "從細長的外觀看出是 fibula，題目問的是較尖一端的突起，推斷是 lateral malleolus。補充：判斷 fibula 上下時可以用兩端的關節面做判斷，上方的關節面較垂直骨頭走向（向上接 tibia）；下方則平行骨頭走向（側邊接 talus）。",
+        "description": "（左邊）紫色標示處構造為何？"
+    },
+    {
+        "num": "low_limb_06",
+        "path": "low_limb/low_limb_06.webp",
+        "answer": [
+            "Lesser trochanter of femur"
+        ],
+        "explanation": "看骨頭形狀判斷是 femur，標示的位置是 head 下方的突起，判斷是 lesser trochanter of femur。",
+        "description": "紅色箭頭所指構造為何？"
+    },
+    {
+        "num": "low_limb_07",
+        "path": "low_limb/low_limb_07.webp",
+        "answer": [
+            "Soleal line"
+        ],
+        "explanation": "看骨頭形狀確認為 tibia，所標示構造是近端扁平的區域，推測是後側的 soleal line。（前側的 tibial tuberosity 會是明顯的突起。）",
+        "description": "請寫出標示的構造"
+    }
+]
