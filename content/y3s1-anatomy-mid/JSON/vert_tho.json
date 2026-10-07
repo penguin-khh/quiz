@@ -1,7 +1,7 @@
 [
     {
-        "num": "vert_tho_01",
-        "path": "vert_tho/vert_tho_01.webp",
+        "num": "vert_tho_001",
+        "path": "vert_tho/vert_tho_001.webp",
         "answer": [
             "Xiphoid process",
             "Xiphoid process of sternum"
@@ -10,8 +10,8 @@
         "description": "箭頭所指的構造為何？"
     },
     {
-        "num": "vert_tho_02",
-        "path": "vert_tho/vert_tho_02.webp",
+        "num": "vert_tho_002",
+        "path": "vert_tho/vert_tho_002.webp",
         "answer": [
             "Posterior sacral foramina"
         ],
@@ -19,8 +19,8 @@
         "description": "請問紅線所指的是什麼構造？"
     },
     {
-        "num": "vert_tho_03",
-        "path": "vert_tho/vert_tho_03.webp",
+        "num": "vert_tho_003",
+        "path": "vert_tho/vert_tho_003.webp",
         "answer": [
             "Lamina of cervical vertebra"
         ],
@@ -28,12 +28,429 @@
         "description": "請問紅色區域構造是？（Be specific）"
     },
     {
-        "num": "vert_tho_04",
-        "path": "vert_tho/vert_tho_04.webp",
+        "num": "vert_tho_004",
+        "path": "vert_tho/vert_tho_004.webp",
         "answer": [
             "Lumbar vertebra"
         ],
         "explanation": "(1) vertebral body 較大、process 較短且粗。 (2) Transverse process 沒有 facet。",
         "description": "以下圖中為何種脊椎？"
+    },
+    {
+        "num": "vert_tho_005",
+        "path": "vert_tho/vert_tho_005.webp",
+        "answer": [
+            "Manubrium of sternum"
+        ],
+        "explanation": "Sternum上半部分的骨頭，連接clavicle與1st rib",
+        "description": "紅色標示的地方是什麼？"
+    },
+    {
+        "num": "vert_tho_006",
+        "path": "vert_tho/vert_tho_006.webp",
+        "answer": [
+            "Transverse process"
+        ],
+        "explanation": "vertebrae 有三條process，往旁邊兩側的是Transverse process",
+        "description": "請寫出標示的構造"
+    },
+    {
+        "num": "vert_tho_007",
+        "path": "vert_tho/vert_tho_007.webp",
+        "answer": [
+            "C3-C6",
+            "typical cervical vertebra"
+        ],
+        "explanation": "articular facet朝上，有transverse foramen，spinous process有分岔，可知為cervical vertebra。而此vertebra無特殊構造(如: C1沒有body，C2有dens…等)，為典型頸椎",
+        "description": "這是何種vertebra？（be specific）"
+    },
+    {
+        "num": "vert_tho_008",
+        "path": "vert_tho/vert_tho_008.webp",
+        "answer": [
+            "Anterior sacral foramina"
+        ],
+        "explanation": "sacrum上面的洞，要寫出anterior或posterior",
+        "description": "紅色箭頭所指構造為？"
+    },
+    {
+        "num": "vert_tho_009",
+        "path": "vert_tho/vert_tho_009.webp",
+        "answer": [
+            "Posterior sacral foramina"
+        ],
+        "explanation": "相當於 Intervertebral foramen，有 S1 到S4的Anterior primary rami通過",
+        "description": "綠色所圈的孔洞為何？"
+    },
+    {
+        "num": "vert_tho_010",
+        "path": "vert_tho/vert_tho_010.webp",
+        "answer": [
+            "Lumbar vertebrae"
+        ],
+        "explanation": "可以由以下幾個較明顯的依據判斷該圖為lumbar vertebrae：1.Vertebral body 比 vertebral foramen大許多(個人認為是最主要的判斷依據) 2. Spinous process 為片狀、平行四邊形的Transverse process 變短",
+        "description": "請問下列構造為何？ （Be specific）"
+    },
+    {
+        "num": "vert_tho_011",
+        "path": "vert_tho/vert_tho_011.webp",
+        "answer": [
+            "Superior articular process"
+        ],
+        "explanation": "脊椎骨連接上下之突起即為 articular process",
+        "description": "紅色箭頭所指構造為何？"
+    },
+    {
+        "num": "vert_tho_012",
+        "path": "vert_tho/vert_tho_012.webp",
+        "answer": [
+            "Xiphoid process"
+        ],
+        "explanation": "胸骨最下端之突起即為 Xiphoid process",
+        "description": "紅色箭頭所指構造為何？"
+    },
+    {
+        "num": "vert_tho_013",
+        "path": "vert_tho/vert_tho_013.webp",
+        "answer": [
+            "Lamina"
+        ],
+        "explanation": "Lamina 觀察到它位在脊椎骨的 transverse process跟spinous process 之間，應該是 Lamina。Pedicle 是articular process 跟 body 中間那一段，兩者在此圖中有相當距離。",
+        "description": "此構造？"
+    },
+    {
+        "num": "vert_tho_014",
+        "path": "vert_tho/vert_tho_014.webp",
+        "answer": [
+            "Thoracic vertebra"
+        ],
+        "explanation": "Thoracic vertebra 脊椎本體（Vertebral body）有和肋骨相接用的 costal demifacet；而胸椎（Thoracic vertebrae）上下節的接觸面為垂直地前後平行（相較頸椎是水平地上下平行，活動度會較低；此外，胸椎的Vertebral foramen 較圓而小。",
+        "description": "請問此構造為何（be specific）？"
+    },
+    {
+        "num": "vert_tho_015",
+        "path": "vert_tho/vert_tho_015.webp",
+        "answer": [
+            "Manubrium of sternum"
+        ],
+        "explanation": "Manubrium of sternum 1.最上緣位於正中的凹陷稱為 jugular notch。2.上方的左右兩側各有一個凹陷， 用來連接鎖骨（clavicle）。第一肋骨（R1）的關節處位在鎖骨關節處的下 方。",
+        "description": "這是什麼骨頭？"
+    },
+    {
+        "num": "vert_tho_016",
+        "path": "vert_tho/vert_tho_016.webp",
+        "answer": [
+            "Atlas"
+        ],
+        "explanation": "特點：（1）沒有 vertebral body。（2）沒有 spinous process（變成 posterior tubercle / arch）。（3）整體似一圓圈,脊髓（Spinal cord）穿過中間。",
+        "description": "此骨頭？"
+    },
+    {
+        "num": "vert_tho_017",
+        "path": "vert_tho/vert_tho_017.webp",
+        "answer": [
+            "Cervical vertebra"
+        ],
+        "explanation": "Vertebra區分可由facet面的方向，spinous process有無分岔等等來做判斷，由其cervical又具有transverse foramen，為重要特徵。",
+        "description": "請問這是何種vertebra （be specific）？"
+    },
+    {
+        "num": "vert_tho_018",
+        "path": "vert_tho/vert_tho_018.webp",
+        "answer": [
+            "Spinous process"
+        ],
+        "explanation": "",
+        "description": "此構造？"
+    },
+    {
+        "num": "vert_tho_019",
+        "path": "vert_tho/vert_tho_019.webp",
+        "answer": [
+            "Lumbar vertebra"
+        ],
+        "explanation": "Vertebral body 面積遠大於其三角形的 Vertebral foramen ，用於支撐重量。而 Spinous process 為了 固定，交疊成一整片的形狀。",
+        "description": "這是哪個vertebra？"
+    },
+    {
+        "num": "vert_tho_020",
+        "path": "vert_tho/vert_tho_020.webp",
+        "answer": [
+            "Atlas"
+        ],
+        "explanation": "特點： (1)沒有 vertebral body。 (2)沒有 spinous process （變成 posterior tubercle / arch）。 (3)整體似一圓圈，脊髓（Spinal cord）穿過中間。",
+        "description": "此骨頭為？"
+    },
+    {
+        "num": "vert_tho_021",
+        "path": "vert_tho/vert_tho_021.webp",
+        "answer": [
+            "Transverse process"
+        ],
+        "explanation": "NA",
+        "description": "此線索指的構造為？"
+    },
+    {
+        "num": "vert_tho_022",
+        "path": "vert_tho/vert_tho_022.webp",
+        "answer": [
+            "Sacral hiatus"
+        ],
+        "explanation": "看到融合成一片的脊椎骨，且有四對 foramina 的開口，先判斷是 sacrum bone。在 sacrum bone 的末端開口稱為 Sacral hiatus。",
+        "description": "此構造？"
+    },
+    {
+        "num": "vert_tho_023",
+        "path": "vert_tho/vert_tho_023.webp",
+        "answer": [
+            "Xiphoid process"
+        ],
+        "explanation": "位在胸骨的最下緣，一塊半獨立的東西。",
+        "description": "此構造？"
+    },
+    {
+        "num": "vert_tho_024",
+        "path": "vert_tho/vert_tho_024.webp",
+        "answer": [
+            "Lamina"
+        ],
+        "explanation": "觀察到它位在脊椎骨的 transverse process 跟 spinous process 之間，應該是 Lamina。Pedicle 是 articular process 跟 body 中間那一段，兩者在此圖中有相當距離。",
+        "description": "此構造？"
+    },
+    {
+        "num": "vert_tho_025",
+        "path": "vert_tho/vert_tho_025.webp",
+        "answer": [
+            "Transverse process"
+        ],
+        "explanation": "【出處】08共筆Vol.1 P.11 ",
+        "description": "黑線所指構造？"
+    },
+    {
+        "num": "vert_tho_026",
+        "path": "vert_tho/vert_tho_026.webp",
+        "answer": [
+            "Cervical vertebra"
+        ],
+        "explanation": "具有transverse foramen，articulate facet面朝上下，為bifid spinous process。非C1、C2、C7。 \nC1無vertebral body無spinous process。 \nC2具有dens。 \nC7 spinous process無尾部分岔。\n【出處】08共筆Vol.1 P.16",
+        "description": "此為何種vertebra？ "
+    },
+    {
+        "num": "vert_tho_027",
+        "path": "vert_tho/vert_tho_027.webp",
+        "answer": [
+            "Body of sternum"
+        ],
+        "explanation": "圖片左側較寬的部分為manubrium，右側則為xiphoid process \n【出處】08共筆Vol.1 P.36 ",
+        "description": "綠色區域名稱？ "
+    },
+    {
+        "num": "vert_tho_028",
+        "path": "vert_tho/vert_tho_028.webp",
+        "answer": [
+            "Posterior sacral foramina"
+        ],
+        "explanation": "由片狀上面有許多孔洞判斷為sacrum，又可見許多突起，故為posterior view \n【出處】08共筆Vol.1 P.27",
+        "description": "綠圈所圈的孔洞們？ "
+    },
+    {
+        "num": "vert_tho_029",
+        "path": "vert_tho/vert_tho_029.webp",
+        "answer": [
+            "Atlas"
+        ],
+        "explanation": "具有articular facets，可以承接occipital condyle 【出處】共筆Vol.1 p.17",
+        "description": "此塊骨頭？"
+    },
+    {
+        "num": "vert_tho_030",
+        "path": "vert_tho/vert_tho_030.webp",
+        "answer": [
+            "Superior articular process"
+        ],
+        "explanation": "1. Spinous process 3. Superior articular process 5. Pedicle 6. Vertebral body 8. Transverse costal facet 9. Inferior articular process 【出處】共筆Vol.1 p.12",
+        "description": "構造3？"
+    },
+    {
+        "num": "vert_tho_031",
+        "path": "vert_tho/vert_tho_031.webp",
+        "answer": [
+            "Anterior sacral foramina"
+        ],
+        "explanation": "相當於intervertebral foramen，spinal nerve 在此分支並穿出 【出處】共筆Vol.1 p.26",
+        "description": "這些孔洞？"
+    },
+    {
+        "num": "vert_tho_032",
+        "path": "vert_tho/vert_tho_032.webp",
+        "answer": [
+            "Xiphoid process of sternum",
+            "Xiphisternum"
+        ],
+        "explanation": "是個surface landmark 【出處】共筆Vol.1 p.35",
+        "description": "此構造？"
+    },
+    {
+        "num": "vert_tho_033",
+        "path": "vert_tho/vert_tho_033.webp",
+        "answer": [
+            "Dens"
+        ],
+        "explanation": "樞椎（Axis）本體的向上突起（故樞椎自側面觀為 L 型）",
+        "description": "此構造？（B95）"
+    },
+    {
+        "num": "vert_tho_034",
+        "path": "vert_tho/vert_tho_034.webp",
+        "answer": [
+            "Lamina"
+        ],
+        "explanation": "Pedicle 向後突出連接的兩片寬扁骨板，左右對稱。",
+        "description": "此構造？（粉紅色處）（B95、B98"
+    },
+    {
+        "num": "vert_tho_035",
+        "path": "vert_tho/vert_tho_035.webp",
+        "answer": [
+            "Anterior sacral foramina"
+        ],
+        "explanation": "相當於 Intervertebral foramen，有 S1 到S4的Anterior primary rami通過",
+        "description": "這些孔洞？（B95、B97、B02）"
+    },
+    {
+        "num": "vert_tho_036",
+        "path": "vert_tho/vert_tho_036.webp",
+        "answer": [
+            "Atlas"
+        ],
+        "explanation": "特點：(1)沒有 vertebral body。(2)沒有 spinous process（變成 posterior tubercle / arch）。(3)整體似一圓圈，脊髓（Spinal cord）穿過中間。",
+        "description": "此塊骨頭？（B97、B99、B01）"
+    },
+    {
+        "num": "vert_tho_037",
+        "path": "vert_tho/vert_tho_037.webp",
+        "answer": [
+            "Transverse process"
+        ],
+        "explanation": "Pedicle 與 Lamina 交接處往後外側凸起的構造。典型的脊椎骨一節有兩個，左右各一。",
+        "description": "這個構造？（B97、B02）"
+    },
+    {
+        "num": "vert_tho_038",
+        "path": "vert_tho/vert_tho_038.webp",
+        "answer": [
+            "Lumbar vertebra"
+        ],
+        "explanation": "Vertebral body 面積遠大於其三角形的 Vertebral foramen ，用於支撐重量。而 Spinous process 為了固定，交疊成一整片的形狀。",
+        "description": "這是哪裡的vertebra？（B98）"
+    },
+    {
+        "num": "vert_tho_039",
+        "path": "vert_tho/vert_tho_039.webp",
+        "answer": [
+            "Transverse foramen"
+        ],
+        "explanation": "位在 Transverse process 中央的孔洞（由 Anterior tubercle 和 Posterior tubercle 連接形成），為頸椎（Cervical vertebrae）特有構造，部分會有 Vertebral artery 穿過。",
+        "description": "此構造？（B98、B01）"
+    },
+    {
+        "num": "vert_tho_040",
+        "path": "vert_tho/vert_tho_040.webp",
+        "answer": [
+            "Spinous process"
+        ],
+        "explanation": "nil",
+        "description": "此構造？（B99）"
+    },
+    {
+        "num": "vert_tho_041",
+        "path": "vert_tho/vert_tho_041.webp",
+        "answer": [
+            "Articular facet for rib"
+        ],
+        "explanation": "1.Spinous process3.Superior articular process5.Pedicle6.Vertebral Body8.Transverse process的articular facet for rib9.Inferior articular process",
+        "description": "構造8？（B00）"
+    },
+    {
+        "num": "vert_tho_042",
+        "path": "vert_tho/vert_tho_042.webp",
+        "answer": [
+            "Median sacral crest"
+        ],
+        "explanation": "位於薦椎（Sacrum）後側正中間，相當於各個 Spinous process 的結合，是最明顯的突起。",
+        "description": "此構造？（B00）"
+    },
+    {
+        "num": "vert_tho_043",
+        "path": "vert_tho/vert_tho_043.webp",
+        "answer": [
+            "Axis"
+        ],
+        "explanation": "有 Vertebral body 和 Spinous process，但都很小（C1 至 C3 逐漸變大）。",
+        "description": "此骨頭？（B00、B02）"
+    },
+    {
+        "num": "vert_tho_044",
+        "path": "vert_tho/vert_tho_044.webp",
+        "answer": [
+            "Thoracic vertebra"
+        ],
+        "explanation": "脊椎本體（Vertebral body）有和肋骨相接用的 costal demifacet；而胸椎（Thoracic vertebrae）上下節的接觸面為垂直地前後平行（相較頸椎是水平地上下平行，活動度會較低；此外，胸椎的 Vertebral foramen 較圓而小。",
+        "description": "這是哪裡的vertebra？（B01）"
+    },
+    {
+        "num": "vert_tho_045",
+        "path": "vert_tho/vert_tho_045.webp",
+        "answer": [
+            "Sacral hiatus"
+        ],
+        "explanation": "Vertebral canal 的終點。",
+        "description": "此構造？（B98、B01）"
+    },
+    {
+        "num": "vert_tho_046",
+        "path": "vert_tho/vert_tho_046.webp",
+        "answer": [
+            "Manubrium of sternum"
+        ],
+        "explanation": "1.最上緣位於正中的凹陷稱為 jugular notch。2.上方的左右兩側各有一個凹陷，用來連接鎖骨（clavicle）。3.第一肋骨（R1）的關節處位在鎖骨關節處的下方。",
+        "description": "此部分骨頭名稱？（B95、B97、B01）"
+    },
+    {
+        "num": "vert_tho_047",
+        "path": "vert_tho/vert_tho_047.webp",
+        "answer": [
+            "First rib"
+        ],
+        "explanation": "1. 接在 Sternal manubrium 上，接面較其他肋骨大。2. 上方表面（superior site）不光滑，有兩個凹陷處（groove）和一個突起（tubercle）：(1)Groove for subclavian artery(2)Groove for subclavian vein(3)Scalene tubercle3. 下方表面（inferior site）光滑。",
+        "description": "此骨頭？（B97、B99）"
+    },
+    {
+        "num": "vert_tho_048",
+        "path": "vert_tho/vert_tho_048.webp",
+        "answer": [
+            "Xiphoid process of sternum"
+        ],
+        "explanation": "胸骨最下端之處",
+        "description": "此構造？（B98、B02）"
+    },
+    {
+        "num": "vert_tho_049",
+        "path": "vert_tho/vert_tho_049.webp",
+        "answer": [
+            "Body of sternum"
+        ],
+        "explanation": "nil",
+        "description": "此構造？（B99）"
+    },
+    {
+        "num": "vert_tho_050",
+        "path": "vert_tho/vert_tho_050.webp",
+        "answer": [
+            "Twelfth rib",
+            "R12"
+        ],
+        "explanation": "頭部（head）只有一個完整的關節接面（facet），只與第十二胸椎（T12）本體的 Costal facet 相接，沒有與 Transverse process 關節。",
+        "description": "哪塊骨頭？（B00）"
     }
 ]

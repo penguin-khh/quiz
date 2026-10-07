@@ -1,7 +1,7 @@
 [
     {
-        "num": "head_01",
-        "path": "head/head_01.webp",
+        "num": "head_001",
+        "path": "head/head_001.webp",
         "answer": [
             "External occipital protuberance",
             "inion"
@@ -10,8 +10,8 @@
         "description": "（下面）箭頭所指的地方是什麼？"
     },
     {
-        "num": "head_02",
-        "path": "head/head_02.webp",
+        "num": "head_002",
+        "path": "head/head_002.webp",
         "answer": [
             "Anterior clinoid process"
         ],
@@ -19,8 +19,8 @@
         "description": "大的紅色箭頭所指的構造叫做什麼？"
     },
     {
-        "num": "head_03",
-        "path": "head/head_03.webp",
+        "num": "head_003",
+        "path": "head/head_003.webp",
         "answer": [
             "Supraorbital foramen"
         ],
@@ -28,8 +28,8 @@
         "description": "箭頭所指構造為？"
     },
     {
-        "num": "head_04",
-        "path": "head/head_04.webp",
+        "num": "head_004",
+        "path": "head/head_004.webp",
         "answer": [
             "Internal acoustic meatus"
         ],
@@ -37,8 +37,8 @@
         "description": "紅色箭頭所指孔洞為何？"
     },
     {
-        "num": "head_05",
-        "path": "head/head_05.webp",
+        "num": "head_005",
+        "path": "head/head_005.webp",
         "answer": [
             "Carotid canal"
         ],
@@ -46,8 +46,8 @@
         "description": "請問11號是什麼構造？"
     },
     {
-        "num": "head_06",
-        "path": "head/head_06.webp",
+        "num": "head_006",
+        "path": "head/head_006.webp",
         "answer": [
             "Foramen rotundum"
         ],
@@ -55,8 +55,8 @@
         "description": "請問紅色箭頭所指的構造是什麼？"
     },
     {
-        "num": "head_07",
-        "path": "head/head_07.webp",
+        "num": "head_007",
+        "path": "head/head_007.webp",
         "answer": [
             "Crista galli"
         ],
@@ -64,8 +64,8 @@
         "description": "紅色箭頭所指構造為？"
     },
     {
-        "num": "head_08",
-        "path": "head/head_08.webp",
+        "num": "head_008",
+        "path": "head/head_008.webp",
         "answer": [
             "Mental foramen"
         ],
@@ -73,8 +73,8 @@
         "description": "紅色箭頭所指構造為？"
     },
     {
-        "num": "head_09",
-        "path": "head/head_09.webp",
+        "num": "head_009",
+        "path": "head/head_009.webp",
         "answer": [
             "Lateral pterygoid process",
             "Lateral pterygoid plate"
@@ -83,8 +83,8 @@
         "description": "黃色箭頭所指為何種構造？"
     },
     {
-        "num": "head_10",
-        "path": "head/head_10.webp",
+        "num": "head_010",
+        "path": "head/head_010.webp",
         "answer": [
             "Bregma"
         ],
@@ -92,12 +92,1036 @@
         "description": "請問紅色箭頭所指交界處為何？"
     },
     {
-        "num": "head_11",
-        "path": "head/head_11.webp",
+        "num": "head_011",
+        "path": "head/head_011.webp",
         "answer": [
             "Frontal crest"
         ],
         "explanation": "先判斷此處位於 anterior cranial fossa。紅色箭頭所指為 frontal bone 內面正中線的骨性隆起，因此為 frontal crest。它位在 ethmoid bone 的 crista galli anterior，兩者在顱底正中線前後相接，且都與 falx cerebri 的附著有關。",
         "description": "請問紅色箭頭所指構造為何？"
+    },
+    {
+        "num": "head_012",
+        "path": "head/head_012.webp",
+        "answer": [
+            "Occipital condyle"
+        ],
+        "explanation": "在Foramen magnum（枕骨大孔）兩側的大突起",
+        "description": "標示的構造為何？"
+    },
+    {
+        "num": "head_013",
+        "path": "head/head_013.webp",
+        "answer": [
+            "Styloid process of temporal bone"
+        ],
+        "explanation": "temporal bone小的尖錐形突起",
+        "description": "請問圈圈處是何構造？"
+    },
+    {
+        "num": "head_014",
+        "path": "head/head_014.webp",
+        "answer": [
+            "Dorsum sellae"
+        ],
+        "explanation": "superior view of sphenoid。sella turcica上的dorsum sellae",
+        "description": "標示紅色構造為何？"
+    },
+    {
+        "num": "head_015",
+        "path": "head/head_015.webp",
+        "answer": [
+            "crista galli"
+        ],
+        "explanation": "Cribriform plate中央向上的片狀構造，屬於ethmoid bone",
+        "description": "紅色所標示構造為何？"
+    },
+    {
+        "num": "head_016",
+        "path": "head/head_016.webp",
+        "answer": [
+            "Infraorbital foramen"
+        ],
+        "explanation": "眼窩下面的孔洞，位於maxilla上",
+        "description": "請問箭頭所指構造為何？"
+    },
+    {
+        "num": "head_017",
+        "path": "head/head_017.webp",
+        "answer": [
+            "Medial pterygoid plate"
+        ],
+        "explanation": "Sphenoid側邊有兩對plate，內側的為medial",
+        "description": "請寫出鑷子所指構造"
+    },
+    {
+        "num": "head_018",
+        "path": "head/head_018.webp",
+        "answer": [
+            "Stylomastoid foramen"
+        ],
+        "explanation": "styloid process和mastoid process之間的孔洞",
+        "description": "請問紅匡標示的是什麼構造？"
+    },
+    {
+        "num": "head_019",
+        "path": "head/head_019.webp",
+        "answer": [
+            "Greater palatine foramen"
+        ],
+        "explanation": "口腔頂的後方，大洞為greater，小洞為lesser",
+        "description": "請問以下構造是什麼(紅)？"
+    },
+    {
+        "num": "head_020",
+        "path": "head/head_020.webp",
+        "answer": [
+            "Greater wing of sphenoid bone"
+        ],
+        "explanation": "Sphenoid比較大的那片，有很多洞",
+        "description": "紅色標示的構造為？"
+    },
+    {
+        "num": "head_021",
+        "path": "head/head_021.webp",
+        "answer": [
+            "Internal acoustic meatus"
+        ],
+        "explanation": "注意此孔洞位於temporal bone的petrous part,孔洞下面有temporal bone與 occipital bone 交接處的裂孔 jugular foramen.",
+        "description": "黃色線所標的構造為？"
+    },
+    {
+        "num": "head_022",
+        "path": "head/head_022.webp",
+        "answer": [
+            "jugular foramen"
+        ],
+        "explanation": "要小心區分，不是 carotid canal",
+        "description": "綠色處為何洞？"
+    },
+    {
+        "num": "head_023",
+        "path": "head/head_023.webp",
+        "answer": [
+            "Optic canal"
+        ],
+        "explanation": "此題的視角為俯視，在 lesser wing 下方的第一組孔洞即為 optic canal",
+        "description": "請問紅色箭頭所指的孔洞為？"
+    },
+    {
+        "num": "head_024",
+        "path": "head/head_024.webp",
+        "answer": [
+            "Carotid canal"
+        ],
+        "explanation": "inferior view可觀察到，位於Jugular foramen的anterior side",
+        "description": "問紅色方框構造為何？"
+    },
+    {
+        "num": "head_025",
+        "path": "head/head_025.webp",
+        "answer": [
+            "Crista galli"
+        ],
+        "explanation": "Ethmoid bone上面垂直突起的部分",
+        "description": "問紅色方框構造為何？"
+    },
+    {
+        "num": "head_026",
+        "path": "head/head_026.webp",
+        "answer": [
+            "Condylar process"
+        ],
+        "explanation": "與teporal bone 形成temporomandibular joint",
+        "description": "此構造？"
+    },
+    {
+        "num": "head_027",
+        "path": "head/head_027.webp",
+        "answer": [
+            "Foramen rotundum"
+        ],
+        "explanation": "Sphenoid bone的四個孔洞由前到後為superior orbital fissure, foramen rotundum, foramen ovale, foramen spinosum",
+        "description": "紅色箭頭所指孔洞為何？"
+    },
+    {
+        "num": "head_028",
+        "path": "head/head_028.webp",
+        "answer": [
+            "Inferior nasal concha"
+        ],
+        "explanation": "位於nasal cavity側壁，為獨立的骨頭",
+        "description": "綠色虛線所圍構造為何？"
+    },
+    {
+        "num": "head_029",
+        "path": "head/head_029.webp",
+        "answer": [
+            "Lateral pterygoid plate"
+        ],
+        "explanation": "此為Sphenoid的Posterior view, 可看到兩邊對稱共四片之 pterygoid plate；內外側分別稱為 Medial/Lateral pterygoid plate",
+        "description": "紅色箭頭所指構造為何？"
+    },
+    {
+        "num": "head_030",
+        "path": "head/head_030.webp",
+        "answer": [
+            "Cribriform plate"
+        ],
+        "explanation": "Cribriform plate 位在 anterior cranial fossa，上面都是洞的板狀物就 是 Cribriform plate",
+        "description": "此構造？"
+    },
+    {
+        "num": "head_031",
+        "path": "head/head_031.webp",
+        "answer": [
+            "Occipital condyle of Occipital Bone"
+        ],
+        "explanation": "Occipital condyle 接上 atlas",
+        "description": "此構造？"
+    },
+    {
+        "num": "head_032",
+        "path": "head/head_032.webp",
+        "answer": [
+            "Alveolar process of maxilla"
+        ],
+        "explanation": "Alveolar process of maxilla 不論是上顎還是下顎，長出牙齒的就稱為 alveolar process。記得標明它在上顎（Maxilla）上。",
+        "description": "下列標成綠色的構造為何（be specific）"
+    },
+    {
+        "num": "head_033",
+        "path": "head/head_033.webp",
+        "answer": [
+            "Anterior clinoid process"
+        ],
+        "explanation": "Anterior clinoid process為 lesser wing 往後方延伸的兩根突起",
+        "description": "綠色構造為？"
+    },
+    {
+        "num": "head_034",
+        "path": "head/head_034.webp",
+        "answer": [
+            "Sella turcica",
+            "hypophyseal fossa"
+        ],
+        "explanation": "Sphenoid Bone由前面的突起 tuberculum sellae、後面的突起 dorsum sellae、以及中間 U 字形凹陷下去的 hypophyseal fossa（=pituitary fossa,垂體窩）所構成，為一個鞍型的凹槽結構。hypophyseal fossa 內裝有腦垂體（pituitary gland）。",
+        "description": "綠箭頭所指？"
+    },
+    {
+        "num": "head_035",
+        "path": "head/head_035.webp",
+        "answer": [
+            "Medial pterygoid plate"
+        ],
+        "explanation": "先注意到這是從顱底往前上方看。此時看到的空間應該是咽部（pharynx），圖片中央的兩個對稱孔洞即是鼻腔通到鼻咽的開口。位在鼻腔偏後方的 lateral wall，又有兩個分支的骨頭應是 sphenoid bone，靠內側的分支稱為 medial pterygoid plate。",
+        "description": "此鑷子指的構造？"
+    },
+    {
+        "num": "head_036",
+        "path": "head/head_036.webp",
+        "answer": [
+            "Supraorbital foramen"
+        ],
+        "explanation": "從前方觀看（anterior view）,位於眼框上緣偏內側的小凹陷（或孔洞）",
+        "description": "此孔洞？"
+    },
+    {
+        "num": "head_037",
+        "path": "head/head_037.webp",
+        "answer": [
+            "Horizontal plate of palatine bone"
+        ],
+        "explanation": "",
+        "description": "紅框內構造名稱？"
+    },
+    {
+        "num": "head_038",
+        "path": "head/head_038.webp",
+        "answer": [
+            "Foramen ovale",
+            "superior view"
+        ],
+        "explanation": "頭部的每個孔洞都要記住，包括經過的神經、血管等等。",
+        "description": "請問4號結構是？"
+    },
+    {
+        "num": "head_039",
+        "path": "head/head_039.webp",
+        "answer": [
+            "Dorsum sellae"
+        ],
+        "explanation": "構成 Sella turcica 的後側。",
+        "description": "請問箭頭所指的構造？"
+    },
+    {
+        "num": "head_040",
+        "path": "head/head_040.webp",
+        "answer": [
+            "Carotid canal"
+        ],
+        "explanation": "位在 Occipital condyle 的前方外側（anterior lateral site）、Jugular foramen 的前方。",
+        "description": "請問50號結構是？"
+    },
+    {
+        "num": "head_041",
+        "path": "head/head_041.webp",
+        "answer": [
+            "Coronoid process of mandible"
+        ],
+        "explanation": "先判斷此為mandible，側上方有兩個process，前方為coronoid process，後方為condyloid process。",
+        "description": "所指構造（be specific）？"
+    },
+    {
+        "num": "head_042",
+        "path": "head/head_042.webp",
+        "answer": [
+            "Lateral pterygoid plate"
+        ],
+        "explanation": "此為口腔upper jaw的view，紅箭頭所指構造與較內側的medial pterygoid plate夾約60度，形成fossa。",
+        "description": "紅箭頭所指？"
+    },
+    {
+        "num": "head_043",
+        "path": "head/head_043.webp",
+        "answer": [
+            "Incisive foramen"
+        ],
+        "explanation": "與上一題的view一樣，也可稱為Incisive fossa，不難判斷，但有可能會漏背到。",
+        "description": "紅箭頭所指？"
+    },
+    {
+        "num": "head_044",
+        "path": "head/head_044.webp",
+        "answer": [
+            "Mandibular fossa"
+        ],
+        "explanation": "在middle cranial fossa的外側，相當大的凹陷，condyloid process of mandible套在上，前方有作為煞車的articular tubercle。",
+        "description": "紅箭頭所指？"
+    },
+    {
+        "num": "head_045",
+        "path": "head/head_045.webp",
+        "answer": [
+            "Foramen ovale"
+        ],
+        "explanation": "可能背到同一題，也有可能是不同的view，由相對位置與驚嘆號的樣子可判斷。",
+        "description": "紅箭頭所指？"
+    },
+    {
+        "num": "head_046",
+        "path": "head/head_046.webp",
+        "answer": [
+            "Occipital condyle"
+        ],
+        "explanation": "接上 atlas",
+        "description": "此構造為？"
+    },
+    {
+        "num": "head_047",
+        "path": "head/head_047.webp",
+        "answer": [
+            "Styloid process of temporal bone"
+        ],
+        "explanation": "NA",
+        "description": "此構造為？"
+    },
+    {
+        "num": "head_048",
+        "path": "head/head_048.webp",
+        "answer": [
+            "Carotid canal"
+        ],
+        "explanation": "位在 Occipital condyle 的前方外側（anterior lateral site）、Jugular foramen 的前方。",
+        "description": "此孔洞為？"
+    },
+    {
+        "num": "head_049",
+        "path": "head/head_049.webp",
+        "answer": [
+            "Jugular foramen"
+        ],
+        "explanation": "此為去除mandible的inferior view，與styloid process約位在同一直線上，且孔洞較大的就是jugular vein通過的jugular foramen",
+        "description": "此孔洞為？"
+    },
+    {
+        "num": "head_050",
+        "path": "head/head_050.webp",
+        "answer": [
+            "Supraorbital foramen"
+        ],
+        "explanation": "從前方觀看（anterior view），位於眼框上緣偏內側 的小凹陷（或孔洞）",
+        "description": "此孔洞為？"
+    },
+    {
+        "num": "head_051",
+        "path": "head/head_051.webp",
+        "answer": [
+            "Greater palatine foramen"
+        ],
+        "explanation": "位於 Horizontal plate of palatine 的後方外側（posterior lateral site）。",
+        "description": "此孔洞為？"
+    },
+    {
+        "num": "head_052",
+        "path": "head/head_052.webp",
+        "answer": [
+            "Medial pterygoid plate"
+        ],
+        "explanation": "先注意到這是從顱底往前上方看。此時看到的空 間應該是咽部（pharynx），圖片中央的兩個對稱 孔洞即是鼻腔通到鼻咽的開口。位在鼻腔偏後方 的 lateral wall，又有兩個分支的骨頭應是 sphenoid bone，靠內側的分支稱為 medial pterygoid plate。",
+        "description": "此鑷子指的構造為？"
+    },
+    {
+        "num": "head_053",
+        "path": "head/head_053.webp",
+        "answer": [
+            "Inion"
+        ],
+        "explanation": "枕骨外部表面的明顯突起，大約位在正中間",
+        "description": "此鑷子指的構造為？"
+    },
+    {
+        "num": "head_054",
+        "path": "head/head_054.webp",
+        "answer": [
+            "axis"
+        ],
+        "explanation": "首先應可判斷出這是脊椎骨。再由三角形孔洞、兩邊有 transverse foramen 判斷它是 C-spine。再觀察到它有 dens 的構造，因此知道是 C2。",
+        "description": "此塊骨頭？"
+    },
+    {
+        "num": "head_055",
+        "path": "head/head_055.webp",
+        "answer": [
+            "Internal acoustic meatus"
+        ],
+        "explanation": "位在 temporal bone 的 petrous part，可知這個孔洞接著要通到內耳，因此是 Int. acoustic meatus。",
+        "description": "此孔洞？"
+    },
+    {
+        "num": "head_056",
+        "path": "head/head_056.webp",
+        "answer": [
+            "Medial pterygoid plate"
+        ],
+        "explanation": "先注意到這是從顱底往前上方看。此時看到的空間應該是咽部（pharynx），圖片中央的兩個對稱孔洞即是鼻腔通到鼻咽的開口。位在鼻腔偏後方的 lateral wall，又有兩個分支的骨頭應是 sphenoid bone，靠內側的分支稱為 medial pterygoid plate。",
+        "description": "此片狀構造？"
+    },
+    {
+        "num": "head_057",
+        "path": "head/head_057.webp",
+        "answer": [
+            "Jugular foramen"
+        ],
+        "explanation": "注意到此孔洞位在 temporal bone 跟occipital bone 接合處的裂縫，故應為 Jugular foramen。",
+        "description": "此孔洞？"
+    },
+    {
+        "num": "head_058",
+        "path": "head/head_058.webp",
+        "answer": [
+            "Dorsum sellae"
+        ],
+        "explanation": "看到該構造位在sphenoid bone 上，可知它應是 sella turcica 的一部分。其中央凹陷靠 posterior 側的突起便稱為 Dorsum sellae。",
+        "description": "此構造？"
+    },
+    {
+        "num": "head_059",
+        "path": "head/head_059.webp",
+        "answer": [
+            "Cribriform plate"
+        ],
+        "explanation": "位在 anterior cranial fossa，上面都是洞的板狀物就是 Cribriform plate。",
+        "description": "此構造？"
+    },
+    {
+        "num": "head_060",
+        "path": "head/head_060.webp",
+        "answer": [
+            "Foramen rotundum"
+        ],
+        "explanation": "該孔洞的 medial side 有 sellae turcica；anterior side 有 sup. orbital fissure；位在sphenoid bone 上，因此應該是 Foramen rotundum。注意它的開口方向是往前下方通到 pterygopalatine fossa，而不是正下方。",
+        "description": "此構造？"
+    },
+    {
+        "num": "head_061",
+        "path": "head/head_061.webp",
+        "answer": [
+            "Mental foramen"
+        ],
+        "explanation": "位在下顎的 anterior side。",
+        "description": "此構造？"
+    },
+    {
+        "num": "head_062",
+        "path": "head/head_062.webp",
+        "answer": [
+            "Coronoid process of mandible"
+        ],
+        "explanation": "Mandible 上，張嘴時沒有被卡住的 process，應是 Coronoid process。",
+        "description": "此構造？"
+    },
+    {
+        "num": "head_063",
+        "path": "head/head_063.webp",
+        "answer": [
+            "Alveolar process of maxilla"
+        ],
+        "explanation": "不論是上顎還是下顎，長出牙齒的就稱為 alveolar process。記得標明它在上顎（Maxilla）上。",
+        "description": "此構造？"
+    },
+    {
+        "num": "head_064",
+        "path": "head/head_064.webp",
+        "answer": [
+            "Foramen ovale"
+        ],
+        "explanation": "在Foramen rotundum後方的橢圓形孔洞 \n【出處】08共筆Vol.2 P.30 ",
+        "description": "綠色區域孔洞？ "
+    },
+    {
+        "num": "head_065",
+        "path": "head/head_065.webp",
+        "answer": [
+            "Zygomatic process of maxillary bone"
+        ],
+        "explanation": "由下方連接牙齒可判斷此為maxillary bone，而紅色部分為連接zygomatic bone的突出 \n【出處】08共筆Vol.2 P.17 ",
+        "description": "紅色區域構造？ "
+    },
+    {
+        "num": "head_066",
+        "path": "head/head_066.webp",
+        "answer": [
+            "Jugular foramen"
+        ],
+        "explanation": "此為去除mandible顱骨的inferior view，與styloid process約位在同一直線上，且孔洞較大的就是jugular vein通過的jugular foramen \n【出處】08共筆Vol.2 P.32 ",
+        "description": "綠色區域孔洞？"
+    },
+    {
+        "num": "head_067",
+        "path": "head/head_067.webp",
+        "answer": [
+            "Optic canal"
+        ],
+        "explanation": "2. Greater wing of sphenoid \n3. Superior orbital fissure \n4. Lesser wing of sphenoid \n【出處】07共筆Vol.3 P.11 ",
+        "description": "1號孔洞？ "
+    },
+    {
+        "num": "head_068",
+        "path": "head/head_068.webp",
+        "answer": [
+            "Posterior clinoid process"
+        ],
+        "explanation": "dorsum sellae上的兩個突起 \n【出處】08共筆Vol.2 P.27 ",
+        "description": "紅圈所圈構造？ "
+    },
+    {
+        "num": "head_069",
+        "path": "head/head_069.webp",
+        "answer": [
+            "Supraorbital notch"
+        ],
+        "explanation": "為 superciliary arch 上面的缺口，supraorbital n.（V1的分支）通過 【出處】共筆Vol.2 p.17",
+        "description": "此構造？"
+    },
+    {
+        "num": "head_070",
+        "path": "head/head_070.webp",
+        "answer": [
+            "Medial pterygoid plate"
+        ],
+        "explanation": "下方有hamulus勾狀突起 【出處】共筆Vol.3 p.21",
+        "description": "此片狀構造？"
+    },
+    {
+        "num": "head_071",
+        "path": "head/head_071.webp",
+        "answer": [
+            "Carotid canal"
+        ],
+        "explanation": "在 foramen lacerum 旁邊，internal carotid artery (ICA)通過 【出處】共筆Vol.2 p.25",
+        "description": "鎳子比的孔洞？"
+    },
+    {
+        "num": "head_072",
+        "path": "head/head_072.webp",
+        "answer": [
+            "Hypoglossal canal"
+        ],
+        "explanation": "通過hypoglossal n.(XII) 【出處】共筆Vol.2 p.34",
+        "description": "此構造？（B00）"
+    },
+    {
+        "num": "head_073",
+        "path": "head/head_073.webp",
+        "answer": [
+            "Foramen spinosum"
+        ],
+        "explanation": "middle meningeal a.通過 【出處】共筆Vol.2 p.30",
+        "description": "此構造？"
+    },
+    {
+        "num": "head_074",
+        "path": "head/head_074.webp",
+        "answer": [
+            "Superior orbital fissure"
+        ],
+        "explanation": "通過oculomotor n.(III)、trochlear n.(IV)、ophthalmic n.(V1)、abducens n.(VI) 【出處】共筆Vol.2 p.30",
+        "description": "此構造？"
+    },
+    {
+        "num": "head_075",
+        "path": "head/head_075.webp",
+        "answer": [
+            "Anterior clinoid process"
+        ],
+        "explanation": "lesser wing 往後方延伸的兩根突起 【出處】共筆Vol.2 p.23",
+        "description": "此構造？"
+    },
+    {
+        "num": "head_076",
+        "path": "head/head_076.webp",
+        "answer": [
+            "Internal acoustic meatus"
+        ],
+        "explanation": "有facial n.(VII)和vestibulocochlear n.(VIII)通過。其中facial n.再從stylomastoid foramen穿出 【出處】共筆Vol.2 p.32",
+        "description": "此構造？"
+    },
+    {
+        "num": "head_077",
+        "path": "head/head_077.webp",
+        "answer": [
+            "Coronoid process of mandible"
+        ],
+        "explanation": "【出處】共筆Vol.3 p.22",
+        "description": "此構造？"
+    },
+    {
+        "num": "head_078",
+        "path": "head/head_078.webp",
+        "answer": [
+            "Carotid canal"
+        ],
+        "explanation": "1.最上緣位於正中的凹陷稱為 jugular notch。2.上方的左右兩側各有一個凹陷，用來連接鎖骨（clavicle）。3.第一肋骨（R1）的關節處位在鎖骨關節處的下方。",
+        "description": "鎳子比的孔洞？（B95、B97、B98、B01）"
+    },
+    {
+        "num": "head_079",
+        "path": "head/head_079.webp",
+        "answer": [
+            "Lateral pterygoid plate"
+        ],
+        "explanation": "1. 接在 Sternal manubrium 上，接面較其他肋骨大。2. 上方表面（superior site）不光滑，有兩個凹陷處（groove）和一個突起（tubercle）：(1)Groove for subclavian artery(2)Groove for subclavian vein(3)Scalene tubercle3. 下方表面（inferior site）光滑。",
+        "description": "鎳子指的片狀構造？（B95、B97、B02）"
+    },
+    {
+        "num": "head_080",
+        "path": "head/head_080.webp",
+        "answer": [
+            "Optic canal"
+        ],
+        "explanation": "胸骨最下端之處。",
+        "description": "編號10的孔洞？（B95、B97）"
+    },
+    {
+        "num": "head_081",
+        "path": "head/head_081.webp",
+        "answer": [
+            "Sella turcica"
+        ],
+        "explanation": "nil",
+        "description": "此構造？（B95、B98、B01、B02）"
+    },
+    {
+        "num": "head_082",
+        "path": "head/head_082.webp",
+        "answer": [
+            "Zygomatic process of temporal bone"
+        ],
+        "explanation": "頭部（head）只有一個完整的關節接面（facet），只與第十二胸椎（T12）本體的 Costal facet 相接，沒有與 Transverse process 關節。",
+        "description": "此構造？（B95）"
+    },
+    {
+        "num": "head_083",
+        "path": "head/head_083.webp",
+        "answer": [
+            "External occipital protuberance",
+            "inion"
+        ],
+        "explanation": "枕骨外部表面的明顯突起，大約位在正中間。",
+        "description": "此構造？（B95、B98、B01）"
+    },
+    {
+        "num": "head_084",
+        "path": "head/head_084.webp",
+        "answer": [
+            "External acoustic meatus"
+        ],
+        "explanation": "外耳道。",
+        "description": "此構造？（B95）"
+    },
+    {
+        "num": "head_085",
+        "path": "head/head_085.webp",
+        "answer": [
+            "Condylar process of mandible"
+        ],
+        "explanation": "Mandible 後側和顳骨（Temporal bone）關節處。",
+        "description": "此構造？（B95、B00）"
+    },
+    {
+        "num": "head_086",
+        "path": "head/head_086.webp",
+        "answer": [
+            "Grooves for middle meningeal arteries"
+        ],
+        "explanation": "nil",
+        "description": "箭頭指的溝溝們（B95）"
+    },
+    {
+        "num": "head_087",
+        "path": "head/head_087.webp",
+        "answer": [
+            "Cribriform plate"
+        ],
+        "explanation": "位於 Anterior cranial fossa 中間，為嗅神經（Olfactory nerve）通過之處。",
+        "description": "此構造？（B95、B97、B99、B01）"
+    },
+    {
+        "num": "head_088",
+        "path": "head/head_088.webp",
+        "answer": [
+            "Mastoid process of temporal"
+        ],
+        "explanation": "裡面有蜂巢狀的空腔，可以幫助共振。",
+        "description": "貼上標籤的構造（B97、B01）"
+    },
+    {
+        "num": "head_089",
+        "path": "head/head_089.webp",
+        "answer": [
+            "Internal acoustic meatus"
+        ],
+        "explanation": "位於 Petrous part of temporal bone，Jugular foramen的上方，為水平向外深入顳骨的孔道。",
+        "description": "此構造？（B97、B98、B00）"
+    },
+    {
+        "num": "head_090",
+        "path": "head/head_090.webp",
+        "answer": [
+            "Foramen ovale"
+        ],
+        "explanation": "位於 Carotid canal 前方，較大的卵圓形孔洞。",
+        "description": "此構造？（B97）"
+    },
+    {
+        "num": "head_091",
+        "path": "head/head_091.webp",
+        "answer": [
+            "Hypoglossal canal"
+        ],
+        "explanation": "位在枕骨大孔（Foramen magnum）內壁上的小洞，向外側穿透lateral part of occipital bone。",
+        "description": "此構造？（B97、B01）"
+    },
+    {
+        "num": "head_092",
+        "path": "head/head_092.webp",
+        "answer": [
+            "Coronoid process of mandible"
+        ],
+        "explanation": "Mandible 後側的錐狀突起，位於 Condylar process of mandible 前方，其突起朝向前側上方，提供Temporalis m. 以及 Masseter m. 附著。",
+        "description": "此構造？（B97、B00）"
+    },
+    {
+        "num": "head_093",
+        "path": "head/head_093.webp",
+        "answer": [
+            "Dorsum sellae"
+        ],
+        "explanation": "構成 Sella turcica 的後側。",
+        "description": "此構造？（B97）"
+    },
+    {
+        "num": "head_094",
+        "path": "head/head_094.webp",
+        "answer": [
+            "Medial pterygoid plate"
+        ],
+        "explanation": "和 Perpendicular plate of palatine 相接，構成鼻腔外壁（lateral nasal wall）最後側的部分，其上有小鉤狀構造（hamulus）。",
+        "description": "此片狀構造？（B98）"
+    },
+    {
+        "num": "head_095",
+        "path": "head/head_095.webp",
+        "answer": [
+            "Greater palatine foramen"
+        ],
+        "explanation": "位於 Horizontal plate of palatine 的後方外側（posterior lateral site）。",
+        "description": "此構造？（B98）"
+    },
+    {
+        "num": "head_096",
+        "path": "head/head_096.webp",
+        "answer": [
+            "Jugular foramen"
+        ],
+        "explanation": "位在 Occipital condyle 旁邊，Carotid canal 的後方，其開口朝向前方。",
+        "description": "此構造？（B98、B02）"
+    },
+    {
+        "num": "head_097",
+        "path": "head/head_097.webp",
+        "answer": [
+            "Crista galli"
+        ],
+        "explanation": "位在 Anterior cranial fossa 正中間、Cribriform plate中央的突起處，為 Falx cerebri 的附著處。",
+        "description": "片狀構造？（B98、B02）"
+    },
+    {
+        "num": "head_098",
+        "path": "head/head_098.webp",
+        "answer": [
+            "Superior orbital fissure"
+        ],
+        "explanation": "位於 Sella turcica兩側，由 Lesser wing、Greater wing 以及 Body of sphenoid 三者共同構成的狹長形裂口，Oculomotor n.(III)、Trochlear n.(IV)、Ophthalmic n.(V1)、Abducens n.(VI) 由此處進入眼窩。",
+        "description": "此構造？（B98）"
+    },
+    {
+        "num": "head_099",
+        "path": "head/head_099.webp",
+        "answer": [
+            "Mandibular foramen"
+        ],
+        "explanation": "位於 Ramus of mandible 內側面的孔洞，為 Mandibular canal 的在 Mandible 內側的開口。（註：該通道在外側開口為 Mental foramen）",
+        "description": "圈起的構造？（B98、B01）"
+    },
+    {
+        "num": "head_100",
+        "path": "head/head_100.webp",
+        "answer": [
+            "Supraorbital notch",
+            "foramen"
+        ],
+        "explanation": "從前方觀看（anterior view），位於眼框上緣偏內側的小凹陷（或孔洞）。",
+        "description": "此構造？（B99、B01）"
+    },
+    {
+        "num": "head_101",
+        "path": "head/head_101.webp",
+        "answer": [
+            "Inferior nasal concha"
+        ],
+        "explanation": "位於鼻腔（nasal cavity）側壁，是獨立的一塊骨頭喔。",
+        "description": "此構造？（B99）"
+    },
+    {
+        "num": "head_102",
+        "path": "head/head_102.webp",
+        "answer": [
+            "Superciliary arch"
+        ],
+        "explanation": "從前方觀看（anterior view），位於眼框上方的拱形結構，為額骨（Frontal bone）較厚之處。",
+        "description": "此構造？（B99）"
+    },
+    {
+        "num": "head_103",
+        "path": "head/head_103.webp",
+        "answer": [
+            "Mastoid notch"
+        ],
+        "explanation": "Mastoid process 內側的凹溝（今年上課未提及）。",
+        "description": "此構造？（較深的溝）（B99"
+    },
+    {
+        "num": "head_104",
+        "path": "head/head_104.webp",
+        "answer": [
+            "Pterion"
+        ],
+        "explanation": "位於頭顱側面，額骨（Frontal bone）、頂骨（Parietal bone）、顳骨（Temporal bone）、蝶骨（Sphenoid bone）的交會處。",
+        "description": "此構造？（B99）"
+    },
+    {
+        "num": "head_105",
+        "path": "head/head_105.webp",
+        "answer": [
+            "Internal occipital crest"
+        ],
+        "explanation": "位於 Internal occipital protuberance 下方的矢狀走向表面突起，為 Falx cerebelli的附著處。",
+        "description": "此構造？（B99）"
+    },
+    {
+        "num": "head_106",
+        "path": "head/head_106.webp",
+        "answer": [
+            "Clivus"
+        ],
+        "explanation": "構成枕骨（Occipital bone）的 basilar part，往前和 Sella turcica 相接，往後（下）構成枕骨大孔（Foramen magnum）的前緣。",
+        "description": "此構造？（B99）"
+    },
+    {
+        "num": "head_107",
+        "path": "head/head_107.webp",
+        "answer": [
+            "Pharyngeal tubercle"
+        ],
+        "explanation": "從下方觀看（inferior view），位於枕骨大孔正前方的表面突起。",
+        "description": "此構造？（B99）"
+    },
+    {
+        "num": "head_108",
+        "path": "head/head_108.webp",
+        "answer": [
+            "Occipital condyle"
+        ],
+        "explanation": "【出處】共筆 Vol 2 p.33",
+        "description": "此構造？（B00）"
+    },
+    {
+        "num": "head_109",
+        "path": "head/head_109.webp",
+        "answer": [
+            "Glabella"
+        ],
+        "explanation": "Nasal bone 上方較平緩的地方，在兩個 Superciliary arch 中間。俗稱眉心（印堂）。",
+        "description": "此構造？（B00）"
+    },
+    {
+        "num": "head_110",
+        "path": "head/head_110.webp",
+        "answer": [
+            "Superior temporal line"
+        ],
+        "explanation": "頭顱側面突起的上下兩條弧線，跨越額骨（Frontal bone）、頂骨（Parietal bone）及顳骨（Temporal bone），下方那條為 Inferior temporal line。",
+        "description": "此構造？（B00）"
+    },
+    {
+        "num": "head_111",
+        "path": "head/head_111.webp",
+        "answer": [
+            "Anterior clinoid process"
+        ],
+        "explanation": "自 Lesser wing 向後方延伸的兩根突起，和 Sella turcica 在差不多的位置。",
+        "description": "此構造？（B00）"
+    },
+    {
+        "num": "head_112",
+        "path": "head/head_112.webp",
+        "answer": [
+            "Inferior nuchal line"
+        ],
+        "explanation": "先找到 External occipital protuberance，自該處向兩側（外側）水平延伸的突起為 Superior nuchal line，其下方平行的橫向突起即為 Inferior nuchal line。",
+        "description": "此構造？（B00）"
+    },
+    {
+        "num": "head_113",
+        "path": "head/head_113.webp",
+        "answer": [
+            "Vomer"
+        ],
+        "explanation": "nil",
+        "description": "此構造？（B00）"
+    },
+    {
+        "num": "head_114",
+        "path": "head/head_114.webp",
+        "answer": [
+            "Foramen spinosum"
+        ],
+        "explanation": "位在 Foramen ovale 的後方（posterior site）。",
+        "description": "此構造？（B00）"
+    },
+    {
+        "num": "head_115",
+        "path": "head/head_115.webp",
+        "answer": [
+            "Foramen caecum",
+            "cecum"
+        ],
+        "explanation": "位在 Crista galii 前方的小洞。",
+        "description": "此構造？（B00）"
+    },
+    {
+        "num": "head_116",
+        "path": "head/head_116.webp",
+        "answer": [
+            "Frontal crest"
+        ],
+        "explanation": "前額中央的突起，為 Falx cerebri 的附著處。",
+        "description": "此構造？（B00）"
+    },
+    {
+        "num": "head_117",
+        "path": "head/head_117.webp",
+        "answer": [
+            "Alveolar process of maxilla"
+        ],
+        "explanation": "nil",
+        "description": "此構造？（B00）"
+    },
+    {
+        "num": "head_118",
+        "path": "head/head_118.webp",
+        "answer": [
+            "Nasolacrimal canal"
+        ],
+        "explanation": "位在眼窩內側下緣，Fossa for lacrimal sac 的底部，即淚骨（Lacrimal bone）和上顎骨（Maxilla bone）、鼻骨（Nasal bone）的交接處。",
+        "description": "此構造？（B00）"
+    },
+    {
+        "num": "head_119",
+        "path": "head/head_119.webp",
+        "answer": [
+            "Pterygoid hamulus",
+            "of medial pterygoid plate"
+        ],
+        "explanation": "位於顎骨（Palatine bone）後方，鼻腔外壁底部（inferior site）的小勾狀構造。",
+        "description": "此構造？（B01）"
+    },
+    {
+        "num": "head_120",
+        "path": "head/head_120.webp",
+        "answer": [
+            "Zygomatic process of maxilla"
+        ],
+        "explanation": "位在門牙（incisor）後方。",
+        "description": "此構造？（B02）"
+    },
+    {
+        "num": "head_121",
+        "path": "head/head_121.webp",
+        "answer": [
+            "Incisive fossa",
+            "foramen"
+        ],
+        "explanation": "nil",
+        "description": "此構造？（B02）"
+    },
+    {
+        "num": "head_122",
+        "path": "head/head_122.webp",
+        "answer": [
+            "Mental foramen"
+        ],
+        "explanation": "nil",
+        "description": "此構造？（Be specific）（B02）"
+    },
+    {
+        "num": "head_123",
+        "path": "head/head_123.webp",
+        "answer": [
+            "Styloid process of temporal bone"
+        ],
+        "explanation": "nil",
+        "description": "此構造？（B02）"
+    },
+    {
+        "num": "head_124",
+        "path": "head/head_124.webp",
+        "answer": [
+            "Greater wing of sphenoid bone"
+        ],
+        "explanation": "圖片為cranial fossa，可以判斷塗黃的骨頭為Sphenoid bone，因此黑框中的構造為greater wing of sphenoid bone。",
+        "description": "黑框的構造？（未知年分）"
     }
 ]

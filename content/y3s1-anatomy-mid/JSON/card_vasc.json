@@ -1,7 +1,7 @@
 [
     {
-        "num": "card_vasc_01",
-        "path": "card_vasc/card_vasc_01.webp",
+        "num": "card_vasc_001",
+        "path": "card_vasc/card_vasc_001.webp",
         "answer": [
             "Azygos vein",
             "Azygos v."
@@ -10,8 +10,8 @@
         "description": "請寫出綠色箭頭所指構造"
     },
     {
-        "num": "card_vasc_02",
-        "path": "card_vasc/card_vasc_02.webp",
+        "num": "card_vasc_002",
+        "path": "card_vasc/card_vasc_002.webp",
         "answer": [
             "Basilar artery",
             "Basilar a."
@@ -20,8 +20,8 @@
         "description": "綠色箭頭所指的構造為？"
     },
     {
-        "num": "card_vasc_03",
-        "path": "card_vasc/card_vasc_03.webp",
+        "num": "card_vasc_003",
+        "path": "card_vasc/card_vasc_003.webp",
         "answer": [
             "Right vertebral artery",
             "Right vertebral a."
@@ -30,8 +30,8 @@
         "description": "圖中綠色的構造為？（穿過頸椎那條直的）"
     },
     {
-        "num": "card_vasc_04",
-        "path": "card_vasc/card_vasc_04.webp",
+        "num": "card_vasc_004",
+        "path": "card_vasc/card_vasc_004.webp",
         "answer": [
             "Left renal vein",
             "Left renal v."
@@ -40,8 +40,8 @@
         "description": "綠色箭頭所指的構造為？"
     },
     {
-        "num": "card_vasc_05",
-        "path": "card_vasc/card_vasc_05.webp",
+        "num": "card_vasc_005",
+        "path": "card_vasc/card_vasc_005.webp",
         "answer": [
             "Ascending aorta"
         ],
@@ -49,12 +49,697 @@
         "description": "綠色箭頭（較粗的）所指構造為？"
     },
     {
-        "num": "card_vasc_06",
-        "path": "card_vasc/card_vasc_06.webp",
+        "num": "card_vasc_006",
+        "path": "card_vasc/card_vasc_006.webp",
         "answer": [
             "Tricuspid valve"
         ],
         "explanation": "右心房通往右心室的瓣膜，從心室端看狀似降落傘，有彈性且硬度大，防止心室收縮時血液逆流（左二右三）。",
         "description": "紅色箭頭所指構造為？"
+    },
+    {
+        "num": "card_vasc_007",
+        "path": "card_vasc/card_vasc_007.webp",
+        "answer": [
+            "Vertebral a.",
+            "Vertebral artery"
+        ],
+        "explanation": "原圖是反過來的腦",
+        "description": "請問G是什麼血管"
+    },
+    {
+        "num": "card_vasc_008",
+        "path": "card_vasc/card_vasc_008.webp",
+        "answer": [
+            "Right subclavian vein"
+        ],
+        "explanation": "跟subclavian artery並行，在IJV匯入前為subclavian v.。注意左右側",
+        "description": "綠色圈起來的血管是哪一個（不是白色箭頭）"
+    },
+    {
+        "num": "card_vasc_009",
+        "path": "card_vasc/card_vasc_009.webp",
+        "answer": [
+            "Azygos vein"
+        ],
+        "explanation": "Azygos vein在thorax後壁右側，回收右側posterior intercostal vein的血液，向上注入superior vena cava",
+        "description": "紅色箭頭所指構造為？"
+    },
+    {
+        "num": "card_vasc_010",
+        "path": "card_vasc/card_vasc_010.webp",
+        "answer": [
+            "Left common carotid artery"
+        ],
+        "explanation": "Aortic arch的第二個分支",
+        "description": "白色箭頭所指構造為？"
+    },
+    {
+        "num": "card_vasc_011",
+        "path": "card_vasc/card_vasc_011.webp",
+        "answer": [
+            "Pulmonary trunk"
+        ],
+        "explanation": "先分辨心臟的上下左右前後，Pulmonary trunk 在基部會比aorta更前方，基本上就是用相對位置與形狀判斷",
+        "description": "紅色箭頭所指構造為？"
+    },
+    {
+        "num": "card_vasc_012",
+        "path": "card_vasc/card_vasc_012.webp",
+        "answer": [
+            "Chordae tendineae"
+        ],
+        "explanation": "連接papillary muscle和房室辦的數條結締組織",
+        "description": "紅色箭頭所指構造為？"
+    },
+    {
+        "num": "card_vasc_013",
+        "path": "card_vasc/card_vasc_013.webp",
+        "answer": [
+            "Ascending aorta"
+        ],
+        "explanation": "從左心室出來的血管區段稱為 ascending aorta（＊be specific！所以不能只寫aorta）",
+        "description": "問紅色圓圈所圈的構造為何？Be specific！（是真的心臟，用繩子綁著）"
+    },
+    {
+        "num": "card_vasc_014",
+        "path": "card_vasc/card_vasc_014.webp",
+        "answer": [
+            "Chordae tendineae"
+        ],
+        "explanation": "是連接在papillary muscle和瓣膜之間的腱索",
+        "description": "問紅色圓圈所圈的構造為何？（是真的心臟，用繩子綁著）"
+    },
+    {
+        "num": "card_vasc_015",
+        "path": "card_vasc/card_vasc_015.webp",
+        "answer": [
+            "Abdominal aorta"
+        ],
+        "explanation": "腹部最粗的動脈",
+        "description": "請問A血管為何？"
+    },
+    {
+        "num": "card_vasc_016",
+        "path": "card_vasc/card_vasc_016.webp",
+        "answer": [
+            "Basilar artery"
+        ],
+        "explanation": "Circle of Willis匯入的血管來源有兩個，一是位於兩側邊的是兩條internal carotid artery，位於後側的是由兩條vertebral artery會合而成的basilar artery",
+        "description": "請問箭頭所指的血管為何？"
+    },
+    {
+        "num": "card_vasc_017",
+        "path": "card_vasc/card_vasc_017.webp",
+        "answer": [
+            "Internal jugular vein"
+        ],
+        "explanation": "兩條jugular vein的差別在於走在sternocleidomastoid m.的內側還外側",
+        "description": "請問A血管為何？"
+    },
+    {
+        "num": "card_vasc_018",
+        "path": "card_vasc/card_vasc_018.webp",
+        "answer": [
+            "External iliac artery"
+        ],
+        "explanation": "Internal iliac artery會往pelvic region(骨盆腔)鑽進去，而external iliac artery則會繼續往下變成femoral artery",
+        "description": "請問A血管為何？"
+    },
+    {
+        "num": "card_vasc_019",
+        "path": "card_vasc/card_vasc_019.webp",
+        "answer": [
+            "Brachiocephalic trunk"
+        ],
+        "explanation": "Aortic arch 的第一個分支，三個分支中最大且最右側，往上再分為 right subclavian、right common carotid artery。",
+        "description": "綠箭頭所指？"
+    },
+    {
+        "num": "card_vasc_020",
+        "path": "card_vasc/card_vasc_020.webp",
+        "answer": [
+            "Azygos vein"
+        ],
+        "explanation": "Azygos vein 在 thorax 右側，回收 intercostal vein，向上注入 superior vena cava。",
+        "description": "紅箭頭所指？"
+    },
+    {
+        "num": "card_vasc_021",
+        "path": "card_vasc/card_vasc_021.webp",
+        "answer": [
+            "Popliteal vein"
+        ],
+        "explanation": "",
+        "description": "以下指的是什麼靜脈？"
+    },
+    {
+        "num": "card_vasc_022",
+        "path": "card_vasc/card_vasc_022.webp",
+        "answer": [
+            "Pulmonary trunk"
+        ],
+        "explanation": "先分辨心臟的上下左右前後，Pulmonary trunk 在基部會比 aorta 更前方，基本上就是用相對位置與形狀判斷。",
+        "description": "紅色箭頭所指構造？"
+    },
+    {
+        "num": "card_vasc_023",
+        "path": "card_vasc/card_vasc_023.webp",
+        "answer": [
+            "Coronary sinus"
+        ],
+        "explanation": "直接注入 right atrium。",
+        "description": "此構造？"
+    },
+    {
+        "num": "card_vasc_024",
+        "path": "card_vasc/card_vasc_024.webp",
+        "answer": [
+            "Pulmonary trunk"
+        ],
+        "explanation": "先分辨心臟的上下左右前後，Pulmonary trunk在基部會比aorta更前方，基本上就是用相對位置與形狀判斷。",
+        "description": "紅箭頭所指？"
+    },
+    {
+        "num": "card_vasc_025",
+        "path": "card_vasc/card_vasc_025.webp",
+        "answer": [
+            "Common iliac vein"
+        ],
+        "explanation": "忘記是考模型還是真人了，重點在為inferior vena cava往下最一開始的分支，且在artery的後方、較扁。",
+        "description": "紅箭頭所指？"
+    },
+    {
+        "num": "card_vasc_026",
+        "path": "card_vasc/card_vasc_026.webp",
+        "answer": [
+            "Brachiocephalic trunk"
+        ],
+        "explanation": "Aortic arch的第一個分支，三個分支中最大且最右側，往上再分為right subclavian、right common carotid artery。",
+        "description": "紅箭頭所指？"
+    },
+    {
+        "num": "card_vasc_027",
+        "path": "card_vasc/card_vasc_027.webp",
+        "answer": [
+            "Azygos vein"
+        ],
+        "explanation": "在thorax右側，回收intercostal vein，向上注入superior vena cava。",
+        "description": "紅箭頭所指？"
+    },
+    {
+        "num": "card_vasc_028",
+        "path": "card_vasc/card_vasc_028.webp",
+        "answer": [
+            "Tricuspid valve"
+        ],
+        "explanation": "從前方觀看（anterior view），位於眼框上緣偏內側的小凹陷（或孔洞）",
+        "description": "箭頭指的構造為？"
+    },
+    {
+        "num": "card_vasc_029",
+        "path": "card_vasc/card_vasc_029.webp",
+        "answer": [
+            "Inferior vena cava"
+        ],
+        "explanation": "由下方流入右心房",
+        "description": "此血管為？"
+    },
+    {
+        "num": "card_vasc_030",
+        "path": "card_vasc/card_vasc_030.webp",
+        "answer": [
+            "Left common carotid artery"
+        ],
+        "explanation": "NA",
+        "description": "箭頭所指的血管為？"
+    },
+    {
+        "num": "card_vasc_031",
+        "path": "card_vasc/card_vasc_031.webp",
+        "answer": [
+            "Left internal jugular vein"
+        ],
+        "explanation": "NA",
+        "description": "此A血管為？"
+    },
+    {
+        "num": "card_vasc_032",
+        "path": "card_vasc/card_vasc_032.webp",
+        "answer": [
+            "Great cardiac vein"
+        ],
+        "explanation": "註：圖中的位置剛好在Great cardiac vein和coronary sinus的中間，兩個答案應該都可以",
+        "description": "此A血管為？"
+    },
+    {
+        "num": "card_vasc_033",
+        "path": "card_vasc/card_vasc_033.webp",
+        "answer": [
+            "Inferior vena cava"
+        ],
+        "explanation": "可先由血管走向判斷出所指構造位在心室，再由靠後面的兩支肺動脈判斷其應為右心室，因此為 Inferior vena cava。",
+        "description": "鑷子所指的構造？"
+    },
+    {
+        "num": "card_vasc_034",
+        "path": "card_vasc/card_vasc_034.webp",
+        "answer": [
+            "Chordae tendineae"
+        ],
+        "explanation": "注意 Chordae tendineae 是細小很多條，papillary muscle 是較粗大一條。",
+        "description": "此構造？"
+    },
+    {
+        "num": "card_vasc_035",
+        "path": "card_vasc/card_vasc_035.webp",
+        "answer": [
+            "Brachiocephalic trunk"
+        ],
+        "explanation": "從主動脈弓分支出去，位在右邊且只有一條，可知為 Brachiocephalic trunk。",
+        "description": "此構造（紅色箭頭）？"
+    },
+    {
+        "num": "card_vasc_036",
+        "path": "card_vasc/card_vasc_036.webp",
+        "answer": [
+            "Right coronary artery"
+        ],
+        "explanation": "注意到它從主動脈基部單一分支出來，故應為冠狀動脈。圖片右側還有另一條分支，可知這張圖應是從心臟正面拍攝。注意到圖片會跟人體左右相反，因此圖示為 Right coronary artery。",
+        "description": "鑷子所夾的血管？"
+    },
+    {
+        "num": "card_vasc_037",
+        "path": "card_vasc/card_vasc_037.webp",
+        "answer": [
+            "External iliac artery"
+        ],
+        "explanation": "先從周圍臟器判斷其位於骨盆腔，接著注意到它身後還有一條分支走深入骨盆腔，它自己走在偏 ventral side，故應為 External iliac artery。",
+        "description": "血管D？"
+    },
+    {
+        "num": "card_vasc_038",
+        "path": "card_vasc/card_vasc_038.webp",
+        "answer": [
+            "Azygos vein"
+        ],
+        "explanation": "看到貼著背部，所有的 intercostal vein 都匯入它身上，且位在偏右方的位子，故為 Azygos vein。",
+        "description": "此構造？"
+    },
+    {
+        "num": "card_vasc_039",
+        "path": "card_vasc/card_vasc_039.webp",
+        "answer": [
+            "Pulmonary semilunar valve"
+        ],
+        "explanation": "連接pulmonary trunk和right ventricle。 \n【出處】07共筆Vol.6 P.7",
+        "description": "箭頭所指構造？ "
+    },
+    {
+        "num": "card_vasc_040",
+        "path": "card_vasc/card_vasc_040.webp",
+        "answer": [
+            "Superior vena cava"
+        ],
+        "explanation": "【出處】07共筆Vol.6 P.6 ",
+        "description": "箭頭所指構造？ "
+    },
+    {
+        "num": "card_vasc_041",
+        "path": "card_vasc/card_vasc_041.webp",
+        "answer": [
+            "Internal iliac vein"
+        ],
+        "explanation": "A. Common iliac a. \nB. Common iliac v. \nC. Internal iliac v. \nD. External iliac a. \nE. Internal iliac a. \nF. External iliac v. \n【出處】07共筆Vol.6 P.36、57 ",
+        "description": "C所指構造？ "
+    },
+    {
+        "num": "card_vasc_042",
+        "path": "card_vasc/card_vasc_042.webp",
+        "answer": [
+            "Femoral artery"
+        ],
+        "explanation": "【出處】07共筆Vol.6 P.40 ",
+        "description": "綠色區域血管？ "
+    },
+    {
+        "num": "card_vasc_043",
+        "path": "card_vasc/card_vasc_043.webp",
+        "answer": [
+            "Right subclavian a."
+        ],
+        "explanation": "【出處】共筆Vol.6 p.19",
+        "description": "此構造？"
+    },
+    {
+        "num": "card_vasc_044",
+        "path": "card_vasc/card_vasc_044.webp",
+        "answer": [
+            "Internal iliac vein (Left)"
+        ],
+        "explanation": "A. Common iliac a. B. Common iliac v. C. Internal iliac v. D. External iliac a. E. Internal iliac a. F. External iliac v. 【出處】共筆Vol.6 p.36、共筆Vol.6 p.57",
+        "description": "構造C？"
+    },
+    {
+        "num": "card_vasc_045",
+        "path": "card_vasc/card_vasc_045.webp",
+        "answer": [
+            "Coronary sinus"
+        ],
+        "explanation": "直接注入right atrium 【出處】共筆Vol.6 p.6",
+        "description": "此構造？"
+    },
+    {
+        "num": "card_vasc_046",
+        "path": "card_vasc/card_vasc_046.webp",
+        "answer": [
+            "Azygos vein"
+        ],
+        "explanation": "由Rt. posterior intercostal v.、Rt. subcostal v.、Rt. ascending lumbar v.匯流而成，也接收左上胸壁的accessory hemiazygos v，和左下胸壁的hemiazygos v.，將來自IVC (inferior vena cava)的血液流到SVC  【出處】共筆Vol.6 p.53",
+        "description": "此構造？"
+    },
+    {
+        "num": "card_vasc_047",
+        "path": "card_vasc/card_vasc_047.webp",
+        "answer": [
+            "Radial a. (Left)"
+        ],
+        "explanation": "subclavian a.à（rib 1）àaxillary a.à（teres major）àbrachial a.à（elbow joint）à radial a. & ulnar a. àdeep & superficial palmar arch 此條血管很表層可用於量脈搏 【出處】共筆Vol.6 p.25",
+        "description": "此血管？"
+    },
+    {
+        "num": "card_vasc_048",
+        "path": "card_vasc/card_vasc_048.webp",
+        "answer": [
+            "Mitral valve"
+        ],
+        "explanation": "【出處】共筆Vol.6 p.8",
+        "description": "此構造？"
+    },
+    {
+        "num": "card_vasc_049",
+        "path": "card_vasc/card_vasc_049.webp",
+        "answer": [
+            "Chordae tendineae"
+        ],
+        "explanation": "【出處】共筆Vol.6 p.7",
+        "description": "此構造？（B95、B97、B98、B00、B02）"
+    },
+    {
+        "num": "card_vasc_050",
+        "path": "card_vasc/card_vasc_050.webp",
+        "answer": [
+            "Right coronary a."
+        ],
+        "explanation": "會分支出right marginal a.和posterior interventricular a. 會分支出right marginal a.和posterior interventricular a. 【出處】共筆Vol.6 p.13",
+        "description": "8號血管？（B95、B00、B01）"
+    },
+    {
+        "num": "card_vasc_051",
+        "path": "card_vasc/card_vasc_051.webp",
+        "answer": [
+            "Pulmonary trunk"
+        ],
+        "explanation": "【出處】共筆Vol.6 p.1",
+        "description": "承上題圖，4號血管？（B95）"
+    },
+    {
+        "num": "card_vasc_052",
+        "path": "card_vasc/card_vasc_052.webp",
+        "answer": [
+            "Superior vena cava"
+        ],
+        "explanation": "【出處】共筆Vol.6 p.10",
+        "description": "承第2題圖，1號血管？（B95）"
+    },
+    {
+        "num": "card_vasc_053",
+        "path": "card_vasc/card_vasc_053.webp",
+        "answer": [
+            "Inferior vena cava"
+        ],
+        "explanation": "【出處】共筆Vol.6 p.10",
+        "description": "此血管？（B97、B00、B02）"
+    },
+    {
+        "num": "card_vasc_054",
+        "path": "card_vasc/card_vasc_054.webp",
+        "answer": [
+            "Right pulmonary v."
+        ],
+        "explanation": "【出處】共筆Vol.6 p.10",
+        "description": "此血管？（B98）"
+    },
+    {
+        "num": "card_vasc_055",
+        "path": "card_vasc/card_vasc_055.webp",
+        "answer": [
+            "Coronary sinus"
+        ],
+        "explanation": "直接注入right atrium 【出處】共筆Vol.6 p.15",
+        "description": "此構造？（B99、B01、B02）"
+    },
+    {
+        "num": "card_vasc_056",
+        "path": "card_vasc/card_vasc_056.webp",
+        "answer": [
+            "Small cardiac v."
+        ],
+        "explanation": "和right coronary a.並行 【出處】共筆Vol.6 p.15",
+        "description": "此構造？（B99）"
+    },
+    {
+        "num": "card_vasc_057",
+        "path": "card_vasc/card_vasc_057.webp",
+        "answer": [
+            "Circumflex a."
+        ],
+        "explanation": "繞到心臟後方供應左心房、左心室後壁養分 【出處】共筆Vol.6 p.13",
+        "description": "此構造？（B99）"
+    },
+    {
+        "num": "card_vasc_058",
+        "path": "card_vasc/card_vasc_058.webp",
+        "answer": [
+            "Middle cardiac v."
+        ],
+        "explanation": "和posterior interventricular a.並行 【出處】共筆Vol.6 p.15",
+        "description": "此構造？（B99）"
+    },
+    {
+        "num": "card_vasc_059",
+        "path": "card_vasc/card_vasc_059.webp",
+        "answer": [
+            "Left common carotid a."
+        ],
+        "explanation": "【出處】共筆Vol.6 p.19",
+        "description": "7號血管？（B95、B97、B01）"
+    },
+    {
+        "num": "card_vasc_060",
+        "path": "card_vasc/card_vasc_060.webp",
+        "answer": [
+            "Basilar a."
+        ],
+        "explanation": "由左右的vertebral a.在通過foramen magnum之後會合而成，會再分支成posterior cerebral a.和posterior communicating a. 【出處】共筆Vol.6 p.23",
+        "description": "箭頭指的血管？（B95、B97）"
+    },
+    {
+        "num": "card_vasc_061",
+        "path": "card_vasc/card_vasc_061.webp",
+        "answer": [
+            "Left renal a."
+        ],
+        "explanation": "屬於visceral branch of abdominal aorta 【出處】共筆Vol.6 p.33",
+        "description": "這條紅色的血管（B95）"
+    },
+    {
+        "num": "card_vasc_062",
+        "path": "card_vasc/card_vasc_062.webp",
+        "answer": [
+            "Common iliac v."
+        ],
+        "explanation": "【出處】共筆Vol.6 p.57",
+        "description": "標示綠色的血管？（B95）"
+    },
+    {
+        "num": "card_vasc_063",
+        "path": "card_vasc/card_vasc_063.webp",
+        "answer": [
+            "Femoral a. (Left)"
+        ],
+        "explanation": "external iliac a. ->（inguinal lig.） -> femoral a. ->（adductor hiatus） -> popliteal a. ->（popliteal fossa） -> anterior tibial a.（到腳上變成dorsalis pedis a.）& posterior tibial a.（到腳上變成medial plantar a.& lateral plantar a.） 【出處】共筆Vol.6 p.40",
+        "description": "此血管？（B95、B97、B98、B01）"
+    },
+    {
+        "num": "card_vasc_064",
+        "path": "card_vasc/card_vasc_064.webp",
+        "answer": [
+            "Femoral a. (Left)"
+        ],
+        "explanation": "subclavian a. ->（rib 1） -> axillary a. ->（teres major） -> brachial a. ->（elbow joint） -> radial a. & ulnar a.  -> deep & superficial palmar arch 此條血管很表層可用於量脈搏 【出處】共筆Vol.6 p.25",
+        "description": "此血管？（B95）"
+    },
+    {
+        "num": "card_vasc_065",
+        "path": "card_vasc/card_vasc_065.webp",
+        "answer": [
+            "Radial a. (Left)"
+        ],
+        "explanation": "由axillary a.通過teres major稱之，分支成radial& ulnar a. 【出處】共筆Vol.6 p.27",
+        "description": "此構造？（B97）"
+    },
+    {
+        "num": "card_vasc_066",
+        "path": "card_vasc/card_vasc_066.webp",
+        "answer": [
+            "Brachial a. (Right)"
+        ],
+        "explanation": "通過transverse foramen、foramen magnum，會合成basilar a.，再分支成posterior cerebral a.和posterior communicating a. 【出處】共筆Vol.6 p.22",
+        "description": "此構造？（B98、B00）"
+    },
+    {
+        "num": "card_vasc_067",
+        "path": "card_vasc/card_vasc_067.webp",
+        "answer": [
+            "Vertebral a. (Left)"
+        ],
+        "explanation": "由abdominal aorta在L4分支而成，其又會再分支成external和internal iliac a. 【出處】共筆Vol.6 p.20",
+        "description": "此血管？（B98、B00、B01）"
+    },
+    {
+        "num": "card_vasc_068",
+        "path": "card_vasc/card_vasc_068.webp",
+        "answer": [
+            "Common iliac a. (Right)"
+        ],
+        "explanation": "七個分支 五前：superior thyroid a.、lingual a.、facial a.、maxillary a.、superficial temporal a.； 二後：posterior auricular a.、occipital a. 【出處】共筆Vol.6 p.21",
+        "description": "此構造？（B98）"
+    },
+    {
+        "num": "card_vasc_069",
+        "path": "card_vasc/card_vasc_069.webp",
+        "answer": [
+            "External carotid a. (Left)"
+        ],
+        "explanation": "由brachiocephalic trunk分出，經過R1後變成axillary a. 【出處】共筆Vol.6 p.51",
+        "description": "此構造？（B99、B00）"
+    },
+    {
+        "num": "card_vasc_070",
+        "path": "card_vasc/card_vasc_070.webp",
+        "answer": [
+            "Right subclavian a."
+        ],
+        "explanation": "Ventral branch of visceral branch of abdominal aorta，分支成left gastric a.、splenic a.、common hepatic a. A. Right renal a. B. Celiac trunk C. Superior mesenteric a. D. Left renal a. E. Ovarian a./Testicular a. F. Ovarian a./Testicular a. G. Inferior mesenteric a. 【出處】共筆Vol. p.33",
+        "description": "構造B？（B99）"
+    },
+    {
+        "num": "card_vasc_071",
+        "path": "card_vasc/card_vasc_071.webp",
+        "answer": [
+            "Celiac trunk"
+        ],
+        "explanation": "分成right colic a.和middle colic a.（和其他a.） 【出處】共筆Vol.6 p.35",
+        "description": "承上題圖，構造C？（B99、B02）"
+    },
+    {
+        "num": "card_vasc_072",
+        "path": "card_vasc/card_vasc_072.webp",
+        "answer": [
+            "Superior mesenteric a."
+        ],
+        "explanation": "Branch of abdominal aorta 男性：Testicular a. 女性：Ovarian a. 【出處】共筆Vol.6 p.33",
+        "description": "承上12題圖，構造F？（B99）"
+    },
+    {
+        "num": "card_vasc_073",
+        "path": "card_vasc/card_vasc_073.webp",
+        "answer": [
+            "Left gonadal a."
+        ],
+        "explanation": "subclavian a.的分支，其再分支成anterior intercostal a.，和源自thoracic aorta parietal branch 的posterior intercostal a.有anastomosis 【出處】共筆Vol.6 p.25",
+        "description": "此動脈？（B99）"
+    },
+    {
+        "num": "card_vasc_074",
+        "path": "card_vasc/card_vasc_074.webp",
+        "answer": [
+            "Azygos v."
+        ],
+        "explanation": "由Rt. posterior intercostal v.、Rt. subcostal v.、Rt. ascending lumbar v.匯流而成，也接收左上胸壁的accessory hemiazygos v，和左下胸壁的hemiazygos v.，將來自IVC (inferior vena cava) 的血液流到SVC 【出處】共筆Vol.6 p.53",
+        "description": "箭頭指之靜脈？（B97、B98、B00、B01）"
+    },
+    {
+        "num": "card_vasc_075",
+        "path": "card_vasc/card_vasc_075.webp",
+        "answer": [
+            "Hepatic portal v."
+        ],
+        "explanation": "inferior mesenteric v.注入splenic v.，splenic v.和superior mesenteric v.在會合成hepatic portal v. 【出處】共筆Vol.6 p.63",
+        "description": "此靜脈？（B98、B99、B00）"
+    },
+    {
+        "num": "card_vasc_076",
+        "path": "card_vasc/card_vasc_076.webp",
+        "answer": [
+            "Right brachiocephalic v."
+        ],
+        "explanation": "由IJV和subclavian v.會合而成 【出處】共筆Vol.6 p.50",
+        "description": "此靜脈？（B99、B01）"
+    },
+    {
+        "num": "card_vasc_077",
+        "path": "card_vasc/card_vasc_077.webp",
+        "answer": [
+            "Great saphenous v. (Right)"
+        ],
+        "explanation": "小腿和大腿內側淺層靜脈，最長的靜脈，在inguinal lig. 附近注入femoral v. 【出處】共筆Vol.6 p.61",
+        "description": "此靜脈？（B99）"
+    },
+    {
+        "num": "card_vasc_078",
+        "path": "card_vasc/card_vasc_078.webp",
+        "answer": [
+            "fibular v. (Right)"
+        ],
+        "explanation": "請見上課PPT，共筆的圖可能有誤. 【出處】共筆Vol.6 p.61",
+        "description": "此靜脈？（B99）"
+    },
+    {
+        "num": "card_vasc_079",
+        "path": "card_vasc/card_vasc_079.webp",
+        "answer": [
+            "Cephalic v. (Left)"
+        ],
+        "explanation": "手臂外側淺層靜脈，注入axillary v. 【出處】共筆Vol.6 p.51",
+        "description": "此構造？（B97）"
+    },
+    {
+        "num": "card_vasc_080",
+        "path": "card_vasc/card_vasc_080.webp",
+        "answer": [
+            "Median cubital v. (Right)"
+        ],
+        "explanation": "由cephalic v.分出注入到basilic v. 【出處】共筆Vol.6 p.51",
+        "description": "此靜脈？（B99）"
+    },
+    {
+        "num": "card_vasc_081",
+        "path": "card_vasc/card_vasc_081.webp",
+        "answer": [
+            "deep femoral vein. (Right)"
+        ],
+        "explanation": "【出處】共筆Vol.6 p.60",
+        "description": "此靜脈？（B99）"
+    },
+    {
+        "num": "card_vasc_082",
+        "path": "card_vasc/card_vasc_082.webp",
+        "answer": [
+            "Inferior mesenteric v."
+        ],
+        "explanation": "注入splenic v.中，再和superior mesenteric v.會合成hepatic portal v. 【出處】共筆Vol.6 p.35",
+        "description": "此靜脈？（B99）"
     }
 ]

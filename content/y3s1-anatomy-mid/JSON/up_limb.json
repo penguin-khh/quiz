@@ -1,7 +1,7 @@
 [
     {
-        "num": "up_limb_01",
-        "path": "up_limb/up_limb_01.webp",
+        "num": "up_limb_001",
+        "path": "up_limb/up_limb_001.webp",
         "answer": [
             "Pisiform"
         ],
@@ -9,8 +9,8 @@
         "description": "請問紅色標示的是何構造？"
     },
     {
-        "num": "up_limb_02",
-        "path": "up_limb/up_limb_02.webp",
+        "num": "up_limb_002",
+        "path": "up_limb/up_limb_002.webp",
         "answer": [
             "Lesser tubercle of humerus"
         ],
@@ -18,8 +18,8 @@
         "description": "請問紅色斜線是何構造？"
     },
     {
-        "num": "up_limb_03",
-        "path": "up_limb/up_limb_03.webp",
+        "num": "up_limb_003",
+        "path": "up_limb/up_limb_003.webp",
         "answer": [
             "Suprascapular notch"
         ],
@@ -27,8 +27,8 @@
         "description": "標示紅框構造為何？"
     },
     {
-        "num": "up_limb_04",
-        "path": "up_limb/up_limb_04.webp",
+        "num": "up_limb_004",
+        "path": "up_limb/up_limb_004.webp",
         "answer": [
             "Head of radius"
         ],
@@ -36,8 +36,8 @@
         "description": "藍色圈起的構造為何？"
     },
     {
-        "num": "up_limb_05",
-        "path": "up_limb/up_limb_05.webp",
+        "num": "up_limb_005",
+        "path": "up_limb/up_limb_005.webp",
         "answer": [
             "Styloid process of ulna"
         ],
@@ -45,8 +45,8 @@
         "description": "（左邊）標示綠色的構造為？"
     },
     {
-        "num": "up_limb_06",
-        "path": "up_limb/up_limb_06.webp",
+        "num": "up_limb_006",
+        "path": "up_limb/up_limb_006.webp",
         "answer": [
             "Glenoid cavity",
             "Glenoid cavity of scapula"
@@ -55,8 +55,8 @@
         "description": "紅圈的結構是？"
     },
     {
-        "num": "up_limb_07",
-        "path": "up_limb/up_limb_07.webp",
+        "num": "up_limb_007",
+        "path": "up_limb/up_limb_007.webp",
         "answer": [
             "Coronoid process of ulna"
         ],
@@ -64,12 +64,804 @@
         "description": "標示C的構造為何？"
     },
     {
-        "num": "up_limb_08",
-        "path": "up_limb/up_limb_08.webp",
+        "num": "up_limb_008",
+        "path": "up_limb/up_limb_008.webp",
         "answer": [
             "Trochlea of humerus"
         ],
         "explanation": "(1) 意思為「滑輪」，trochlear notch of ulna 將其如手掌包覆之。 (2) 位在 humerus 的 medial side，結構由 anterior 延伸到 posterior。",
         "description": "紅色圈起的構造為？"
+    },
+    {
+        "num": "up_limb_009",
+        "path": "up_limb/up_limb_009.webp",
+        "answer": [
+            "Lateral condyle of femur"
+        ],
+        "explanation": "看head知道是femur",
+        "description": "紅色標示的構造是什麼？"
+    },
+    {
+        "num": "up_limb_010",
+        "path": "up_limb/up_limb_010.webp",
+        "answer": [
+            "Greater tubercle of humerus"
+        ],
+        "explanation": "看head知道是humerus",
+        "description": "請問A是何構造？"
+    },
+    {
+        "num": "up_limb_011",
+        "path": "up_limb/up_limb_011.webp",
+        "answer": [
+            "Olecranon fossa"
+        ],
+        "explanation": "humerus背面，ulna的olecranon會扣在此處",
+        "description": "藍圈標示處為何構造?"
+    },
+    {
+        "num": "up_limb_012",
+        "path": "up_limb/up_limb_012.webp",
+        "answer": [
+            "Radial notch of ulna"
+        ],
+        "explanation": "位於ulna內側，和radius圓盤狀的頭相接",
+        "description": "紅線標示處構造為何？"
+    },
+    {
+        "num": "up_limb_013",
+        "path": "up_limb/up_limb_013.webp",
+        "answer": [
+            "Infraglenoid tubercle"
+        ],
+        "explanation": "Glenoid cavity下面",
+        "description": "紅色箭號所指為何？"
+    },
+    {
+        "num": "up_limb_014",
+        "path": "up_limb/up_limb_014.webp",
+        "answer": [
+            "Medial epicondyle of humerus"
+        ],
+        "explanation": "內側，condyle上方。根據fossa位置可判斷此為前側",
+        "description": "綠色構造為何？"
+    },
+    {
+        "num": "up_limb_015",
+        "path": "up_limb/up_limb_015.webp",
+        "answer": [
+            "Radial styloid process"
+        ],
+        "explanation": "Styloid process為distal end末端的突起（複習：ulna上也有一個；另外temporal bone也有一個同名的process）",
+        "description": "請問7號構造是？"
+    },
+    {
+        "num": "up_limb_016",
+        "path": "up_limb/up_limb_016.webp",
+        "answer": [
+            "Supraspinous fossa"
+        ],
+        "explanation": "可先觀察出這是scapula的posterior view，又該構造為spine之上的凹窩",
+        "description": "紅色箭頭所指構造為？"
+    },
+    {
+        "num": "up_limb_017",
+        "path": "up_limb/up_limb_017.webp",
+        "answer": [
+            "Deltoid tuberosity"
+        ],
+        "explanation": "位於humerus外側中段的突起（寫手按：考試時是posterior view，箭頭指的位置在radial groove和deltoid tuberosity交界處，不知道正確答案究竟是什麼）",
+        "description": "白線所指構造為？"
+    },
+    {
+        "num": "up_limb_018",
+        "path": "up_limb/up_limb_018.webp",
+        "answer": [
+            "Radial fossa of humerus"
+        ],
+        "explanation": "有兩個condyle 需看出此為humerus的distal end.右側的 epicondyle 較大且凸出，為medial epicondyle. 因此左側的 fossa 應為 radial fossa of humerus.",
+        "description": "箭頭指的構造為何？"
+    },
+    {
+        "num": "up_limb_019",
+        "path": "up_limb/up_limb_019.webp",
+        "answer": [
+            "Ulnar styloid process"
+        ],
+        "explanation": "Ulnar下方突起",
+        "description": "紅框處為何？"
+    },
+    {
+        "num": "up_limb_020",
+        "path": "up_limb/up_limb_020.webp",
+        "answer": [
+            "Pisiform bone"
+        ],
+        "explanation": "突起的骨頭，位於proximal row的medial side，Triquetrum的palmar surface",
+        "description": "問紅色方框構造為何？"
+    },
+    {
+        "num": "up_limb_021",
+        "path": "up_limb/up_limb_021.webp",
+        "answer": [
+            "Conoid tubercle"
+        ],
+        "explanation": "看到長條形的骨頭，兩邊接面平整，沒有大弧度 彎曲，可判斷為 clavicle。箭頭所指為clavicle 跟 scapula相接處，該物不是線狀凸起，因此可知不是Trapezoid line，是Conoid tubercle。",
+        "description": "此構造？"
+    },
+    {
+        "num": "up_limb_022",
+        "path": "up_limb/up_limb_022.webp",
+        "answer": [
+            "1st Metacarpal"
+        ],
+        "explanation": "接在carpal上者為metacarpal，大拇指到小指依序以1st-5th命名",
+        "description": "此骨頭？"
+    },
+    {
+        "num": "up_limb_023",
+        "path": "up_limb/up_limb_023.webp",
+        "answer": [
+            "Supraglenoid tubercle"
+        ],
+        "explanation": "可先觀察出整塊骨頭為scapula，又該構造為glenoid cavity之上的突起",
+        "description": "紅色圈起來構造為何？"
+    },
+    {
+        "num": "up_limb_024",
+        "path": "up_limb/up_limb_024.webp",
+        "answer": [
+            "Acromion"
+        ],
+        "explanation": "所指部位已是spine沿升至glenoid 後方，為acromion。",
+        "description": "紅色箭頭所指構造為何？"
+    },
+    {
+        "num": "up_limb_025",
+        "path": "up_limb/up_limb_025.webp",
+        "answer": [
+            "Supinator crest of ulna"
+        ],
+        "explanation": "Olceranon下方、Radial notch旁，靠lateral側之突起即為 Supinator crest",
+        "description": "箭頭所指構造為何？"
+    },
+    {
+        "num": "up_limb_026",
+        "path": "up_limb/up_limb_026.webp",
+        "answer": [
+            "Trochlea of humerus"
+        ],
+        "explanation": "Trochlea of humerus 為 posterior view of distal end of humerus。凹窩為 Olecranon fossa",
+        "description": "箭頭所指構造？"
+    },
+    {
+        "num": "up_limb_027",
+        "path": "up_limb/up_limb_027.webp",
+        "answer": [
+            "Surgical neck"
+        ],
+        "explanation": "Surgical neck of humerus 易因過度受力而斷裂。此處有 axillary nerve 與 posterior circumferential humeral arteries 經過",
+        "description": "請寫出標示的構造"
+    },
+    {
+        "num": "up_limb_028",
+        "path": "up_limb/up_limb_028.webp",
+        "answer": [
+            "Glenoid cavity"
+        ],
+        "explanation": "Glenoid cavity of left scapula",
+        "description": "紅色構造為？"
+    },
+    {
+        "num": "up_limb_029",
+        "path": "up_limb/up_limb_029.webp",
+        "answer": [
+            "Styloid process of radius"
+        ],
+        "explanation": "Styloid process:為 distal end 末端的突起（複習: ulna 上也有一個;另外頭頸部那章也有一個同名 process）",
+        "description": "請問7號結構是？"
+    },
+    {
+        "num": "up_limb_030",
+        "path": "up_limb/up_limb_030.webp",
+        "answer": [
+            "Supraspinous fossa"
+        ],
+        "explanation": "Supraspinous fossa 有 supraspinatus m.附著",
+        "description": "此構造？"
+    },
+    {
+        "num": "up_limb_031",
+        "path": "up_limb/up_limb_031.webp",
+        "answer": [
+            "Coronoid process of ulna"
+        ],
+        "explanation": "Coronoid process of ulna 於手臂 flexion 時套進humerus 的 coronoid fossa",
+        "description": "此構造？"
+    },
+    {
+        "num": "up_limb_032",
+        "path": "up_limb/up_limb_032.webp",
+        "answer": [
+            "Deltoid tuberosity"
+        ],
+        "explanation": "從圖片中上方的 Head of humerus 可辨認出此為肱骨（Humerus），而題目所指為骨頭中段的表面突起。",
+        "description": "白線所指的為什麼構造？"
+    },
+    {
+        "num": "up_limb_033",
+        "path": "up_limb/up_limb_033.webp",
+        "answer": [
+            "Supraglenoid tubercle"
+        ],
+        "explanation": "首先應可判斷出這是右邊的scapula。且glenoid cavity上方位置即是supraglenoid  tubercle。",
+        "description": "請問圈起來的構造？"
+    },
+    {
+        "num": "up_limb_034",
+        "path": "up_limb/up_limb_034.webp",
+        "answer": [
+            "Radial tuberosity"
+        ],
+        "explanation": "Radius 的近端較細，遠端較粗，跟ulna相反，因此可判斷出4號結構指的是radial tuberosity。",
+        "description": "請問4號結構是？"
+    },
+    {
+        "num": "up_limb_035",
+        "path": "up_limb/up_limb_035.webp",
+        "answer": [
+            "Lesser tubercle of humerus"
+        ],
+        "explanation": "先判斷出這是 humerus。所指2號構造位在 head 偏前側，為 Lesser tubercle。注意 lesser tubercle 偏前側；greater 則偏外側。",
+        "description": "請問2號結構是？"
+    },
+    {
+        "num": "up_limb_036",
+        "path": "up_limb/up_limb_036.webp",
+        "answer": [
+            "Conoid tubercle of clavicle"
+        ],
+        "explanation": "看到長條形的骨頭，兩邊接面平整，沒有大弧度彎曲，可判斷為 clavicle。箭頭所指為 clavicle 跟 scapula 相接處，該物不是線狀凸起，因此可知不是 trapezius line，是 Conoid tubercle。",
+        "description": "此構造？"
+    },
+    {
+        "num": "up_limb_037",
+        "path": "up_limb/up_limb_037.webp",
+        "answer": [
+            "pisiform"
+        ],
+        "explanation": "此carpal bone位在小指側，且是proximal row，所以可得知為pisiform，或是由躺在triquetral上可辨認 (考古寫手以為carpal bone太細不會考，這題就飛了QQ)。",
+        "description": "紅色所指構造？"
+    },
+    {
+        "num": "up_limb_038",
+        "path": "up_limb/up_limb_038.webp",
+        "answer": [
+            "Lateral epicondyle of humerus"
+        ],
+        "explanation": "由head與較不彎的neck，或由遠端的構造判斷此為humerus，head側為medial side，另一側則為lateral side，因此為Lateral epicondyle (或可由epicondyle的大小判斷，Lateral比Medial小) 。",
+        "description": "紅箭頭所指？"
+    },
+    {
+        "num": "up_limb_039",
+        "path": "up_limb/up_limb_039.webp",
+        "answer": [
+            "Olecranon fossa of humerus"
+        ],
+        "explanation": "由圖片右方的 Head of humerus 判斷此為肱骨 （Humerus），而題目所圈之處位於其遠端末梢 （distal end），且只有一個大凹窩。",
+        "description": "此構造為？"
+    },
+    {
+        "num": "up_limb_040",
+        "path": "up_limb/up_limb_040.webp",
+        "answer": [
+            "Medial epicondyle of humerus"
+        ],
+        "explanation": "右手Humerus，位於medial side",
+        "description": "綠色的構造為？"
+    },
+    {
+        "num": "up_limb_041",
+        "path": "up_limb/up_limb_041.webp",
+        "answer": [
+            "Anatomical neck of humerus"
+        ],
+        "explanation": "NA",
+        "description": "圈圈中的構造？"
+    },
+    {
+        "num": "up_limb_042",
+        "path": "up_limb/up_limb_042.webp",
+        "answer": [
+            "Coronoid process of ulna"
+        ],
+        "explanation": "於手臂 flexion 時套進 humerus 的coronoid fossa",
+        "description": "此構造為？"
+    },
+    {
+        "num": "up_limb_043",
+        "path": "up_limb/up_limb_043.webp",
+        "answer": [
+            "Head of radius"
+        ],
+        "explanation": "NA",
+        "description": "此構造為？"
+    },
+    {
+        "num": "up_limb_044",
+        "path": "up_limb/up_limb_044.webp",
+        "answer": [
+            "Infraspinous fossa"
+        ],
+        "explanation": "標示區域為位於Spine下方的凹窩。",
+        "description": "圖中構造為？"
+    },
+    {
+        "num": "up_limb_045",
+        "path": "up_limb/up_limb_045.webp",
+        "answer": [
+            "Glenoid fossa"
+        ],
+        "explanation": "自前側觀之（costal view）的左肩胛骨。",
+        "description": "此紅色構造為？"
+    },
+    {
+        "num": "up_limb_046",
+        "path": "up_limb/up_limb_046.webp",
+        "answer": [
+            "Deltoid tuberosity"
+        ],
+        "explanation": "從圖片中左邊的 Head of humerus 可辨認出此為肱骨（Humerus），而題目所指為骨頭中段的表面突起。",
+        "description": "此指的構造為？"
+    },
+    {
+        "num": "up_limb_047",
+        "path": "up_limb/up_limb_047.webp",
+        "answer": [
+            "Metacarpal I"
+        ],
+        "explanation": "接在長得亂七八糟的 carpal 上就是 metacarpal。Phalanges 除了拇指是兩節外都是三節，這也可以作為判斷依據之一。",
+        "description": "此塊骨頭"
+    },
+    {
+        "num": "up_limb_048",
+        "path": "up_limb/up_limb_048.webp",
+        "answer": [
+            "Trochlear notch"
+        ],
+        "explanation": "這個有點 L 型的關節面便是 ulna 跟 humerus 的接面，L 的開口稱為 Trochlea notch，對應到 humerus 上的 trochlea。註：肘膝關節的每個接面都要辨認並熟記！",
+        "description": "此構造？"
+    },
+    {
+        "num": "up_limb_049",
+        "path": "up_limb/up_limb_049.webp",
+        "answer": [
+            "Conoid tubercle"
+        ],
+        "explanation": "看到長條形的骨頭，兩邊接面平整，沒有大弧度彎曲，可判斷為 clavicle。箭頭所指為 clavicle 跟 scapula 相接處，該物不是線狀凸起，因此可知不是 trapezius line，是 Conoid tubercle。",
+        "description": "此構造？"
+    },
+    {
+        "num": "up_limb_050",
+        "path": "up_limb/up_limb_050.webp",
+        "answer": [
+            "Lateral epicondyle of humerus"
+        ],
+        "explanation": "因反光不容易清楚看見 radial fossa 跟 coronoid fossa，但可由圖片右側的 head 判斷應是 femur 或 humerus 其一。注意到 head of femur 是明顯向外側凸出的，因此這支骨頭應該是 humerus。仔細觀察右側的 head，上半部跟下半部中間有個較大且明顯的凹陷，為 anatomical neck，位在 medial，因此箭頭所指應為 Lateral epicondyle。",
+        "description": "此構造？"
+    },
+    {
+        "num": "up_limb_051",
+        "path": "up_limb/up_limb_051.webp",
+        "answer": [
+            "Lesser tubercle"
+        ],
+        "explanation": "先判斷出這支是 humerus。所指構造位在 head 偏前側，為 Lesser tubercle。注意 lesser tubercle 偏前側；greater 則偏外側。",
+        "description": "此構造？"
+    },
+    {
+        "num": "up_limb_052",
+        "path": "up_limb/up_limb_052.webp",
+        "answer": [
+            "Trochlea of humerus"
+        ],
+        "explanation": "為posterior view of distal end of humerus。凹窩為Olecranon fossa \n【出處】07共筆Vol.4 P.19",
+        "description": "箭頭所指構造？ "
+    },
+    {
+        "num": "up_limb_053",
+        "path": "up_limb/up_limb_053.webp",
+        "answer": [
+            "Olecranon fossa"
+        ],
+        "explanation": "為posterior view of distal end of humerus \n【出處】07共筆Vol.4 P.19 ",
+        "description": "紅線所指構造？ "
+    },
+    {
+        "num": "up_limb_054",
+        "path": "up_limb/up_limb_054.webp",
+        "answer": [
+            "Head of radius"
+        ],
+        "explanation": "【出處】07共筆Vol.4 P.23 ",
+        "description": "箭頭所指構造？ "
+    },
+    {
+        "num": "up_limb_055",
+        "path": "up_limb/up_limb_055.webp",
+        "answer": [
+            "Radial notch of ulna"
+        ],
+        "explanation": "由冰淇淋杓形狀判斷為ulna，藍色部分是一個凹陷，可容納圓形的radial head \n【出處】07共筆Vol.4 P.21",
+        "description": "藍色區域構造？ "
+    },
+    {
+        "num": "up_limb_056",
+        "path": "up_limb/up_limb_056.webp",
+        "answer": [
+            "Metacarpals"
+        ],
+        "explanation": "與carpal bones連接，形成手掌的骨頭為metacarpals \n【出處】07共筆Vol.4 P.30 ",
+        "description": "綠色區域骨頭們？ "
+    },
+    {
+        "num": "up_limb_057",
+        "path": "up_limb/up_limb_057.webp",
+        "answer": [
+            "Supraspinous fossa"
+        ],
+        "explanation": "有supraspinatus m.附著 【出處】共筆Vol.4 p.9",
+        "description": "此構造？"
+    },
+    {
+        "num": "up_limb_058",
+        "path": "up_limb/up_limb_058.webp",
+        "answer": [
+            "Surgical neck of humerus"
+        ],
+        "explanation": "易因過度受力而斷裂。此處有 axillary nerve與 posterior circumferential humeral arteries經過 【出處】共筆Vol.4 p.16",
+        "description": "此構造？"
+    },
+    {
+        "num": "up_limb_059",
+        "path": "up_limb/up_limb_059.webp",
+        "answer": [
+            "Olecranon fossa"
+        ],
+        "explanation": "可以容納 ulna 後上方的 olecranon 【出處】共筆Vol.4 p.21",
+        "description": "此構造？"
+    },
+    {
+        "num": "up_limb_060",
+        "path": "up_limb/up_limb_060.webp",
+        "answer": [
+            "Capitulum"
+        ],
+        "explanation": "連接 head of radius。注意這是左手 【出處】共筆Vol.4 p.19",
+        "description": "此構造？（B01）"
+    },
+    {
+        "num": "up_limb_061",
+        "path": "up_limb/up_limb_061.webp",
+        "answer": [
+            "Styloid process of ulna"
+        ],
+        "explanation": "是個重要的surface landmark 【出處】共筆Vol.4 p.23",
+        "description": "此構造？"
+    },
+    {
+        "num": "up_limb_062",
+        "path": "up_limb/up_limb_062.webp",
+        "answer": [
+            "Supinator crest"
+        ],
+        "explanation": "連接 supinator muscle（supination：翻轉手掌掌心向上） 【出處】共筆Vol.4 p.21",
+        "description": "此構造？"
+    },
+    {
+        "num": "up_limb_063",
+        "path": "up_limb/up_limb_063.webp",
+        "answer": [
+            "Radial tuberosity"
+        ],
+        "explanation": "在 ulna 上有對應的結構 fossa for radial tuberosity，可容納之。為 biceps brachii 連接處 比較：ulnar tuberosity是brachialis的連接處 【出處】共筆Vol.4 p.24",
+        "description": "此構造？"
+    },
+    {
+        "num": "up_limb_064",
+        "path": "up_limb/up_limb_064.webp",
+        "answer": [
+            "Lesser tubercle of humerus"
+        ],
+        "explanation": "有subscapularis m. 附著 【出處】共筆Vol.4 p.16",
+        "description": "藍色笑臉？"
+    },
+    {
+        "num": "up_limb_065",
+        "path": "up_limb/up_limb_065.webp",
+        "answer": [
+            "Coronoid process of ulna"
+        ],
+        "explanation": "於手臂 flexion 時套進 humerus 的coronoid fossa 【出處】共筆Vol.4 p.21",
+        "description": "此構造？（Be specific）"
+    },
+    {
+        "num": "up_limb_066",
+        "path": "up_limb/up_limb_066.webp",
+        "answer": [
+            "Lateral epicondyle of humerus"
+        ],
+        "explanation": "位在手肘外側，摸得到 【出處】共筆Vol.4 p.20",
+        "description": "此構造？"
+    },
+    {
+        "num": "up_limb_067",
+        "path": "up_limb/up_limb_067.webp",
+        "answer": [
+            "Lesser tubercle of humerus"
+        ],
+        "explanation": "以 Head of humerus 和 Olecranon fossa 為定位點，可判斷出這是右手的肱骨，且笑臉所標示的突起處位於前側（anterior site），以此辨認之。",
+        "description": "笑臉的構造？（B97、B01、B02）"
+    },
+    {
+        "num": "up_limb_068",
+        "path": "up_limb/up_limb_068.webp",
+        "answer": [
+            "Supraglenoid tubercle of left scapula"
+        ],
+        "explanation": "以 Coracoid process 和 Acromion 為定位點，判斷出這是左邊的肩胛骨（Scapula），而標示位於肩臼窩（Glenoid fossa）之上方。",
+        "description": "此構造？（B95、B99）"
+    },
+    {
+        "num": "up_limb_069",
+        "path": "up_limb/up_limb_069.webp",
+        "answer": [
+            "Supraspinous fossa of left scapula"
+        ],
+        "explanation": "由肩臼窩（Glenoid fossa）的位置和 Spine 可判斷出這是由後側觀之（posterior view）的肩胛骨，而標示區域是位於 Spine 上方的凹窩。",
+        "description": "此構造？（B95、B97）"
+    },
+    {
+        "num": "up_limb_070",
+        "path": "up_limb/up_limb_070.webp",
+        "answer": [
+            "Intertubercular groove of left humerus"
+        ],
+        "explanation": "由圖片下方的圓形構造（Head of humerus）可辨別出這是一根肱骨，而標示區域位於其對側的兩個突起處中間的凹陷處。",
+        "description": "此構造？（B95、B98）"
+    },
+    {
+        "num": "up_limb_071",
+        "path": "up_limb/up_limb_071.webp",
+        "answer": [
+            "Radial fossa of left humerus"
+        ],
+        "explanation": "先由 Trochlea of humerus 和 Capitulum 辨識出此為肱骨，而此二構造的近端（proximal）皆有一凹窩，以此判斷出這是由前側觀之（anterior view）的左手肱骨。",
+        "description": "此構造？（B95、B98、B00）"
+    },
+    {
+        "num": "up_limb_072",
+        "path": "up_limb/up_limb_072.webp",
+        "answer": [
+            "Trochlea of right humerus"
+        ],
+        "explanation": "辨別方式參考第一題與第五題。",
+        "description": "此構造？（B95、B98、B00、B01）"
+    },
+    {
+        "num": "up_limb_073",
+        "path": "up_limb/up_limb_073.webp",
+        "answer": [
+            "Styloid process of right ulna"
+        ],
+        "explanation": "Styloid process 為尺骨（Ulna）的重要特徵（surface landmark）；勉強可由 Trochlear notch 和 Coronoid process 的構型辨別為右手尺骨。",
+        "description": "此構造？（B95、B97、B98、B01）"
+    },
+    {
+        "num": "up_limb_074",
+        "path": "up_limb/up_limb_074.webp",
+        "answer": [
+            "Infraglenoid tubercle of right scapula"
+        ],
+        "explanation": "辨別方式同第二題，以 Coracoid process 和 Acromion 為定位點，標示點為位於肩臼窩（glenoid fossa）下方的突起物。（註：此為右肩胛骨）",
+        "description": "此構造？（B97、B01）"
+    },
+    {
+        "num": "up_limb_075",
+        "path": "up_limb/up_limb_075.webp",
+        "answer": [
+            "Medial epicondyle of right humerus"
+        ],
+        "explanation": "辨別方式參考第一題與第五題。",
+        "description": "此構造？（B97、B99）"
+    },
+    {
+        "num": "up_limb_076",
+        "path": "up_limb/up_limb_076.webp",
+        "answer": [
+            "Olecranon of right ulna"
+        ],
+        "explanation": "可由 Trochlear notch 的特殊構型辨認出此為尺骨（Ulna），而標示點位於其上方突起處；此外，並未於Trochlear notch 的遠端處（distal）見到 Radial notch，推測此應為右手尺骨。",
+        "description": "此構造？（B97）"
+    },
+    {
+        "num": "up_limb_077",
+        "path": "up_limb/up_limb_077.webp",
+        "answer": [
+            "Supinator crest of right ulna"
+        ],
+        "explanation": "此角度可觀察到完整的 Radial notch 接面，可判斷此為由外側面觀之（lateral view）的尺骨近端末梢（Proximal end），而箭頭所指之處為緊鄰 Radial notch 外側的表面突起處；另外可由 Trochlear notch、Radial notch 以及 Coronoid process 三者的相對位置推斷此為右手尺骨。",
+        "description": "此構造？（B97）"
+    },
+    {
+        "num": "up_limb_078",
+        "path": "up_limb/up_limb_078.webp",
+        "answer": [
+            "Radial tuberosity"
+        ],
+        "explanation": "由圖中左側的圓盤狀關節接面（即 Head of radius）判斷出此為橈骨的近端末梢（Proximal end of radius），而題目所指之處為位於 Head of radius遠端的大塊表面突起。",
+        "description": "此構造？（B97）"
+    },
+    {
+        "num": "up_limb_079",
+        "path": "up_limb/up_limb_079.webp",
+        "answer": [
+            "Pisiform"
+        ],
+        "explanation": "最靠近內側（medial site），且位於手掌面。",
+        "description": "此塊骨頭？（B97、B99、B01）"
+    },
+    {
+        "num": "up_limb_080",
+        "path": "up_limb/up_limb_080.webp",
+        "answer": [
+            "Infraspinous fossa of right scapula"
+        ],
+        "explanation": "辨別方式參考第三題；標示區域為位於 Spine 下方的凹窩。",
+        "description": "此構造？（B98）"
+    },
+    {
+        "num": "up_limb_081",
+        "path": "up_limb/up_limb_081.webp",
+        "answer": [
+            "Acromion of right scapula"
+        ],
+        "explanation": "此為由後側觀之（posterior view）的右肩胛骨（Scapula），標示點為其 Spine 外側的膨大突起。",
+        "description": "此構造？（紅色＊處）（B98）"
+    },
+    {
+        "num": "up_limb_082",
+        "path": "up_limb/up_limb_082.webp",
+        "answer": [
+            "Trochlear notch of left ulna"
+        ],
+        "explanation": "構造 A：Olecranon；構造 B：Radial notch of Ulna；構造 C：Coronoid process",
+        "description": "構造D？（B98）"
+    },
+    {
+        "num": "up_limb_083",
+        "path": "up_limb/up_limb_083.webp",
+        "answer": [
+            "Head of radius of left radius"
+        ],
+        "explanation": "圓盤狀關節接面。",
+        "description": "此構造？（B98、B00）"
+    },
+    {
+        "num": "up_limb_084",
+        "path": "up_limb/up_limb_084.webp",
+        "answer": [
+            "Lateral epicondyle of right humerus"
+        ],
+        "explanation": "辨別方式參考第一題與第五題。",
+        "description": "此構造？（B98）"
+    },
+    {
+        "num": "up_limb_085",
+        "path": "up_limb/up_limb_085.webp",
+        "answer": [
+            "Greater tubercle of left humerus"
+        ],
+        "explanation": "此應為從後側觀之（posterior view）的左手肱骨，題目所指之處為位於 Head of humerus 外側的膨大突起。",
+        "description": "此構造？（B99）"
+    },
+    {
+        "num": "up_limb_086",
+        "path": "up_limb/up_limb_086.webp",
+        "answer": [
+            "Capitulum of left humerus"
+        ],
+        "explanation": "辨別方式參考第一題與第五題。（註：此為左手）",
+        "description": "此構造？（B99）"
+    },
+    {
+        "num": "up_limb_087",
+        "path": "up_limb/up_limb_087.webp",
+        "answer": [
+            "Hook of hamate"
+        ],
+        "explanation": "同時和第四與第五掌骨（IV and V metacarpal）關節，可判斷此構造位於 Hamate。（今年講課未強調，投影片有上色）",
+        "description": "此構造？（B99）"
+    },
+    {
+        "num": "up_limb_088",
+        "path": "up_limb/up_limb_088.webp",
+        "answer": [
+            "Clavicle"
+        ],
+        "explanation": "不知道能說什麼，鎖骨就長這個樣子，微 S 型。",
+        "description": "骨頭名？（B00）"
+    },
+    {
+        "num": "up_limb_089",
+        "path": "up_limb/up_limb_089.webp",
+        "answer": [
+            "Glenoid cavity of left scapula"
+        ],
+        "explanation": "辨別方式參考第二題。此為自前側觀之（costal view）的左肩胛骨。",
+        "description": "此構造？（B00、B02）"
+    },
+    {
+        "num": "up_limb_090",
+        "path": "up_limb/up_limb_090.webp",
+        "answer": [
+            "Deltoid tuberosity of right humerus"
+        ],
+        "explanation": "從圖片中左邊的 Head of humerus 可辨認出此為肱骨（Humerus），而題目所指之處為骨頭中段的表面突起。",
+        "description": "此構造？（B00、B01、B02）"
+    },
+    {
+        "num": "up_limb_091",
+        "path": "up_limb/up_limb_091.webp",
+        "answer": [
+            "Oblique line of right radius"
+        ],
+        "explanation": "由圓盤狀關節接面判斷此為橈骨（Radius），題目所圈之處為自 Radial tuberosity 延伸出的斜線狀表面突起。",
+        "description": "圈起來的構造？（B01）"
+    },
+    {
+        "num": "up_limb_092",
+        "path": "up_limb/up_limb_092.webp",
+        "answer": [
+            "Spine of right scapula"
+        ],
+        "explanation": "辨別方式參考第二題和第三題。",
+        "description": "此構造？（B97）"
+    },
+    {
+        "num": "up_limb_093",
+        "path": "up_limb/up_limb_093.webp",
+        "answer": [
+            "Metacarpal bones"
+        ],
+        "explanation": "和腕骨（Carpals）相關節。",
+        "description": "這些骨頭？（B01、B02）"
+    },
+    {
+        "num": "up_limb_094",
+        "path": "up_limb/up_limb_094.webp",
+        "answer": [
+            "Coronoid process of left ulna"
+        ],
+        "explanation": "參考第十題和第十六題。",
+        "description": "此構造？（Be specific）（B02）"
+    },
+    {
+        "num": "up_limb_095",
+        "path": "up_limb/up_limb_095.webp",
+        "answer": [
+            "Olecranon fossa of right humerus"
+        ],
+        "explanation": "由圖片右方的 Head of humerus 判斷出此為肱骨（Humerus），而題目所圈之處位於其遠端末梢（distal end），且只有一個大凹窩。",
+        "description": "此構造？（B02）"
+    },
+    {
+        "num": "up_limb_096",
+        "path": "up_limb/up_limb_096.webp",
+        "answer": [
+            "Subscapular fossa of left scapula"
+        ],
+        "explanation": "辨別方式參考第二題與第三題，此為自前側觀之（costal/anterior view）的左肩胛骨。",
+        "description": "此構造？（B02）"
     }
 ]

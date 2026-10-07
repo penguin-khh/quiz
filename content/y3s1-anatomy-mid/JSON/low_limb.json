@@ -1,7 +1,7 @@
 [
     {
-        "num": "low_limb_01",
-        "path": "low_limb/low_limb_01.webp",
+        "num": "low_limb_001",
+        "path": "low_limb/low_limb_001.webp",
         "answer": [
             "Calcaneal tuberosity"
         ],
@@ -9,8 +9,8 @@
         "description": "（左下角）紫色區域的構造是什麼？"
     },
     {
-        "num": "low_limb_02",
-        "path": "low_limb/low_limb_02.webp",
+        "num": "low_limb_002",
+        "path": "low_limb/low_limb_002.webp",
         "answer": [
             "Adductor tubercle"
         ],
@@ -18,8 +18,8 @@
         "description": "藍點所在的是哪個構造？"
     },
     {
-        "num": "low_limb_03",
-        "path": "low_limb/low_limb_03.webp",
+        "num": "low_limb_003",
+        "path": "low_limb/low_limb_003.webp",
         "answer": [
             "Greater sciatic notch"
         ],
@@ -27,8 +27,8 @@
         "description": "紅色標示的構造為何？"
     },
     {
-        "num": "low_limb_04",
-        "path": "low_limb/low_limb_04.webp",
+        "num": "low_limb_004",
+        "path": "low_limb/low_limb_004.webp",
         "answer": [
             "Medial condyle of tibia"
         ],
@@ -36,8 +36,8 @@
         "description": "（左邊）紅點標示處為何構造？"
     },
     {
-        "num": "low_limb_05",
-        "path": "low_limb/low_limb_05.webp",
+        "num": "low_limb_005",
+        "path": "low_limb/low_limb_005.webp",
         "answer": [
             "Lateral malleolus"
         ],
@@ -45,8 +45,8 @@
         "description": "（左邊）紫色標示處構造為何？"
     },
     {
-        "num": "low_limb_06",
-        "path": "low_limb/low_limb_06.webp",
+        "num": "low_limb_006",
+        "path": "low_limb/low_limb_006.webp",
         "answer": [
             "Lesser trochanter of femur"
         ],
@@ -54,12 +54,743 @@
         "description": "紅色箭頭所指構造為何？"
     },
     {
-        "num": "low_limb_07",
-        "path": "low_limb/low_limb_07.webp",
+        "num": "low_limb_007",
+        "path": "low_limb/low_limb_007.webp",
         "answer": [
             "Soleal line"
         ],
         "explanation": "看骨頭形狀確認為 tibia，所標示構造是近端扁平的區域，推測是後側的 soleal line。（前側的 tibial tuberosity 會是明顯的突起。）",
         "description": "請寫出標示的構造"
+    },
+    {
+        "num": "low_limb_008",
+        "path": "low_limb/low_limb_008.webp",
+        "answer": [
+            "Iliac fossa"
+        ],
+        "explanation": "Ilium內側的凹面，放置骨盆內器官",
+        "description": "請問綠色標示是哪個構造？"
+    },
+    {
+        "num": "low_limb_009",
+        "path": "low_limb/low_limb_009.webp",
+        "answer": [
+            "Tibial tuberosity"
+        ],
+        "explanation": "tibia前方，medial與lateral condyle相連部位下方的粗糙隆起",
+        "description": "紅線標示處的構造叫做什麼？"
+    },
+    {
+        "num": "low_limb_010",
+        "path": "low_limb/low_limb_010.webp",
+        "answer": [
+            "Acetabular notch"
+        ],
+        "explanation": "acetabulum下方凹陷處",
+        "description": "以下結構是？"
+    },
+    {
+        "num": "low_limb_011",
+        "path": "low_limb/low_limb_011.webp",
+        "answer": [
+            "Intertrochanteric crest"
+        ],
+        "explanation": "posterior，greater trochanter和lesser trochanter間的凸起",
+        "description": "請問這是什麼構造？"
+    },
+    {
+        "num": "low_limb_012",
+        "path": "low_limb/low_limb_012.webp",
+        "answer": [
+            "Ischial spine"
+        ],
+        "explanation": "分隔Greater/lesser sciatic notch的構造",
+        "description": "箭頭所指構造為何？"
+    },
+    {
+        "num": "low_limb_013",
+        "path": "low_limb/low_limb_013.webp",
+        "answer": [
+            "Iliac crest"
+        ],
+        "explanation": "在ilium的anterior superior iliac spine到posterior superior iliac spine之間突起的稜線",
+        "description": "藍色標示的構造為？"
+    },
+    {
+        "num": "low_limb_014",
+        "path": "low_limb/low_limb_014.webp",
+        "answer": [
+            "Adductor tubercule"
+        ],
+        "explanation": "要小心區分，不是 medial femoral epicondyle",
+        "description": "紅框處為何？"
+    },
+    {
+        "num": "low_limb_015",
+        "path": "low_limb/low_limb_015.webp",
+        "answer": [
+            "Superior pubic ramus"
+        ],
+        "explanation": "要先辨認出pubic tubercle的位置，然後就可以得知紅色區域(在pubic tubercle和ala of ilium之間)為Superior pubic ramus。",
+        "description": "請問紅色區域之構造為？"
+    },
+    {
+        "num": "low_limb_016",
+        "path": "low_limb/low_limb_016.webp",
+        "answer": [
+            "Greater sciatic notch"
+        ],
+        "explanation": "位於ilium的posterior inferior iliac spine與ischial spine之間",
+        "description": "問紅色箭頭所指的構造為何？"
+    },
+    {
+        "num": "low_limb_017",
+        "path": "low_limb/low_limb_017.webp",
+        "answer": [
+            "Medial condyle of tibia"
+        ],
+        "explanation": "由tibial tuberosity推測出其為tibia的正面觀，再來觀察tibia下方的medial malleolus (這張圖片沒有下半部，但考試的時候可以看的到)，便可知道該處的condyle為medial側",
+        "description": "紅色方框所指構造為何？（be specific）"
+    },
+    {
+        "num": "low_limb_018",
+        "path": "low_limb/low_limb_018.webp",
+        "answer": [
+            "Lesser trochanter of femur"
+        ],
+        "explanation": "此為背側觀，於內側(medial)的是lesser trochanter",
+        "description": "紅色箭頭所指構造為何？"
+    },
+    {
+        "num": "low_limb_019",
+        "path": "low_limb/low_limb_019.webp",
+        "answer": [
+            "Anterior superior iliac spine"
+        ],
+        "explanation": "此為右邊pelvis，位於外側上方的突起是 Anterior superior iliac spine (a.s.i.s.)",
+        "description": "紅色圈圈所圈構造為何？"
+    },
+    {
+        "num": "low_limb_020",
+        "path": "low_limb/low_limb_020.webp",
+        "answer": [
+            "Ischial tuberosity"
+        ],
+        "explanation": "此為左側pelvis的背後觀，大大突起是 Ischial tuberosity",
+        "description": "紅色箭頭所指構造為何？"
+    },
+    {
+        "num": "low_limb_021",
+        "path": "low_limb/low_limb_021.webp",
+        "answer": [
+            "Medial malleolus"
+        ],
+        "explanation": "Medial malleolus 由形狀可知此為脛骨（Tibia）構成踝關節（ankle joint）之處 。",
+        "description": "請問14號結構是？"
+    },
+    {
+        "num": "low_limb_022",
+        "path": "low_limb/low_limb_022.webp",
+        "answer": [
+            "Acetabular notch"
+        ],
+        "explanation": "位於 Acetabulum 下方未完全閉合的缺口。",
+        "description": "此構造？"
+    },
+    {
+        "num": "low_limb_023",
+        "path": "low_limb/low_limb_023.webp",
+        "answer": [
+            "Intertrochanteric crest"
+        ],
+        "explanation": "由圖片中上方球狀的 Head of femur 可辨別此為股骨（Femur），左端和右端的突起處分別為Greater trochanter 和 Lesser trochanter。",
+        "description": "寫出標示的結構名稱"
+    },
+    {
+        "num": "low_limb_024",
+        "path": "low_limb/low_limb_024.webp",
+        "answer": [
+            "Talus"
+        ],
+        "explanation": "為 inferior view of right talus。上面與 tibia、側邊與 calcaneus 相接。",
+        "description": "此骨頭？ （Be specific）"
+    },
+    {
+        "num": "low_limb_025",
+        "path": "low_limb/low_limb_025.webp",
+        "answer": [
+            "Iliac fossa"
+        ],
+        "explanation": "由形狀可知此為髂骨（Ilium），且該凹窩和耳朵狀的薦椎關節接面（articular surface for sacrum）位於同一側。",
+        "description": "這個凹窩？"
+    },
+    {
+        "num": "low_limb_026",
+        "path": "low_limb/low_limb_026.webp",
+        "answer": [
+            "Tibial tuberosity"
+        ],
+        "explanation": "由照片中右方的 Medial malleolus 判斷為左腳脛骨。",
+        "description": "此構造？"
+    },
+    {
+        "num": "low_limb_027",
+        "path": "low_limb/low_limb_027.webp",
+        "answer": [
+            "Inferior pubic ramus"
+        ],
+        "explanation": "用 Acetabulum 和 Obturator foramen 為參考點，題目所圈範圍包括 Inferior pubic ramus 和 Ramus of ischium。",
+        "description": "此構造？"
+    },
+    {
+        "num": "low_limb_028",
+        "path": "low_limb/low_limb_028.webp",
+        "answer": [
+            "Greater sciatic notch"
+        ],
+        "explanation": "位於 Posterior inferior iliac spine 和 Ischial spine 之間的凹陷處。",
+        "description": "請問4號結構是？"
+    },
+    {
+        "num": "low_limb_029",
+        "path": "low_limb/low_limb_029.webp",
+        "answer": [
+            "Head of fibula"
+        ],
+        "explanation": "長這樣的關節只出現在膝蓋或手肘（至少這次範圍如此），注意到圖中被標色的骨頭沒有接到左邊的骨頭，因此可知道這應是膝關節，只有 tibia 跟 femur 相連，fibula 只靠在隔壁骨頭上。所問構造是它的 head，故應回答 head of fibula。【出處】07共筆 Vol.5 P.20、23-25",
+        "description": "構造為？"
+    },
+    {
+        "num": "low_limb_030",
+        "path": "low_limb/low_limb_030.webp",
+        "answer": [
+            "Lateral condyle of tibia",
+            "anterior view"
+        ],
+        "explanation": "先判斷出這是tibia，和 Medial malleolus 位於不同側。",
+        "description": "請問1號結構是？"
+    },
+    {
+        "num": "low_limb_031",
+        "path": "low_limb/low_limb_031.webp",
+        "answer": [
+            "Ischial tuberosity"
+        ],
+        "explanation": "總之先觀察它在整個骨盆的相對位置在偏後下方，因此應該是 ischium bone。而 ischium bone 上的凸起便稱為 Ischial tuberosity。若把它擺成 3D 方位正確的模樣，應該會是骨盆的最低點。",
+        "description": "請問8號結構是？"
+    },
+    {
+        "num": "low_limb_032",
+        "path": "low_limb/low_limb_032.webp",
+        "answer": [
+            "Iliac crest"
+        ],
+        "explanation": "位在ilium的上端外側面。",
+        "description": "紅箭頭所指？"
+    },
+    {
+        "num": "low_limb_033",
+        "path": "low_limb/low_limb_033.webp",
+        "answer": [
+            "Lesser trochanter"
+        ],
+        "explanation": "首先由大大的head與明顯的neck判斷此為femur，此圖為posterior surface(由突起明顯的intertrochanteric crest判斷)，位於下端較小的突起為Lesser trochanter，上端較大的突起則為Greater trochanter。",
+        "description": "紅箭頭所指？"
+    },
+    {
+        "num": "low_limb_034",
+        "path": "low_limb/low_limb_034.webp",
+        "answer": [
+            "Patella"
+        ],
+        "explanation": "小巧扇貝型，外側關節接面（lateral articular facet）較內側關節接面大。",
+        "description": "此骨頭為？"
+    },
+    {
+        "num": "low_limb_035",
+        "path": "low_limb/low_limb_035.webp",
+        "answer": [
+            "Anterior superior iliac spine"
+        ],
+        "explanation": "NA",
+        "description": "此紅色構造為？"
+    },
+    {
+        "num": "low_limb_036",
+        "path": "low_limb/low_limb_036.webp",
+        "answer": [
+            "Tibial tuberosity"
+        ],
+        "explanation": "由照片中右方的 Medial malleolus 判斷為左腳脛骨。",
+        "description": "此構造為？"
+    },
+    {
+        "num": "low_limb_037",
+        "path": "low_limb/low_limb_037.webp",
+        "answer": [
+            "Ischial spine"
+        ],
+        "explanation": "此為從前側上方觀看（anterior superior view）的骨 盆，題目標示處為坐骨（Ischium）上明顯的向後突起處。",
+        "description": "此構造為？"
+    },
+    {
+        "num": "low_limb_038",
+        "path": "low_limb/low_limb_038.webp",
+        "answer": [
+            "Inferior pubic ramus"
+        ],
+        "explanation": "用 Acetabulum 和 Obturator foramen 為參考點，題 目所圈範圍包括 Inferior pubic ramus 和 Ramus of ischium。",
+        "description": "此構造為？"
+    },
+    {
+        "num": "low_limb_039",
+        "path": "low_limb/low_limb_039.webp",
+        "answer": [
+            "Acetabular notch"
+        ],
+        "explanation": "NA",
+        "description": "15構造為？"
+    },
+    {
+        "num": "low_limb_040",
+        "path": "low_limb/low_limb_040.webp",
+        "answer": [
+            "Greater trochanter of femur"
+        ],
+        "explanation": "由圖片中上方球狀的 Head of femur 可辨別此為股骨（Femur），head右端和下方（紫色）的突起處分別為 Greater trochanter 和 Lesser trochanter。",
+        "description": "此紅框指的構造？"
+    },
+    {
+        "num": "low_limb_041",
+        "path": "low_limb/low_limb_041.webp",
+        "answer": [
+            "Iliac crest"
+        ],
+        "explanation": "整塊骨盆上半部（平整的那塊）的頂端就稱之為 Iliac crest。",
+        "description": "此構造？"
+    },
+    {
+        "num": "low_limb_042",
+        "path": "low_limb/low_limb_042.webp",
+        "answer": [
+            "Head of fibula"
+        ],
+        "explanation": "長這樣的關節只出現在膝蓋或手肘（至少這次範圍如此），注意到圖中被標色的骨頭沒有接到左邊的骨頭，因此可知道這應是膝關節，只有 tibia 跟 femur 相連，fibula 只靠在隔壁骨頭上。所問構造是它的 head，故應回答 head of fibula。",
+        "description": "此構造？"
+    },
+    {
+        "num": "low_limb_043",
+        "path": "low_limb/low_limb_043.webp",
+        "answer": [
+            "Greater sciatic notch"
+        ],
+        "explanation": "骨盆明顯有兩個 notch，這個 notch 位在比較偏 superior 的位子，也比較大，因此是 Greater sciatic notch。",
+        "description": "此構造？"
+    },
+    {
+        "num": "low_limb_044",
+        "path": "low_limb/low_limb_044.webp",
+        "answer": [
+            "Adductor tubercle"
+        ],
+        "explanation": "這支骨頭的 head 有明顯向外側凸出，因此應是 femur。箭頭所指構造位在 medial 方向，因此可能是 medial epicondyle 或 Adductor tubercle。再觀察它的細部位置，為在 medial 方向朝 superior 的凸起，因此答案寫 Adductor tubercle 或許還是比較適合。",
+        "description": "此構造？"
+    },
+    {
+        "num": "low_limb_045",
+        "path": "low_limb/low_limb_045.webp",
+        "answer": [
+            "Ischial tuberosity"
+        ],
+        "explanation": "此題要在心裡把骨盆擺成人體中的位置比較好作答。總之先觀察它在整個骨盆的相對位置在偏後下方，因此應該是 ischium bone。而 ischium bone 上的凸起便稱為 Ischial tuberosity。若把它擺成 3D 方位正確的模樣，應該會是骨盆的最低點。",
+        "description": "此構造？"
+    },
+    {
+        "num": "low_limb_046",
+        "path": "low_limb/low_limb_046.webp",
+        "answer": [
+            "Lesser trochanter"
+        ],
+        "explanation": "先判斷出這支是 femur。所指構造是靠近 head、位在 medial side 的凸起，相較於外側的較小，為 Lesser trochanter。",
+        "description": "此構造？"
+    },
+    {
+        "num": "low_limb_047",
+        "path": "low_limb/low_limb_047.webp",
+        "answer": [
+            "Superior pubic ramus"
+        ],
+        "explanation": "注意到最靠近紙面的構造為 pubic symphysis；中央下方的構造為 ischial tuberosity。搭配 ischial spine 以及兩個 sciatic notch 的相對位置可以判斷所指構造偏上方，因此為 Superior pubic ramus。",
+        "description": "此構造？"
+    },
+    {
+        "num": "low_limb_048",
+        "path": "low_limb/low_limb_048.webp",
+        "answer": [
+            "Talus"
+        ],
+        "explanation": "為inferior view of right talus。上面與tibia、側邊與calcaneus相接 \n【出處】07共筆Vol.5 P.27",
+        "description": "此塊骨頭名稱？ "
+    },
+    {
+        "num": "low_limb_049",
+        "path": "low_limb/low_limb_049.webp",
+        "answer": [
+            "Greater trochanter"
+        ],
+        "explanation": "為inferior view of left femur。Femur head下方的突起即為lesser trochanter \n【出處】07共筆Vol.5 P.15 ",
+        "description": "黑箭頭所指構造？"
+    },
+    {
+        "num": "low_limb_050",
+        "path": "low_limb/low_limb_050.webp",
+        "answer": [
+            "Medial epicondyle of femur"
+        ],
+        "explanation": "Proximal end觀察到intertrochanteric line，沒有觀察到intertrochanteric crest。Distal end沒觀察到intercondylar fossa。判斷為anterior view of right femur。 \n【出處】07共筆Vol.5 P.17",
+        "description": "黑線所指構造？ "
+    },
+    {
+        "num": "low_limb_051",
+        "path": "low_limb/low_limb_051.webp",
+        "answer": [
+            "Ischial spine"
+        ],
+        "explanation": "由acetabulum以及ilium、ischium、pubis的相對位置判斷為posterior view of right pelvis。 \n【出處】07共筆Vol.5 P.8 ",
+        "description": "黑線所指構造？ "
+    },
+    {
+        "num": "low_limb_052",
+        "path": "low_limb/low_limb_052.webp",
+        "answer": [
+            "Inferior pubic ramus"
+        ],
+        "explanation": "為posterior view of right pelvis。 \n【出處】07共筆Vol.5 P.5",
+        "description": "黑線所指構造？ "
+    },
+    {
+        "num": "low_limb_053",
+        "path": "low_limb/low_limb_053.webp",
+        "answer": [
+            "Anterior inferior iliac spine"
+        ],
+        "explanation": "【出處】共筆Vol.5 p.2",
+        "description": "此構造？"
+    },
+    {
+        "num": "low_limb_054",
+        "path": "low_limb/low_limb_054.webp",
+        "answer": [
+            "Pubic crest"
+        ],
+        "explanation": "與 pubic symphysis 相接的膨大部分，可從外表摸到的構造。 【出處】共筆Vol.5 p.6",
+        "description": "構造B？"
+    },
+    {
+        "num": "low_limb_055",
+        "path": "low_limb/low_limb_055.webp",
+        "answer": [
+            "Lesser sciatic notch"
+        ],
+        "explanation": "在ischial spine和ischial tuberosity之間 【出處】共筆Vol.5 p.5",
+        "description": "此構造？（B02）"
+    },
+    {
+        "num": "low_limb_056",
+        "path": "low_limb/low_limb_056.webp",
+        "answer": [
+            "Tibial tuberosity"
+        ],
+        "explanation": "ligamentum patellae附著之處。注意這是左腳 【出處】共筆Vol.5 p.18",
+        "description": "此構造？"
+    },
+    {
+        "num": "low_limb_057",
+        "path": "low_limb/low_limb_057.webp",
+        "answer": [
+            "Patella"
+        ],
+        "explanation": "【出處】共筆Vol.5 p.23",
+        "description": "骨頭名稱？"
+    },
+    {
+        "num": "low_limb_058",
+        "path": "low_limb/low_limb_058.webp",
+        "answer": [
+            "Calcaneus"
+        ],
+        "explanation": "七塊踝骨（Tarsal bone）中最大的，長得很特別，就是要會認。",
+        "description": "骨頭名稱？（B95、B97、B99）"
+    },
+    {
+        "num": "low_limb_059",
+        "path": "low_limb/low_limb_059.webp",
+        "answer": [
+            "Patella"
+        ],
+        "explanation": "小巧扇貝型，外側關節接面（lateral articular facet）較內側關節接面大。",
+        "description": "骨頭名稱？（B95、B00）"
+    },
+    {
+        "num": "low_limb_060",
+        "path": "low_limb/low_limb_060.webp",
+        "answer": [
+            "Iliac fossa of left ilium"
+        ],
+        "explanation": "由形狀可知此為髂骨（Ilium），且該凹窩和耳朵狀的薦椎關節接面（articular surface for sacrum）位於同一側。",
+        "description": "這個凹窩？（B95）"
+    },
+    {
+        "num": "low_limb_061",
+        "path": "low_limb/low_limb_061.webp",
+        "answer": [
+            "Inferior pubic ramus"
+        ],
+        "explanation": "題目所指之處構成 Obturator foramen 的前側下方。",
+        "description": "此構造？（天藍色的）（B95、B00）"
+    },
+    {
+        "num": "low_limb_062",
+        "path": "low_limb/low_limb_062.webp",
+        "answer": [
+            "Ischial tuberosity of left ischium"
+        ],
+        "explanation": "坐骨（Ischium）構成 Obturator foramen 的後側，以及 Acetabulum 的後側下方，題目所指之處為其外側表面的突起處。",
+        "description": "此構造？（B95、B97、B01、B02）"
+    },
+    {
+        "num": "low_limb_063",
+        "path": "low_limb/low_limb_063.webp",
+        "answer": [
+            "Greater sciatic notch of left ilium"
+        ],
+        "explanation": "位於 Posterior inferior iliac spine 和 Ischial spine 之間的凹陷處。",
+        "description": "此構造？（B95、B97、B99、B01、B02）"
+    },
+    {
+        "num": "low_limb_064",
+        "path": "low_limb/low_limb_064.webp",
+        "answer": [
+            "Medial malleolus"
+        ],
+        "explanation": "由形狀可知此為脛骨（Tibia）和腓骨（Fibula）構成踝關節（ankle joint）之處。構造 A：位於腓骨外側，為 Lateral malleolus。",
+        "description": "構造B？（B95、B00）"
+    },
+    {
+        "num": "low_limb_065",
+        "path": "low_limb/low_limb_065.webp",
+        "answer": [
+            "Pubic tubercle"
+        ],
+        "explanation": "此為從前側下方（anterior posterior view）觀察的骨盆（Pelvis）。構造 A：Anterior superior iliac spine。構造 C：Pubic symphysis。構造 D：Body of pubis。",
+        "description": "構造B？（B97）"
+    },
+    {
+        "num": "low_limb_066",
+        "path": "low_limb/low_limb_066.webp",
+        "answer": [
+            "Intertrochanteric crest of left femur"
+        ],
+        "explanation": "由圖片中上方球狀的 Head of femur 可辨別此為股骨（Femur），紅線左端和右端的突起處分別為 Greater trochanter 和 Lesser trochanter。",
+        "description": "此構造？（B97）"
+    },
+    {
+        "num": "low_limb_067",
+        "path": "low_limb/low_limb_067.webp",
+        "answer": [
+            "Malleolar fossa of right fibula"
+        ],
+        "explanation": "由形狀可知此為腓骨的遠端末梢（Distal end of fibula），而下方較大的凹面應為和 Talus 的關節接面（Articular surface for talus）。",
+        "description": "此構造？（B97、B01）"
+    },
+    {
+        "num": "low_limb_068",
+        "path": "low_limb/low_limb_068.webp",
+        "answer": [
+            "Medial condyle of right tibia"
+        ],
+        "explanation": "由形狀可知此為腓骨的遠端末梢（Distal end of fibula），而下方較大的凹面應為和 Talus 的關節接面（Articular surface for talus）。",
+        "description": "此構造？（B97）"
+    },
+    {
+        "num": "low_limb_069",
+        "path": "low_limb/low_limb_069.webp",
+        "answer": [
+            "Anterior superior iliac spine of right ilium"
+        ],
+        "explanation": "由 Greater sciatic notch 和 Acetabulum 可判斷這是從後側觀之（posterior  view）的右骨盆（Pelvis），題目標示處位於髂骨（Ilium）前方，Iliac crest 的末端。",
+        "description": "此構造？（B97）"
+    },
+    {
+        "num": "low_limb_070",
+        "path": "low_limb/low_limb_070.webp",
+        "answer": [
+            "Tibial tuberosity of left tibia"
+        ],
+        "explanation": "可由照片中右方的 Medial malleolus 判斷此為左腳脛骨。",
+        "description": "此構造？（B98、B02）"
+    },
+    {
+        "num": "low_limb_071",
+        "path": "low_limb/low_limb_071.webp",
+        "answer": [
+            "Lesser trochanter of left femur"
+        ],
+        "explanation": "圖片左側的大球形物體為 Head of femur。",
+        "description": "此構造？（B98）"
+    },
+    {
+        "num": "low_limb_072",
+        "path": "low_limb/low_limb_072.webp",
+        "answer": [
+            "Lesser sciatic notch of right ischium"
+        ],
+        "explanation": "在 Greater sciatic notch的下方，位於 Ischial spine和 Ischial tuberosity 之間的小凹陷處。",
+        "description": "此構造？（B98）"
+    },
+    {
+        "num": "low_limb_073",
+        "path": "low_limb/low_limb_073.webp",
+        "answer": [
+            "Ischial spine"
+        ],
+        "explanation": "此為從前側上方觀看（anterior superior view）的骨盆，題目標示處為坐骨（Ischium）上明顯的向後突起處。",
+        "description": "此構造？（B98）"
+    },
+    {
+        "num": "low_limb_074",
+        "path": "low_limb/low_limb_074.webp",
+        "answer": [
+            "Iliac crest"
+        ],
+        "explanation": "髂骨（Ilium）上緣。",
+        "description": "此構造？（B98、B00、B01）"
+    },
+    {
+        "num": "low_limb_075",
+        "path": "low_limb/low_limb_075.webp",
+        "answer": [
+            "Ischiopubic ramus",
+            "= inferior pubic ramus + ramus of ischium"
+        ],
+        "explanation": "用 Acetabulum 和 Obturator foramen 為參考點，題目所圈範圍包括 Inferior pubic ramus 和 Ramus of ischium。（老師上課時沒有提過這個詞；一般解剖教科書似乎也不太使用）",
+        "description": "此構造？（B98）"
+    },
+    {
+        "num": "low_limb_076",
+        "path": "low_limb/low_limb_076.webp",
+        "answer": [
+            "Acetabulum of left pelvic"
+        ],
+        "explanation": "認不出來可以準備重修惹。",
+        "description": "此構造？（B98）"
+    },
+    {
+        "num": "low_limb_077",
+        "path": "low_limb/low_limb_077.webp",
+        "answer": [
+            "Talus"
+        ],
+        "explanation": "上方trochlear關節面接tibia",
+        "description": "此骨頭？（B98）"
+    },
+    {
+        "num": "low_limb_078",
+        "path": "low_limb/low_limb_078.webp",
+        "answer": [
+            "Superior pubic ramus"
+        ],
+        "explanation": "構成 Obturator foramen 的上方。",
+        "description": "此構造？（B99、B01）"
+    },
+    {
+        "num": "low_limb_079",
+        "path": "low_limb/low_limb_079.webp",
+        "answer": [
+            "Acetabular notch"
+        ],
+        "explanation": "位於 Acetabulum 下方未完全閉合的缺口。",
+        "description": "構造15？（B99、B02）"
+    },
+    {
+        "num": "low_limb_080",
+        "path": "low_limb/low_limb_080.webp",
+        "answer": [
+            "Medial condyle of right femur"
+        ],
+        "explanation": "和大球狀的 Head of femur 位於同一側（內側）。",
+        "description": "此構造？（B99）"
+    },
+    {
+        "num": "low_limb_081",
+        "path": "low_limb/low_limb_081.webp",
+        "answer": [
+            "Trochanteric fossa of right femur"
+        ],
+        "explanation": "位在 Greater trochanter 和 neck of femur 連結處的小凹窩。",
+        "description": "此構造？（B00）"
+    },
+    {
+        "num": "low_limb_082",
+        "path": "low_limb/low_limb_082.webp",
+        "answer": [
+            "Lateral condyle of right tibia"
+        ],
+        "explanation": "和 Medial malleolus 位於不同側。",
+        "description": "此構造？（B00、B01）"
+    },
+    {
+        "num": "low_limb_083",
+        "path": "low_limb/low_limb_083.webp",
+        "answer": [
+            "Gluteal tuberosity of right femur"
+        ],
+        "explanation": "位在 Lesser trochanter 旁邊（外側）的長條突起。",
+        "description": "此構造？（B00）"
+    },
+    {
+        "num": "low_limb_084",
+        "path": "low_limb/low_limb_084.webp",
+        "answer": [
+            "Soleal line of right tibia"
+        ],
+        "explanation": "可以明顯看到腓骨（Fibula）往前貼在脛骨（Tibia）上，故此為從後側觀看（posterior view）的小腿骨，且該突起自腓骨與脛骨的關節處向內側斜下延伸。",
+        "description": "此構造？（B00）"
+    },
+    {
+        "num": "low_limb_085",
+        "path": "low_limb/low_limb_085.webp",
+        "answer": [
+            "Adductor tubercle"
+        ],
+        "explanation": "位在 Medial epicondyle 上的小突起。",
+        "description": "箭頭處構造？（B01）"
+    },
+    {
+        "num": "low_limb_086",
+        "path": "low_limb/low_limb_086.webp",
+        "answer": [
+            "Greater trochanter of right femur"
+        ],
+        "explanation": "參考第九題與第十四題。",
+        "description": "綠色構造？（B01）"
+    },
+    {
+        "num": "low_limb_087",
+        "path": "low_limb/low_limb_087.webp",
+        "answer": [
+            "Head of left fibula"
+        ],
+        "explanation": "此為自後側觀看（posterior view）的膝關節（Knee joint），而非肘關節（Elbow joint）。",
+        "description": "此構造？（B02）"
+    },
+    {
+        "num": "low_limb_088",
+        "path": "low_limb/low_limb_088.webp",
+        "answer": [
+            "Anterior inferior iliac spine of left ilium"
+        ],
+        "explanation": "題目標示處位於 Anterior superior iliac spine 的下方。",
+        "description": "此構造？（B02）"
     }
 ]
