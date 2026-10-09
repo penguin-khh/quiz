@@ -792,5 +792,14 @@
         ],
         "explanation": "題目標示處位於 Anterior superior iliac spine 的下方。",
         "description": "此構造？（B02）"
+    },
+    {
+        "num": "low_limb_089",
+        "path": "low_limb/low_limb_089.webp",
+        "answer": [
+            "Lateral condyle of femur"
+        ],
+        "explanation": "看head知道是femur",
+        "description": "紅色標示的構造是什麼？"
     }
 ]

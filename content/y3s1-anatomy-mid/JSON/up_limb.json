@@ -76,10 +76,10 @@
         "num": "up_limb_009",
         "path": "up_limb/up_limb_009.webp",
         "answer": [
-            "Lateral condyle of femur"
+            "Subscapular fossa of left scapula"
         ],
-        "explanation": "看head知道是femur",
-        "description": "紅色標示的構造是什麼？"
+        "explanation": "辨別方式參考第二題與第三題，此為自前側觀之（costal/anterior view）的左肩胛骨。",
+        "description": "此構造？（B02）"
     },
     {
         "num": "up_limb_010",
@@ -853,15 +853,6 @@
             "Olecranon fossa of right humerus"
         ],
         "explanation": "由圖片右方的 Head of humerus 判斷出此為肱骨（Humerus），而題目所圈之處位於其遠端末梢（distal end），且只有一個大凹窩。",
-        "description": "此構造？（B02）"
-    },
-    {
-        "num": "up_limb_096",
-        "path": "up_limb/up_limb_096.webp",
-        "answer": [
-            "Subscapular fossa of left scapula"
-        ],
-        "explanation": "辨別方式參考第二題與第三題，此為自前側觀之（costal/anterior view）的左肩胛骨。",
         "description": "此構造？（B02）"
     }
 ]
