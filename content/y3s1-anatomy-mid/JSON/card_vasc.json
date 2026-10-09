@@ -575,7 +575,7 @@
         "num": "card_vasc_064",
         "path": "card_vasc/card_vasc_064.webp",
         "answer": [
-            "Femoral a. (Left)"
+            "Radial a. (Left)"
         ],
         "explanation": "subclavian a. ->（rib 1） -> axillary a. ->（teres major） -> brachial a. ->（elbow joint） -> radial a. & ulnar a.  -> deep & superficial palmar arch 此條血管很表層可用於量脈搏 【出處】共筆Vol.6 p.25",
         "description": "此血管？（B95）"
@@ -584,16 +584,16 @@
         "num": "card_vasc_065",
         "path": "card_vasc/card_vasc_065.webp",
         "answer": [
-            "Radial a. (Left)"
+            "Brachial a. (Left)"
         ],
-        "explanation": "由axillary a.通過teres major稱之，分支成radial& ulnar a. 【出處】共筆Vol.6 p.27",
+        "explanation": "subclavian a. ->（rib 1） -> axillary a. ->（teres major） -> brachial a. ->（elbow joint） -> radial a. & ulnar a.",
         "description": "此構造？（B97）"
     },
     {
         "num": "card_vasc_066",
         "path": "card_vasc/card_vasc_066.webp",
         "answer": [
-            "Brachial a. (Right)"
+            "Vertebral a. (Left)"
         ],
         "explanation": "通過transverse foramen、foramen magnum，會合成basilar a.，再分支成posterior cerebral a.和posterior communicating a. 【出處】共筆Vol.6 p.22",
         "description": "此構造？（B98、B00）"
@@ -602,7 +602,7 @@
         "num": "card_vasc_067",
         "path": "card_vasc/card_vasc_067.webp",
         "answer": [
-            "Vertebral a. (Left)"
+            "Common iliac a. (Right)"
         ],
         "explanation": "由abdominal aorta在L4分支而成，其又會再分支成external和internal iliac a. 【出處】共筆Vol.6 p.20",
         "description": "此血管？（B98、B00、B01）"
@@ -611,7 +611,7 @@
         "num": "card_vasc_068",
         "path": "card_vasc/card_vasc_068.webp",
         "answer": [
-            "Common iliac a. (Right)"
+            "External carotid a. (Left)"
         ],
         "explanation": "七個分支 五前：superior thyroid a.、lingual a.、facial a.、maxillary a.、superficial temporal a.； 二後：posterior auricular a.、occipital a. 【出處】共筆Vol.6 p.21",
         "description": "此構造？（B98）"
@@ -620,7 +620,7 @@
         "num": "card_vasc_069",
         "path": "card_vasc/card_vasc_069.webp",
         "answer": [
-            "External carotid a. (Left)"
+            "Subclavical a. (Right)"
         ],
         "explanation": "由brachiocephalic trunk分出，經過R1後變成axillary a. 【出處】共筆Vol.6 p.51",
         "description": "此構造？（B99、B00）"
@@ -629,7 +629,7 @@
         "num": "card_vasc_070",
         "path": "card_vasc/card_vasc_070.webp",
         "answer": [
-            "Right subclavian a."
+            "Celiac trunk"
         ],
         "explanation": "Ventral branch of visceral branch of abdominal aorta，分支成left gastric a.、splenic a.、common hepatic a. A. Right renal a. B. Celiac trunk C. Superior mesenteric a. D. Left renal a. E. Ovarian a./Testicular a. F. Ovarian a./Testicular a. G. Inferior mesenteric a. 【出處】共筆Vol. p.33",
         "description": "構造B？（B99）"
@@ -638,7 +638,7 @@
         "num": "card_vasc_071",
         "path": "card_vasc/card_vasc_071.webp",
         "answer": [
-            "Celiac trunk"
+            "Superior mesenteric a."
         ],
         "explanation": "分成right colic a.和middle colic a.（和其他a.） 【出處】共筆Vol.6 p.35",
         "description": "承上題圖，構造C？（B99、B02）"
@@ -647,7 +647,9 @@
         "num": "card_vasc_072",
         "path": "card_vasc/card_vasc_072.webp",
         "answer": [
-            "Superior mesenteric a."
+            "Testicular a.",
+            "Ovarian a.",
+            "Gonadal a. (Left)"
         ],
         "explanation": "Branch of abdominal aorta 男性：Testicular a. 女性：Ovarian a. 【出處】共筆Vol.6 p.33",
         "description": "承上12題圖，構造F？（B99）"
@@ -656,9 +658,9 @@
         "num": "card_vasc_073",
         "path": "card_vasc/card_vasc_073.webp",
         "answer": [
-            "Left gonadal a."
+            "Internal thoracic a."
         ],
-        "explanation": "subclavian a.的分支，其再分支成anterior intercostal a.，和源自thoracic aorta parietal branch 的posterior intercostal a.有anastomosis 【出處】共筆Vol.6 p.25",
+        "explanation": "從背景的骨頭可以判斷這是胸腔，所以這條是 internal thoracic artery。",
         "description": "此動脈？（B99）"
     },
     {
