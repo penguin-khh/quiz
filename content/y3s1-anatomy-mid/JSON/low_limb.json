@@ -286,7 +286,7 @@
             "Iliac crest"
         ],
         "explanation": "位在ilium的上端外側面。",
-        "description": "紅箭頭所指？"
+        "description": "紅線所指？"
     },
     {
         "num": "low_limb_033",
@@ -295,7 +295,7 @@
             "Lesser trochanter"
         ],
         "explanation": "首先由大大的head與明顯的neck判斷此為femur，此圖為posterior surface(由突起明顯的intertrochanteric crest判斷)，位於下端較小的突起為Lesser trochanter，上端較大的突起則為Greater trochanter。",
-        "description": "紅箭頭所指？"
+        "description": "紅線所指？"
     },
     {
         "num": "low_limb_034",
