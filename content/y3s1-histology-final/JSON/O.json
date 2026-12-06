@@ -1,20 +1,29 @@
 [
     {
-    "num": "209208",
-    "path": "O/209208.webp",
+    "num": "20920800",
+    "path": "O/20920800.webp",
     "answer": [
       "appositional stage",
-      "bell stage",
-      "epithelial root sheath"
+      "bell stage"
     ],
     "explanation": "為發育中牙齒，因為看起來為鐘狀，故為bell stage （如果有看出分層寫appositional stage也可）。牙根處有IEE 和 OEE形成的雙層構造叫（Hertwig’s） epithelial root sheath。\n\n【出處】09共筆 Vol.13 P.35-37",
-    "description": "以下組織處於哪個階段？框起來的組織名稱？"
+    "description": "以下組織處於哪個階段？"
+  },
+  {
+    "num": "20920801",
+    "path": "O/20920801.webp",
+    "answer": [
+      "epithelial root sheath",
+      "Hertwig’s epithelial root sheath"
+    ],
+    "explanation": "為發育中牙齒，因為看起來為鐘狀，故為bell stage （如果有看出分層寫appositional stage也可）。牙根處有IEE 和 OEE形成的雙層構造叫（Hertwig’s） epithelial root sheath。\n\n【出處】09共筆 Vol.13 P.35-37",
+    "description": "框起來的組織名稱？"
   },
   {
     "num": "204131",
     "path": "O/204131.webp",
     "answer": [
-      "Foliate papilla with taste bud"
+      "Foliate papilla"
     ],
     "explanation": "沒有角質化，每個papilla內有2-3個dermal papilla突起，旁邊有taste buds。",
     "description": "圖片中為什麼組織？（Be specific）"
@@ -70,7 +79,7 @@
     "answer": [
       "dentin"
     ],
-    "explanation": "緊臨深染的 Enamel,有一條條 dentinal tubule。",
+    "explanation": "緊臨深染的 Enamel，有一條條 dentinal tubule。",
     "description": "請寫出箭頭所指構造名稱"
   },
   {
@@ -79,7 +88,7 @@
     "answer": [
       "Cementocyte"
     ],
-    "explanation": "裡面有一個個黑色水母狀的cementocyte，位於lacuna中間，觸手是canaliculi，圖片右方為periodontal ligament跟osteocyte比較的話，只有osteocyte有同心圓",
+    "explanation": "裡面有一個個黑色水母狀的cementocyte，位於lacuna中間，觸手是canaliculi。圖片右方為periodontal ligament。cementocyte跟osteocyte比較的話，只有osteocyte有同心圓",
     "description": "請問視野下為何種細胞?"
   },
   {
@@ -101,34 +110,58 @@
     "description": "視野內的構造是什麼？"
   },
   {
-    "num": "11106",
-    "path": "O/11106.webp",
+    "num": "1110600",
+    "path": "O/1110600.webp",
     "answer": [
-      "A: Inner enamel epithelium B: Ameloblast",
-      "Inner enamel epithelium Ameloblast"
+      "Inner enamel epithelium"
     ],
     "explanation": "Inner enamel epithelium 會分化成ameloblast。",
-    "description": "A. 指針（箭頭）所指是什麼構造? B. 它將來會發育成什麼細胞?"
+    "description": "指針（箭頭）所指是什麼構造?"
   },
   {
-    "num": "11130",
-    "path": "O/11130.webp",
+    "num": "1110601",
+    "path": "O/1110601.webp",
     "answer": [
-      "A: appositional stage B: Stellate reticulum",
-      "appositional stage Stellate reticulum"
+      "Ameloblast"
+    ],
+    "explanation": "Inner enamel epithelium 會分化成ameloblast。",
+    "description": "指針（箭頭）所指將來會發育成什麼細胞?"
+  },
+  {
+    "num": "1113000",
+    "path": "O/1113000.webp",
+    "answer": [
+      "appositional stage"
     ],
     "explanation": "牙齒由外而內的分層要記一下（好像也每次都考這個stage）。",
-    "description": "下圖結構為牙齒發育的哪個階段？指針所指的構造為何？？"
+    "description": "下圖結構為牙齒發育的哪個階段？"
   },
   {
-    "num": "11134",
-    "path": "O/11134.webp",
+    "num": "1113001",
+    "path": "O/1113001.webp",
     "answer": [
-      "A: ground section B: granular layer of Tomes",
-      "ground section granular layer of Tomes"
+      "Stellate reticulum"
     ],
-    "explanation": "A: 此為牙齒ground section，為物理研磨製成，未經脫鈣，因此可保留Dentin等高度鈣化組織。 \nB: 箭頭所指為root處，位於Dentin和Cementum交界處的顆粒狀區域，為 dentin鈣化不完全所形成，在ground section下呈黑色顆粒狀。",
-    "description": "A此玻片的製備方式？B所指的構造為何？"
+    "explanation": "牙齒由外而內的分層要記一下（好像也每次都考這個stage）。",
+    "description": "指針所指的構造為何？？"
+  },
+  {
+    "num": "1113400",
+    "path": "O/1113400.webp",
+    "answer": [
+      "ground section"
+    ],
+    "explanation": "此為牙齒ground section，為物理研磨製成，未經脫鈣，因此可保留Dentin等高度鈣化組織。",
+    "description": "此玻片的製備方式？"
+  },
+  {
+    "num": "1113401",
+    "path": "O/1113401.webp",
+    "answer": [
+      "granular layer of Tomes"
+    ],
+    "explanation": "箭頭所指為root處，位於Dentin和Cementum交界處的顆粒狀區域，為 dentin鈣化不完全所形成，在ground section下呈黑色顆粒狀。",
+    "description": "所指的構造為何？"
   },
   {
     "num": "205116",
@@ -147,15 +180,6 @@
     ],
     "explanation": "數量很多，呈典型的錐狀或鐮刀狀，具有highly keratinized stratified squamous epithelium。 ",
     "description": "寫出框框內的構造名稱？"
-  },
-  {
-    "num": "205118",
-    "path": "O/205118.webp",
-    "answer": [
-      "Noncornified stratified squamous epithelium"
-    ],
-    "explanation": "此為palatine tonsil，有許多lymph nodule，且有深、分叉成人字形的crypt。其具有noncornified stratified squamous epithelium。 ",
-    "description": "方框內為何上皮組織？"
   },
   {
     "num": "205119",
@@ -212,25 +236,22 @@
     "description": "箭頭指出的是何種構造？"
   },
   {
-    "num": "209211",
-    "path": "O/209211.webp",
+    "num": "20921100",
+    "path": "O/20921100.webp",
     "answer": [
-      "Cellular cementum",
       "Ground section"
     ],
     "explanation": "由切片的黑白顏色、光澤可知為ground section。圖中黑色呈細絲是dentin tubule，再外側是dentin，而最外側有許多黑色顆粒的是被雜質堵住的lacuna of cementocyte。該層屬於cellular cementum。\n【出處】09共筆 Vol.13 P.49",
-    "description": "1. 以下樣本製備方法為何 2.綠色箭頭處為種構造"
+    "description": "以下樣本製備方法為何"
   },
   {
-    "num": "2092013",
-    "path": "O/2092013.webp",
+    "num": "20921101",
+    "path": "O/20921101.webp",
     "answer": [
-      "Bell stage",
-      "Hertwig’s epithelial root sheath",
-      "apposition stage"
+      "Cellular cementum"
     ],
-    "explanation": "可能背題出現重複，請見第8題。",
-    "description": "下列是何種發育期；紅箭頭所指構造為何？"
+    "explanation": "由切片的黑白顏色、光澤可知為ground section。圖中黑色呈細絲是dentin tubule，再外側是dentin，而最外側有許多黑色顆粒的是被雜質堵住的lacuna of cementocyte。該層屬於cellular cementum。\n【出處】09共筆 Vol.13 P.49",
+    "description": "綠色箭頭處為種構造"
   },
   {
     "num": "2092024",
@@ -265,7 +286,7 @@
     "answer": [
       "Lip"
     ],
-    "explanation": "可藉由形狀和表皮看出這是Lip的Sagittal section。\n【出處】共筆Vol.14 P.45",
+    "explanation": "可見外側皮膚與內側口腔黏膜的組織差異，並可觀察到兩側上皮的交界，可判斷為 lip 的 sagittal section。By ChatGPT",
     "description": "寫出整個範圍的器官名稱？（Be specific）"
   },
   {
@@ -296,16 +317,6 @@
     "description": "寫出中間黑粗框圖之器官名稱（ABC 於周邊分別有放大圖）"
   },
   {
-    "num": "206226",
-    "path": "O/206226.webp",
-    "answer": [
-      "Circumvallate",
-      "papillae"
-    ],
-    "explanation": "外型呈圓拱狀，papilla 兩側有大量 taste bud。",
-    "description": "寫出黑色匡之結構名稱"
-  },
-  {
     "num": "206235",
     "path": "O/206235.webp",
     "answer": [
@@ -313,15 +324,6 @@
     ],
     "explanation": "外有較白的 predentin 和較深的 dentin",
     "description": "寫出黃色虛線所指之細胞名稱"
-  },
-  {
-    "num": "210210",
-    "path": "O/210210.webp",
-    "answer": [
-      "circumvallate papilla"
-    ],
-    "explanation": "呈圓拱狀,上皮為 stratified squamous epithelium。CNT 完整進入 papilla,papilla 兩側可見 taste buds。底下有serous glands(紫色較深)。",
-    "description": "寫出黑色框之結構名稱？"
   },
   {
     "num": "210216",
@@ -333,14 +335,22 @@
     "description": "箭頭所指為什麼構造？"
   },
   {
-    "num": "210225",
-    "path": "O/210225.webp",
+    "num": "21022500",
+    "path": "O/21022500.webp",
     "answer": [
-      "Ground bone section",
       "Line of Retzius"
     ],
     "explanation": "Line of Retzius為enamel上方較明顯的斜線。其中第一條最深的又特稱Neonatal line。而此玻片有染出Enamel，因此可以確認為Ground bone section。",
-    "description": "請問上方箭頭所指為何種構造？玻片如何製作？"
+    "description": "請問上方箭頭所指為何種構造？（忽略圖中文字）"
+  },
+  {
+    "num": "21022501",
+    "path": "O/21022501.webp",
+    "answer": [
+      "Ground section"
+    ],
+    "explanation": "Line of Retzius為enamel上方較明顯的斜線。其中第一條最深的又特稱Neonatal line。而此玻片有染出Enamel，因此可以確認為Ground bone section。",
+    "description": "請問此玻片如何製作？（忽略圖中文字）"
   },
   {
     "num": "210235",
@@ -366,7 +376,7 @@
     "answer": [
       "Taste bud"
     ],
-    "explanation": "\n【出處】共筆Vol.13 P.13",
+    "explanation": "可見呈橢圓形、顏色較淡的細胞群，細胞排列緊密，並延伸至上皮表面形成 taste pore，可判斷為 taste bud\nBy ChatGPT",
     "description": "請寫出箭號所指之構造名稱"
   },
   {
@@ -388,14 +398,22 @@
     "description": "藍箭號所指細胞名稱 （Be specific）"
   },
   {
-    "num": "204234",
-    "path": "O/204234.webp",
+    "num": "20423400",
+    "path": "O/20423400.webp",
     "answer": [
-      "A: Enamel B: Dentin",
-      "Enamel Dentin"
+      "Enamel"
     ],
     "explanation": "上面的enamel有淡棕色斜走的incremental line of Retzius，下面的dentin有Tomes’ fiber（線狀）和Interglobular spaces（黑黑一坨一坨）。\n【出處】共筆Vol.13 P.47",
-    "description": "整個範圍是哪兩種構造（A=?, B=?）的交界處"
+    "description": "整個範圍是兩種構造的交界處，A為何？"
+  },
+  {
+    "num": "20423401",
+    "path": "O/20423401.webp",
+    "answer": [
+      "Dentin"
+    ],
+    "explanation": "上面的enamel有淡棕色斜走的incremental line of Retzius，下面的dentin有Tomes’ fiber（線狀）和Interglobular spaces（黑黑一坨一坨）。\n【出處】共筆Vol.13 P.47",
+    "description": "整個範圍是兩種構造的交界處，B為何？"
   },
   {
     "num": "205224",
@@ -407,22 +425,40 @@
     "description": "箭號所指的細胞為何？"
   },
   {
-    "num": "211218",
-    "path": "O/211218.webp",
+    "num": "21121800",
+    "path": "O/21121800.webp",
     "answer": [
-      "Filiform papilla；keratinized stratified squamous epithelium"
+      "Filiform papilla"
     ],
     "explanation": "數量很多，呈典型的錐狀或鐮刀狀，具有 highly keratinized stratified squamous epithelium。",
-    "description": "下方是什麼構造？上皮由何種組織構成？"
+    "description": "下方是什麼構造？"
   },
   {
-    "num": "211220",
-    "path": "O/211220.webp",
+    "num": "21121801",
+    "path": "O/21121801.webp",
     "answer": [
-      "Decalcified section；Periodontal ligament"
+      "keratinized stratified squamous epithelium"
+    ],
+    "explanation": "數量很多，呈典型的錐狀或鐮刀狀，具有 highly keratinized stratified squamous epithelium。",
+    "description": "上皮由何種組織構成？"
+  },
+  {
+    "num": "21122000",
+    "path": "O/21122000.webp",
+    "answer": [
+      "Decalcified section"
+    ],
+    "explanation": "此為發育中的牙齒，可觀察到細胞、活組織等構造，因此判斷為decalcified section。",
+    "description": "請問此玻片以什麼方式製備？"
+  },
+  {
+    "num": "21122001",
+    "path": "O/21122001.webp",
+    "answer": [
+      "Periodontal ligament"
     ],
     "explanation": "為 dense CNT，連結 alveolar bone 與 cementum。",
-    "description": "請問以下是什麼製備方式？請問藍線圈起來的是什麼構造？"
+    "description": "請問藍線圈起來的是什麼構造？"
   },
   {
     "num": "211222",
@@ -479,14 +515,23 @@
     "description": "箭頭所指為何種構造？"
   },
   {
-    "num": "206110",
-    "path": "O/206110.webp",
+    "num": "20611000",
+    "path": "O/20611000.webp",
     "answer": [
-      "Circumvallate papilla;  舌根",
-      "Circumvallate papilla; terminal sulcus前"
+      "Circumvallate papilla"
     ],
     "explanation": "呈圓拱狀，上皮為stratified squamous epithelium。CNT完整進入papilla中，papilla兩側可見taste buds。底下有 serous glands（紫色較深）。 \n【出處】共筆Vol.14 P.51 ",
-    "description": "框起處為何種構造？分布於人體何處？"
+    "description": "框起處為何種構造？"
+  },
+  {
+    "num": "20611001",
+    "path": "O/20611001.webp",
+    "answer": [
+      "舌根",
+      "terminal sulcus前"
+    ],
+    "explanation": "呈圓拱狀，上皮為stratified squamous epithelium。CNT完整進入papilla中，papilla兩側可見taste buds。底下有 serous glands（紫色較深）。此為circumvallate papillae。",
+    "description": "框起處的構造分布於人體何處？"
   },
   {
     "num": "206128",
@@ -534,22 +579,22 @@
     "description": "箭頭所指構造為何？"
   },
   {
-    "num": "207129",
-    "path": "O/207129.webp",
+    "num": "20713500",
+    "path": "O/20713500.webp",
     "answer": [
-      "Circumvallate papilla，在舌根"
-    ],
-    "explanation": "呈圓拱狀，上皮為stratified squamous epithelium。CNT完整進入papilla中，papilla兩側可見taste buds。底下有serous glands（紫色較深）。",
-    "description": "下面構造為何？可在哪裡找到？ "
-  },
-  {
-    "num": "207135",
-    "path": "O/207135.webp",
-    "answer": [
-      "Dentinal tubule; 磨片"
+      "Dentinal tubule"
     ],
     "explanation": "整顆牙齒ground section，緊臨深色enamel，dentin中有一條條dentinal tubule。",
-    "description": "請問此構造及此玻片製作方式？"
+    "description": "請問此構造？"
+  },
+  {
+    "num": "20713501",
+    "path": "O/20713501.webp",
+    "answer": [
+      "ground section"
+    ],
+    "explanation": "整顆牙齒ground section，緊臨深色enamel，dentin中有一條條dentinal tubule。",
+    "description": "請問此玻片製作方式？"
   },
   {
     "num": "203122",
@@ -567,16 +612,24 @@
       "periodontal membrane"
     ],
     "explanation": "圈選的位置在牙齒的alveolar bone和dentin之間，為dense CNT，稱為periodontal membrane。\n【出處】共筆Vol.13 P.50",
-    "description": "箭號所指的為何？"
+    "description": "黃色圓圈圈選的為何？"
   },
   {
-    "num": "203124",
-    "path": "O/203124.webp",
+    "num": "20312400",
+    "path": "O/20312400.webp",
     "answer": [
-      "A: enamel B: dentin",
-      "enamel dentin"
+      "enamel"
     ],
     "explanation": "圖中上方A處為enamel，在交界處有黑色的enamel tufts/spindle，下方B處則為dentin，有Tomes’ fiber。\n【出處】共筆Vol.10 P.19",
-    "description": "A和B分別為什麼構造？"
+    "description": "A為何構造？"
+  },
+  {
+    "num": "20312401",
+    "path": "O/20312401.webp",
+    "answer": [
+      "dentin"
+    ],
+    "explanation": "圖中上方A處為enamel，在交界處有黑色的enamel tufts/spindle，下方B處則為dentin，有Tomes’ fiber。\n【出處】共筆Vol.10 P.19",
+    "description": "B為何構造？"
   }
 ]
