@@ -1,13 +1,21 @@
 [
   {
-    "num": "208112",
-    "path": "S/208112.webp",
+    "num": "20811200",
+    "path": "S/20811200.webp",
     "answer": [
-      "A: Stomach B: Duodenum",
-      "Stomach Duodenum"
+      "Duodenum"
     ],
     "explanation": "Stomach Submucosa無Brunner’s gland，Muscularis mucosae完整。而Duodenum Submucosa有Brunner’s gland，Muscularis mucosae有不連續。\n【出處】共筆Vol.15 P.15",
-    "description": "整個範圍是哪兩種器官（A = ?，B = ? ）交界處之切片？"
+    "description": "整個範圍是哪兩種器官交界處之切片（回答A為何）？"
+  },
+  {
+    "num": "20811201",
+    "path": "S/20811201.webp",
+    "answer": [
+      "Stomach"
+    ],
+    "explanation": "Stomach Submucosa無Brunner’s gland，Muscularis mucosae完整。而Duodenum Submucosa有Brunner’s gland，Muscularis mucosae有不連續。\n【出處】共筆Vol.15 P.15",
+    "description": "整個範圍是哪兩種器官交界處之切片（回答B為何）？"
   },
   {
     "num": "203103",
@@ -28,14 +36,22 @@
     "description": "箭頭所指的細胞為何？"
   },
   {
-    "num": "203120",
-    "path": "S/203120.webp",
+    "num": "20312000",
+    "path": "S/20312000.webp",
     "answer": [
-      "(1) Esophagus (2) submucosa gland",
-      "Esophagus submucosa gland"
+      "Esophagus"
     ],
     "explanation": "Esophagus和duodenum是消化道唯二在submucosa有線體的部分，而圖中上皮為stratified squamous epithelium且無villi構造，可推論為esophagus。\n箭頭所指即為submucosa gland。\n【出處】07共筆Vol.15 P.56",
-    "description": "（1）寫出整個範圍的器官名稱 （2）箭頭所指的為何？"
+    "description": "寫出整個範圍的器官名稱 "
+  },
+  {
+    "num": "20312001",
+    "path": "S/20312001.webp",
+    "answer": [
+      "submucosa gland"
+    ],
+    "explanation": "Esophagus和duodenum是消化道唯二在submucosa有線體的部分，而圖中上皮為stratified squamous epithelium且無villi構造，可推論為esophagus。\n箭頭所指即為submucosa gland。\n【出處】07共筆Vol.15 P.56",
+    "description": "箭頭所指的為何？"
   },
   {
     "num": "203121",
@@ -65,14 +81,22 @@
     "description": "圈起處為何種細胞？"
   },
   {
-    "num": "207208",
-    "path": "S/207208.webp",
+    "num": "20720800",
+    "path": "S/20720800.webp",
     "answer": [
-      "A: Sublingual gland B: Submandibular gland",
-      "Sublingual gland Submandibular gland"
+      "Sublingual gland"
     ],
     "explanation": "A是以mucous acini為主的mixed gland。有極為淡染的mucous acini，核扁平且被擠到basal side。B可看到白色的mucous acini和較深染的serous acini交錯的腺體。且以serous acini為主。另外還可看到mixed gland中serous cell被擠到細胞外圍所形成的半月形serous demilune。\n【出處】共筆Vol.14 P.47-50",
-    "description": "寫出A和B之器官名稱（Be specific）"
+    "description": "寫出A之器官名稱（Be specific）"
+  },
+  {
+    "num": "20720801",
+    "path": "S/20720801.webp",
+    "answer": [
+      "Submandibular gland"
+    ],
+    "explanation": "A是以mucous acini為主的mixed gland。有極為淡染的mucous acini，核扁平且被擠到basal side。B可看到白色的mucous acini和較深染的serous acini交錯的腺體。且以serous acini為主。另外還可看到mixed gland中serous cell被擠到細胞外圍所形成的半月形serous demilune。\n【出處】共筆Vol.14 P.47-50",
+    "description": "寫出B之器官名稱（Be specific）"
   },
   {
     "num": "205223",
@@ -81,17 +105,25 @@
       "A"
     ],
     "explanation": "看不到白色的mucus acini就是了，不要把adipocyte認錯了。 ",
-    "description": "下列何者是parotid gland？"
+    "description": "下列何者是parotid gland? (A/B/C)"
   },
   {
-    "num": "206202",
-    "path": "S/206202.webp",
+    "num": "20620200",
+    "path": "S/20620200.webp",
     "answer": [
-      "A: sublingual gland B: submandibular gland",
-      "sublingual gland submandibular gland"
+      "sublingual gland"
     ],
     "explanation": "A 是以 mucous acini 為主的 mixed gland。有極為淡染的\nmucous acini，核扁平且被擠到 basal side。\nB 可看到白色的 mucous acini 和較深染的 serous acini 交錯的\n腺體。且以 serous acini 為主。另外還可看到 mixed gland 中\nserous cell 被擠到細胞外圍所形成的半月形 serous demilune。",
-    "description": "寫出 A 及 B 所指之器官名稱（Be specific）"
+    "description": "寫出 A 所指之器官名稱（Be specific）"
+  },
+  {
+    "num": "20620201",
+    "path": "S/20620201.webp",
+    "answer": [
+      "submandibular gland"
+    ],
+    "explanation": "A 是以 mucous acini 為主的 mixed gland。有極為淡染的\nmucous acini，核扁平且被擠到 basal side。\nB 可看到白色的 mucous acini 和較深染的 serous acini 交錯的\n腺體。且以 serous acini 為主。另外還可看到 mixed gland 中\nserous cell 被擠到細胞外圍所形成的半月形 serous demilune。",
+    "description": "寫出 B 所指之器官名稱（Be specific）"
   },
   {
     "num": "206119",
@@ -108,7 +140,7 @@
     "answer": [
       "Sublingual gland"
     ],
-    "explanation": "Red pulp 的實心部份，由reticular connective tissue 架構。 \n【出處】共筆Vol.12 P.3",
+    "explanation": "可見由結締組織分隔的腺小葉（lobules），腺泡以黏液性腺泡（mucous acini）為主，細胞胞質呈淡染、細胞核扁平且偏向基底側，並可見少量漿液性腺泡（serous acini）。 \n【出處】ChatGPT",
     "description": "視野下為何種器官？"
   },
   {
@@ -169,7 +201,10 @@
     "num": "210107",
     "path": "S/210107.webp",
     "answer": [
-      "HCl intrinsic factor"
+      "HCl intrinsic factor",
+      "HCl, intrinsic factor",
+      "intrinsic factor HCl",
+      "intrinsic factor, HCl"
     ],
     "explanation": "胞呈粉紅色圓形，核位於細胞中央成荷包蛋狀，為　Parietal cell。 Parietal cell 分泌的物質是 HCL + intrinsic factor。",
     "description": "請問藍色箭頭所指細胞會分泌那兩種物質？"
@@ -196,8 +231,7 @@
     "num": "11118",
     "path": "S/11118.webp",
     "answer": [
-      "Excretory duct",
-      "of Parotid gland"
+      "Excretory duct of Parotid gland"
     ],
     "explanation": "由下方的adipose可知為parotid gland，又箭頭所指為由 pseudostratified columnar epithelium所構成的大型管腔，因此為excretory duct。",
     "description": "這是什麽構造？"
@@ -212,14 +246,25 @@
     "description": "視野中指針細胞名稱？ （藍色指針）"
   },
   {
-    "num": "11135",
-    "path": "S/11135.webp",
+    "num": "1113500",
+    "path": "S/1113500.webp",
     "answer": [
-      "A: Parietal cell B: HCL + intrinsic factor",
-      "Parietal cell HCL + intrinsic factor"
+      "Parietal cell"
     ],
-    "explanation": "A: 此TEM圖顯示的細胞具有非常發達的mitochondria和複雜的intracellular canaliculi，此為active state的Parietal cell的典型特徵。 \nB: Parietal cell的主要功能為分泌HCl和 intrinsic factor。",
-    "description": "A: 以下TEM為何種細胞? B: 其會分泌哪兩種物質?"
+    "explanation": "此TEM圖顯示的細胞具有非常發達的mitochondria和複雜的intracellular canaliculi，此為active state的Parietal cell的典型特徵。 \nParietal cell的主要功能為分泌HCl和 intrinsic factor。",
+    "description": "以下TEM為何種細胞?"
+  },
+  {
+    "num": "1113501",
+    "path": "S/1113501.webp",
+    "answer": [
+      "HCl intrinsic factor",
+      "HCl, intrinsic factor",
+      "intrinsic factor HCl",
+      "intrinsic factor, HCl"
+    ],
+    "explanation": "此TEM圖顯示的細胞具有非常發達的mitochondria和複雜的intracellular canaliculi，此為active state的Parietal cell的典型特徵。 \nParietal cell的主要功能為分泌HCl和 intrinsic factor。",
+    "description": "此細胞會分泌哪兩種物質?"
   },
   {
     "num": "205120",
@@ -294,14 +339,22 @@
     "description": "下圖紅框內細胞名稱？"
   },
   {
-    "num": "207212",
-    "path": "S/207212.webp",
+    "num": "20721200",
+    "path": "S/20721200.webp",
     "answer": [
-      "A: intercalated duct B: striated duct",
-      "intercalated duct striated duct"
+      "intercalated duct"
     ],
     "explanation": "A處構造由low cuboid細胞圍成，管腔不大，為intercalated duct。B處的上皮細胞比intercalated duct高，lumen也較大。基底部有紅色條紋為basal striation。\n【出處】共筆Vol.14 P.48",
-    "description": "寫出A及B所指之構造名稱（Be specific）"
+    "description": "寫出A所指之構造名稱（Be specific）"
+  },
+  {
+    "num": "20721201",
+    "path": "S/20721201.webp",
+    "answer": [
+      "striated duct"
+    ],
+    "explanation": "A處構造由low cuboid細胞圍成，管腔不大，為intercalated duct。B處的上皮細胞比intercalated duct高，lumen也較大。基底部有紅色條紋為basal striation。\n【出處】共筆Vol.14 P.48",
+    "description": "寫出B所指之構造名稱（Be specific）"
   },
   {
     "num": "206205",
@@ -313,21 +366,28 @@
     "description": "寫出中間範圍的器官名稱"
   },
   {
-    "num": "206213",
-    "path": "S/206213.webp",
+    "num": "20621300",
+    "path": "S/20621300.webp",
     "answer": [
-      "A: intercalated duct B: striated duct",
-      "intercalated duct striated duct"
+      "intercalated duct"
     ],
     "explanation": "A 處構造由 low cuboid 細胞圍成，管腔不大，為 intercalated \nduct。\nB 處的上皮細胞比 intercalated duct 高，lumen 也較大。基底\n部有紅色條紋為 basal striation。",
-    "description": "寫出 A、B 的構造名稱"
+    "description": "寫出 A 的構造名稱"
+  },
+  {
+    "num": "20621301",
+    "path": "S/20621301.webp",
+    "answer": [
+      "striated duct"
+    ],
+    "explanation": "A 處構造由 low cuboid 細胞圍成，管腔不大，為 intercalated \nduct。\nB 處的上皮細胞比 intercalated duct 高，lumen 也較大。基底\n部有紅色條紋為 basal striation。",
+    "description": "寫出 B 的構造名稱"
   },
   {
     "num": "206221",
     "path": "S/206221.webp",
     "answer": [
-      "Pylorus region of",
-      "stomach"
+      "Pylorus region of stomach"
     ],
     "explanation": "Pit 下凹程度深。gastric pit 和 pyloric gland 的長度比例約\n2~3:1。且 pyloric gland 呈 coiled 狀。",
     "description": "寫出整個範圍的器官部位名稱"
