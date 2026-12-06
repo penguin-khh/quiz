@@ -50,17 +50,26 @@
     "answer": [
       "lung"
     ],
-    "explanation": "多空腔及軟骨",
+    "explanation": "此圖可見肺泡（alveoli）及其周圍的微血管（capillaries）。肺泡壁由扁平的 Type I pneumocytes 構成，負責氣體交換；Type II pneumocytes 含有儲存 surfactant 的囊泡，可分泌肺泡表面活性物質，降低表面張力。此外，微血管內可見紅血球（RBCs）。以上為肺臟組織的典型特徵。By ChatGPT。",
     "description": "以下為何種器官？"
   },
   {
     "num": "210135",
     "path": "R/210135.webp",
     "answer": [
-      "Pseudostratified columnar epithelium with cilia and goblet cell basal cell"
+      "Pseudostratified columnar epithelium with cilia and goblet cell"
     ],
     "explanation": "看似多層細胞，但其實細胞均位於 basement membrane 上，可知道是 pseudostratified columnar epithelium，其上可見一根根的構造，因判斷為 cilia（microvilli 只會是地毯狀）箭頭所指深染紅線為 cilia 基部的 basal body",
-    "description": "這是什麼組織? 底下為何種細胞？"
+    "description": "這是什麼組織？"
+  },
+  {
+    "num": "21013501",
+    "path": "R/21013501.webp",
+    "answer": [
+      "Basal cell"
+    ],
+    "explanation": "看似多層細胞，但其實細胞均位於 basement membrane 上，可知道是 pseudostratified columnar epithelium，其上可見一根根的構造，因判斷為 cilia（microvilli 只會是地毯狀）箭頭所指深染紅線為 cilia 基部的 basal body",
+    "description": "此組織底下為何種細胞？"
   },
   {
     "num": "11103",
@@ -120,10 +129,19 @@
     "num": "205107",
     "path": "R/205107.webp",
     "answer": [
-      "Goblet cell Pseudostratified ciliated columnar epithelium with goblet cell"
+      "Pseudostratified ciliated columnar epithelium with goblet cell"
     ],
     "explanation": "從頂部可見cilia，細胞排列看似多層，實際上每顆細胞都與basal membrane相連，為ciliated pseudostratified columnar epithelium，其之間又可見單細胞腺體goblet cell，其具有空泡狀mucinogen granule。 ",
-    "description": "圖中為何種組織？箭頭指的為何種細胞？"
+    "description": "圖中為何種組織？"
+  },
+  {
+    "num": "205107",
+    "path": "R/20510701.webp",
+    "answer": [
+      "Goblet cell"
+    ],
+    "explanation": "從頂部可見cilia，細胞排列看似多層，實際上每顆細胞都與basal membrane相連，為ciliated pseudostratified columnar epithelium，其之間又可見單細胞腺體goblet cell，其具有空泡狀mucinogen granule。 ",
+    "description": "箭頭指的為何種細胞？"
   },
   {
     "num": "208201",
@@ -147,16 +165,26 @@
     "num": "208208",
     "path": "R/208208.webp",
     "answer": [
-      "Basement membrane trachea"
+      "Basement membrane"
     ],
     "explanation": "箭頭上皮底下厚厚的一層，閉著眼睛也要寫basement membrane。 切片經Orcein-Picroindigocarmine-carmine特殊染色 Orcein：將elastic fiber染成紅棕色。 Indigocarmine：將collagen fiber與reticular fiber染成藍綠色。 Picric acid：將肌肉與上皮組織染成淡黃色。 Carmine：將細胞核染成紅色。\n【出處】08共筆Vol.10 P.7；09共筆Vol.10 P.17",
-    "description": "請問圖中虛線所圍住的構造是？位於哪種器官？（特殊染色）"
+    "description": "請問圖中虛線所圍住的構造是？（特殊染色）"
+  },
+  {
+    "num": "20820801",
+    "path": "R/20820801.webp",
+    "answer": [
+      "Trachea"
+    ],
+    "explanation": "箭頭上皮底下厚厚的一層，閉著眼睛也要寫basement membrane。 切片經Orcein-Picroindigocarmine-carmine特殊染色 Orcein：將elastic fiber染成紅棕色。 Indigocarmine：將collagen fiber與reticular fiber染成藍綠色。 Picric acid：將肌肉與上皮組織染成淡黃色。 Carmine：將細胞核染成紅色。\n【出處】08共筆Vol.10 P.7；09共筆Vol.10 P.17",
+    "description": "請問圖中虛線所圍住的構造位於哪種器官？（特殊染色）"
   },
   {
     "num": "208213",
     "path": "R/208213.webp",
     "answer": [
-      "macrophage"
+      "macrophage",
+      "dust cell"
     ],
     "explanation": "為Vital stain（Trypan blue），會被位於alveoli的air space中的macrophage吞噬，使它呈現藍色。肺中macrophage常吞噬空氣粉塵，故亦可稱dust cell。\n【出處】08共筆Vol.10 P.54；09共筆Vol.10 P.54",
     "description": "箭頭所指是什麼細胞？"
@@ -165,11 +193,19 @@
     "num": "2092017",
     "path": "R/2092017.webp",
     "answer": [
-      "Lamellar body",
+      "Lamellar body"
+    ],
+    "explanation": "此圖常考，為type 2 alveolar cell在TEM下的電顯圖。該圖特徵是細胞內有看起來像柵欄的 granules，稱為 lamellar bodies，可分泌 surfactant 覆蓋整個肺泡表面。\n【出處】09共筆 Vol.10 P.32-33",
+    "description": "這個構造是什麼？"
+  },
+  {
+    "num": "209201701",
+    "path": "R/209201701.webp",
+    "answer": [
       "type 2 alveolar cell"
     ],
     "explanation": "此圖常考，為type 2 alveolar cell在TEM下的電顯圖。該圖特徵是細胞內有看起來像柵欄的 granules，稱為 lamellar bodies，可分泌 surfactant 覆蓋整個肺泡表面。\n【出處】09共筆 Vol.10 P.32-33",
-    "description": "這個構造是什麼，在什麼細胞"
+    "description": "這個構造在什麼細胞？"
   },
   {
     "num": "2092018",
@@ -202,11 +238,19 @@
     "num": "2092034",
     "path": "R/2092034.webp",
     "answer": [
-      "elastic fiber",
+      "elastic fiber"
+    ],
+    "explanation": "常考，此為trachea經Orcein-Picroindigocarmine-carmine特殊染色的切片，所以紅棕色的即為elastic fiber，主要為在mucosa的lamina propria中。\n【出處】09共筆 Vol.10 P.4、45",
+    "description": "寫出照片中點狀的構造名稱（紅棕色）（特殊染色，be specific）"
+  },
+  {
+    "num": "209203401",
+    "path": "R/209203401.webp",
+    "answer": [
       "lamina propria"
     ],
     "explanation": "常考，此為trachea經Orcein-Picroindigocarmine-carmine特殊染色的切片，所以紅棕色的即為elastic fiber，主要為在mucosa的lamina propria中。\n【出處】09共筆 Vol.10 P.4、45",
-    "description": "寫出照片中點狀的構造名稱（紅棕色）以及所處位置（特殊染色，be specific）"
+    "description": "寫出照片中點狀的構造（紅棕色）之所處位置（特殊染色，be specific）"
   },
   {
     "num": "208121",
@@ -221,21 +265,55 @@
     "num": "208123",
     "path": "R/208123.webp",
     "answer": [
-      "Ciliated columnar epithelium Goblet cell",
-      "Ciliated columnar epithelium TEM: Goblet cell",
-      "SEM: Ciliated columnar epithelium TEM: Goblet cell"
+      "TEM"
     ],
     "explanation": "帶有一條一條cilia的柱狀epithelium為ciliated columnar epithelium，中間夾雜充滿分泌小泡的goblet cell。TEM拍攝畫面為平面；SEM為立體。\n【出處】共筆Vol.10 P.11, 12",
-    "description": "下兩圖分別為何種顯微鏡？何種細胞？"
+    "description": "左圖為何種顯微鏡？"
+  },
+  {
+    "num": "20812301",
+    "path": "R/20812301.webp",
+    "answer": [
+      "Goblet cell"
+    ],
+    "explanation": "帶有一條一條cilia的柱狀epithelium為ciliated columnar epithelium，中間夾雜充滿分泌小泡的goblet cell。TEM拍攝畫面為平面；SEM為立體。\n【出處】共筆Vol.10 P.11, 12",
+    "description": "左圖為何種細胞？"
+  },
+  {
+    "num": "20812302",
+    "path": "R/20812302.webp",
+    "answer": [
+      "SEM"
+    ],
+    "explanation": "帶有一條一條cilia的柱狀epithelium為ciliated columnar epithelium，中間夾雜充滿分泌小泡的goblet cell。TEM拍攝畫面為平面；SEM為立體。\n【出處】共筆Vol.10 P.11, 12",
+    "description": "右圖為何種顯微鏡？"
+  },
+  {
+    "num": "20812303",
+    "path": "R/20812303.webp",
+    "answer": [
+      "Ciliated columnar epithelium"
+    ],
+    "explanation": "帶有一條一條cilia的柱狀epithelium為ciliated columnar epithelium，中間夾雜充滿分泌小泡的goblet cell。TEM拍攝畫面為平面；SEM為立體。\n【出處】共筆Vol.10 P.11, 12",
+    "description": "右圖為何種細胞？"
   },
   {
     "num": "207205",
     "path": "R/207205.webp",
     "answer": [
-      "Basement membrane of trachea"
+      "Basement membrane"
     ],
     "explanation": "Orcein-Picroindigocarmine-carmine染色，basement membrane富含collagen fiber呈藍色， lamina propria含elastic fiber呈紅棕色。Trachea的basement membrane很厚，有submucosal gland。\n【出處】共筆Vol.10 P.7",
-    "description": "黃色箭頭所指的構造，且位於哪個器官？"
+    "description": "黃色箭頭所指的構造？"
+  },
+  {
+    "num": "20720501",
+    "path": "R/20720501.webp",
+    "answer": [
+      "Trachea"
+    ],
+    "explanation": "Orcein-Picroindigocarmine-carmine染色，basement membrane富含collagen fiber呈藍色， lamina propria含elastic fiber呈紅棕色。Trachea的basement membrane很厚，有submucosal gland。\n【出處】共筆Vol.10 P.7",
+    "description": "黃色箭頭所指的構造位於哪個器官？"
   },
   {
     "num": "207214",
@@ -259,8 +337,7 @@
     "num": "206214",
     "path": "R/206214.webp",
     "answer": [
-      "Type 2",
-      "pneumocyte"
+      "type 2 alveolar cell"
     ],
     "explanation": "細胞內有一顆一顆含 lamellar bodies 的 vesicle。",
     "description": "寫出箭頭所指之細胞名稱（TEM）Be specific"
@@ -278,7 +355,8 @@
     "num": "206220",
     "path": "R/206220.webp",
     "answer": [
-      "Dust cell"
+      "Dust cell",
+      "macrophage"
     ],
     "explanation": "Dust cell 即肺中的 macrophage，分布於 interalveolar septum\n和 alveolar air space 中，vital stain 呈藍色。",
     "description": "寫出箭頭所指的細胞名稱（Vital stain）"
@@ -315,20 +393,37 @@
     "num": "210220",
     "path": "R/210220.webp",
     "answer": [
-      "Submucosa Tracheal gland"
+      "Submucosa"
     ],
     "explanation": "用C.Hyaline cartilage 以及 D. Trachealis mucle可知道為trachea 的lumen，而在其submucosa的腺體就是tracheal gland",
-    "description": "請問A 位於哪個部分? 又A 為何種構造?"
+    "description": "請問A 位於哪個部分?"
+  },
+  {
+    "num": "21022001",
+    "path": "R/21022001.webp",
+    "answer": [
+      "Tracheal gland"
+    ],
+    "explanation": "用C.Hyaline cartilage 以及 D. Trachealis mucle可知道為trachea 的lumen，而在其submucosa的腺體就是tracheal gland",
+    "description": "請問A 為何種構造?"
   },
   {
     "num": "210223",
     "path": "R/210223.webp",
     "answer": [
-      "Lamellar body",
+      "Lamellar body"
+    ],
+    "explanation": "此圖常考，為 type 2 alveolar cell 在 TEM 下的電顯圖。該\n圖特徵是細胞內有看起來像柵欄的 granules，稱為 lamellar\nBodies，可分泌 surfactant 覆蓋整個肺泡表面。",
+    "description": "箭頭所指構造為何?"
+  },
+  {
+    "num": "21022301",
+    "path": "R/21022301.webp",
+    "answer": [
       "type II alveolar cell"
     ],
     "explanation": "此圖常考，為 type 2 alveolar cell 在 TEM 下的電顯圖。該\n圖特徵是細胞內有看起來像柵欄的 granules，稱為 lamellar\nBodies，可分泌 surfactant 覆蓋整個肺泡表面。",
-    "description": "箭頭所指構造為何，在甚麼細胞?"
+    "description": "箭頭所指構造在甚麼細胞?"
   },
   {
     "num": "204201",
@@ -361,7 +456,8 @@
     "num": "204204",
     "path": "R/204204.webp",
     "answer": [
-      "Macrophage"
+      "Macrophage",
+      "dust cell"
     ],
     "explanation": "為Vital stain（Trypan blue），會被位於alveoli的air space中的macrophage吞噬，使它呈現藍色。\n【出處】共筆Vol.10 P.56-57",
     "description": "箭頭所指為何細胞？"
@@ -406,7 +502,8 @@
     "num": "211203",
     "path": "R/211203.webp",
     "answer": [
-      "Macrophage"
+      "Macrophage",
+      "dust cell"
     ],
     "explanation": "為Vital stain（Trypan blue），會被位於alveoli的air space中的macrophage吞噬，使它呈現藍色。肺中macrophage常吞噬空氣粉塵，故亦可稱dust cell。",
     "description": "請問下列何者問什麼細胞？(藍紫色部分）"
@@ -415,10 +512,19 @@
     "num": "211223",
     "path": "R/211223.webp",
     "answer": [
-      "Basement membrane; Trachea"
+      "Basement membrane"
     ],
     "explanation": "圖中所示為氣管（trachea）受地衣紅（orcein）—苦味酸靛胭脂（picroindigocarmine）—胭脂紅（carmine）之複合染色，其中地衣紅將彈性纖維（elastic fiber）染為紅棕色，苦味酸（picric acid）將肌肉與上皮組織染為黃色，靛胭脂（indigocarmine）將膠原纖維（collagen fiber）染為藍綠色，胭脂紅則將細胞核染為紅色。圖中可見於上皮細胞底下具一層明顯被染為藍色、富含膠原纖維之基底膜（basement membrane），可知該器官應為氣管。",
-    "description": "以下黑色虛線內的構造為何？ 是哪個器官切片？"
+    "description": "以下黑色虛線內的構造為何？"
+  },
+  {
+    "num": "21122301",
+    "path": "R/21122301.webp",
+    "answer": [
+      "Trachea"
+    ],
+    "explanation": "圖中所示為氣管（trachea）受地衣紅（orcein）—苦味酸靛胭脂（picroindigocarmine）—胭脂紅（carmine）之複合染色，其中地衣紅將彈性纖維（elastic fiber）染為紅棕色，苦味酸（picric acid）將肌肉與上皮組織染為黃色，靛胭脂（indigocarmine）將膠原纖維（collagen fiber）染為藍綠色，胭脂紅則將細胞核染為紅色。圖中可見於上皮細胞底下具一層明顯被染為藍色、富含膠原纖維之基底膜（basement membrane），可知該器官應為氣管。",
+    "description": "是哪個器官切片？"
   },
   {
     "num": "211233",
@@ -448,13 +554,24 @@
     "description": "標示M處的構造為？"
   },
   {
-    "num": "209112",
-    "path": "R/209112.webp",
+    "num": "20911201",
+    "path": "R/20911201.webp",
     "answer": [
       "pseudostratified ciliated columnar epithelium with goblet cell"
     ],
     "explanation": "pseudostratified ciliated columnar epithelium with goblet cell的兩張照片，第一張是TEM下的側視圖，第二張是SEM下的俯視圖。\n【出處】共筆Vol.10 P.11-12",
-    "description": "問第一張此為何種細胞，再問第一、第二張圖是否指的是同一種細胞\n（註：pseudostratified ciliated columnar epithelium with goblet cell的兩張照片，第一張是TEM下的側視圖，第二張是SEM下的俯視圖）"
+    "description": "第一張圖為何種細胞"
+  },
+  {
+    "num": "20911202",
+    "path": "R/20911202.webp",
+    "answer": [
+      "是",
+      "Yes",
+      "Y"
+    ],
+    "explanation": "pseudostratified ciliated columnar epithelium with goblet cell的兩張照片，第一張是TEM下的側視圖，第二張是SEM下的俯視圖。\n【出處】共筆Vol.10 P.11-12",
+    "description": "第一、第二張圖是否指的是同一種細胞"
   },
   {
     "num": "209127",
@@ -478,10 +595,19 @@
     "num": "206101",
     "path": "R/206101.webp",
     "answer": [
-      "Bronchus; smooth muscle cell"
+      "Bronchus"
     ],
     "explanation": "環狀smooth muscle存在於 mucosa 跟 submucosa 之間，且有plate form cartilage，可判斷其為bronchus。 \n【出處】共筆Vol.10 P.18 ",
-    "description": "視野下為何種構造？箭頭所指處為何種細胞？"
+    "description": "視野下為何種構造？"
+  },
+  {
+    "num": "20610101",
+    "path": "R/20610101.webp",
+    "answer": [
+      "Smooth muscle cell"
+    ],
+    "explanation": "環狀smooth muscle存在於 mucosa 跟 submucosa 之間，且有plate form cartilage，可判斷其為bronchus。 \n【出處】共筆Vol.10 P.18 ",
+    "description": "箭頭所指處為何種細胞？"
   },
   {
     "num": "206129",
@@ -489,7 +615,7 @@
     "answer": [
       "Pulmonary artery"
     ],
-    "explanation": "在secondary bronchus旁邊較大條的血管。為伴行bronchus及bronchiole、較大的血管，較小的血管是bronchial artery。\n【出處】共筆Vol.13 P.55",
+    "explanation": "在secondary bronchus旁邊較大條的血管。伴行bronchus及bronchiole的血管中，較大的為pulmonary artery，較小的為bronchial artery。\n【出處】共筆Vol.13 P.55",
     "description": "請問下圖所指的組織結構為何？"
   },
   {
@@ -498,17 +624,8 @@
     "answer": [
       "Bronchial artery"
     ],
-    "explanation": "在secondary bronchus旁邊較小條的血管。為伴行bronchus及bronchiole、較小的血管，較大的血管是pulmonary artery。",
+    "explanation": "在secondary bronchus旁邊較小條的血管。伴行bronchus及bronchiole的血管中，較小的為bronchial artery，較大的為pulmonary artery",
     "description": "框框（非箭頭）內為何構造？"
-  },
-  {
-    "num": "207117",
-    "path": "R/207117.webp",
-    "answer": [
-      "TEM ciliated columnar epithelium goblet cell; SEM"
-    ],
-    "explanation": "帶有一條一條cilia的柱狀epithelium為ciliated columnar epithelium，中間夾雜充滿分泌小泡的goblet cell。TEM拍攝畫面為平面，SEM為立體。",
-    "description": "下面兩圖為何種顯微鏡？何種細胞？"
   },
   {
     "num": "207127",
