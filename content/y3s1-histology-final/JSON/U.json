@@ -1,14 +1,30 @@
 [
   {
-    "num": "204108",
-    "path": "U/204108.webp",
+    "num": "20410800",
+    "path": "U/20410800.webp",
     "answer": [
-      "Podocyte",
-      "podocyte",
+      "Podocyte"
+    ],
+    "explanation": "上圖可見podocyte的primary and secondary process，以及它們之間interdigitation的現象包圍住capillary。下圖上方是podocyte，核大且呈現立方狀（cuboid）是特徵，下方是capillary。可以看到capillary表面的一個一個突起的pedicels。",
+    "description": "上圖是什麼細胞？"
+  },
+  {
+    "num": "20410801",
+    "path": "U/20410801.webp",
+    "answer": [
+      "Podocyte"
+    ],
+    "explanation": "上圖可見podocyte的primary and secondary process，以及它們之間interdigitation的現象包圍住capillary。下圖上方是podocyte，核大且呈現立方狀（cuboid）是特徵，下方是capillary。可以看到capillary表面的一個一個突起的pedicels。",
+    "description": "下圖是什麼細胞？"
+  },
+  {
+    "num": "20410802",
+    "path": "U/20410802.webp",
+    "answer": [
       "是"
     ],
     "explanation": "上圖可見podocyte的primary and secondary process，以及它們之間interdigitation的現象包圍住capillary。下圖上方是podocyte，核大且呈現立方狀（cuboid）是特徵，下方是capillary。可以看到capillary表面的一個一個突起的pedicels。",
-    "description": "上下分別為什麼細胞？是否相同？"
+    "description": "上下圖細胞是否相同？"
   },
   {
     "num": "204109",
@@ -32,7 +48,9 @@
     "num": "204111",
     "path": "U/204111.webp",
     "answer": [
-      "Urinary space"
+      "Urinary space",
+      "Bowman's space",
+      "Capsular space"
     ],
     "explanation": "球狀構造為renal corpuscle，外層由Bowman’s capsule包裹，Bowman’s capsule的兩層細胞之間即為urinary space，也稱為Bowman’s space。",
     "description": "箭頭所指區域名稱？"
@@ -43,7 +61,7 @@
     "answer": [
       "Urinary bladder"
     ],
-    "explanation": "沒有尿液或尿量少時，transitional epithelium細胞層數多，形成invaginated plaque，而因為切片方向的緣故，呈現不規則空泡狀，稱為fusiform vesicle。",
+    "explanation": "沒有尿液或尿量少時，transitional epithelium細胞層數多，形成invaginated plaque，而因為切片方向的緣故，呈現不規則空泡狀，稱為fusiform vesicle。\nChatGPT說他比較喜歡這麼說：可見表面覆蓋多層的 transitional epithelium（urothelium），最表層為較大的 umbrella cells。細胞頂端膜具有 uroplakin plaques，細胞質內可見 fusiform vesicles，能在膀胱擴張或收縮時調節頂端膜面積。此外，膀胱充盈程度也會影響上皮的厚度及細胞形態。",
     "description": "器官名稱？"
   },
   {
@@ -56,14 +74,24 @@
     "description": "視野下箭頭所指的構造為何?"
   },
   {
-    "num": "210112",
-    "path": "U/210112.webp",
+    "num": "21011200",
+    "path": "U/21011200.webp",
     "answer": [
-      "Transitional epithelium",
-      "urethra"
+      "Transitional epithelium"
     ],
-    "explanation": "管腔細胞成圓拱狀,突向管腔,有時可見雙核。除了 urinary bladder 外,ureter 及近端 urethra 的上皮亦為此構造。",
-    "description": "下列TEM圖是什麼上皮，還有舉出一個器官有這種上皮的(圖片亡佚)"
+    "explanation": "管腔細胞成圓拱狀，突向管腔，有時可見雙核。除了 urinary bladder 外，ureter 及近端 urethra 的上皮亦為此構造。",
+    "description": "下列TEM圖是什麼上皮"
+  },
+  {
+    "num": "21011201",
+    "path": "U/21011201.webp",
+    "answer": [
+      "urethra",
+      "urinary bladder",
+      "ureter"
+    ],
+    "explanation": "管腔細胞成圓拱狀，突向管腔，有時可見雙核。除了 urinary bladder 外，ureter 及近端 urethra 的上皮亦為此構造。注意：urethra只有近端，自行判斷能不能寫",
+    "description": "舉出一個器官有這種上皮的"
   },
   {
     "num": "210115",
@@ -81,7 +109,7 @@
     "answer": [
       "Macula densa"
     ],
-    "explanation": "圖片中充滿許多小管腔,應為腎臟,故中央的圓形構造即為Glomerulus。而箭頭所指處位於 vascular pole,tubule 不具brush border,lumen 較為乾淨,細胞核接近 lumen,推知為distal convoluted tubule。而所指的細胞高度較高,也較為密集,為 DCT 特化上皮細胞 macula densa,用來偵測 luminal sodium,協助活化 juxtaglomerular apparatus 分泌 renin。",
+    "explanation": "圖片中充滿許多小管腔，應為腎臟，故中央的圓形構造即為Glomerulus。而箭頭所指處位於 vascular pole、tubule 不具brush border、lumen 較為乾淨、細胞核接近 lumen，推知為distal convoluted tubule。而所指的細胞高度較高，也較為密集，為 DCT 特化上皮細胞 macula densa，用來偵測 luminal sodium，協助活化 juxtaglomerular apparatus 分泌 renin。",
     "description": "箭頭所指構造為何"
   },
   {
@@ -164,14 +192,16 @@
     "answer": [
       "Collecting duct"
     ],
-    "explanation": "視野下的tubule細胞多層、界線明顯。較淡染、細胞核不是在靠近lumen side，推知為collecting duct。\n【出處】共筆Vol.17 P.59",
+    "explanation": "視野下的tubule細胞界線明顯、細胞核排列多層。較淡染、細胞核不是在靠近lumen side，推知為collecting duct。\n【出處】共筆Vol.17 P.59",
     "description": "虛線範圍內之構造名稱？"
   },
   {
     "num": "208106",
     "path": "U/208106.webp",
     "answer": [
-      "Urinary space"
+      "Urinary space",
+      "Bowman's space",
+      "Capsular space"
     ],
     "explanation": "球狀構造為renal corpuscle，外層由Bowman’s capsule包裹，Bowman’s capsule的兩層細胞之間即為urinary space，也稱為Bowman’s space。\n【出處】共筆Vol.17 P11",
     "description": "虛線圍著的區域是？"
@@ -198,9 +228,7 @@
     "num": "206207",
     "path": "U/206207.webp",
     "answer": [
-      "Bowman’s",
-      "Parietal layer of",
-      "capsule"
+      "Parietal layer of Bowman's capsule"
     ],
     "explanation": "為 simple squamous cell，位於外側。",
     "description": "兩箭頭所共指之構造名稱（Be specific）"
@@ -211,7 +239,7 @@
     "answer": [
       "Collecting duct"
     ],
-    "explanation": "視野下的tubule細胞多層、界線明顯。較淡染、細胞核不是在靠近lumen side，推知為collecting duct 。",
+    "explanation": "視野下的tubule細胞界線明顯、細胞核排列多層。較淡染、細胞核不是在靠近lumen side，推知為collecting duct。",
     "description": "寫出虛線範圍內之構造名稱？ "
   },
   {
@@ -242,14 +270,22 @@
     "description": "下列黑色箭頭為何種構造（be specific)"
   },
   {
-    "num": "211226",
-    "path": "U/211226.webp",
+    "num": "21122600",
+    "path": "U/21122600.webp",
     "answer": [
-      "Arcuate artery",
-      "Arcuate artery ; 位在renal cortex與medulla之間"
+      "Arcuate artery"
     ],
     "explanation": "分隔cortex與medulla。可見到圖的左邊為glomerulus，所以是位在cortex，右邊則是medulla。 ",
-    "description": "這是什麼構造？ 如何判別？ （黃色箭頭）"
+    "description": "這是什麼構造？（黃色箭頭）"
+  },
+  {
+    "num": "21122601",
+    "path": "U/21122601.webp",
+    "answer": [
+      "位在renal cortex與medulla之間"
+    ],
+    "explanation": "分隔cortex與medulla。可見到圖的左邊為glomerulus，所以是位在cortex，右邊則是medulla。 ",
+    "description": " 如何判別這個構造？ （黃色箭頭）"
   },
   {
     "num": "211228",
@@ -270,13 +306,23 @@
     "description": "視野中的構造為？"
   },
   {
-    "num": "209114",
-    "path": "U/209114.webp",
+    "num": "20911400",
+    "path": "U/20911400.webp",
     "answer": [
-      "PCT，有明顯brush border"
+      "Proximal Convoluted Tubule",
+      "PCT"
     ],
     "explanation": "細胞質染色較eosinophilic，管腔有鬚狀構造的為brush border，細胞核偏向底部。且位於glomerulus旁邊所以知道位在cortical labyrinth中，綜合以上幾點，就知道是PCT\n【出處】共筆Vol.17 P.28",
-    "description": "視野中的構造為？如何判斷？"
+    "description": "視野中的構造為？"
+  },
+  {
+    "num": "20911401",
+    "path": "U/20911401.webp",
+    "answer": [
+      "有明顯brush border"
+    ],
+    "explanation": "細胞質染色較eosinophilic，管腔有鬚狀構造的為brush border，細胞核偏向底部。且位於glomerulus旁邊所以知道位在cortical labyrinth中，綜合以上幾點，就知道是PCT\n【出處】共筆Vol.17 P.28",
+    "description": "如何判斷視野中的構造？"
   },
   {
     "num": "209119",
@@ -288,13 +334,24 @@
     "description": "框起處構造為何？"
   },
   {
-    "num": "209133",
-    "path": "U/209133.webp",
+    "num": "20913300",
+    "path": "U/20913300.webp",
     "answer": [
-      "Transitional epithelium; urinary bladder"
+      "Transitional epithelium"
     ],
     "explanation": "管腔細胞成圓拱狀，突向管腔，有時可見雙核。除了urinary bladder外，ureter及近端urethra的上皮亦為此構造。\n【出處】共筆Vol.17 P.44",
-    "description": "視野中為何種上皮細胞？請舉例一個此上皮會存在的器官"
+    "description": "視野中為何種上皮細胞？"
+  },
+  {
+    "num": "20913301",
+    "path": "U/20913301.webp",
+    "answer": [
+      "urethra",
+      "urinary bladder",
+      "ureter"
+    ],
+    "explanation": "管腔細胞成圓拱狀，突向管腔，有時可見雙核。除了urinary bladder外，ureter及近端urethra的上皮亦為此構造。\n【出處】共筆Vol.17 P.44\n注意：urethra只有近端，自行判斷能不能寫",
+    "description": "請舉例一個此上皮會存在的器官"
   },
   {
     "num": "206107",
@@ -333,13 +390,24 @@
     "description": "虛線圈起處為何種構造？"
   },
   {
-    "num": "206117",
-    "path": "U/206117.webp",
+    "num": "20611700",
+    "path": "U/20611700.webp",
     "answer": [
-      "Transitional epithelium; urinary bladder"
+      "Transitional epithelium"
     ],
     "explanation": "管腔細胞成圓拱狀，突向管腔，有時可見雙核。除了urinary bladder外，ureter及近端urethra的上皮亦為此構造。\n【出處】07共筆Vol.18 P.68 ",
-    "description": "視野下為何種上皮組織？寫一種有這種上皮的器官。"
+    "description": "視野下為何種上皮組織？"
+  },
+  {
+    "num": "20611701",
+    "path": "U/20611701.webp",
+    "answer": [
+      "urethra",
+      "urinary bladder",
+      "ureter"
+    ],
+    "explanation": "管腔細胞成圓拱狀，突向管腔，有時可見雙核。除了urinary bladder外，ureter及近端urethra的上皮亦為此構造。\n【出處】07共筆Vol.18 P.68\n注意：urethra只有近端，自行判斷能不能寫",
+    "description": "寫一種有這種上皮的器官。"
   },
   {
     "num": "206120",
@@ -360,13 +428,31 @@
     "description": "請問下圖為何組織？"
   },
   {
-    "num": "207102",
-    "path": "U/207102.webp",
+    "num": "20710200",
+    "path": "U/20710200.webp",
     "answer": [
-      "Podocyte; podocyte; podocyte process"
+      "Podocyte"
     ],
     "explanation": "上圖上方是podocyte，下方是capillary。可以看到capillary表面的一個一個突起的pedicels。下圖可見podocyte的primary and secondary process，以及它們之間interdigitation的現象包圍住capillary。",
-    "description": "請問以下圖片各為何種細胞？藍色框框框起來的構造為何？"
+    "description": "上圖為何種細胞"
+  },
+  {
+    "num": "20710201",
+    "path": "U/20710201.webp",
+    "answer": [
+      "Podocyte"
+    ],
+    "explanation": "上圖上方是podocyte，下方是capillary。可以看到capillary表面的一個一個突起的pedicels。下圖可見podocyte的primary and secondary process，以及它們之間interdigitation的現象包圍住capillary。",
+    "description": "下圖為何種細胞？"
+  },
+  {
+    "num": "20710202",
+    "path": "U/20710202.webp",
+    "answer": [
+      "Podocyte process"
+    ],
+    "explanation": "上圖上方是podocyte，下方是capillary。可以看到capillary表面的一個一個突起的pedicels。下圖可見podocyte的primary and secondary process，以及它們之間interdigitation的現象包圍住capillary。",
+    "description": "藍色框框框起來的構造為何？"
   },
   {
     "num": "207132",
@@ -381,7 +467,9 @@
     "num": "203108",
     "path": "U/203108.webp",
     "answer": [
-      "urinary space"
+      "Urinary space",
+      "Bowman's space",
+      "Capsular space"
     ],
     "explanation": "此圖中央的圓形構造為Glomerulus，故在Glomerulus外的一圈空腔稱為urinary space，介於Bowman’s capsule的parietal layer跟visceral layer中間\n【出處】07共筆Vol.18 P.21",
     "description": "箭頭所指空腔為何？"
@@ -403,5 +491,14 @@
     ],
     "explanation": "此圖中的構造為renal的Glomerulus，而所指的細胞位於Visceral layer of Bowman’s capsule，稱為podocyte。\n【出處】07共筆Vol.18 P.21",
     "description": "箭頭所指細胞名稱？"
+  },
+  {
+    "num": "206233",
+    "path": "U/206233.webp",
+    "answer": [
+      "Proximal straight tubule"
+    ],
+    "explanation": "細胞質染色較 eosinophilic，管腔髒髒的為 brush border，細胞核偏向底部。",
+    "description": "寫出箭頭所指虛線內整個構造名稱"
   }
 ]
