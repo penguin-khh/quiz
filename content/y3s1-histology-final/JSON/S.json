@@ -6,7 +6,7 @@
       "Duodenum"
     ],
     "explanation": "Stomach Submucosa無Brunner’s gland，Muscularis mucosae完整。而Duodenum Submucosa有Brunner’s gland，Muscularis mucosae有不連續。\n【出處】共筆Vol.15 P.15",
-    "description": "整個範圍是哪兩種器官交界處之切片（回答A為何）？"
+    "description": "整個範圍是兩種器官交界處之切片，A為何）？"
   },
   {
     "num": "20811201",
@@ -15,7 +15,7 @@
       "Stomach"
     ],
     "explanation": "Stomach Submucosa無Brunner’s gland，Muscularis mucosae完整。而Duodenum Submucosa有Brunner’s gland，Muscularis mucosae有不連續。\n【出處】共筆Vol.15 P.15",
-    "description": "整個範圍是哪兩種器官交界處之切片（回答B為何）？"
+    "description": "整個範圍是兩種器官交界處之切片，B為何）？"
   },
   {
     "num": "203103",
@@ -387,7 +387,9 @@
     "num": "206221",
     "path": "S/206221.webp",
     "answer": [
-      "Pylorus region of stomach"
+      "Pyloric part of stomach",
+      "Pyloric region of stomach",
+      "Pylorus"
     ],
     "explanation": "Pit 下凹程度深。gastric pit 和 pyloric gland 的長度比例約\n2~3:1。且 pyloric gland 呈 coiled 狀。",
     "description": "寫出整個範圍的器官部位名稱"
@@ -398,7 +400,7 @@
     "answer": [
       "Pyloric gland"
     ],
-    "explanation": "a.位置：pyloric sphincter（有明顯增厚的muscularis mucosae）\nb.Shape：simple/ branched tubular。切片下呈highly tortuous、coiled（呈現不規則切面，呈團狀分布）、lumen大。\nc.Pits：很深且有分岔。",
+    "explanation": "腺體呈 branched tubular，切片下可見多個不規則排列的腺體切面，且 lumen 較大；另外可見較深的 gastric pits，推知為 pyloric gland。",
     "description": "請問以下為何種構造?"
   },
   {
@@ -411,34 +413,58 @@
     "description": "箭頭所指的細胞名稱為何?"
   },
   {
-    "num": "210213",
-    "path": "S/210213.webp",
+    "num": "21021300",
+    "path": "S/21021300.webp",
     "answer": [
-      "A: Stomach B: Esophagus",
-      "Stomach Esophagus"
+      "Stomach"
     ],
     "explanation": "由 esophagus（B）至 stomach（A）的轉變：\n1.食道 muscularis externa 的 inner circular layer 增厚形成gastroesophageal sphincter（此圖視野未包含）\n2.由 noncornified stratified squamous epithelium 轉為 simple columnar epithelium\n3.Stomach 有很多向下凹陷的 gastric pits\n4.Esophagus 有 esophageal gland proper，stomach 於 submucosa 則無腺體",
-    "description": "A和B分別為何種器官？"
+    "description": "A為何種器官？"
   },
   {
-    "num": "210215",
-    "path": "S/210215.webp",
+    "num": "21021301",
+    "path": "S/21021301.webp",
     "answer": [
-      "A: Sublingual gland B: Submandibular gland",
-      "Sublingual gland Submandibular gland"
+      "Esophagus"
+    ],
+    "explanation": "由 esophagus（B）至 stomach（A）的轉變：\n1.食道 muscularis externa 的 inner circular layer 增厚形成gastroesophageal sphincter（此圖視野未包含）\n2.由 noncornified stratified squamous epithelium 轉為 simple columnar epithelium\n3.Stomach 有很多向下凹陷的 gastric pits\n4.Esophagus 有 esophageal gland proper，stomach 於 submucosa 則無腺體",
+    "description": "B為何種器官？"
+  },
+  {
+    "num": "21021500",
+    "path": "S/21021500.webp",
+    "answer": [
+      "Sublingual gland"
     ],
     "explanation": "A：以 mucous acini 為主的 mixed gland，整體呈現比較空染的顏色\nB：以 serous acini 為主的 mixed gland，整體呈現比較深染的顏色",
-    "description": "寫出A和B個別之器官名稱"
+    "description": "寫出A之器官名稱"
   },
   {
-    "num": "204225",
-    "path": "S/204225.webp",
+    "num": "21021501",
+    "path": "S/21021501.webp",
     "answer": [
-      "A",
-      "Stomach Esophagus"
+      "Submandibular gland"
+    ],
+    "explanation": "A：以 mucous acini 為主的 mixed gland，整體呈現比較空染的顏色\nB：以 serous acini 為主的 mixed gland，整體呈現比較深染的顏色",
+    "description": "寫出B之器官名稱"
+  },
+  {
+    "num": "20422500",
+    "path": "S/20422500.webp",
+    "answer": [
+      "Stomach"
     ],
     "explanation": "由esophagus至stomach的轉變：1. Muscularis externa增厚，交界可能看到gastroesophageal sphincter 2. Noncornified stratified squamous epithelium→ simple columnar epithelium 3. Stomach會形成pit\n【出處】07共筆Vol.15 P.60",
-    "description": "整個範圍是哪兩種器官（A=?, B=?）交界處之切片？"
+    "description": "整個範圍是兩種器官交界處之切片，A為？"
+  },
+  {
+    "num": "20422501",
+    "path": "S/20422501.webp",
+    "answer": [
+      "Esophagus"
+    ],
+    "explanation": "由esophagus至stomach的轉變：1. Muscularis externa增厚，交界可能看到gastroesophageal sphincter 2. Noncornified stratified squamous epithelium→ simple columnar epithelium 3. Stomach會形成pit\n【出處】07共筆Vol.15 P.60",
+    "description": "整個範圍是兩種器官交界處之切片，B為？"
   },
   {
     "num": "204226",
@@ -469,14 +495,33 @@
     "description": "寫出箭號所指細胞名稱（Be specific）"
   },
   {
-    "num": "204229",
-    "path": "S/204229.webp",
+    "num": "20422900",
+    "path": "S/20422900.webp",
     "answer": [
-      "A",
-      "pyloric region  fundic region  cardiac region"
+      "pyloric region",
+      "pylorus"
     ],
     "explanation": "pyloric的pit最深，其次是cardiac，fundic最淺。Cardiac和pylorus的gland是simple coiled tubular，切面不規則；fundic則是simple tubular，呈規則柱狀。\n【出處】07共筆Vol.15 P.64-66",
-    "description": "寫出A、B、C圖中的部位名稱（Be specific）"
+    "description": "寫出圖中A的部位名稱（Be specific）"
+  },
+  {
+    "num": "20422901",
+    "path": "S/20422901.webp",
+    "answer": [
+      "fundic region",
+      "fundus"
+    ],
+    "explanation": "pyloric的pit最深，其次是cardiac，fundic最淺。Cardiac和pylorus的gland是simple coiled tubular，切面不規則；fundic則是simple tubular，呈規則柱狀。\n【出處】07共筆Vol.15 P.64-66",
+    "description": "寫出圖中B的部位名稱（Be specific）"
+  },
+  {
+    "num": "20422902",
+    "path": "S/20422902.webp",
+    "answer": [
+      "cardiac region"
+    ],
+    "explanation": "pyloric的pit最深，其次是cardiac，fundic最淺。Cardiac和pylorus的gland是simple coiled tubular，切面不規則；fundic則是simple tubular，呈規則柱狀。\n【出處】07共筆Vol.15 P.64-66",
+    "description": "寫出圖中C的部位名稱（Be specific）"
   },
   {
     "num": "205222",
@@ -497,14 +542,22 @@
     "description": "寫出視野下的構造名稱。Be specific。"
   },
   {
-    "num": "211214",
-    "path": "S/211214.webp",
+    "num": "21121400",
+    "path": "S/21121400.webp",
     "answer": [
-      "A: stomach B: esophagus",
-      "stomach esophagus"
+      "stomach"
     ],
     "explanation": "食道： non-cornified stratified squamous epithelium，為平整的結構。 有esophageal gland proper（綠色圈起）。\n胃： simple columnar epithelium（不含 goblet cell），有很多向下凹陷的 gastric pits。 沒有 gland。",
-    "description": "請寫出本圖為哪兩種器官之交界。右為A，左為B。"
+    "description": "本圖為兩種器官之交界。右為A，左為B。請寫出A為何。"
+  },
+  {
+    "num": "21121401",
+    "path": "S/21121401.webp",
+    "answer": [
+      "esophagus"
+    ],
+    "explanation": "食道： non-cornified stratified squamous epithelium，為平整的結構。 有esophageal gland proper（綠色圈起）。\n胃： simple columnar epithelium（不含 goblet cell），有很多向下凹陷的 gastric pits。 沒有 gland。",
+    "description": "本圖為兩種器官之交界。右為A，左為B。請寫出B為何。"
   },
   {
     "num": "211217",
@@ -519,11 +572,10 @@
     "num": "211219",
     "path": "S/211219.webp",
     "answer": [
-      "A",
-      "左邊的"
+      "A"
     ],
     "explanation": "Parotid gland →\na.在 septum 內有許多 adipocytes，滲入 lobule 形成許多 fat infiltration。\nb.在 lobule 內只有 serous acini，不含任何的 mucous cell，因此呈現深染。\nc.Duct system 與其他兩種 glands 相較之下，最為發達。\nSubmandibular → 深染淡染交錯，為 mixed gland。深染的部分較多，因 serous gland 含量較 mucous gland 多。\nSublingual → Mixed gland，且大多為 mucous acini。",
-    "description": "下列哪一個是parotid gland?"
+    "description": "下列哪一個是parotid gland? (A/B/C)"
   },
   {
     "num": "209109",
@@ -556,7 +608,9 @@
     "num": "209131",
     "path": "S/209131.webp",
     "answer": [
-      "Pylorus"
+      "Pylorus",
+      "Pyloric region of stomach",
+      "Pyloric part of stomach"
     ],
     "explanation": "Pit和gland比例約為2：1。可以看出pit明顯很深，也可從mucosa總厚度和管子形狀（coiled）判斷。\n【出處】共筆Vol.14 P.42",
     "description": "是哪種器官？"
@@ -583,7 +637,9 @@
     "num": "206124",
     "path": "S/206124.webp",
     "answer": [
-      "Pylorus"
+      "Pylorus",
+      "Pyloric region of stomach",
+      "Pyloric part of stomach"
     ],
     "explanation": "Pit和gland比例約為2：1。可以看出pit明顯很深，也可從mucosa總厚度和管子形狀（coiled）判斷。 \n【出處】共筆Vol.14 P.40",
     "description": "視野下為何種器官部位的組織切片？（Be specific）"
@@ -601,19 +657,19 @@
     "num": "207119",
     "path": "S/207119.webp",
     "answer": [
-      "左圖"
+      "A"
     ],
     "explanation": "Parietal cell負責分泌HCl，呈錐形，核大且位於中間，有時可見核旁有細小管狀的canaliculi被許多mitochondria圍繞。",
-    "description": "下兩圖中何者為Parietal cell？"
+    "description": "下兩圖中何者為Parietal cell？ (A/B)"
   },
   {
     "num": "207120",
     "path": "S/207120.webp",
     "answer": [
-      "右圖"
+      "B"
     ],
     "explanation": "Chief cell負責分泌pepsinogen及lipase，呈錐形，核大，富含rER，有許多zymogen granule。",
-    "description": "下兩圖中何者為Chief cell？"
+    "description": "下兩圖中何者為Chief cell？ (A/B)"
   },
   {
     "num": "207126",
@@ -643,13 +699,21 @@
     "description": "箭頭所指構造為何？"
   },
   {
-    "num": "206203",
-    "path": "S/206203.webp",
+    "num": "20620300",
+    "path": "S/20620300.webp",
     "answer": [
-      "A: Parotid gland B: Pancreas",
-      "Parotid gland Pancreas"
+      "Parotid gland"
     ],
     "explanation": "A 可看到深染的 serous acini，沒有任何淡染的 mucous cell。\n且 septum 內有許多 adipocyte 滲入 lobule 形成 fat infiltration。\nB 可見深染淡染區，分別對應 exocrine gland 和 endocrine \ngland（islet of Langerhans）。",
-    "description": "寫出 A 及 B 所指之器官名稱（Be specific）"
+    "description": "寫出 A 所指之器官名稱（Be specific）"
+  },
+  {
+    "num": "20620301",
+    "path": "S/20620301.webp",
+    "answer": [
+      "Pancreas"
+    ],
+    "explanation": "A 可看到深染的 serous acini，沒有任何淡染的 mucous cell。\n且 septum 內有許多 adipocyte 滲入 lobule 形成 fat infiltration。\nB 可見深染淡染區，分別對應 exocrine gland 和 endocrine \ngland（islet of Langerhans）。",
+    "description": "寫出 B 所指之器官名稱（Be specific）"
   }
 ]
