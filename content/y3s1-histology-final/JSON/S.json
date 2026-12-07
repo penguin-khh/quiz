@@ -527,7 +527,9 @@
     "num": "205222",
     "path": "S/205222.webp",
     "answer": [
-      "Fundic part of gastric gland"
+      "fundus",
+      "fundic region",
+      "Fundic region of stomach"
     ],
     "explanation": "很淺的pit，gland呈柱狀整齊排列 。",
     "description": "寫出視野下組織部位名稱（Be specific）"
@@ -788,5 +790,25 @@
     ],
     "explanation": "核正圓而稍微靠近apical side，仔細看會發現細胞底部偏紅為mitochondria聚集在 basal infolding內，周圍有 mucous cell",
     "description": "寫出所指範圍內的構造名稱"
+  },
+  {
+    "num": "324",
+    "path": "S/324.webp",
+    "answer": [
+      "Esophageal gland proper"
+    ],
+    "explanation": "Esophagus 和 Duodenum 的 Submucosa 中具有腺體，其中食道的稱為 esophageal gland proper，而由視野上方的 non-keratinized stratified squamous epithelium 可得知其為食道。（勿和 mucosa 的 mucosal esophageal gland 搞混）",
+    "description": "寫出紅圈內構造 (Be specific) "
+  },
+  {
+    "num": "325",
+    "path": "S/325.webp",
+    "answer": [
+      "fundus",
+      "fundic region",
+      "Fundic region of stomach"
+    ],
+    "explanation": "視野下可見胃小凹（gastric pit）與胃腺，又胃小凹深度佔胃腺整體深度之比例較小、腺體構造呈平直而非蜷曲狀，且可見豐富之壁細胞（parietal cell），可知該構造應屬胃底（fundic region）。",
+    "description": "請寫出視野下組織構造之名稱"
   }
 ]

@@ -695,5 +695,24 @@
     ],
     "explanation": "可見卵圓形構造，且有狹長的supporting cell和sensory cell。Taste pore 是 tasting bud 和外界接觸的小孔。",
     "description": "箭號所指的（深染的小圈）構造是什麼？"
+  },
+  {
+    "num": "318",
+    "path": "O/318.webp",
+    "answer": [
+      "後",
+      "後側"
+    ],
+    "explanation": "由Keratinized stratified squamous epithelium 可判斷，倒勾朝後來幫助食物停留在口腔。",
+    "description": "此構造尖端朝舌頭的前或後側？"
+  },
+  {
+    "num": "323",
+    "path": "O/323.webp",
+    "answer": [
+      "granular layer of Tomes"
+    ],
+    "explanation": "視野下方可見一絲一絲的構造，其為dentinal tubule，故該處為dentin。而上方構造則為cementum。因此箭頭所指位於其交界處之構造便為dentin鈣化不完全而產生之granular layer of Tomes。",
+    "description": "箭頭所指構造是什麼？"
   }
 ]

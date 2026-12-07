@@ -707,5 +707,23 @@
     ],
     "explanation": "為在肺中從連續（terminal bronchiole）過渡到不連續上皮（respiratory bronchiole）的管腔，箭頭所指為連續上皮。可看到明顯的平滑肌環繞。",
     "description": "框線處是什麼器官？Be specific！"
+  },
+  {
+    "num": "319",
+    "path": "R/319.webp",
+    "answer": [
+      "blood-air barrier"
+    ],
+    "explanation": "Air-blood barrier組成分三層：\n(1) Thin area of type I cell\n(2) Fused basal lamina: type I cell和capillary endothelial cell的basal lamina融合，以將氣體交換的阻礙降至最低。",
+    "description": "下列圈起來的構造是什麼？"
+  },
+  {
+    "num": "320",
+    "path": "R/320.webp",
+    "answer": [
+      "lung"
+    ],
+    "explanation": "Air-blood barrier組成分三層：\n(1) Thin area of type I cell\n(2) Fused basal lamina: type I cell和capillary endothelial cell的basal lamina融合，以將氣體交換的阻礙降至最低。",
+    "description": "下列圈起來的構造會在哪個器官看到？"
   }
 ]
