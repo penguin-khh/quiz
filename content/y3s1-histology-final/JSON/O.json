@@ -631,5 +631,69 @@
     ],
     "explanation": "圖中上方A處為enamel，在交界處有黑色的enamel tufts/spindle，下方B處則為dentin，有Tomes’ fiber。\n【出處】共筆Vol.10 P.19",
     "description": "B為何構造？"
+  },
+  {
+    "num": "34",
+    "path": "O/34.webp",
+    "answer": [
+      "Lacuna",
+      "Lacuna in cementum"
+    ],
+    "explanation": "為cementum中cementocyte居住的地方，ground section下變得黑黑的。圖中標示：(A)secondary cementum, (B)primary cementum, (C)resting lines, (D)Sharpey‘s fibers, (E)Tomes’ granular layer, (F)dentin, (G)cementocytes",
+    "description": "圈起處是什麼？"
+  },
+  {
+    "num": "35",
+    "path": "O/35.webp",
+    "answer": [
+      "ameloblast"
+    ],
+    "explanation": "夾在深染的enamel和兩三層扁平的stratum intermedium之間，為單層柱狀細胞，向內分泌enamel（很黑的那一層）。",
+    "description": "寫出箭號所指之細胞名稱（Be specific）"
+  },
+  {
+    "num": "36",
+    "path": "O/36.webp",
+    "answer": [
+      "Tongue"
+    ],
+    "explanation": "Fungiform papillae 為圓拱型似火山，表面為thin keratinized，下方的 CNT有指狀突起。表面多鐮刀狀的突起為filiform papillae。",
+    "description": "寫出整個視野下的器官名稱"
+  },
+  {
+    "num": "37",
+    "path": "O/37.webp",
+    "answer": [
+      "Fungiform papillae"
+    ],
+    "explanation": "Fungiform papillae 為圓拱型似火山，表面為thin keratinized，下方的 CNT有指狀突起。表面多鐮刀狀的突起為filiform papillae。",
+    "description": "箭號所指範圍內的構造名稱"
+  },
+  {
+    "num": "38",
+    "path": "O/38.webp",
+    "answer": [
+      "Dentino-enamel junction"
+    ],
+    "explanation": "右側有黑色塊狀的interglobular space (dentin鈣化不完全)，可知此為Dentino-enamel junction。",
+    "description": "寫出兩箭號之間的交界處名稱。"
+  },
+  {
+    "num": "39",
+    "path": "O/39.webp",
+    "answer": [
+      "Taste bud"
+    ],
+    "explanation": "可見卵圓形構造，且有狹長的supporting cell和sensory cell。Taste pore 是 tasting bud 和外界接觸的小孔。",
+    "description": "寫出圈圈所圍的構造名稱"
+  },
+  {
+    "num": "301",
+    "path": "O/301.webp",
+    "answer": [
+      "Taste pore"
+    ],
+    "explanation": "可見卵圓形構造，且有狹長的supporting cell和sensory cell。Taste pore 是 tasting bud 和外界接觸的小孔。",
+    "description": "箭號所指的（深染的小圈）構造是什麼？"
   }
 ]

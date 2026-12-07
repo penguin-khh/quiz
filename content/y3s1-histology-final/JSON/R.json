@@ -662,5 +662,50 @@
     ],
     "explanation": "視野下可見一個大型管道，周圍有C型軟骨包圍，而平滑肌分布於軟骨的缺口處，可推知此構造為trachea。\n【出處】共筆Vol.10 P.47",
     "description": "視野下為何構造？"
+  },
+  {
+    "num": "3",
+    "path": "R/3.webp",
+    "answer": [
+      "terminal bronchiole"
+    ],
+    "explanation": "為在肺中從連續（terminal bronchiole）過渡到不連續上皮（respiratory bronchiole）的管腔，箭頭所指為連續上皮。可看到明顯的平滑肌環繞。",
+    "description": "箭頭處構造名稱？"
+  },
+  {
+    "num": "30",
+    "path": "R/30.webp",
+    "answer": [
+      "Bronchus"
+    ],
+    "explanation":"有明顯的smooth muscle layer，且 hyaline cartilage 呈 chip 狀。",
+    "description": "寫出箭號所指虛線範圍內的構造名稱"
+  },
+  {
+    "num": "31",
+    "path": "R/31.webp",
+    "answer": [
+      "Bronchiole"
+    ],
+    "explanation": "褶皺變得明顯，smooth muscle比例高，沒有cartilage，也沒有submucosa gland。",
+    "description": "虛線圈起來的為何構造？"
+  },
+  {
+    "num": "32",
+    "path": "R/32.webp",
+    "answer": [
+      "Bronchus"
+    ],
+    "explanation": "有明顯的smooth muscle layer，且 hyaline cartilage呈 chip狀。",
+    "description": "框線處是什麼器官？Be specific！"
+  },
+  {
+    "num": "33",
+    "path": "R/33.webp",
+    "answer": [
+      "terminal bronchiole"
+    ],
+    "explanation": "為在肺中從連續（terminal bronchiole）過渡到不連續上皮（respiratory bronchiole）的管腔，箭頭所指為連續上皮。可看到明顯的平滑肌環繞。",
+    "description": "框線處是什麼器官？Be specific！"
   }
 ]

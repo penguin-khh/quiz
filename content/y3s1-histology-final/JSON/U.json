@@ -422,7 +422,7 @@
     "num": "207101",
     "path": "U/207101.webp",
     "answer": [
-      "Proximal convoluted tube"
+      "Proximal convoluted tubule"
     ],
     "explanation": "管腔內有brush border，細胞染色偏紅，細胞間邊界不清楚。",
     "description": "請問下圖為何組織？"
@@ -500,5 +500,77 @@
     ],
     "explanation": "細胞質染色較 eosinophilic，管腔髒髒的為 brush border，細胞核偏向底部。",
     "description": "寫出箭頭所指虛線內整個構造名稱"
+  },
+  {
+    "num": "310",
+    "path": "U/310.webp",
+    "answer": [
+      "macula densa"
+    ],
+    "explanation": "此為腎臟，右半圖是renal corpuscle，其vascular pole處緊緊相鄰的是distal convoluted tubule，底下星號處高高密集的就是macula densa。",
+    "description": "星號處的構造名稱？"
+  },
+  {
+    "num": "311",
+    "path": "U/311.webp",
+    "answer": [
+      "kidney"
+    ],
+    "explanation": "細胞頂部有由很多microvilli形成的brush border，底下有跟著許多mitochondria起伏的basal striation，故為 proximal convoluted tubule。",
+    "description": "整個器官名稱？"
+  },
+  {
+    "num": "312",
+    "path": "U/312.webp",
+    "answer": [
+      "proximal convoluted tubule"
+    ],
+    "explanation": "細胞頂部有由很多microvilli形成的brush border，底下有跟著許多mitochondria起伏的basal striation，故為 proximal convoluted tubule。",
+    "description": "此細胞所處構造名稱？"
+  },
+  {
+    "num": "313",
+    "path": "U/313.webp",
+    "answer": [
+      "proximal convoluted tubule"
+    ],
+    "explanation": "細胞質染色較eosinophilic，管腔有鬚狀構造的為brush border，細胞核偏向底部。且位於glomerulus旁邊所以知道位在cortical labyrinth 中，綜合以上幾點，就知道是PCT",
+    "description": "圈起構造名稱？"
+  },
+  {
+    "num": "314",
+    "path": "U/314.webp",
+    "answer": [
+      "Kidney"
+    ],
+    "explanation": "橫切的管腔幾乎都是圓圈，而且排列相對整齊，因此可以推斷為medullary ray/medulla 的部分，又細胞界線清楚而上皮細胞高度高，故為collecting duct，還可以看到旁邊的thin segment 的切面。",
+    "description": "寫出器官名稱 (Be specific!)"
+  },
+  {
+    "num": "315",
+    "path": "U/315.webp",
+    "answer": [
+      "Collecting duct"
+    ],
+    "explanation": "橫切的管腔幾乎都是圓圈，而且排列相對整齊，因此可以推斷為medullary ray/medulla 的部分，又細胞界線清楚而上皮細胞高度高，故為collecting duct，還可以看到旁邊的thin segment 的切面。",
+    "description": "箭頭所指虛線範圍內之構造名稱"
+  },
+  {
+    "num": "316",
+    "path": "U/316.webp",
+    "answer": [
+      "Brush border"
+    ],
+    "explanation": "細胞間界線不清楚，細胞核數目較少，lumen中有鬚狀構造為brush border，可知為 proximal convoluted tubule。在 TEM 下稱microvilli，直立排列而緊密。",
+    "description": "寫出A圖箭頭所指的構造名稱"
+  },
+  {
+    "num": "317",
+    "path": "U/317.webp",
+    "answer": [
+      "Microvilli"
+    ],
+    "explanation": "細胞間界線不清楚，細胞核數目較少，lumen中有鬚狀構造為brush border，可知為 proximal convoluted tubule。在 TEM 下稱microvilli，直立排列而緊密。",
+    "description": "寫出B圖箭頭所指的構造名稱"
   }
 ]

@@ -715,5 +715,78 @@
     ],
     "explanation": "A 可看到深染的 serous acini，沒有任何淡染的 mucous cell。\n且 septum 內有許多 adipocyte 滲入 lobule 形成 fat infiltration。\nB 可見深染淡染區，分別對應 exocrine gland 和 endocrine \ngland（islet of Langerhans）。",
     "description": "寫出 B 所指之器官名稱（Be specific）"
+  },
+  {
+    "num": "302",
+    "path": "S/302.webp",
+    "answer": [
+      "esophagus"
+    ],
+    "explanation": "由左而右：noncornified stratified squamous epithelium（anus會有cornified）> lamina propria > muscularis mucosae > submucosa（esophageal gland proper）\n先定位出muscularis mucosae，在他之下為submucosa(圖右上)，可見之中有腺體，而GI tract中只有esophagus和duodenum具有submucosal glands，前者為 noncornified stratified squamous epithelium，後者為 simple columnar epithelium。",
+    "description": "寫出整段範圍的器官名稱"
+  },
+  {
+    "num": "303",
+    "path": "S/303.webp",
+    "answer": [
+      "intercalated duct"
+    ],
+    "explanation": "管腔小，low cuboid epithelium",
+    "description": "寫出箭頭所指範圍內的構造名稱"
+  },
+  {
+    "num": "304",
+    "path": "S/304.webp",
+    "answer": [
+      "Gastroesophageal junction",
+      "Esophageal cardiac junction"
+    ],
+    "explanation": "由esophagus（左）至stomach（右）的轉變：1. Noncornified stratified squamous epithelium → simple columnar epithelium 2. Muscularis externa增厚，交界可能看到gastroesophageal sphincter（此圖不明顯）3. Stomach 有surface mucous cell",
+    "description": "寫出整個範圍是何處的切片？"
+  },
+  {
+    "num": "305",
+    "path": "S/305.webp",
+    "answer": [
+      "parietal cell"
+    ],
+    "explanation": "為錐狀形細胞，核大在中央，活化狀態具有intracellular canalicular system，周邊有大量 mitochondria",
+    "description": "請寫出整個細胞名稱"
+  },
+  {
+    "num": "306",
+    "path": "S/306.webp",
+    "answer": [
+      "surface mucous cell"
+    ],
+    "explanation": "下面有parietal cell、mucous neck cell 等等。上下寬度差不多且分佈密集，則不會是Goblet cell（上寬下窄，且較稀疏） ",
+    "description": "請寫出出劃線所指這層細胞的名稱"
+  },
+  {
+    "num": "307",
+    "path": "S/307.webp",
+    "answer": [
+      "sublingual gland"
+    ],
+    "explanation": "腺體內有滿滿的白色mucous acini",
+    "description": "器官名稱？"
+  },
+  {
+    "num": "308",
+    "path": "S/308.webp",
+    "answer": [
+      "serous acinar cell"
+    ],
+    "explanation": "和mucous acinar cell 相比，胞核較圓，沒那麼偏細胞底部，內質網發達，頂端有大量黑色zymogen顆粒，mucous acinar cell 的顆粒是白色的(for H&E) ",
+    "description": "箭號指的是什麼細胞？"
+  },
+  {
+    "num": "309",
+    "path": "S/309.webp",
+    "answer": [
+      "striated duct"
+    ],
+    "explanation": "核正圓而稍微靠近apical side，仔細看會發現細胞底部偏紅為mitochondria聚集在 basal infolding內，周圍有 mucous cell",
+    "description": "寫出所指範圍內的構造名稱"
   }
 ]
