@@ -719,6 +719,15 @@
     "description": "寫出 B 所指之器官名稱（Be specific）"
   },
   {
+    "num": "2092012",
+    "path": "S/2092012.webp",
+    "answer": [
+      "Parotid gland"
+    ],
+    "explanation": "圖中可見豐富的duct system，而且沒有觀察到空染的mucous acini構造，只有被深染的serous acini，故為parotid gland。\n【出處】09共筆 Vol.14 P.14",
+    "description": "請問圖中為何種構造"
+  },
+  {
     "num": "302",
     "path": "S/302.webp",
     "answer": [
@@ -810,5 +819,14 @@
     ],
     "explanation": "視野下可見胃小凹（gastric pit）與胃腺，又胃小凹深度佔胃腺整體深度之比例較小、腺體構造呈平直而非蜷曲狀，且可見豐富之壁細胞（parietal cell），可知該構造應屬胃底（fundic region）。",
     "description": "請寫出視野下組織構造之名稱"
+  },
+  {
+    "num": "326",
+    "path": "S/326.webp",
+    "answer": [
+      "chief cell"
+    ],
+    "explanation": "視野下可見圓形之壁細胞（parietal cell），可知該組織應為胃腺底部。而指針所指細胞之細胞核較接近細胞底部，胞內因粗糙內質網而較為深染，可知其應為主細胞（chief cell）。",
+    "description": "箭頭所指的是什麼細胞？"
   }
 ]

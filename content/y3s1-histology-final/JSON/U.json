@@ -502,6 +502,15 @@
     "description": "寫出箭頭所指虛線內整個構造名稱"
   },
   {
+    "num": "205209",
+    "path": "U/205209.webp",
+    "answer": [
+      "Parietal layer of Bowman's capsule"
+    ],
+    "explanation": "位於renal corpuscle外側部分，又是simple squamous cell。",
+    "description": "寫出兩箭頭所共指之構造名稱？Be specific"
+  },
+  {
     "num": "310",
     "path": "U/310.webp",
     "answer": [
@@ -586,9 +595,9 @@
     "num": "322",
     "path": "U/322.webp",
     "answer": [
-      "Urinary space",
-      "Bowman's space",
-      "Capsular space"
+      "urethra",
+      "urinary bladder",
+      "ureter"
     ],
     "explanation": "transitional epithelium 最接近 lumen 處的細胞呈現 dome-shaped，或可見雙核 umbrella cell。而 transitional epithelium 出現於泌尿相關器官，如 Ureter, Urinary bladder, prostatic urethra (male)。",
     "description": "寫出會出現在什麼器官"

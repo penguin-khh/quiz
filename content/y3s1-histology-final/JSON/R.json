@@ -725,5 +725,23 @@
     ],
     "explanation": "Air-blood barrier組成分三層：\n(1) Thin area of type I cell\n(2) Fused basal lamina: type I cell和capillary endothelial cell的basal lamina融合，以將氣體交換的阻礙降至最低。",
     "description": "下列圈起來的構造會在哪個器官看到？"
+  },
+  {
+    "num": "327",
+    "path": "R/327.webp",
+    "answer": [
+      "Ciliated pseudostratified columnar epithelium"
+    ],
+    "explanation": "視野下細胞排列較不規則，為偽複層柱狀上皮（pseudostratified columnar epithelium），且可見具外泌囊泡之杯狀細胞（goblet cell，黃色指針處），可推測該組織應為呼吸上皮。其中綠色指針處具纖毛之細胞為纖毛柱狀細胞（ciliated columnar cell），橘色指針處緊鄰基底膜之細胞則為基底細胞（basal cell）。",
+    "description": "A是什麼細胞？"
+  },
+  {
+    "num": "328",
+    "path": "R/328.webp",
+    "answer": [
+      "Basal cell"
+    ],
+    "explanation": "視野下細胞排列較不規則，為偽複層柱狀上皮（pseudostratified columnar epithelium），且可見具外泌囊泡之杯狀細胞（goblet cell，黃色指針處），可推測該組織應為呼吸上皮。其中綠色指針處具纖毛之細胞為纖毛柱狀細胞（ciliated columnar cell），橘色指針處緊鄰基底膜之細胞則為基底細胞（basal cell）。",
+    "description": "B是什麼細胞？"
   }
 ]

@@ -633,6 +633,15 @@
     "description": "B為何構造？"
   },
   {
+    "num": "2092016",
+    "path": "O/2092016.webp",
+    "answer": [
+      "Interglobular space"
+    ],
+    "explanation": "從切片顏色與色澤看出這是teeth的ground section。接著圖中左邊深淺交錯的條紋特徵，判斷出應為Incremental line（of Retzius），屬於enamel，故右下夾雜在黑色細條紋（dentin tubule）的黑色顆粒就是interglobular space （是dentin 鈣化不完全形成的空腔，在玻片置備時被雜質填塞才呈現黑色）。\n【出處】09共筆 Vol.13 P.47",
+    "description": "箭頭指的是何種構造"
+  },
+  {
     "num": "34",
     "path": "O/34.webp",
     "answer": [
@@ -714,5 +723,14 @@
     ],
     "explanation": "視野下方可見一絲一絲的構造，其為dentinal tubule，故該處為dentin。而上方構造則為cementum。因此箭頭所指位於其交界處之構造便為dentin鈣化不完全而產生之granular layer of Tomes。",
     "description": "箭頭所指構造是什麼？"
+  },
+  {
+    "num": "329",
+    "path": "O/329.webp",
+    "answer": [
+      "Dentin"
+    ],
+    "explanation": "緊臨深染的Enamel，有一條條dentinal tubule。",
+    "description": "箭頭所指構造為何？"
   }
 ]

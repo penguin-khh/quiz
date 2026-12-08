@@ -1254,5 +1254,14 @@
     ],
     "explanation": "此為palatine tonsil，有許多lymph nodule，且有深、分叉成人字形的crypt。其具有noncornified stratified squamous epithelium。 ",
     "description": "方框內為何上皮組織？"
+  },
+  {
+    "num": "2092014",
+    "path": "L/2092014.webp",
+    "answer": [
+      "Bone marrow"
+    ],
+    "explanation": "低倍下的bone marrow有白色圓球狀細胞，為adipocyte。而非adipocyte部分是blood sinusoid，裡面充滿血液。\n【出處】09共筆 Vol.12 P.53",
+    "description": "請問整個範圍是什麼器官"
   }
 ]

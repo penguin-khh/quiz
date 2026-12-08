@@ -81,33 +81,6 @@
     "description": "下圖是什麼構造? 其分泌方式為何?"
   },
   {
-    "num": "2092012",
-    "path": "I/2092012.webp",
-    "answer": [
-      "Parotid gland"
-    ],
-    "explanation": "圖中可見豐富的duct system，而且沒有觀察到空染的mucous acini構造，只有被深染的serous acini，故為parotid gland。\n【出處】09共筆 Vol.14 P.14",
-    "description": "請問圖中為何種構造"
-  },
-  {
-    "num": "2092014",
-    "path": "I/2092014.webp",
-    "answer": [
-      "Bone marrow"
-    ],
-    "explanation": "低倍下的bone marrow有白色圓球狀細胞，為adipocyte。而非adipocyte部分是blood sinusoid，裡面充滿血液。\n【出處】09共筆 Vol.12 P.53",
-    "description": "請問整個範圍是什麼器官"
-  },
-  {
-    "num": "2092016",
-    "path": "I/2092016.webp",
-    "answer": [
-      "Interglobular space"
-    ],
-    "explanation": "從切片顏色與色澤看出這是teeth的ground section。接著圖中左邊深淺交錯的條紋特徵，判斷出應為Incremental line（of Retzius），屬於enamel，故右下夾雜在黑色細條紋（dentin tubule）的黑色顆粒就是interglobular space （是dentin 鈣化不完全形成的空腔，在玻片置備時被雜質填塞才呈現黑色）。\n【出處】09共筆 Vol.13 P.47",
-    "description": "箭頭指的是何種構造"
-  },
-  {
     "num": "210203",
     "path": "I/210203.webp",
     "answer": [
@@ -156,15 +129,6 @@
     ],
     "explanation": "箭頭上皮底下厚厚的一層，閉著眼睛也要寫basement membrane \n這切片經Orcein-Picroindigocarmine-carmine特殊染色 \nOrcein: 將 elastic fiber 染成紅棕色 \nIndigocarmine: 將 collagen fiber 與 reticular fiber 染成藍綠色 \nPicric acid: 將肌肉與上皮組織染成淡黃色 \nCarmine: 將細胞核染成紅色 ",
     "description": "寫出兩條虛線之間的構造名稱？（特殊染色） "
-  },
-  {
-    "num": "205209",
-    "path": "I/205209.webp",
-    "answer": [
-      "Parietal layer of Bowman's capsule"
-    ],
-    "explanation": "位於renal corpuscle外側部分，又是simple squamous cell 。",
-    "description": "寫出兩箭頭所共指之構造名稱？Be specific"
   },
   {
     "num": "211208",
